@@ -3,14 +3,14 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/11/29 11:40:40
+生成时间：2026/11/29 11:47:59
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 1 条｜国际 0 条
-延续跟踪线索：国内 18 条｜国际 5 条
-本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
+新增核心线索：国内 0 条｜国际 0 条
+延续跟踪线索：国内 19 条｜国际 5 条
+本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。
 
 最值得关注：
 1. [2026-11-29] 三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力
@@ -39,7 +39,7 @@ ChenChen 今日 Briefing｜V3
    角度：Report the industrial consequence of deployment safety, regulation and user adoption: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型” against primary-source evidence.
 
 本次新增线索：
-- 爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划｜IT之家｜https://www.ithome.com/1/034/076.htm
+- 暂无新增核心线索。
 
 今日热点方向：
 - AI 应用：AI动态（3 条，3 个来源）
