@@ -3,13 +3,13 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/11/29 11:20:23
+生成时间：2026/11/29 11:40:40
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 18 条｜国际 2 条
-延续跟踪线索：国内 0 条｜国际 3 条
+新增核心线索：国内 1 条｜国际 0 条
+延续跟踪线索：国内 18 条｜国际 5 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
@@ -39,12 +39,7 @@ ChenChen 今日 Briefing｜V3
    角度：Report the industrial consequence of deployment safety, regulation and user adoption: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型” against primary-source evidence.
 
 本次新增线索：
-- 三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkakinh6751835.shtml
-- 特朗普称美国证交会很快将强制用SI指代人工智能｜新浪科技｜https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml
-- 特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控｜IT之家｜https://www.ithome.com/1/034/034.htm
-- 张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakinn4306382.shtml
-- 登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakceq4384796.shtml
-- OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/
+- 爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划｜IT之家｜https://www.ithome.com/1/034/076.htm
 
 今日热点方向：
 - AI 应用：AI动态（3 条，3 个来源）

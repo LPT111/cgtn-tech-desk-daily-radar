@@ -1,58 +1,27 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-11-29T03:20:23.309Z",
+  "generatedAt": "2026-11-29T03:40:40.521Z",
   "radarVersion": "v3",
   "targetDate": "2026-11-29",
   "changeSummary": {
-    "domesticNew": 18,
-    "globalNew": 2,
-    "domesticContinued": 0,
-    "globalContinued": 3,
+    "domesticNew": 1,
+    "globalNew": 0,
+    "domesticContinued": 18,
+    "globalContinued": 5,
     "topNewDomestic": [
       {
-        "title": "三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkakinh6751835.shtml"
-      },
-      {
-        "title": "特朗普称美国证交会很快将强制用SI指代人工智能",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml"
-      },
-      {
-        "title": "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控",
+        "title": "爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划",
         "source": "IT之家",
-        "url": "https://www.ithome.com/1/034/034.htm"
-      },
-      {
-        "title": "张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakinn4306382.shtml"
-      },
-      {
-        "title": "登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakceq4384796.shtml"
+        "url": "https://www.ithome.com/1/034/076.htm"
       }
     ],
-    "topNewGlobal": [
-      {
-        "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-      },
-      {
-        "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-      }
-    ],
+    "topNewGlobal": [],
     "hasPrevious": true
   },
   "qualityMetrics": {
     "classificationValidationRate": 100,
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
-    "domesticRejected": 882,
+    "domesticRejected": 881,
     "globalRejected": 895,
     "targets": {
       "classificationValidationRate": ">90%",
@@ -67,13 +36,8 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 30,
+  "successSources": 31,
   "failedSources": [
-    {
-      "name": "快科技-科学",
-      "error": "This operation was aborted",
-      "optional": false
-    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
@@ -96,11 +60,6 @@ window.CHENCHEN_DAILY_DATA = {
     }
   ],
   "failures": [
-    {
-      "name": "快科技-科学",
-      "error": "This operation was aborted",
-      "optional": false
-    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
@@ -126,7 +85,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "新浪科技",
       "tier": "mainstream",
-      "parsed": 164,
+      "parsed": 162,
       "failed": false,
       "optional": false
     },
@@ -155,8 +114,7 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
@@ -204,7 +162,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "量子位",
       "tier": "industry",
-      "parsed": 39,
+      "parsed": 40,
       "failed": false,
       "optional": false
     },
@@ -374,18 +332,18 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": false
     }
   ],
-  "itemsSeen": 1548,
+  "itemsSeen": 1547,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 224,
+  "itemsAfterRelevantFilter": 231,
   "itemsAfterDedupe": 180,
-  "todayItemsSeen": 18,
+  "todayItemsSeen": 19,
   "suspectedItemsSeen": 19,
-  "skippedNonToday": 143,
+  "skippedNonToday": 142,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
       "tier": "mainstream",
-      "parsed": 164,
+      "parsed": 162,
       "failed": false,
       "optional": false
     },
@@ -414,8 +372,7 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
@@ -463,7 +420,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "量子位",
       "tier": "industry",
-      "parsed": 39,
+      "parsed": 40,
       "failed": false,
       "optional": false
     },
@@ -788,11 +745,6 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "domesticFailedSources": [
     {
-      "name": "快科技-科学",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
@@ -898,6 +850,19 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
+      "topic": "数字经济动态",
+      "count": 3,
+      "sourceCount": 1,
+      "sources": [
+        "IT之家"
+      ],
+      "items": [
+        "爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划",
+        "金山办公陈旺：WPS 鸿蒙移动端安装量达 8219 万，PC 及平板端安装量达 600 万",
+        "微信鸿蒙版 App 获 8.0.24.37 尝鲜升级，多人通话接入 Call Service Kit（通话服务）"
+      ]
+    },
+    {
       "topic": "国产 GPU / 算力基础设施",
       "count": 2,
       "sourceCount": 1,
@@ -907,18 +872,6 @@ window.CHENCHEN_DAILY_DATA = {
       "items": [
         "美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地",
         "未取得符合要求的规划许可，谷歌被勒令暂停在比利时建设数据中心"
-      ]
-    },
-    {
-      "topic": "数字经济动态",
-      "count": 2,
-      "sourceCount": 1,
-      "sources": [
-        "IT之家"
-      ],
-      "items": [
-        "金山办公陈旺：WPS 鸿蒙移动端安装量达 8219 万，PC 及平板端安装量达 600 万",
-        "微信鸿蒙版 App 获 8.0.24.37 尝鲜升级，多人通话接入 Call Service Kit（通话服务）"
       ]
     },
     {
@@ -1022,7 +975,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1090,7 +1043,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "特朗普称美国证交会很快将强制用SI指代人工智能"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -1158,7 +1111,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1226,7 +1179,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1294,7 +1247,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -1361,6 +1314,74 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "小鹏汽车官方宣布，目前，小鹏 X-Energy 兆瓦闪充已在中国香港投入运营，并计划于三个月内在德国、澳大利亚开启部署，建成欧洲首座、澳洲首座兆瓦闪充，进一步拓展欧洲、亚太市场的补能网络布局。",
       "relatedTitles": [
         "小鹏 X-Energy 兆瓦闪充在中国香港投入运营，计划三个月内建成欧洲、澳洲首座兆瓦闪充"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划",
+      "summary": "据介绍，双方将围绕开源鸿蒙在两轮车整车智能化方向开展合作探索。继安博会之后，爱玛黑翼旗舰新品在本次技术大会上再度公开亮相。其中，爱玛黑翼旗舰新品的部分版本，搭载上海海思 AI 视觉芯片、拥有行业首个 AI 纯视觉辅助驾驶系统、并行业率先搭载 HUAWEI HiCar 互联。#开源鸿蒙# #鸿图计划#",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/034/076.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/034/076.htm"
+      ],
+      "publishedAt": "Sun, 29 Nov 2026 03:11:25 GMT",
+      "date": "2026-11-29",
+      "category": "数字经济",
+      "classificationConfidence": 0.68,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 70,
+      "keywords": "digital infrastructure, data flows and the platform economy",
+      "priority": 5,
+      "score": 145,
+      "reporterScore": 161,
+      "scoreBreakdown": {
+        "hardTech": 70,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 12,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 70,
+        "reporterScore": 105
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "graphic",
+      "angle": "Frame this as infrastructure rather than consumer hype, using digital infrastructure, data flows and the platform economy, adoption and measurable economic effects. For this item, test the claim behind “爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "数字经济动态",
+      "rawText": "据介绍，双方将围绕开源鸿蒙在两轮车整车智能化方向开展合作探索。继安博会之后，爱玛黑翼旗舰新品在本次技术大会上再度公开亮相。其中，爱玛黑翼旗舰新品的部分版本，搭载上海海思 AI 视觉芯片、拥有行业首个 AI 纯视觉辅助驾驶系统、并行业率先搭载 HUAWEI HiCar 互联。#开源鸿蒙# #鸿图计划#",
+      "relatedTitles": [
+        "爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划"
       ],
       "isNewSinceLastRun": true
     },
@@ -1430,7 +1451,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "Claude 被指刻意破坏用户 AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1498,7 +1519,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "5000张英伟达GPU！微盟4.3亿元算力采购计划出炉"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1566,7 +1587,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1634,7 +1655,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "AI或已在密码学领域取得重大突破 专家警告全球安全风险"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -1702,7 +1723,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "科学家研发月壤气凝胶，有望用于月球基地保温隔热"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1770,7 +1791,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "斯科特·阿伦森：AI实验室可能掌握重大密码分析突破"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -1838,7 +1859,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "特斯拉 Cybercab 得州注册量突破 1000 辆，感恩节单日注册 285 辆创纪录"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -1906,7 +1927,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "戴尔高管：早年 AI PC 或操之过急，现在比以往更真实"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -1974,7 +1995,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "美国陆军瞄准 AI 数据中心商机，拟出租军事基地土地"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -2042,75 +2063,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "金山办公陈旺：WPS 鸿蒙移动端安装量达 8219 万，PC 及平板端安装量达 600 万"
       ],
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "微信鸿蒙版 App 获 8.0.24.37 尝鲜升级，多人通话接入 Call Service Kit（通话服务）",
-      "summary": "微信鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 8.0.24.37 (8394789) 版本尝鲜升级。和往常一样，本次更新的说明依旧为“修复了一些已知问题”。不过 8.0.24 版本新增多人通话接入 Call ServiceKit 等诸多特性。",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/034/063.htm",
-      "sourceUrls": [
-        "https://www.ithome.com/1/034/063.htm"
-      ],
-      "publishedAt": "Sun, 29 Nov 2026 01:51:30 GMT",
-      "date": "2026-11-29",
-      "category": "数字经济",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 70,
-      "keywords": "digital infrastructure, data flows and the platform economy",
-      "priority": 4,
-      "score": 124,
-      "reporterScore": 132,
-      "scoreBreakdown": {
-        "hardTech": 70,
-        "today": 18,
-        "sourceAuthority": 8,
-        "multiSource": 12,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 70,
-        "reporterScore": 95
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "graphic",
-      "angle": "Frame this as infrastructure rather than consumer hype, using digital infrastructure, data flows and the platform economy, adoption and measurable economic effects. For this item, test the claim behind “微信鸿蒙版 App 获 8.0.24.37 尝鲜升级，多人通话接入 Call Service Kit（通话服务）” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "数字经济动态",
-      "rawText": "微信鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 8.0.24.37 (8394789) 版本尝鲜升级。和往常一样，本次更新的说明依旧为“修复了一些已知问题”。不过 8.0.24 版本新增多人通话接入 Call ServiceKit 等诸多特性。",
-      "relatedTitles": [
-        "微信鸿蒙版 App 获 8.0.24.37 尝鲜升级，多人通话接入 Call Service Kit（通话服务）"
-      ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -2178,7 +2131,75 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "未取得符合要求的规划许可，谷歌被勒令暂停在比利时建设数据中心"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "微信鸿蒙版 App 获 8.0.24.37 尝鲜升级，多人通话接入 Call Service Kit（通话服务）",
+      "summary": "IT之家 11 月 28 日消息，华为官方宣布，HUAWEI MateBook Fold S 鸿蒙小折叠电脑开启了鸿蒙 HarmonyOS 7.0.0.109SP29 版本升级推送。据介绍，本次更新个性外显支持 AI 创作、上传 GIF 动图等方式设置，并预置了“融合开发引擎”应用等",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/034/063.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/034/063.htm"
+      ],
+      "publishedAt": "Sun, 29 Nov 2026 01:51:30 GMT",
+      "date": "2026-11-29",
+      "category": "数字经济",
+      "classificationConfidence": 0.79,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 70,
+      "keywords": "digital infrastructure, data flows and the platform economy",
+      "priority": 4,
+      "score": 116,
+      "reporterScore": 116,
+      "scoreBreakdown": {
+        "hardTech": 70,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 12,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 70,
+        "reporterScore": 85
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "graphic",
+      "angle": "Frame this as infrastructure rather than consumer hype, using digital infrastructure, data flows and the platform economy, adoption and measurable economic effects. For this item, test the claim behind “微信鸿蒙版 App 获 8.0.24.37 尝鲜升级，多人通话接入 Call Service Kit（通话服务）” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "数字经济动态",
+      "rawText": "微信鸿蒙版 App 今日在华为应用市场（App Gallery）发布了 8.0.24.37 (8394789) 版本尝鲜升级。和往常一样，本次更新的说明依旧为“修复了一些已知问题”。不过 8.0.24 版本新增多人通话接入 Call ServiceKit 等诸多特性。",
+      "relatedTitles": [
+        "微信鸿蒙版 App 获 8.0.24.37 尝鲜升级，多人通话接入 Call Service Kit（通话服务）"
+      ],
+      "isNewSinceLastRun": false
     }
   ],
   "suspectedLeads": [
@@ -2652,73 +2673,6 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "DeepSeek又开源了！公布Super agent架构",
-      "summary": "Deepseek 突发！DeepSeek新模型发布，超级性价比斩杀一切 新版本V4.1-Flash-1017，还开放了自研搜索API 鹭羽 2026-10-17 Deepseek Harness 梁文锋投了Swin Transformer作者！DeepSeek开始布局具身大脑 Winverse AI 量子位 2026-",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/csj/2026-11-01/doc-inixepty4335109.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/csj/2026-11-01/doc-inixepty4335109.shtml"
-      ],
-      "publishedAt": "2026-11-01",
-      "date": "2026-11-01",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 4,
-      "score": 135,
-      "reporterScore": 143,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": -10,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 105
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “DeepSeek又开源了！公布Super agent架构” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "DeepSeek又开源了！公布Super agent架构",
-      "relatedTitles": [
-        "DeepSeek又开源了！公布Super agent架构"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "伊斯兰革命卫队推出三款新型无人机",
       "summary": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 伊朗伊斯兰革命卫队推出三款新型无人机 曲乔乔 。 当地时间11月28日，伊朗伊斯兰革命卫队航空航天部队推出三款新型无人机。 据伊朗塔斯尼姆通讯社消息，这些无人机在马什哈德举行的伊斯兰革命卫队空天军成果展览会上展出。同时展出的还有许多较旧",
@@ -2850,6 +2804,73 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 英媒担忧：网络安全事件频发，正动摇西方经济 曲乔乔 。 本周五，英国政府被迫关闭其大部分福利系统。 这是最新一波网络事件中的一波，本周已有美国财政部、美国中情局和国际足联等机构相继出事。 “网络安全事件频发，动摇西方经济。” 11月28日，英国《金融时报》以此为题刊文称，过去一个月接连发生的网络攻击和网络中断，暴露了美欧关键基础设施的薄弱环节。这让大西洋两岸生出担忧：老化数字基础设施的承载能力到底如何，在AI时代这些系统面对黑客攻击和网络恐怖主义又有多脆弱。 文章称，AI模型找出软件漏洞的速度远快于任何人，这在攻击方和防守方之间掀起了一场网络安全军备竞赛——各个机构都想赶在黑客利用之前找到并补上这些漏洞。同时，AI模型解复杂数学题的能力飞速进步，也让一些计算机科学家担心：这项技术有可能反推出支撑网络安全的计算结果。 “短时间内连着看到这样一串事件，难免让人焦虑——原因是什么，支撑日常生活的那些系统到底有多抗打击，”网络安全公司Sophos的高级总监拉夫·皮林说，“网络威胁的形势不只是更复杂了，还在变快、",
       "relatedTitles": [
         "英媒担忧：网络安全事件频发，正动摇西方经济"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJp",
+      "title": "Gemini",
+      "summary": "Gemini 刚刚，Gemini 4 Carbon全面超越Opus 5.5！首发Token半价 能连肝数日修Bug，免疫提示词注入 梦晨 2026-10-29 Gemini 刚刚，Gemini 4终于来了：谷歌重回御三家，API限时半价 谷歌就是季节性气候模型公司 henry 2026-10-16 Gemini 谷歌 ",
+      "source": "量子位",
+      "sources": [
+        "量子位"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.qbitai.com/tag/gemini",
+      "sourceUrls": [
+        "https://www.qbitai.com/tag/gemini"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "机器人",
+      "classificationConfidence": 0.69,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "robotics, embodied intelligence and smart manufacturing",
+      "priority": 4,
+      "score": 118,
+      "reporterScore": 140,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": -10,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 8,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 6,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": -35,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": true,
+        "interview": true,
+        "marketing": true,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 83
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": true,
+      "hasInternationalValue": true,
+      "format": "video",
+      "angle": "Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “Gemini” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "Gemini 刚刚，Gemini 4 Carbon全面超越Opus 5.5！首发Token半价 能连肝数日修Bug，免疫提示词注入 梦晨 2026-10-29 Gemini 刚刚，Gemini 4终于来了：谷歌重回御三家，API限时半价 谷歌就是季节性气候模型公司 henry 2026-10-16 Gemini 谷歌 谷歌Gemini 4突然发布！RSI加持，GPT和Opus都让让 价格只有Astra一半 鹭羽 2026-10-01 Gemini 谷歌 谷歌创始人布林紧急接管Gemini团队，但“3.5 Pro已被取消” 谷歌算力分配内耗严重 衡宇 2026-08-11 Gemini 大模型 谷歌 帮Gemini拿下IMO金牌的关键先生，差点成了职业钢琴家 （可能是）大模型圈里最会弹钢琴的人 听雨 2026-05-30 Gemini 谷歌最强具身大脑发布！波士顿机器狗瞬间人模人样 Gemini Robotics主打空间推理的第三代模型。 henry 2026-04-17 Gemini 具身智能 让龙虾看懂屏幕！谷歌多模态新成果，文本图像视频音频进同一空间 谷歌首个原生多模态（Multi",
+      "relatedTitles": [
+        "Gemini"
       ]
     },
     {
@@ -3390,7 +3411,7 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "阅读 53176",
+      "title": "阅读 53186",
       "summary": "数字经济看着没烟囱，背后电表转得飞快，水也哗哗地流。过去一些欧美国家搞高科技，习惯先抢技术、抢市场、抢规模，能源怎么供、环境受不受得了、资源够不够，都往后放。",
       "source": "观察者网-产业科技",
       "sources": [
@@ -3447,12 +3468,12 @@ window.CHENCHEN_DAILY_DATA = {
       "hasVisualValue": false,
       "hasInternationalValue": true,
       "format": "graphic",
-      "angle": "Frame this as infrastructure rather than consumer hype, using digital infrastructure, data flows and the platform economy, adoption and measurable economic effects. For this item, test the claim behind “阅读 53176” against primary-source evidence.",
+      "angle": "Explain who benefits from digital infrastructure, data flows and the platform economy, what scales nationally and what barriers remain. For this item, test the claim behind “阅读 53186” against primary-source evidence.",
       "status": "suspected_today",
       "matchedTopic": "数字基础设施与数据要素",
       "rawText": "数字经济看着没烟囱，背后电表转得飞快，水也哗哗地流。过去一些欧美国家搞高科技，习惯先抢技术、抢市场、抢规模，能源怎么供、环境受不受得了、资源够不够，都往后放。",
       "relatedTitles": [
-        "阅读 53176"
+        "阅读 53186"
       ]
     }
   ],
@@ -3487,7 +3508,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 95
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -3519,7 +3540,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 95
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -3618,8 +3639,8 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-11-29｜V3\n生成时间：2026/11/29 11:20:23\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2525｜确认今日 18｜国际背景 5\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 18 条｜国际 2 条\n延续跟踪线索：国内 0 条｜国际 3 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-11-29] 三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkakinh6751835.shtml\n   报道角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力” against primary-source evidence.\n\n2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.\n\n3. [23:27] 特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控\n   IT之家｜2026-11-29｜https://www.ithome.com/1/034/034.htm\n   报道角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控” against primary-source evidence.\n\n4. [2026-11-29] 张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakinn4306382.shtml\n   报道角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐” against primary-source evidence.\n\n5. [2026-11-29] 登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakceq4384796.shtml\n   报道角度：Report the industrial consequence of deployment safety, regulation and user adoption: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型” against primary-source evidence.\n\n本次新增线索：\n- 三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkakinh6751835.shtml\n- 特朗普称美国证交会很快将强制用SI指代人工智能｜新浪科技｜https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\n- 特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控｜IT之家｜https://www.ithome.com/1/034/034.htm\n- 张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakinn4306382.shtml\n- 登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakceq4384796.shtml\n- OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n\n今日热点方向：\n- AI 应用：AI动态（3 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，1 个来源）\n- 机器人/具身智能：人形机器人与具身智能（2 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（2 条，2 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n2. Anthropic denies that Claude is ‘trained to sabotage work’｜TechCrunch｜https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n3. Intel faced a choice: Give Trump 10% or face the consequences｜Ars Technica｜https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\n4. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html\n5. SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations｜CNBC Technology｜https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-11-29｜V3\n生成时间：2026/11/29 11:20:23\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2525｜确认今日 18｜国际背景 5\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 18 条｜国际 2 条\n延续跟踪线索：国内 0 条｜国际 3 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-11-29] 三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkakinh6751835.shtml\n   报道角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力” against primary-source evidence.\n\n2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.\n\n3. [23:27] 特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控\n   IT之家｜2026-11-29｜https://www.ithome.com/1/034/034.htm\n   报道角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控” against primary-source evidence.\n\n4. [2026-11-29] 张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakinn4306382.shtml\n   报道角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐” against primary-source evidence.\n\n5. [2026-11-29] 登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakceq4384796.shtml\n   报道角度：Report the industrial consequence of deployment safety, regulation and user adoption: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型” against primary-source evidence.\n\n本次新增线索：\n- 三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkakinh6751835.shtml\n- 特朗普称美国证交会很快将强制用SI指代人工智能｜新浪科技｜https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\n- 特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控｜IT之家｜https://www.ithome.com/1/034/034.htm\n- 张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakinn4306382.shtml\n- 登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakceq4384796.shtml\n- OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n\n今日热点方向：\n- AI 应用：AI动态（3 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，1 个来源）\n- 机器人/具身智能：人形机器人与具身智能（2 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（2 条，2 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n2. Anthropic denies that Claude is ‘trained to sabotage work’｜TechCrunch｜https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n3. Intel faced a choice: Give Trump 10% or face the consequences｜Ars Technica｜https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\n4. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html\n5. SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations｜CNBC Technology｜https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-11-29｜生成时间：2026/11/29 11:20:23｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2525｜确认今日 18｜国际背景 5</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 18 条｜国际 2 条<br>延续跟踪线索：国内 0 条｜国际 3 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-11-29] 三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力</strong>\n      <span>新浪科技｜2026-11-29｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkakinh6751835.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：209｜需核验来源</span>\n      <p>报道角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能</strong>\n      <span>新浪科技｜2026-11-29｜<a href=\"https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [23:27] 特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控</strong>\n      <span>IT之家｜2026-11-29｜<a href=\"https://www.ithome.com/1/034/034.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：189｜需核验来源</span>\n      <p>报道角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-11-29] 张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐</strong>\n      <span>新浪科技｜2026-11-29｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakinn4306382.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：183｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-11-29] 登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型</strong>\n      <span>新浪科技｜2026-11-29｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakceq4384796.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：176｜需核验来源</span>\n      <p>报道角度：Report the industrial consequence of deployment safety, regulation and user adoption: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</strong>\n      <span>时间：Sat, 28 Nov 2026 17:46:47 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Anthropic denies that Claude is ‘trained to sabotage work’</strong>\n      <span>时间：Sat, 28 Nov 2026 20:45:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Anthropic denies that Claude is ‘trained to sabotage work’” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Intel faced a choice: Give Trump 10% or face the consequences</strong>\n      <span>时间：Fri, 27 Nov 2026 12:05:01 +0000｜来源：Ars Technica｜<a href=\"https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Intel faced a choice: Give Trump 10% or face the consequences” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others</strong>\n      <span>时间：2026-11-27｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amaz” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations</strong>\n      <span>时间：Fri, 27 Nov 2026 18:24:06 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame the item through commercial space, low-altitude economy and satellite infrastructure, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “SpaceX shares jump over 4% amid tech rally and after Musk says he will e” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/11/29 11:20:23\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 18 条｜国际 2 条\n延续跟踪线索：国内 0 条｜国际 3 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-11-29] 三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkakinh6751835.shtml\n   角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力” against primary-source evidence.\n\n2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\n   角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.\n\n3. [23:27] 特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控\n   来源：IT之家\n   链接：https://www.ithome.com/1/034/034.htm\n   角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控” against primary-source evidence.\n\n4. [2026-11-29] 张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakinn4306382.shtml\n   角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐” against primary-source evidence.\n\n5. [2026-11-29] 登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakceq4384796.shtml\n   角度：Report the industrial consequence of deployment safety, regulation and user adoption: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型” against primary-source evidence.\n\n本次新增线索：\n- 三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkakinh6751835.shtml\n- 特朗普称美国证交会很快将强制用SI指代人工智能｜新浪科技｜https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\n- 特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控｜IT之家｜https://www.ithome.com/1/034/034.htm\n- 张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakinn4306382.shtml\n- 登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakceq4384796.shtml\n- OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n\n今日热点方向：\n- AI 应用：AI动态（3 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，1 个来源）\n- 机器人/具身智能：人形机器人与具身智能（2 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（2 条，2 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n国际科技背景：\n1. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n2. Anthropic denies that Claude is ‘trained to sabotage work’｜TechCrunch｜https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n3. Intel faced a choice: Give Trump 10% or face the consequences｜Ars Technica｜https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\n4. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html\n5. SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations｜CNBC Technology｜https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-11-29｜V3\n生成时间：2026/11/29 11:40:40\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2524｜确认今日 19｜国际背景 5\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 0 条\n延续跟踪线索：国内 18 条｜国际 5 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-11-29] 三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkakinh6751835.shtml\n   报道角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力” against primary-source evidence.\n\n2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.\n\n3. [23:27] 特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控\n   IT之家｜2026-11-29｜https://www.ithome.com/1/034/034.htm\n   报道角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控” against primary-source evidence.\n\n4. [2026-11-29] 张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakinn4306382.shtml\n   报道角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐” against primary-source evidence.\n\n5. [2026-11-29] 登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakceq4384796.shtml\n   报道角度：Report the industrial consequence of deployment safety, regulation and user adoption: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型” against primary-source evidence.\n\n本次新增线索：\n- 爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划｜IT之家｜https://www.ithome.com/1/034/076.htm\n\n今日热点方向：\n- AI 应用：AI动态（3 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，1 个来源）\n- 机器人/具身智能：人形机器人与具身智能（2 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（2 条，2 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n2. Anthropic denies that Claude is ‘trained to sabotage work’｜TechCrunch｜https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n3. Intel faced a choice: Give Trump 10% or face the consequences｜Ars Technica｜https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\n4. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html\n5. SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations｜CNBC Technology｜https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-11-29｜V3\n生成时间：2026/11/29 11:40:40\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2524｜确认今日 19｜国际背景 5\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 0 条\n延续跟踪线索：国内 18 条｜国际 5 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-11-29] 三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkakinh6751835.shtml\n   报道角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力” against primary-source evidence.\n\n2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.\n\n3. [23:27] 特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控\n   IT之家｜2026-11-29｜https://www.ithome.com/1/034/034.htm\n   报道角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控” against primary-source evidence.\n\n4. [2026-11-29] 张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakinn4306382.shtml\n   报道角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐” against primary-source evidence.\n\n5. [2026-11-29] 登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakceq4384796.shtml\n   报道角度：Report the industrial consequence of deployment safety, regulation and user adoption: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型” against primary-source evidence.\n\n本次新增线索：\n- 爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划｜IT之家｜https://www.ithome.com/1/034/076.htm\n\n今日热点方向：\n- AI 应用：AI动态（3 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，1 个来源）\n- 机器人/具身智能：人形机器人与具身智能（2 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（2 条，2 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n2. Anthropic denies that Claude is ‘trained to sabotage work’｜TechCrunch｜https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n3. Intel faced a choice: Give Trump 10% or face the consequences｜Ars Technica｜https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\n4. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html\n5. SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations｜CNBC Technology｜https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-11-29｜生成时间：2026/11/29 11:40:40｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2524｜确认今日 19｜国际背景 5</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 1 条｜国际 0 条<br>延续跟踪线索：国内 18 条｜国际 5 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-11-29] 三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力</strong>\n      <span>新浪科技｜2026-11-29｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkakinh6751835.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：209｜需核验来源</span>\n      <p>报道角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能</strong>\n      <span>新浪科技｜2026-11-29｜<a href=\"https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [23:27] 特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控</strong>\n      <span>IT之家｜2026-11-29｜<a href=\"https://www.ithome.com/1/034/034.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：189｜需核验来源</span>\n      <p>报道角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-11-29] 张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐</strong>\n      <span>新浪科技｜2026-11-29｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakinn4306382.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：183｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-11-29] 登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型</strong>\n      <span>新浪科技｜2026-11-29｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakceq4384796.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：176｜需核验来源</span>\n      <p>报道角度：Report the industrial consequence of deployment safety, regulation and user adoption: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</strong>\n      <span>时间：Sat, 28 Nov 2026 17:46:47 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Anthropic denies that Claude is ‘trained to sabotage work’</strong>\n      <span>时间：Sat, 28 Nov 2026 20:45:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Anthropic denies that Claude is ‘trained to sabotage work’” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Intel faced a choice: Give Trump 10% or face the consequences</strong>\n      <span>时间：Fri, 27 Nov 2026 12:05:01 +0000｜来源：Ars Technica｜<a href=\"https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Intel faced a choice: Give Trump 10% or face the consequences” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others</strong>\n      <span>时间：2026-11-27｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amaz” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations</strong>\n      <span>时间：Fri, 27 Nov 2026 18:24:06 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame the item through commercial space, low-altitude economy and satellite infrastructure, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “SpaceX shares jump over 4% amid tech rally and after Musk says he will e” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/11/29 11:40:40\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 0 条\n延续跟踪线索：国内 18 条｜国际 5 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-11-29] 三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkakinh6751835.shtml\n   角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “三星自研人形机器人将于 CES 2027 首秀，主打“进厂打工”能力” against primary-source evidence.\n\n2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\n   角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.\n\n3. [23:27] 特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控\n   来源：IT之家\n   链接：https://www.ithome.com/1/034/034.htm\n   角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉拟收购德国机床制造商 Emag，加强 Optimus 人形机器人供应链掌控” against primary-source evidence.\n\n4. [2026-11-29] 张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakinn4306382.shtml\n   角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “张朝阳谈“关注流”：像“织毛衣”一样去中心化 不依赖算法推荐” against primary-source evidence.\n\n5. [2026-11-29] 登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkakceq4384796.shtml\n   角度：Report the industrial consequence of deployment safety, regulation and user adoption: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “登顶Waymo智驾榜单，12个SOTA：小鹏拿出了横跨水陆空的跨本体世界动作模型” against primary-source evidence.\n\n本次新增线索：\n- 爱玛科技官宣加入华为“鸿图计划”，启动开源鸿蒙在产品端的规模化搭载计划｜IT之家｜https://www.ithome.com/1/034/076.htm\n\n今日热点方向：\n- AI 应用：AI动态（3 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，1 个来源）\n- 机器人/具身智能：人形机器人与具身智能（2 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（2 条，2 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n国际科技背景：\n1. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n2. Anthropic denies that Claude is ‘trained to sabotage work’｜TechCrunch｜https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n3. Intel faced a choice: Give Trump 10% or face the consequences｜Ars Technica｜https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\n4. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html\n5. SpaceX shares jump over 4% amid tech rally and after Musk says he will expand on Trump Account share donations｜CNBC Technology｜https://www.cnbc.com/2026/11/27/spacex-shares-musk-donations.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
