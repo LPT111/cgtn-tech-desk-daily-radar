@@ -1,13 +1,13 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/11/29 23:13:56
+生成时间：2026/11/29 23:38:50
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
 新增核心线索：国内 4 条｜国际 0 条
-延续跟踪线索：国内 38 条｜国际 6 条
+延续跟踪线索：国内 39 条｜国际 6 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
@@ -26,21 +26,21 @@ ChenChen 今日 Briefing｜V3
    链接：https://www.ithome.com/1/034/161.htm
    角度：Place the development in the semiconductor value chain, focusing on AI-compute demand and domestic alternatives, production evidence and implications for global supply. For this item, test the claim behind “核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布” against primary-source evidence.
 
-4. [2026-11-29] AI进化速递丨腾讯将发布AI原生语音新品
+4. [08:09] 上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界
+   来源：IT之家
+   链接：https://www.ithome.com/1/034/150.htm
+   角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界” against primary-source evidence.
+
+5. [2026-11-29] AI进化速递丨腾讯将发布AI原生语音新品
    来源：新浪科技
    链接：https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamesa4072039.shtml
    角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “AI进化速递丨腾讯将发布AI原生语音新品” against primary-source evidence.
 
-5. [2026-11-29] 天基云技术验证01、02卫星成功发射
-   来源：人民网-科技
-   链接：http://finance.people.com.cn/n1/2026/1129/c1004-40842387.html
-   角度：Frame the item through mission capability and commercial sustainability, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “天基云技术验证01、02卫星成功发射” against primary-source evidence.
-
 本次新增线索：
-- 嫌玩家电脑内存太浪费！OpenAI CEO被恶搞进游戏：挨家挨户偷内存｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy3997887.shtml
-- 银河航天两颗智能SAR卫星发射成功｜网易科技｜https://www.163.com/dy/article/LCTF4COH0534A4SC.html
-- 点一下屏幕车自己去找车位！特斯拉FSD又有新玩法：马斯克确认马上推送｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8442480.shtml
-- 46亿补贴都没搞出名堂！日本电车还没等来春天：先把钱烧光了｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8397405.shtml
+- 充电站不是车企私有资源！比亚迪表态：向所有新能源品牌开放｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-11-29/doc-inkamrfw3877129.shtml
+- OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkamkxy8453346.shtml
+- 东风着陆场将首次迎回外籍航天员，目前各项准备｜网易科技｜https://www.163.com/dy/article/LCU5HVFS0534A4SC.html
+- Intel最强核显曝光：性能媲美RTX 5070 Ti！最高192GB｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamrfw3874210.shtml
 
 今日热点方向：
 - AI 应用：AI动态（7 条，3 个来源）

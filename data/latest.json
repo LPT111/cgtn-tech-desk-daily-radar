@@ -1,32 +1,32 @@
 {
-  "generatedAt": "2026-11-29T15:13:56.835Z",
+  "generatedAt": "2026-11-29T15:38:50.808Z",
   "radarVersion": "v3",
   "targetDate": "2026-11-29",
   "changeSummary": {
     "domesticNew": 4,
     "globalNew": 0,
-    "domesticContinued": 38,
+    "domesticContinued": 39,
     "globalContinued": 6,
     "topNewDomestic": [
       {
-        "title": "嫌玩家电脑内存太浪费！OpenAI CEO被恶搞进游戏：挨家挨户偷内存",
+        "title": "充电站不是车企私有资源！比亚迪表态：向所有新能源品牌开放",
         "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy3997887.shtml"
+        "url": "https://finance.sina.com.cn/tech/discovery/2026-11-29/doc-inkamrfw3877129.shtml"
       },
       {
-        "title": "银河航天两颗智能SAR卫星发射成功",
+        "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
+        "source": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkamkxy8453346.shtml"
+      },
+      {
+        "title": "东风着陆场将首次迎回外籍航天员，目前各项准备",
         "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LCTF4COH0534A4SC.html"
+        "url": "https://www.163.com/dy/article/LCU5HVFS0534A4SC.html"
       },
       {
-        "title": "点一下屏幕车自己去找车位！特斯拉FSD又有新玩法：马斯克确认马上推送",
+        "title": "Intel最强核显曝光：性能媲美RTX 5070 Ti！最高192GB",
         "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8442480.shtml"
-      },
-      {
-        "title": "46亿补贴都没搞出名堂！日本电车还没等来春天：先把钱烧光了",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8397405.shtml"
+        "url": "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamrfw3874210.shtml"
       }
     ],
     "topNewGlobal": [],
@@ -36,7 +36,7 @@
     "classificationValidationRate": 100,
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
-    "domesticRejected": 858,
+    "domesticRejected": 857,
     "globalRejected": 894,
     "targets": {
       "classificationValidationRate": ">90%",
@@ -51,23 +51,8 @@
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 24,
+  "successSources": 27,
   "failedSources": [
-    {
-      "name": "快科技-综合",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "快科技-硬件",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "快科技-科学",
-      "error": "This operation was aborted",
-      "optional": false
-    },
     {
       "name": "中国科学院",
       "error": "fetch failed",
@@ -110,21 +95,6 @@
     }
   ],
   "failures": [
-    {
-      "name": "快科技-综合",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "快科技-硬件",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "快科技-科学",
-      "error": "This operation was aborted",
-      "optional": false
-    },
     {
       "name": "中国科学院",
       "error": "fetch failed",
@@ -185,24 +155,21 @@
       "name": "快科技-综合",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
       "name": "快科技-硬件",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
@@ -426,9 +393,9 @@
   ],
   "itemsSeen": 1442,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 206,
+  "itemsAfterRelevantFilter": 209,
   "itemsAfterDedupe": 167,
-  "todayItemsSeen": 42,
+  "todayItemsSeen": 43,
   "suspectedItemsSeen": 16,
   "skippedNonToday": 106,
   "domesticSourceStats": [
@@ -450,24 +417,21 @@
       "name": "快科技-综合",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
       "name": "快科技-硬件",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
@@ -844,21 +808,6 @@
   ],
   "domesticFailedSources": [
     {
-      "name": "快科技-综合",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "快科技-硬件",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "快科技-科学",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
       "name": "中国科学院",
       "error": "fetch failed",
       "optional": false
@@ -925,7 +874,7 @@
   "globalSuccessSources": 17,
   "globalItemsSeen": 977,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 180,
+  "globalItemsAfterRelevantFilter": 179,
   "topics": [
     {
       "topic": "AI动态",
@@ -955,8 +904,8 @@
       ],
       "items": [
         "车还没报废 电池先“死了”！大批新能源车通病集中爆发",
-        "点一下屏幕车自己去找车位！特斯拉FSD又有新玩法：马斯克确认马上推送",
         "长安汽车：金钟罩固态电池整车端开发工作稳步推进，能量密度≥350Wh/kg",
+        "点一下屏幕车自己去找车位！特斯拉FSD又有新玩法：马斯克确认马上推送",
         "新势力“全能”出击：蔚来三品牌同台 小鹏IRON上岗|直击2026广州车展",
         "蔚来全新ES8完成第17万台新车交付"
       ]
@@ -971,7 +920,7 @@
       ],
       "items": [
         "优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化",
-        "嫌玩家电脑内存太浪费！OpenAI CEO被恶搞进游戏：挨家挨户偷内存",
+        "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
         "大神抛开Linux跑国产大模型！手搓24KB纯汇编系统：速度大增54%",
         "月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相",
         "OpenAI正式反诉苹果 指控其获取未发布硬件机密、施压供应商限制合作"
@@ -979,13 +928,14 @@
     },
     {
       "topic": "新能源车与智能驾驶",
-      "count": 4,
+      "count": 5,
       "sourceCount": 2,
       "sources": [
-        "IT之家",
-        "新浪科技"
+        "新浪科技",
+        "IT之家"
       ],
       "items": [
+        "充电站不是车企私有资源！比亚迪表态：向所有新能源品牌开放",
         "福瑞泰克：800 万像素摄像头模组 FVM85 规模化量产交付，获头部车企定点",
         "奥迪长春纯电工厂产能不及预期，持续调整在华电动化战略",
         "深蓝汽车邓承浩谈华为乾崑智驾和星驰辅助驾驶差异：定位略有不同，但资源共享、流程质量同标",
@@ -1030,7 +980,7 @@
       ],
       "items": [
         "核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布",
-        "入门显卡独苗！AMD RX 7650 GRE还要继续战：暂不会退场"
+        "Intel最强核显曝光：性能媲美RTX 5070 Ti！最高192GB"
       ]
     },
     {
@@ -1051,12 +1001,12 @@
       "count": 2,
       "sourceCount": 2,
       "sources": [
-        "科技日报",
-        "新浪科技"
+        "网易科技",
+        "科技日报"
       ],
       "items": [
-        "长六丙火箭一箭四星发射成功",
-        "东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪"
+        "东风着陆场将首次迎回外籍航天员，目前各项准备",
+        "长六丙火箭一箭四星发射成功"
       ]
     },
     {
@@ -1314,6 +1264,74 @@
       "isNewSinceLastRun": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界",
+      "summary": "IT之家 11 月 29 日消息，11 月 28 日，上海交通大学李政道研究所在李所天问厅举行建所十周年高质量发展大会，AI 驱动的自主物理实验室正式官宣启动。 据官方介绍，该实验室将以重大基础物理问题为导向，通过人工智能持续提升大科学实验设计、运行、数据分析和未知信号",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/034/150.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/034/150.htm"
+      ],
+      "publishedAt": "Sun, 29 Nov 2026 08:09:35 GMT",
+      "date": "2026-11-29",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 180,
+      "reporterScore": 196,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 130
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "package",
+      "angle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI动态",
+      "rawText": "IT之家 11 月 29 日消息，11 月 28 日，上海交通大学李政道研究所在李所天问厅举行建所十周年高质量发展大会，AI 驱动的自主物理实验室正式官宣启动。 据官方介绍，该实验室将以重大基础物理问题为导向，通过人工智能持续提升大科学实验设计、运行、数据分析和未知信号识别能力，牵引可信、可解释、可迁移的人工智能方法创新， 实现物理规律与人工智能的深度融合 ，发展 AI 驱动的自主科学发现新范式。 实验室顾问委员会联席主任丁民丞在致辞中表示，人工智能正深刻改变基础科学的研究方式，将推动科研范式的整体变革。他期待该实验室能够立足重大科学需求，聚焦关键、注重原创，成为面向未来的人工智能科研基础设施平台，敢于探索真正重要并具挑战性的科学问题，在发现自然根本规律的道路上贡献中国科研力量。 另据上观新闻报道，实验室由李政道研究所筹建，将面向“ 极端宇宙条件下物质的起源与",
+      "relatedTitles": [
+        "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
       "id": "aHR0cHM6Ly9maW5hbmNl",
       "title": "AI进化速递丨腾讯将发布AI原生语音新品",
       "summary": "①腾讯将于11月30日发布AI原生语音助手Chatterfly；②MiniMax披露内部最智能模型已具备逆向工程能力；③优必选发布全新一代工业人形机器人Walker S3；④三星明年1月将推出首款自研人形机器人，计划先在自有生产基地投用；⑤...",
@@ -1450,41 +1468,41 @@
       "isNewSinceLastRun": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界",
-      "summary": "上海交大李政道研究所于建所十周年大会上正式启动 AI 驱动的自主物理实验室，将依托暗物质、中微子等大科学平台，以 AI 赋能基础物理研究，探索未知物理世界。#AI赋能基础物理研究#",
-      "source": "IT之家",
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "充电站不是车企私有资源！比亚迪表态：向所有新能源品牌开放",
+      "summary": "11月29日快科技消息，在2026新汽车年会上，比亚迪闪充业务副总经理余万安宣布，旗下闪充站面向所有新能源汽车品牌开放，无品牌限制。目前比亚迪闪充累计用户达357万，其他品牌车主占比近40%。其已投建31014把闪充枪，覆盖全国345座城市、2000余处高速服务区，其中高速闪充枪超5000把，一二线城市城区平均每3公里",
+      "source": "新浪科技",
       "sources": [
-        "IT之家"
+        "新浪科技"
       ],
-      "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/034/150.htm",
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/discovery/2026-11-29/doc-inkamrfw3877129.shtml",
       "sourceUrls": [
-        "https://www.ithome.com/1/034/150.htm"
+        "https://finance.sina.com.cn/tech/discovery/2026-11-29/doc-inkamrfw3877129.shtml"
       ],
-      "publishedAt": "Sun, 29 Nov 2026 08:09:35 GMT",
+      "publishedAt": "2026-11-29",
       "date": "2026-11-29",
-      "category": "AI",
-      "classificationConfidence": 0.75,
+      "category": "新能源车",
+      "classificationConfidence": 0.99,
       "classificationEvidence": [
         "title",
         "summary",
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
       "priority": 5,
-      "score": 168,
-      "reporterScore": 184,
+      "score": 165,
+      "reporterScore": 173,
       "scoreBreakdown": {
-        "hardTech": 95,
+        "hardTech": 85,
         "today": 18,
-        "sourceAuthority": 8,
+        "sourceAuthority": 12,
         "multiSource": 22,
-        "cgtFocus": 0,
+        "cgtFocus": 12,
         "visual": 0,
-        "international": 9,
+        "international": 0,
         "policy": 0,
         "sourceWeight": 8,
         "primarySource": 0,
@@ -1496,39 +1514,39 @@
       "reporterSignals": {
         "primary": false,
         "visual": false,
-        "international": true,
+        "international": false,
         "interview": true,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 130
+        "hardTechWeight": 85,
+        "reporterScore": 110
       },
       "isPrimarySource": false,
       "hasInterviewValue": true,
       "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "package",
-      "angle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界” against primary-source evidence.",
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Use battery innovation and infrastructure to connect the product news with China’s mobility supply chain, competition and international expansion. For this item, test the claim behind “充电站不是车企私有资源！比亚迪表态：向所有新能源品牌开放” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "AI动态",
-      "rawText": "上海交大李政道研究所于建所十周年大会上正式启动 AI 驱动的自主物理实验室，将依托暗物质、中微子等大科学平台，以 AI 赋能基础物理研究，探索未知物理世界。#AI赋能基础物理研究#",
+      "matchedTopic": "新能源车与智能驾驶",
+      "rawText": "11月29日快科技消息，在2026新汽车年会上，比亚迪闪充业务副总经理余万安宣布，旗下闪充站面向所有新能源汽车品牌开放，无品牌限制。目前比亚迪闪充累计用户达357万，其他品牌车主占比近40%。其已投建31014把闪充枪，覆盖全国345座城市、2000余处高速服务区，其中高速闪充枪超5000把，一二线城市城区平均每3公里设一座闪充站，三四线城市城区平均每4公里布局一座。比亚迪采用车规级储能方案保障设备安全，正联动多类企业共同推进补能网络建设，破解新能源车主补能痛点。(AI生成)",
       "relatedTitles": [
-        "上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界"
+        "充电站不是车企私有资源！比亚迪表态：向所有新能源品牌开放"
       ],
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "嫌玩家电脑内存太浪费！OpenAI CEO被恶搞进游戏：挨家挨户偷内存",
+      "title": "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存",
       "summary": "11月29日快科技消息，国外开发者CKx Lab推出免费网页游戏《RAM Altman》，该游戏影射OpenAI CEO奥特曼，灵感来自其称个人电脑内存仅约5%时间被使用的言论，该言论也让奥特曼获此绰号。游戏采用等距俯视体素风格，玩家需潜入居民区搜集内存完成季度业绩，要躲避车辆、提防小矮人抢夺，覆盖17种设备的搜集交互",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy3997887.shtml",
+      "url": "https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkamkxy8453346.shtml",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy3997887.shtml"
+        "https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkamkxy8453346.shtml"
       ],
       "publishedAt": "2026-11-29",
       "date": "2026-11-29",
@@ -1576,12 +1594,12 @@
       "hasVisualValue": false,
       "hasInternationalValue": true,
       "format": "package",
-      "angle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “嫌玩家电脑内存太浪费！OpenAI CEO被恶搞进游戏：挨家挨户偷内存” against primary-source evidence.",
+      "angle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存” against primary-source evidence.",
       "status": "confirmed_today",
       "matchedTopic": "AI 应用与智能体",
-      "rawText": "11月29日快科技消息，国外开发者CKx Lab推出免费网页游戏《RAM Altman》，该游戏影射OpenAI CEO奥特曼，灵感来自其称个人电脑内存仅约5%时间被使用的言论，该言论也让奥特曼获此绰号。游戏采用等距俯视体素风格，玩家需潜入居民区搜集内存完成季度业绩，要躲避车辆、提防小矮人抢夺，覆盖17种设备的搜集交互，搭配各类小游戏，设全球排行榜讽刺科技企业对季度业绩的追求。游戏11月5日登陆itch.io，仍处开发阶段，支持电脑、手机浏览器免费游玩，为虚构讽刺作品，未关联现实相关人物与企业，开发中用到生成式AI，开发者调侃其本身消耗大量内存。(AI生成)",
+      "rawText": "11月29日IT之家消息，据科技媒体Tom's Hardware报道，玩家CKx近期在itch.io平台上架恶搞OpenAI CEO萨姆·奥尔特曼的像素风等距视角游戏《RAM Altman》，玩家需扮演恶搞版奥尔特曼挨家偷内存冲季度业绩，被车撞会掉落内存，还可能被工会地精偷走，游戏藏有诸多恶搞彩蛋。作者CKx称创作使用了生成式AI，还以诙谐游戏说明调侃，称除创意、标题等核心内容外其余多为AI制作，AI制作时消耗大量不愿归还的内存，要求其反思反被索要更多内存。(AI生成)",
       "relatedTitles": [
-        "嫌玩家电脑内存太浪费！OpenAI CEO被恶搞进游戏：挨家挨户偷内存"
+        "OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存"
       ],
       "isNewSinceLastRun": true
     },
@@ -1650,74 +1668,6 @@
       "rawText": "11月29日快科技消息，开发者Alexey Fateev用x86-64 NASM汇编打造仅24252字节的asm-llm-os.elf纯汇编操作系统，无需依赖其他系统即可直接运行通义千问Qwen3-0.6B大模型，内核启动到聊天界面仅需74-94毫秒。该系统运行Q8_0量化6亿参数模型，权重占约614MB。经对比测试，其CPU推理性能较Linux下llama.cpp最高增幅达54%，相关项目已在GitHub以MIT许可证开源。(AI生成)",
       "relatedTitles": [
         "大神抛开Linux跑国产大模型！手搓24KB纯汇编系统：速度大增54%"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "入门显卡独苗！AMD RX 7650 GRE还要继续战：暂不会退场",
-      "summary": "11月29日快科技消息，针对AMD Radeon RX 7650 GRE显卡的停产传闻，博板堂辟谣称消息不实，AMD计划将该系列延续至2027年第二季度。此前传闻称该卡大陆供应中断，2027年1月后无新增芯片，品牌库存最多不超5000颗GPU。目前该卡仅因芯片、显存涨价预期及产能不足，暂不接受厂商追加订单，并非停产。该",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamesa8497827.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamesa8497827.shtml"
-      ],
-      "publishedAt": "2026-11-29",
-      "date": "2026-11-29",
-      "category": "芯片",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "priority": 5,
-      "score": 175,
-      "reporterScore": 183,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 120
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "graphic",
-      "angle": "Report beyond the announcement: verify yield, scale, customers and how AI-compute demand and domestic alternatives affects industrial resilience. For this item, test the claim behind “入门显卡独苗！AMD RX 7650 GRE还要继续战：暂不会退场” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "国产 GPU / 算力基础设施",
-      "rawText": "11月29日快科技消息，针对AMD Radeon RX 7650 GRE显卡的停产传闻，博板堂辟谣称消息不实，AMD计划将该系列延续至2027年第二季度。此前传闻称该卡大陆供应中断，2027年1月后无新增芯片，品牌库存最多不超5000颗GPU。目前该卡仅因芯片、显存涨价预期及产能不足，暂不接受厂商追加订单，并非停产。该卡2025年2月面向中国推出，采用RDNA3架构，2048个流处理器、8GB GDDR6显存，整卡功耗170W。(AI生成)",
-      "relatedTitles": [
-        "入门显卡独苗！AMD RX 7650 GRE还要继续战：暂不会退场"
       ],
       "isNewSinceLastRun": false
     },
@@ -1927,21 +1877,21 @@
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "银河航天两颗智能SAR卫星发射成功",
-      "summary": "据微信公众号“我们的太空”消息，11月29日11时53分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，",
+      "title": "东风着陆场将首次迎回外籍航天员，目前各项准备",
+      "summary": "东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪,神舟,载人飞船,穆罕默德,东风汽车,知名企业,东风着陆场,外籍航天员,酒泉卫星发射中心",
       "source": "网易科技",
       "sources": [
         "网易科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LCTF4COH0534A4SC.html",
+      "url": "https://www.163.com/dy/article/LCU5HVFS0534A4SC.html",
       "sourceUrls": [
-        "https://www.163.com/dy/article/LCTF4COH0534A4SC.html"
+        "https://www.163.com/dy/article/LCU5HVFS0534A4SC.html"
       ],
       "publishedAt": "2026-11-29",
       "date": "2026-11-29",
       "category": "太空与低空",
-      "classificationConfidence": 0.99,
+      "classificationConfidence": 0.88,
       "classificationEvidence": [
         "title",
         "summary",
@@ -1984,12 +1934,12 @@
       "hasVisualValue": true,
       "hasInternationalValue": false,
       "format": "video",
-      "angle": "Pair launch or flight visuals with evidence on mission capability and commercial sustainability, customers, regulation and operational readiness. For this item, test the claim behind “银河航天两颗智能SAR卫星发射成功” against primary-source evidence.",
+      "angle": "Use mission capability and commercial sustainability to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “东风着陆场将首次迎回外籍航天员，目前各项准备” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "商业航天与卫星互联网",
-      "rawText": "银河航天两颗智能SAR卫星发射成功,中科,银河航天,sar卫星,卫星互联网低轨,太原卫星发射中心",
+      "matchedTopic": "太空与低空动态",
+      "rawText": "东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪,神舟,载人飞船,穆罕默德,东风汽车,知名企业,东风着陆场,外籍航天员,酒泉卫星发射中心",
       "relatedTitles": [
-        "银河航天两颗智能SAR卫星发射成功"
+        "东风着陆场将首次迎回外籍航天员，目前各项准备"
       ],
       "isNewSinceLastRun": true
     },
@@ -2063,76 +2013,8 @@
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "点一下屏幕车自己去找车位！特斯拉FSD又有新玩法：马斯克确认马上推送",
-      "summary": "11月29日快科技消息，特斯拉CEO埃隆·马斯克在X上告知FSD v15用户，名为“点到即走”的新功能即将上线，预计1至2周内通过小版本软件更新推送。该功能支持用户在车载屏幕实景视图点击位置，让车辆自主驶向目标，后续还可直接选定具体停车位，拓展至车位内调车、得来速排队控车等场景。目前FSD v15的自动泊车能力已获优化",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8442480.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8442480.shtml"
-      ],
-      "publishedAt": "2026-11-29",
-      "date": "2026-11-29",
-      "category": "新能源车",
-      "classificationConfidence": 0.68,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "priority": 5,
-      "score": 153,
-      "reporterScore": 161,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 110
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Use EVs, smart mobility, batteries and autonomous driving to connect the product news with China’s mobility supply chain, competition and international expansion. For this item, test the claim behind “点一下屏幕车自己去找车位！特斯拉FSD又有新玩法：马斯克确认马上推送” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "新能源车动态",
-      "rawText": "11月29日快科技消息，特斯拉CEO埃隆·马斯克在X上告知FSD v15用户，名为“点到即走”的新功能即将上线，预计1至2周内通过小版本软件更新推送。该功能支持用户在车载屏幕实景视图点击位置，让车辆自主驶向目标，后续还可直接选定具体停车位，拓展至车位内调车、得来速排队控车等场景。目前FSD v15的自动泊车能力已获优化，可标记可用车位供用户选定泊车目标。(AI生成)",
-      "relatedTitles": [
-        "点一下屏幕车自己去找车位！特斯拉FSD又有新玩法：马斯克确认马上推送"
-      ],
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
       "title": "月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相",
-      "summary": "Deepseek DeepSeek APP突然更新账单，网友：要收费了？ 网页App双端亮出聊天账单 文婷 昨天 15:29 API Deepseek 刚刚，DeepSeek V1作者创业项目曝光：开源Agent 专为本地部署而生 Jay 2026-11-21 Deepseek 突发！DeepSeek开放全家桶API ",
+      "summary": "Deepseek 刚刚，DeepSeek重磅开源：Agent底座架构！ AI已经自己找到Bug并提交PR 梦瑶 前天 21:49 Deepseek AI零帧起手写算子，反超DeepSeek人类手写巅峰：快了9.8%！ 之前还连登昇腾三榜第一 十三 前天 19:05 Deepseek ForgeKernel 算子 面壁智",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
@@ -2140,7 +2022,8 @@
       "sourceTier": "mainstream",
       "url": "https://finance.sina.com.cn/tob/2026-11-29/doc-inkakpuk8670516.shtml",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tob/2026-11-29/doc-inkakpuk8670516.shtml"
+        "https://finance.sina.com.cn/tob/2026-11-29/doc-inkakpuk8670516.shtml",
+        "https://finance.sina.com.cn/tech/csj/2026-11-01/doc-inixepty4335109.shtml"
       ],
       "publishedAt": "2026-11-29",
       "date": "2026-11-29",
@@ -2193,7 +2076,8 @@
       "matchedTopic": "AI 应用与智能体",
       "rawText": "新浪科技讯 11月29日午间消息，近日，月之暗面开发者关系负责人唐飞虎在社交平台X上发文透露，自己已与公司HR沟通离职决定及后续工作交接事宜。值得注意的是，唐飞虎随后转发了Anthropic的开发者关系岗位招聘信息，并配文“捞捞我”，引...",
       "relatedTitles": [
-        "月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相"
+        "月之暗面开发者关系负责人自曝离职，曾穿DeepSeek“鲸鱼娘”服公开亮相",
+        "DeepSeek又开源了！公布Super agent架构"
       ],
       "isNewSinceLastRun": false
     },
@@ -2947,21 +2831,89 @@
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪",
-      "summary": "11月29日消息，东风着陆场各项准备已就绪，近日将迎接张志远、黎家盈、穆罕默德·齐尚·阿里3名航天员乘神舟二十三号返回，这是该着陆场首次迎回外籍航天员。本次搜救在暗夜低温条件下开展，采用“空地结合、一体照明”方案，组建多支专业及应急搜救分队，已完成多次相关演练。神舟二十三号采用3圈快速返回方案，独立飞行约4.5小时后进",
+      "title": "Intel最强核显曝光：性能媲美RTX 5070 Ti！最高192GB",
+      "summary": "11月29日快科技消息，Intel下一代高性能SoC Razor Lake-AX核显性能目标曝光，最高配32个Xe3P GPU核心，性能有望媲美NVIDIA RTX 5070 Ti移动版，该卡比RTX 5070移动版快20%-30%。该SoC分两条产品线：MoP版最高28核CPU、96GB内存，MoB版正评估双计算芯粒",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkamesa4046804.shtml",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamrfw3874210.shtml",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkamesa4046804.shtml"
+        "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamrfw3874210.shtml"
+      ],
+      "publishedAt": "2026-11-29",
+      "date": "2026-11-29",
+      "category": "芯片",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "priority": 5,
+      "score": 155,
+      "reporterScore": 155,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "graphic",
+      "angle": "Place the development in the semiconductor value chain, focusing on AI-compute demand and domestic alternatives, production evidence and implications for global supply. For this item, test the claim behind “Intel最强核显曝光：性能媲美RTX 5070 Ti！最高192GB” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "国产 GPU / 算力基础设施",
+      "rawText": "11月29日快科技消息，Intel下一代高性能SoC Razor Lake-AX核显性能目标曝光，最高配32个Xe3P GPU核心，性能有望媲美NVIDIA RTX 5070 Ti移动版，该卡比RTX 5070移动版快20%-30%。该SoC分两条产品线：MoP版最高28核CPU、96GB内存，MoB版正评估双计算芯粒方案，CPU最高有望达52核、内存可扩至192GB，首批产品预计2028年初推出。(AI生成)",
+      "relatedTitles": [
+        "Intel最强核显曝光：性能媲美RTX 5070 Ti！最高192GB"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "银河航天两颗智能SAR卫星发射成功",
+      "summary": "据微信公众号“我们的太空”消息，11月29日11时53分，长征六号丙遥三运载火箭在太原卫星发射中心发射升空，",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LCTF4COH0534A4SC.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LCTF4COH0534A4SC.html"
       ],
       "publishedAt": "2026-11-29",
       "date": "2026-11-29",
       "category": "太空与低空",
-      "classificationConfidence": 0.68,
+      "classificationConfidence": 0.99,
       "classificationEvidence": [
         "title",
         "summary",
@@ -3004,12 +2956,12 @@
       "hasVisualValue": true,
       "hasInternationalValue": false,
       "format": "video",
-      "angle": "Use mission capability and commercial sustainability to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪” against primary-source evidence.",
+      "angle": "Pair launch or flight visuals with evidence on mission capability and commercial sustainability, customers, regulation and operational readiness. For this item, test the claim behind “银河航天两颗智能SAR卫星发射成功” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "太空与低空动态",
-      "rawText": "11月29日消息，东风着陆场各项准备已就绪，近日将迎接张志远、黎家盈、穆罕默德·齐尚·阿里3名航天员乘神舟二十三号返回，这是该着陆场首次迎回外籍航天员。本次搜救在暗夜低温条件下开展，采用“空地结合、一体照明”方案，组建多支专业及应急搜救分队，已完成多次相关演练。神舟二十三号采用3圈快速返回方案，独立飞行约4.5小时后进入返回程序，返回着陆全程约50分钟。此前11月25日神二十四发射，本次任务是中国航天史第9次“太空会师”，28日两乘组完成空间站钥匙交接。(AI生成)",
+      "matchedTopic": "商业航天与卫星互联网",
+      "rawText": "银河航天两颗智能SAR卫星发射成功,中科,银河航天,sar卫星,卫星互联网低轨,太原卫星发射中心",
       "relatedTitles": [
-        "东风着陆场将首次迎回外籍航天员，目前各项准备工作已就绪"
+        "银河航天两颗智能SAR卫星发射成功"
       ],
       "isNewSinceLastRun": false
     },
@@ -3146,6 +3098,74 @@
       "rawText": "AI或已在密码学领域取得重大突破 专家警告全球安全风险,算法,数学,密码学,安全风险,前沿模型,量子计算机",
       "relatedTitles": [
         "AI或已在密码学领域取得重大突破 专家警告全球安全风险"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "点一下屏幕车自己去找车位！特斯拉FSD又有新玩法：马斯克确认马上推送",
+      "summary": "11月29日快科技消息，特斯拉CEO埃隆·马斯克在X上告知FSD v15用户，名为“点到即走”的新功能即将上线，预计1至2周内通过小版本软件更新推送。该功能支持用户在车载屏幕实景视图点击位置，让车辆自主驶向目标，后续还可直接选定具体停车位，拓展至车位内调车、得来速排队控车等场景。目前FSD v15的自动泊车能力已获优化",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8442480.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8442480.shtml"
+      ],
+      "publishedAt": "2026-11-29",
+      "date": "2026-11-29",
+      "category": "新能源车",
+      "classificationConfidence": 0.68,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "priority": 5,
+      "score": 153,
+      "reporterScore": 161,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Use EVs, smart mobility, batteries and autonomous driving to connect the product news with China’s mobility supply chain, competition and international expansion. For this item, test the claim behind “点一下屏幕车自己去找车位！特斯拉FSD又有新玩法：马斯克确认马上推送” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "新能源车动态",
+      "rawText": "11月29日快科技消息，特斯拉CEO埃隆·马斯克在X上告知FSD v15用户，名为“点到即走”的新功能即将上线，预计1至2周内通过小版本软件更新推送。该功能支持用户在车载屏幕实景视图点击位置，让车辆自主驶向目标，后续还可直接选定具体停车位，拓展至车位内调车、得来速排队控车等场景。目前FSD v15的自动泊车能力已获优化，可标记可用车位供用户选定泊车目标。(AI生成)",
+      "relatedTitles": [
+        "点一下屏幕车自己去找车位！特斯拉FSD又有新玩法：马斯克确认马上推送"
       ],
       "isNewSinceLastRun": false
     },
@@ -3420,74 +3440,6 @@
         "NixOS 26.11 系统发布：搭载 GNOME 51、KDE Plasma 6.8"
       ],
       "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "46亿补贴都没搞出名堂！日本电车还没等来春天：先把钱烧光了",
-      "summary": "11月29日快科技消息，日本原计划投入约1100亿日元（约合人民币46亿元）补贴新能源汽车，部分纯电动车最高可获130万日元补贴，以推动本土车企转型，现补贴申请提前结束，截止时预算余额不足10亿日元。2026年1-10月日本纯电销量超11万辆，首破年度10万辆大关，但乘用车渗透率仅约4.6%。截至2025年3月底日本充",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8397405.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8397405.shtml"
-      ],
-      "publishedAt": "2026-11-29",
-      "date": "2026-11-29",
-      "category": "新能源车",
-      "classificationConfidence": 0.89,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "priority": 5,
-      "score": 145,
-      "reporterScore": 145,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 100
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “46亿补贴都没搞出名堂！日本电车还没等来春天：先把钱烧光了” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "新能源车与智能驾驶",
-      "rawText": "11月29日快科技消息，日本原计划投入约1100亿日元（约合人民币46亿元）补贴新能源汽车，部分纯电动车最高可获130万日元补贴，以推动本土车企转型，现补贴申请提前结束，截止时预算余额不足10亿日元。2026年1-10月日本纯电销量超11万辆，首破年度10万辆大关，但乘用车渗透率仅约4.6%。截至2025年3月底日本充电接口约6.8万个，快充仅1.2万个，远低于中国约220万个公共快充及超快充接口。比亚迪推出面向日本市场的纯电轻型车RACCO，或借补贴调整带来的竞争空间拓展市场。(AI生成)",
-      "relatedTitles": [
-        "46亿补贴都没搞出名堂！日本电车还没等来春天：先把钱烧光了"
-      ],
-      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -3830,6 +3782,74 @@
       "isNewSinceLastRun": false
     },
     {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "46亿补贴都没搞出名堂！日本电车还没等来春天：先把钱烧光了",
+      "summary": "11月29日快科技消息，日本原计划投入约1100亿日元（约合人民币46亿元）补贴新能源汽车，部分纯电动车最高可获130万日元补贴，以推动本土车企转型，现补贴申请提前结束，截止时预算余额不足10亿日元。2026年1-10月日本纯电销量超11万辆，首破年度10万辆大关，但乘用车渗透率仅约4.6%。截至2025年3月底日本充",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8397405.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8397405.shtml"
+      ],
+      "publishedAt": "2026-11-29",
+      "date": "2026-11-29",
+      "category": "新能源车",
+      "classificationConfidence": 0.89,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "priority": 5,
+      "score": 145,
+      "reporterScore": 145,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 100
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “46亿补贴都没搞出名堂！日本电车还没等来春天：先把钱烧光了” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "新能源车与智能驾驶",
+      "rawText": "11月29日快科技消息，日本原计划投入约1100亿日元（约合人民币46亿元）补贴新能源汽车，部分纯电动车最高可获130万日元补贴，以推动本土车企转型，现补贴申请提前结束，截止时预算余额不足10亿日元。2026年1-10月日本纯电销量超11万辆，首破年度10万辆大关，但乘用车渗透率仅约4.6%。截至2025年3月底日本充电接口约6.8万个，快充仅1.2万个，远低于中国约220万个公共快充及超快充接口。比亚迪推出面向日本市场的纯电轻型车RACCO，或借补贴调整带来的竞争空间拓展市场。(AI生成)",
+      "relatedTitles": [
+        "46亿补贴都没搞出名堂！日本电车还没等来春天：先把钱烧光了"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
       "id": "aHR0cHM6Ly93d3cuMTYz",
       "title": "蔚来全新ES8完成第17万台新车交付",
       "summary": "蔚来全新ES8完成第17万台新车交付,澳门,es8,新车交付,蔚来333电动方程式车队",
@@ -3968,73 +3988,6 @@
   ],
   "suspectedLeads": [
     {
-      "id": "aHR0cHM6Ly93d3cucWJp",
-      "title": "MEET大会",
-      "summary": "量子位MEET2026智能未来大会丨共生无界 智启未来 12月10日，MEET2026智能未来大会在北京举办！ 本届大会以「共生无界，智启未来」为主题，关注以AI为代表的智能科技如何穿透产业、学科与场景的边界，成为驱动社会演进的核心动能。 大会汇聚近三十位行业顶级大咖，共同探讨AI技术革新与产业应用的最新进展与未来趋势",
-      "source": "量子位",
-      "sources": [
-        "量子位"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.qbitai.com/meet/meet2026/",
-      "sourceUrls": [
-        "https://www.qbitai.com/meet/meet2026/"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 158,
-      "reporterScore": 180,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": -10,
-        "sourceAuthority": 8,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 8,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 6,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": true,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 123
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": true,
-      "hasInternationalValue": true,
-      "format": "package",
-      "angle": "Ask whether this changes China’s AI competitiveness through deployment evidence and productivity gains, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “MEET大会” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "量子位MEET2026智能未来大会丨共生无界 智启未来 12月10日，MEET2026智能未来大会在北京举办！ 本届大会以「共生无界，智启未来」为主题，关注以AI为代表的智能科技如何穿透产业、学科与场景的边界，成为驱动社会演进的核心动能。 大会汇聚近三十位行业顶级大咖，共同探讨AI技术革新与产业应用的最新进展与未来趋势。量子位在会上发布了「2025人工智能年度榜单」与「2025年度AI十大趋势报告」。 大会直播回顾 MEET2025 回顾 MEET2024 回顾 MEET2023 回顾 特邀嘉宾 &times; 重磅发布 2025人工智能年度榜单 我们希望为关注前沿科技创新的人提供一个独立的第三方参照系 为在技术与产业一线摸索前行的团队加一份笃定 为仍在押注长期主义的建设者刻下年度坐标 2025年度AI十大趋势报告 报告由量子位智库打造 基于对全球AI技术发展、产业应用和社会影响的深度调研与分析 全面呈现了人工智能领域的最新现状与未来发展趋势 独家观点 张亚勤院士：基础大模型最终不超过10个，十年后机器人比人多 清华孙茂松：对工业界而言，大厂可以Scaling，其他玩家重在垂直应用 百",
-      "relatedTitles": [
-        "MEET大会"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "深扒Anthropic如何把“造福全人类”做成华盛顿生意",
       "summary": "美国国家安全建制正在日益影响Anthropic，同时Anthropic也在反过来影响国家安全体系。Anthropic所理解的人类长期利益，深受当代美国外交政策中干涉主义、反民主和反隐私倾向的影响。",
@@ -4099,6 +4052,73 @@
       "rawText": "美国国家安全建制正在日益影响Anthropic，同时Anthropic也在反过来影响国家安全体系。Anthropic所理解的人类长期利益，深受当代美国外交政策中干涉主义、反民主和反隐私倾向的影响。",
       "relatedTitles": [
         "深扒Anthropic如何把“造福全人类”做成华盛顿生意"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "10亿分红方案落地，PCB龙头业绩难摆脱英伟达依赖",
+      "summary": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 10亿分红方案落地，PCB龙头胜宏科技业绩难摆脱英伟达依赖 陈桐垚 （文/陈桐垚 编辑/吕栋） 近日，胜宏科技披露2026年前三季度利润分配预案，拟每10股派现10元，预计分红总额约9.83亿元，占前三季度归母净利润比例29.04%，依",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/CaiJing/2026_11_29_909120.shtml",
+      "sourceUrls": [
+        "https://www.guancha.cn/CaiJing/2026_11_29_909120.shtml"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "芯片",
+      "classificationConfidence": 0.68,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "priority": 4,
+      "score": 144,
+      "reporterScore": 160,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 115
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "graphic",
+      "angle": "Report beyond the announcement: verify yield, scale, customers and how AI-compute demand and domestic alternatives affects industrial resilience. For this item, test the claim behind “10亿分红方案落地，PCB龙头业绩难摆脱英伟达依赖” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "芯片动态",
+      "rawText": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 10亿分红方案落地，PCB龙头胜宏科技业绩难摆脱英伟达依赖 陈桐垚 （文/陈桐垚 编辑/吕栋） 近日，胜宏科技披露2026年前三季度利润分配预案，拟每10股派现10元，预计分红总额约9.83亿元，占前三季度归母净利润比例29.04%，依托股东大会授权，本次分配无需再提交股东大会审议。 这份分红方案落地，并不能解决长期困扰市场的大客户依赖隐忧。公司业务高度绑定英伟达等海外算力巨头，客户集中也带来份额调整、议价能力削弱及地缘政策变化等多重不确定性。如何降低对核心客户的依赖，已成为胜宏科技绕不开的长期命题。 与此同时，面对投资者关于大规模扩产是否会影响四季度盈利能力的担忧，胜宏科技近期给出了积极回应。该公司在投资者互动平台表示，随着新产能逐步释放爬坡，折旧及相关费用将被营收逐步摊薄。目前公司在手订单饱满，订单能见度处于历史高位，新增产能均有确定性订单与需求支撑。 不过，这番表态背后，胜宏科技刚刚交出了一份喜忧参半的三季报。2026年前三季度，公司实现营业收入184.61亿元，同比增长30.77%；归母净利润3",
+      "relatedTitles": [
+        "10亿分红方案落地，PCB龙头业绩难摆脱英伟达依赖"
       ]
     },
     {
@@ -4318,7 +4338,7 @@
       "publishedAt": "",
       "date": "",
       "category": "太空与低空",
-      "classificationConfidence": 0.84,
+      "classificationConfidence": 0.88,
       "classificationEvidence": [
         "title",
         "summary",
@@ -4364,7 +4384,7 @@
       "angle": "Use urban services, logistics, safety and regulation to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “伊斯兰革命卫队推出三款新型无人机” against primary-source evidence.",
       "status": "suspected_today",
       "matchedTopic": "低空经济与无人机",
-      "rawText": "\"/GuoJi·ZhanLue/2026_11_28_910300.shtml#comment\" target=\"_blank\" data-sensor=\"评论数\">评论 4 阿富汗 伊斯兰革命卫队推出三款新型无人机 <img original=\"https://i.guancha.cn/news/2026/11/28/708cea2a80ba475483f00feef0310d90.png\" class=\"lazy height254\" data-original=\"https://i.guan",
+      "rawText": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 伊朗伊斯兰革命卫队推出三款新型无人机 曲乔乔 。 当地时间11月28日，伊朗伊斯兰革命卫队航空航天部队推出三款新型无人机。 据伊朗塔斯尼姆通讯社消息，这些无人机在马什哈德举行的伊斯兰革命卫队空天军成果展览会上展出。同时展出的还有许多较旧和较新的系统。 三款新型无人机中，一款用于防空任务，设计用于防空和拦截各种类型的无人机，配备了热成像系统；另外两款为自杀式无人机，专为近距离打击敌方目标而设计。 伊朗媒体 本文系观察者网独家稿件，未经授权，不得转载。 西班牙今日大选，桑切斯能否挡住右翼浪潮？ 震惊大马！空军设施被用于跨国运毒，2年运3吨，涉及8名空军人员 泽连斯基下令：禁止媒体报道 “特朗普是该和平奖首位得主，或也是最后一位” 阻止英国开采马岛石油受挫，米莱：这不是最终结论 追着高市打，《文春》再曝：短短5天，她违规收了3000万日元 21名驻英美军涉儿童性犯罪，英国管不了？ 内塔尼亚胡妥协了 “伊朗和美军，把马斯克气坏了” 中国汽车越卖越多，欧盟要给本土车企“松绑” 趁民主党还没上台，特朗普政府抓紧给总",
       "relatedTitles": [
         "伊斯兰革命卫队推出三款新型无人机"
       ]
@@ -4840,16 +4860,16 @@
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "神舟二十三号和神舟二十四号航天员在轨交接仪式",
+      "title": "神舟二十三号和神舟二十四号航天员完成在轨交接",
       "summary": "据央视新闻报道，11月28日，神舟二十三号和神舟二十四号航天员进行交接仪式，移交了中国空间站的钥匙，并完成人",
       "source": "网易科技",
       "sources": [
         "网易科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LCR93OQJ0534A4SC.html",
+      "url": "https://www.163.com/dy/article/LCR9IN780534A4SC.html",
       "sourceUrls": [
-        "https://www.163.com/dy/article/LCR93OQJ0534A4SC.html"
+        "https://www.163.com/dy/article/LCR9IN780534A4SC.html"
       ],
       "publishedAt": "2026-11-28",
       "date": "2026-11-28",
@@ -4897,12 +4917,12 @@
       "hasVisualValue": false,
       "hasInternationalValue": false,
       "format": "video",
-      "angle": "Link the story to commercial space, low-altitude economy and satellite infrastructure, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “神舟二十三号和神舟二十四号航天员在轨交接仪式” against primary-source evidence.",
+      "angle": "Pair launch or flight visuals with evidence on commercial space, low-altitude economy and satellite infrastructure, customers, regulation and operational readiness. For this item, test the claim behind “神舟二十三号和神舟二十四号航天员完成在轨交接” against primary-source evidence.",
       "status": "suspected_today",
       "matchedTopic": "太空与低空动态",
-      "rawText": "神23神24航天员在轨交接仪式",
+      "rawText": "神舟二十三号和神舟二十四号航天员完成在轨交接,央视,空间站,二十四号,在轨交接,外籍航天员,神舟二十三号",
       "relatedTitles": [
-        "神舟二十三号和神舟二十四号航天员在轨交接仪式"
+        "神舟二十三号和神舟二十四号航天员完成在轨交接"
       ]
     },
     {
@@ -4974,7 +4994,7 @@
     },
     {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "阅读 53418",
+      "title": "阅读 53449",
       "summary": "数字经济看着没烟囱，背后电表转得飞快，水也哗哗地流。过去一些欧美国家搞高科技，习惯先抢技术、抢市场、抢规模，能源怎么供、环境受不受得了、资源够不够，都往后放。",
       "source": "观察者网-产业科技",
       "sources": [
@@ -5031,12 +5051,12 @@
       "hasVisualValue": false,
       "hasInternationalValue": true,
       "format": "graphic",
-      "angle": "Assess the practical value of digital infrastructure, data flows and the platform economy: users, data flows, productivity, market structure and regulatory trade-offs. For this item, test the claim behind “阅读 53418” against primary-source evidence.",
+      "angle": "Assess the practical value of digital infrastructure, data flows and the platform economy: users, data flows, productivity, market structure and regulatory trade-offs. For this item, test the claim behind “阅读 53449” against primary-source evidence.",
       "status": "suspected_today",
       "matchedTopic": "数字基础设施与数据要素",
       "rawText": "数字经济看着没烟囱，背后电表转得飞快，水也哗哗地流。过去一些欧美国家搞高科技，习惯先抢技术、抢市场、抢规模，能源怎么供、环境受不受得了、资源够不够，都往后放。",
       "relatedTitles": [
-        "阅读 53418"
+        "阅读 53449"
       ]
     }
   ],
@@ -5234,8 +5254,8 @@
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-11-29｜V3\n生成时间：2026/11/29 23:13:56\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2419｜确认今日 42｜国际背景 6\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 0 条\n延续跟踪线索：国内 38 条｜国际 6 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-11-29] 优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuah8628306.shtml\n   报道角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化” against primary-source evidence.\n\n2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.\n\n3. [08:58] 核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布\n   IT之家｜2026-11-29｜https://www.ithome.com/1/034/161.htm\n   报道角度：Place the development in the semiconductor value chain, focusing on AI-compute demand and domestic alternatives, production evidence and implications for global supply. For this item, test the claim behind “核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布” against primary-source evidence.\n\n4. [2026-11-29] AI进化速递丨腾讯将发布AI原生语音新品\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamesa4072039.shtml\n   报道角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “AI进化速递丨腾讯将发布AI原生语音新品” against primary-source evidence.\n\n5. [2026-11-29] 天基云技术验证01、02卫星成功发射\n   人民网-科技｜2026-11-29｜http://finance.people.com.cn/n1/2026/1129/c1004-40842387.html\n   报道角度：Frame the item through mission capability and commercial sustainability, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “天基云技术验证01、02卫星成功发射” against primary-source evidence.\n\n本次新增线索：\n- 嫌玩家电脑内存太浪费！OpenAI CEO被恶搞进游戏：挨家挨户偷内存｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy3997887.shtml\n- 银河航天两颗智能SAR卫星发射成功｜网易科技｜https://www.163.com/dy/article/LCTF4COH0534A4SC.html\n- 点一下屏幕车自己去找车位！特斯拉FSD又有新玩法：马斯克确认马上推送｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8442480.shtml\n- 46亿补贴都没搞出名堂！日本电车还没等来春天：先把钱烧光了｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8397405.shtml\n\n今日热点方向：\n- AI 应用：AI动态（7 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（5 条，3 个来源）\n- 太空与低空经济：太空与低空动态（2 条，2 个来源）\n- 科学前沿：科学前沿动态（2 条，2 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Russia catching up with US China in AI race｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/russia-catching-us-china-ai-100621106.html\n2. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n3. Anthropic denies that Claude is ‘trained to sabotage work’｜TechCrunch｜https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n4. Intel faced a choice: Give Trump 10% or face the consequences｜Ars Technica｜https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\n5. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-11-29｜V3\n生成时间：2026/11/29 23:13:56\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2419｜确认今日 42｜国际背景 6\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 0 条\n延续跟踪线索：国内 38 条｜国际 6 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-11-29] 优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuah8628306.shtml\n   报道角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化” against primary-source evidence.\n\n2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.\n\n3. [08:58] 核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布\n   IT之家｜2026-11-29｜https://www.ithome.com/1/034/161.htm\n   报道角度：Place the development in the semiconductor value chain, focusing on AI-compute demand and domestic alternatives, production evidence and implications for global supply. For this item, test the claim behind “核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布” against primary-source evidence.\n\n4. [2026-11-29] AI进化速递丨腾讯将发布AI原生语音新品\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamesa4072039.shtml\n   报道角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “AI进化速递丨腾讯将发布AI原生语音新品” against primary-source evidence.\n\n5. [2026-11-29] 天基云技术验证01、02卫星成功发射\n   人民网-科技｜2026-11-29｜http://finance.people.com.cn/n1/2026/1129/c1004-40842387.html\n   报道角度：Frame the item through mission capability and commercial sustainability, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “天基云技术验证01、02卫星成功发射” against primary-source evidence.\n\n本次新增线索：\n- 嫌玩家电脑内存太浪费！OpenAI CEO被恶搞进游戏：挨家挨户偷内存｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy3997887.shtml\n- 银河航天两颗智能SAR卫星发射成功｜网易科技｜https://www.163.com/dy/article/LCTF4COH0534A4SC.html\n- 点一下屏幕车自己去找车位！特斯拉FSD又有新玩法：马斯克确认马上推送｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8442480.shtml\n- 46亿补贴都没搞出名堂！日本电车还没等来春天：先把钱烧光了｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8397405.shtml\n\n今日热点方向：\n- AI 应用：AI动态（7 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（5 条，3 个来源）\n- 太空与低空经济：太空与低空动态（2 条，2 个来源）\n- 科学前沿：科学前沿动态（2 条，2 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Russia catching up with US China in AI race｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/russia-catching-us-china-ai-100621106.html\n2. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n3. Anthropic denies that Claude is ‘trained to sabotage work’｜TechCrunch｜https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n4. Intel faced a choice: Give Trump 10% or face the consequences｜Ars Technica｜https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\n5. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-11-29｜生成时间：2026/11/29 23:13:56｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2419｜确认今日 42｜国际背景 6</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 4 条｜国际 0 条<br>延续跟踪线索：国内 38 条｜国际 6 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-11-29] 优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化</strong>\n      <span>新浪科技｜2026-11-29｜<a href=\"https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuah8628306.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：209｜需核验来源</span>\n      <p>报道角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能</strong>\n      <span>新浪科技｜2026-11-29｜<a href=\"https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [08:58] 核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布</strong>\n      <span>IT之家｜2026-11-29｜<a href=\"https://www.ithome.com/1/034/161.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：198｜需核验来源</span>\n      <p>报道角度：Place the development in the semiconductor value chain, focusing on AI-compute demand and domestic alternatives, production evidence and implications for global supply. For this item, test the claim behind “核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-11-29] AI进化速递丨腾讯将发布AI原生语音新品</strong>\n      <span>新浪科技｜2026-11-29｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamesa4072039.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：192｜需核验来源</span>\n      <p>报道角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “AI进化速递丨腾讯将发布AI原生语音新品” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-11-29] 天基云技术验证01、02卫星成功发射</strong>\n      <span>人民网-科技｜2026-11-29｜<a href=\"http://finance.people.com.cn/n1/2026/1129/c1004-40842387.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：186｜一手来源</span>\n      <p>报道角度：Frame the item through mission capability and commercial sustainability, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “天基云技术验证01、02卫星成功发射” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Russia catching up with US China in AI race</strong>\n      <span>时间：2026-11-29｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/meta-ai/articles/russia-catching-us-china-ai-100621106.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Russia catching up with US China in AI race” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</strong>\n      <span>时间：Sat, 28 Nov 2026 17:46:47 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Anthropic denies that Claude is ‘trained to sabotage work’</strong>\n      <span>时间：Sat, 28 Nov 2026 20:45:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Anthropic denies that Claude is ‘trained to sabotage work’” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Intel faced a choice: Give Trump 10% or face the consequences</strong>\n      <span>时间：Fri, 27 Nov 2026 12:05:01 +0000｜来源：Ars Technica｜<a href=\"https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Intel faced a choice: Give Trump 10% or face the consequences” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others</strong>\n      <span>时间：2026-11-27｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amaz” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/11/29 23:13:56\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 0 条\n延续跟踪线索：国内 38 条｜国际 6 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-11-29] 优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuah8628306.shtml\n   角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化” against primary-source evidence.\n\n2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\n   角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.\n\n3. [08:58] 核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布\n   来源：IT之家\n   链接：https://www.ithome.com/1/034/161.htm\n   角度：Place the development in the semiconductor value chain, focusing on AI-compute demand and domestic alternatives, production evidence and implications for global supply. For this item, test the claim behind “核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布” against primary-source evidence.\n\n4. [2026-11-29] AI进化速递丨腾讯将发布AI原生语音新品\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamesa4072039.shtml\n   角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “AI进化速递丨腾讯将发布AI原生语音新品” against primary-source evidence.\n\n5. [2026-11-29] 天基云技术验证01、02卫星成功发射\n   来源：人民网-科技\n   链接：http://finance.people.com.cn/n1/2026/1129/c1004-40842387.html\n   角度：Frame the item through mission capability and commercial sustainability, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “天基云技术验证01、02卫星成功发射” against primary-source evidence.\n\n本次新增线索：\n- 嫌玩家电脑内存太浪费！OpenAI CEO被恶搞进游戏：挨家挨户偷内存｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy3997887.shtml\n- 银河航天两颗智能SAR卫星发射成功｜网易科技｜https://www.163.com/dy/article/LCTF4COH0534A4SC.html\n- 点一下屏幕车自己去找车位！特斯拉FSD又有新玩法：马斯克确认马上推送｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8442480.shtml\n- 46亿补贴都没搞出名堂！日本电车还没等来春天：先把钱烧光了｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamkxy8397405.shtml\n\n今日热点方向：\n- AI 应用：AI动态（7 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（5 条，3 个来源）\n- 太空与低空经济：太空与低空动态（2 条，2 个来源）\n- 科学前沿：科学前沿动态（2 条，2 个来源）\n\n国际科技背景：\n1. Russia catching up with US China in AI race｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/russia-catching-us-china-ai-100621106.html\n2. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n3. Anthropic denies that Claude is ‘trained to sabotage work’｜TechCrunch｜https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n4. Intel faced a choice: Give Trump 10% or face the consequences｜Ars Technica｜https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\n5. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-11-29｜V3\n生成时间：2026/11/29 23:38:50\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2419｜确认今日 43｜国际背景 6\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 0 条\n延续跟踪线索：国内 39 条｜国际 6 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-11-29] 优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuah8628306.shtml\n   报道角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化” against primary-source evidence.\n\n2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.\n\n3. [08:58] 核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布\n   IT之家｜2026-11-29｜https://www.ithome.com/1/034/161.htm\n   报道角度：Place the development in the semiconductor value chain, focusing on AI-compute demand and domestic alternatives, production evidence and implications for global supply. For this item, test the claim behind “核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布” against primary-source evidence.\n\n4. [08:09] 上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界\n   IT之家｜2026-11-29｜https://www.ithome.com/1/034/150.htm\n   报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界” against primary-source evidence.\n\n5. [2026-11-29] AI进化速递丨腾讯将发布AI原生语音新品\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamesa4072039.shtml\n   报道角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “AI进化速递丨腾讯将发布AI原生语音新品” against primary-source evidence.\n\n本次新增线索：\n- 充电站不是车企私有资源！比亚迪表态：向所有新能源品牌开放｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-11-29/doc-inkamrfw3877129.shtml\n- OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkamkxy8453346.shtml\n- 东风着陆场将首次迎回外籍航天员，目前各项准备｜网易科技｜https://www.163.com/dy/article/LCU5HVFS0534A4SC.html\n- Intel最强核显曝光：性能媲美RTX 5070 Ti！最高192GB｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamrfw3874210.shtml\n\n今日热点方向：\n- AI 应用：AI动态（7 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（5 条，3 个来源）\n- 太空与低空经济：太空与低空动态（2 条，2 个来源）\n- 科学前沿：科学前沿动态（2 条，2 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Russia catching up with US China in AI race｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/russia-catching-us-china-ai-100621106.html\n2. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n3. Anthropic denies that Claude is ‘trained to sabotage work’｜TechCrunch｜https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n4. Intel faced a choice: Give Trump 10% or face the consequences｜Ars Technica｜https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\n5. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-11-29｜V3\n生成时间：2026/11/29 23:38:50\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2419｜确认今日 43｜国际背景 6\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 0 条\n延续跟踪线索：国内 39 条｜国际 6 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-11-29] 优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuah8628306.shtml\n   报道角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化” against primary-source evidence.\n\n2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.\n\n3. [08:58] 核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布\n   IT之家｜2026-11-29｜https://www.ithome.com/1/034/161.htm\n   报道角度：Place the development in the semiconductor value chain, focusing on AI-compute demand and domestic alternatives, production evidence and implications for global supply. For this item, test the claim behind “核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布” against primary-source evidence.\n\n4. [08:09] 上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界\n   IT之家｜2026-11-29｜https://www.ithome.com/1/034/150.htm\n   报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界” against primary-source evidence.\n\n5. [2026-11-29] AI进化速递丨腾讯将发布AI原生语音新品\n   新浪科技｜2026-11-29｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamesa4072039.shtml\n   报道角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “AI进化速递丨腾讯将发布AI原生语音新品” against primary-source evidence.\n\n本次新增线索：\n- 充电站不是车企私有资源！比亚迪表态：向所有新能源品牌开放｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-11-29/doc-inkamrfw3877129.shtml\n- OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkamkxy8453346.shtml\n- 东风着陆场将首次迎回外籍航天员，目前各项准备｜网易科技｜https://www.163.com/dy/article/LCU5HVFS0534A4SC.html\n- Intel最强核显曝光：性能媲美RTX 5070 Ti！最高192GB｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamrfw3874210.shtml\n\n今日热点方向：\n- AI 应用：AI动态（7 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（5 条，3 个来源）\n- 太空与低空经济：太空与低空动态（2 条，2 个来源）\n- 科学前沿：科学前沿动态（2 条，2 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Russia catching up with US China in AI race｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/russia-catching-us-china-ai-100621106.html\n2. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n3. Anthropic denies that Claude is ‘trained to sabotage work’｜TechCrunch｜https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n4. Intel faced a choice: Give Trump 10% or face the consequences｜Ars Technica｜https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\n5. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-11-29｜生成时间：2026/11/29 23:38:50｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2419｜确认今日 43｜国际背景 6</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 4 条｜国际 0 条<br>延续跟踪线索：国内 39 条｜国际 6 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-11-29] 优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化</strong>\n      <span>新浪科技｜2026-11-29｜<a href=\"https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuah8628306.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：209｜需核验来源</span>\n      <p>报道角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能</strong>\n      <span>新浪科技｜2026-11-29｜<a href=\"https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [08:58] 核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布</strong>\n      <span>IT之家｜2026-11-29｜<a href=\"https://www.ithome.com/1/034/161.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：198｜需核验来源</span>\n      <p>报道角度：Place the development in the semiconductor value chain, focusing on AI-compute demand and domestic alternatives, production evidence and implications for global supply. For this item, test the claim behind “核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [08:09] 上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界</strong>\n      <span>IT之家｜2026-11-29｜<a href=\"https://www.ithome.com/1/034/150.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：196｜需核验来源</span>\n      <p>报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-11-29] AI进化速递丨腾讯将发布AI原生语音新品</strong>\n      <span>新浪科技｜2026-11-29｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamesa4072039.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：192｜需核验来源</span>\n      <p>报道角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “AI进化速递丨腾讯将发布AI原生语音新品” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Russia catching up with US China in AI race</strong>\n      <span>时间：2026-11-29｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/meta-ai/articles/russia-catching-us-china-ai-100621106.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Russia catching up with US China in AI race” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’</strong>\n      <span>时间：Sat, 28 Nov 2026 17:46:47 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Anthropic denies that Claude is ‘trained to sabotage work’</strong>\n      <span>时间：Sat, 28 Nov 2026 20:45:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Anthropic denies that Claude is ‘trained to sabotage work’” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Intel faced a choice: Give Trump 10% or face the consequences</strong>\n      <span>时间：Fri, 27 Nov 2026 12:05:01 +0000｜来源：Ars Technica｜<a href=\"https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Intel faced a choice: Give Trump 10% or face the consequences” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others</strong>\n      <span>时间：2026-11-27｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amaz” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/11/29 23:38:50\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 0 条\n延续跟踪线索：国内 39 条｜国际 6 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-11-29] 优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tob/2026-11-29/doc-inkakuah8628306.shtml\n   角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “优必选发布全新一代人形机器人Walker S3，实现智能、感知、本体工程能力的全面进化” against primary-source evidence.\n\n2. [2026-11-29] 特朗普称美国证交会很快将强制用SI指代人工智能\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/7x24/2026-11-29/doc-inkaisqu8959035.shtml\n   角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “特朗普称美国证交会很快将强制用SI指代人工智能” against primary-source evidence.\n\n3. [08:58] 核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布\n   来源：IT之家\n   链接：https://www.ithome.com/1/034/161.htm\n   角度：Place the development in the semiconductor value chain, focusing on AI-compute demand and domestic alternatives, production evidence and implications for global supply. For this item, test the claim behind “核电设计“源头工具”：我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布” against primary-source evidence.\n\n4. [08:09] 上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界\n   来源：IT之家\n   链接：https://www.ithome.com/1/034/150.htm\n   角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “上海交大李政道研究所启动 AI 驱动的自主物理实验室，探索未知物理世界” against primary-source evidence.\n\n5. [2026-11-29] AI进化速递丨腾讯将发布AI原生语音新品\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamesa4072039.shtml\n   角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “AI进化速递丨腾讯将发布AI原生语音新品” against primary-source evidence.\n\n本次新增线索：\n- 充电站不是车企私有资源！比亚迪表态：向所有新能源品牌开放｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-11-29/doc-inkamrfw3877129.shtml\n- OpenAI CEO 奥尔特曼被玩家恶搞进游戏：挨家挨户“偷”内存｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-11-29/doc-inkamkxy8453346.shtml\n- 东风着陆场将首次迎回外籍航天员，目前各项准备｜网易科技｜https://www.163.com/dy/article/LCU5HVFS0534A4SC.html\n- Intel最强核显曝光：性能媲美RTX 5070 Ti！最高192GB｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-11-29/doc-inkamrfw3874210.shtml\n\n今日热点方向：\n- AI 应用：AI动态（7 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（5 条，3 个来源）\n- 太空与低空经济：太空与低空动态（2 条，2 个来源）\n- 科学前沿：科学前沿动态（2 条，2 个来源）\n\n国际科技背景：\n1. Russia catching up with US China in AI race｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/russia-catching-us-china-ai-100621106.html\n2. OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’｜TechCrunch｜https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n3. Anthropic denies that Claude is ‘trained to sabotage work’｜TechCrunch｜https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n4. Intel faced a choice: Give Trump 10% or face the consequences｜Ars Technica｜https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/\n5. Tech layoffs tracker 2026: All the job losses across Disney, Intel, Amazon, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-disney-intel-amazon-microsoft-apple-meta-and-others-182529412.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 }
