@@ -3,14 +3,14 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/1 02:35:42
+生成时间：2026/12/1 03:24:12
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 2 条｜国际 2 条
-延续跟踪线索：国内 5 条｜国际 13 条
-本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
+新增核心线索：国内 0 条｜国际 0 条
+延续跟踪线索：国内 7 条｜国际 15 条
+本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。
 
 最值得关注：
 1. [2026-12-01] 英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报
@@ -23,26 +23,23 @@ ChenChen 今日 Briefing｜V3
    链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkapynx3105799.shtml
    角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达正考虑撤换现任董事” against primary-source evidence.
 
-3. [2026-12-01] 英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU
-   来源：网易科技
-   链接：https://www.163.com/dy/article/LD1CDRQH05198CJN.html
-   角度：Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU” against primary-source evidence.
-
-4. [2026-12-01] Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段
+3. [2026-12-01] Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段
    来源：新浪科技
    链接：https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapyny9875394.shtml
    角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段” against primary-source evidence.
 
-5. [2026-12-01] AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri
+4. [2026-12-01] 英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU
    来源：网易科技
-   链接：https://www.163.com/dy/article/LD1FIK3C05198CJN.html
-   角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri” against primary-source evidence.
+   链接：https://www.163.com/dy/article/LD1CDRQH05198CJN.html
+   角度：Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU” against primary-source evidence.
+
+5. [2026-12-01] 生命科学与多领域深度融合 留下未来健康新蓝图
+   来源：新浪科技
+   链接：https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapyny9876483.shtml
+   角度：Use researchers and facilities as reporting anchors, with research infrastructure and long-term innovation capacity, peer context and limitations clearly stated. For this item, test the claim behind “生命科学与多领域深度融合 留下未来健康新蓝图” against primary-source evidence.
 
 本次新增线索：
-- 英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU｜网易科技｜https://www.163.com/dy/article/LD1CDRQH05198CJN.html
-- AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri｜网易科技｜https://www.163.com/dy/article/LD1FIK3C05198CJN.html
-- UK says cyberattack on welfare department was ‘AI-enabled’｜TechCrunch｜https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/
-- Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving itself｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-ceo-amodei-outlines-plan-175409904.html
+- 暂无新增核心线索。
 
 今日热点方向：
 - AI 应用：AI动态（2 条，2 个来源）

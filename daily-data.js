@@ -1,36 +1,14 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-11-30T18:35:42.703Z",
+  "generatedAt": "2026-11-30T19:24:12.355Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-01",
   "changeSummary": {
-    "domesticNew": 2,
-    "globalNew": 2,
-    "domesticContinued": 5,
-    "globalContinued": 13,
-    "topNewDomestic": [
-      {
-        "title": "英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LD1CDRQH05198CJN.html"
-      },
-      {
-        "title": "AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LD1FIK3C05198CJN.html"
-      }
-    ],
-    "topNewGlobal": [
-      {
-        "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/"
-      },
-      {
-        "title": "Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving itself",
-        "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-ceo-amodei-outlines-plan-175409904.html"
-      }
-    ],
+    "domesticNew": 0,
+    "globalNew": 0,
+    "domesticContinued": 7,
+    "globalContinued": 15,
+    "topNewDomestic": [],
+    "topNewGlobal": [],
     "hasPrevious": true
   },
   "qualityMetrics": {
@@ -52,32 +30,12 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 27,
+  "successSources": 31,
   "failedSources": [
-    {
-      "name": "快科技-综合",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "中国科学院",
-      "error": "fetch failed",
-      "optional": false
-    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
-    },
-    {
-      "name": "工信部",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
-      "name": "工信部-政策文件",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "科技部-国际合作",
@@ -97,29 +55,9 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "failures": [
     {
-      "name": "快科技-综合",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "中国科学院",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
-    },
-    {
-      "name": "工信部",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
-      "name": "工信部-政策文件",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "科技部-国际合作",
@@ -156,8 +94,7 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-综合",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
@@ -240,9 +177,8 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "中国科学院",
       "tier": "official",
-      "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "parsed": 63,
+      "failed": false,
       "optional": false
     },
     {
@@ -306,16 +242,14 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
@@ -392,13 +326,13 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": false
     }
   ],
-  "itemsSeen": 1499,
+  "itemsSeen": 1562,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 209,
-  "itemsAfterDedupe": 172,
+  "itemsAfterRelevantFilter": 243,
+  "itemsAfterDedupe": 187,
   "todayItemsSeen": 7,
   "suspectedItemsSeen": 14,
-  "skippedNonToday": 150,
+  "skippedNonToday": 165,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
@@ -418,8 +352,7 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-综合",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
@@ -502,9 +435,8 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "中国科学院",
       "tier": "official",
-      "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "parsed": 63,
+      "failed": false,
       "optional": false
     },
     {
@@ -568,16 +500,14 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
@@ -809,29 +739,9 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "domesticFailedSources": [
     {
-      "name": "快科技-综合",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "中国科学院",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
-    },
-    {
-      "name": "工信部",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
-      "name": "工信部-政策文件",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "科技部-国际合作",
@@ -882,12 +792,12 @@ window.CHENCHEN_DAILY_DATA = {
       "count": 2,
       "sourceCount": 2,
       "sources": [
-        "网易科技",
-        "新浪科技"
+        "新浪科技",
+        "网易科技"
       ],
       "items": [
-        "AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri",
-        "互联网加密体系拉响警报！AI被曝已突破RSA-2048：21位密码学大牛出手"
+        "互联网加密体系拉响警报！AI被曝已突破RSA-2048：21位密码学大牛出手",
+        "AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri"
       ]
     },
     {
@@ -1064,74 +974,6 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU",
-      "summary": "英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU,英伟达,gpu,以色列,人工智能,nvidia",
-      "source": "网易科技",
-      "sources": [
-        "网易科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LD1CDRQH05198CJN.html",
-      "sourceUrls": [
-        "https://www.163.com/dy/article/LD1CDRQH05198CJN.html"
-      ],
-      "publishedAt": "2026-12-01",
-      "date": "2026-12-01",
-      "category": "芯片",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "priority": 5,
-      "score": 167,
-      "reporterScore": 167,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "graphic",
-      "angle": "Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "国产 GPU / 算力基础设施",
-      "rawText": "英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU,英伟达,gpu,以色列,人工智能,nvidia",
-      "relatedTitles": [
-        "英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU"
-      ],
-      "isNewSinceLastRun": true
-    },
-    {
       "id": "aHR0cHM6Ly9maW5hbmNl",
       "title": "Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段",
       "summary": "12月1日快科技消息，Anthropic CEO Dario Amodei发文呼吁全球AI行业放慢前沿模型发展速度，称当前已进入AI发展“最危险的阶段”，不主张全面停研，但需让安全措施跟上模型能力增长。该公司已将下一代模型预训练从原定11月推迟至少6周至2027年1月，推出新模型14天等待机制，调派超百名员工转至AI安",
@@ -1201,21 +1043,21 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri",
-      "summary": "AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri,谷歌,微软,siri,搜索引擎,苹果公司,知名企业,apple,新闻出版商",
+      "title": "英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU",
+      "summary": "英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU,英伟达,gpu,以色列,人工智能,nvidia",
       "source": "网易科技",
       "sources": [
         "网易科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LD1FIK3C05198CJN.html",
+      "url": "https://www.163.com/dy/article/LD1CDRQH05198CJN.html",
       "sourceUrls": [
-        "https://www.163.com/dy/article/LD1FIK3C05198CJN.html"
+        "https://www.163.com/dy/article/LD1CDRQH05198CJN.html"
       ],
       "publishedAt": "2026-12-01",
       "date": "2026-12-01",
-      "category": "AI",
-      "classificationConfidence": 0.75,
+      "category": "芯片",
+      "classificationConfidence": 0.99,
       "classificationEvidence": [
         "title",
         "summary",
@@ -1223,16 +1065,16 @@ window.CHENCHEN_DAILY_DATA = {
         "source"
       ],
       "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
       "priority": 5,
-      "score": 155,
-      "reporterScore": 155,
+      "score": 167,
+      "reporterScore": 167,
       "scoreBreakdown": {
         "hardTech": 95,
         "today": 18,
         "sourceAuthority": 12,
         "multiSource": 22,
-        "cgtFocus": 0,
+        "cgtFocus": 12,
         "visual": 0,
         "international": 0,
         "policy": 0,
@@ -1257,15 +1099,15 @@ window.CHENCHEN_DAILY_DATA = {
       "hasInterviewValue": false,
       "hasVisualValue": false,
       "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri” against primary-source evidence.",
+      "format": "graphic",
+      "angle": "Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "AI动态",
-      "rawText": "AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri,谷歌,微软,siri,搜索引擎,苹果公司,知名企业,apple,新闻出版商",
+      "matchedTopic": "国产 GPU / 算力基础设施",
+      "rawText": "英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU,英伟达,gpu,以色列,人工智能,nvidia",
       "relatedTitles": [
-        "AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri"
+        "英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1400,6 +1242,74 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "近日硅谷流传AI可能攻破RSA-2048加密算法的传闻，引发广泛关注，马斯克也公开表示听闻此事，目前尚无公开证据证实该算法已被AI破解。RSA-2048是互联网公钥密码体系核心部分，广泛应用于数字证书、身份认证等领域，一旦被攻破将威胁银行、企业服务器等基础设施安全。由来自斯坦福、麻省理工等机构的21位密码学专家组成的密码事件审查小组（CIRG）同期亮相，将评估重大密码学突破，提前搭建应急机制应对潜在风险。(AI生成)",
       "relatedTitles": [
         "互联网加密体系拉响警报！AI被曝已突破RSA-2048：21位密码学大牛出手"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri",
+      "summary": "AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri,谷歌,微软,siri,搜索引擎,苹果公司,知名企业,apple,新闻出版商",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LD1FIK3C05198CJN.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LD1FIK3C05198CJN.html"
+      ],
+      "publishedAt": "2026-12-01",
+      "date": "2026-12-01",
+      "category": "AI",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 155,
+      "reporterScore": 155,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI动态",
+      "rawText": "AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri,谷歌,微软,siri,搜索引擎,苹果公司,知名企业,apple,新闻出版商",
+      "relatedTitles": [
+        "AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri"
       ],
       "isNewSinceLastRun": false
     }
@@ -2278,7 +2188,7 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "阅读 54226",
+      "title": "阅读 54237",
       "summary": "数字经济看着没烟囱，背后电表转得飞快，水也哗哗地流。过去一些欧美国家搞高科技，习惯先抢技术、抢市场、抢规模，能源怎么供、环境受不受得了、资源够不够，都往后放。",
       "source": "观察者网-产业科技",
       "sources": [
@@ -2335,12 +2245,12 @@ window.CHENCHEN_DAILY_DATA = {
       "hasVisualValue": false,
       "hasInternationalValue": true,
       "format": "graphic",
-      "angle": "Explain who benefits from digital infrastructure, data flows and the platform economy, what scales nationally and what barriers remain. For this item, test the claim behind “阅读 54226” against primary-source evidence.",
+      "angle": "Assess the practical value of digital infrastructure, data flows and the platform economy: users, data flows, productivity, market structure and regulatory trade-offs. For this item, test the claim behind “阅读 54237” against primary-source evidence.",
       "status": "suspected_today",
       "matchedTopic": "数字基础设施与数据要素",
       "rawText": "数字经济看着没烟囱，背后电表转得飞快，水也哗哗地流。过去一些欧美国家搞高科技，习惯先抢技术、抢市场、抢规模，能源怎么供、环境受不受得了、资源够不够，都往后放。",
       "relatedTitles": [
-        "阅读 54226"
+        "阅读 54237"
       ]
     }
   ],
@@ -2539,70 +2449,6 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
-      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
-      "publishedAt": "Mon, 30 Nov 2026 17:28:24 +0000",
-      "date": "2026-11-30",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 65,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “UK says cyberattack on welfare department was ‘AI-enabled’” against primary-source evidence.",
-      "priority": 5,
-      "score": 145,
-      "reporterScore": 145,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving itself",
-      "summary": "Anthropic will adopt a 14-day waiting period before deploying any new frontier models to improve the capabilities of future AI models, Amodei said.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-ceo-amodei-outlines-plan-175409904.html",
-      "publishedAt": "2026-12-01",
-      "date": "2026-12-01",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving ” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "New AI-driven chemistry discovery points the way to ‘alien science’",
       "summary": "Google and Molecule.one used AI to discover a commercially relevant chemical reaction, showing the potential for automated laboratories to upend everything from drug discovery to m",
       "source": "TechCrunch",
@@ -2620,6 +2466,38 @@ window.CHENCHEN_DAILY_DATA = {
       "priority": 5,
       "score": 147,
       "reporterScore": 147,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "UK says cyberattack on welfare department was ‘AI-enabled’",
+      "summary": "British prime minister Andy Burnham told lawmakers that the hack targeting the U.K. welfare department was a \"serious incident.\"",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/",
+      "publishedAt": "Mon, 30 Nov 2026 17:28:24 +0000",
+      "date": "2026-11-30",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 65,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “UK says cyberattack on welfare department was ‘AI-enabled’” against primary-source evidence.",
+      "priority": 5,
+      "score": 145,
+      "reporterScore": 145,
       "reporterSignals": {
         "primary": false,
         "visual": false,
@@ -2795,6 +2673,38 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving itself",
+      "summary": "Anthropic will adopt a 14-day waiting period before deploying any new frontier models to improve the capabilities of future AI models, Amodei said.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-ceo-amodei-outlines-plan-175409904.html",
+      "publishedAt": "2026-12-01",
+      "date": "2026-12-01",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving ” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "status": "confirmed_today",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
       "summary": "Elon Musk's SpaceX is demanding a Washington Post retraction over Iran's alleged use of Starlink against U.S. forces as scrutiny of its contracts mounts.",
       "source": "CNBC Technology",
@@ -2826,8 +2736,8 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-01｜V3\n生成时间：2026/12/1 02:35:42\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2477｜确认今日 7｜国际背景 15\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 2 条\n延续跟踪线索：国内 5 条｜国际 13 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-01] 英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报\n   新浪科技｜2026-12-01｜https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapynu3284861.shtml\n   报道角度：Frame the policy through technology competition, dialogue and supply-chain consequences, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报” against primary-source evidence.\n\n2. [2026-12-01] 英伟达正考虑撤换现任董事\n   新浪科技｜2026-12-01｜https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkapynx3105799.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达正考虑撤换现任董事” against primary-source evidence.\n\n3. [2026-12-01] 英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU\n   网易科技｜2026-12-01｜https://www.163.com/dy/article/LD1CDRQH05198CJN.html\n   报道角度：Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU” against primary-source evidence.\n\n4. [2026-12-01] Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段\n   新浪科技｜2026-12-01｜https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapyny9875394.shtml\n   报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段” against primary-source evidence.\n\n5. [2026-12-01] AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri\n   网易科技｜2026-12-01｜https://www.163.com/dy/article/LD1FIK3C05198CJN.html\n   报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri” against primary-source evidence.\n\n本次新增线索：\n- 英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU｜网易科技｜https://www.163.com/dy/article/LD1CDRQH05198CJN.html\n- AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri｜网易科技｜https://www.163.com/dy/article/LD1FIK3C05198CJN.html\n- UK says cyberattack on welfare department was ‘AI-enabled’｜TechCrunch｜https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/\n- Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving itself｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-ceo-amodei-outlines-plan-175409904.html\n\n今日热点方向：\n- AI 应用：AI动态（2 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027｜Yahoo News Technology｜https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\n2. India’s Astrobase raises $75M to build SpaceX-style reusable rockets｜TechCrunch｜https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/\n3. Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia｜TechCrunch｜https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/\n4. Greater Zurich: A frontier lab for physical AI｜MIT Technology Review｜https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/\n5. Google backtracks on controversial AI training policy｜TechCrunch｜https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-01｜V3\n生成时间：2026/12/1 02:35:42\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2477｜确认今日 7｜国际背景 15\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 2 条\n延续跟踪线索：国内 5 条｜国际 13 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-01] 英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报\n   新浪科技｜2026-12-01｜https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapynu3284861.shtml\n   报道角度：Frame the policy through technology competition, dialogue and supply-chain consequences, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报” against primary-source evidence.\n\n2. [2026-12-01] 英伟达正考虑撤换现任董事\n   新浪科技｜2026-12-01｜https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkapynx3105799.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达正考虑撤换现任董事” against primary-source evidence.\n\n3. [2026-12-01] 英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU\n   网易科技｜2026-12-01｜https://www.163.com/dy/article/LD1CDRQH05198CJN.html\n   报道角度：Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU” against primary-source evidence.\n\n4. [2026-12-01] Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段\n   新浪科技｜2026-12-01｜https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapyny9875394.shtml\n   报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段” against primary-source evidence.\n\n5. [2026-12-01] AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri\n   网易科技｜2026-12-01｜https://www.163.com/dy/article/LD1FIK3C05198CJN.html\n   报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri” against primary-source evidence.\n\n本次新增线索：\n- 英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU｜网易科技｜https://www.163.com/dy/article/LD1CDRQH05198CJN.html\n- AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri｜网易科技｜https://www.163.com/dy/article/LD1FIK3C05198CJN.html\n- UK says cyberattack on welfare department was ‘AI-enabled’｜TechCrunch｜https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/\n- Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving itself｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-ceo-amodei-outlines-plan-175409904.html\n\n今日热点方向：\n- AI 应用：AI动态（2 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027｜Yahoo News Technology｜https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\n2. India’s Astrobase raises $75M to build SpaceX-style reusable rockets｜TechCrunch｜https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/\n3. Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia｜TechCrunch｜https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/\n4. Greater Zurich: A frontier lab for physical AI｜MIT Technology Review｜https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/\n5. Google backtracks on controversial AI training policy｜TechCrunch｜https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-01｜生成时间：2026/12/1 02:35:42｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2477｜确认今日 7｜国际背景 15</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 2 条｜国际 2 条<br>延续跟踪线索：国内 5 条｜国际 13 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-01] 英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报</strong>\n      <span>新浪科技｜2026-12-01｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapynu3284861.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：100｜记者分：201｜需核验来源</span>\n      <p>报道角度：Frame the policy through technology competition, dialogue and supply-chain consequences, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-01] 英伟达正考虑撤换现任董事</strong>\n      <span>新浪科技｜2026-12-01｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkapynx3105799.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达正考虑撤换现任董事” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-01] 英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU</strong>\n      <span>网易科技｜2026-12-01｜<a href=\"https://www.163.com/dy/article/LD1CDRQH05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-01] Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段</strong>\n      <span>新浪科技｜2026-12-01｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapyny9875394.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：172｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-01] AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri</strong>\n      <span>网易科技｜2026-12-01｜<a href=\"https://www.163.com/dy/article/LD1FIK3C05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：155｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027</strong>\n      <span>时间：2026-12-01｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Samsung is reportedly gearing up to debut its first humanoid robot at CE” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. India’s Astrobase raises $75M to build SpaceX-style reusable rockets</strong>\n      <span>时间：Mon, 30 Nov 2026 00:00:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use commercial space, low-altitude economy and satellite infrastructure to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “India’s Astrobase raises $75M to build SpaceX-style reusable rockets” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia</strong>\n      <span>时间：Mon, 30 Nov 2026 15:45:19 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped t” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Greater Zurich: A frontier lab for physical AI</strong>\n      <span>时间：Mon, 30 Nov 2026 13:00:00 +0000｜来源：MIT Technology Review｜<a href=\"https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Greater Zurich: A frontier lab for physical AI” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Google backtracks on controversial AI training policy</strong>\n      <span>时间：Mon, 30 Nov 2026 16:44:41 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Google backtracks on controversial AI training policy” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/1 02:35:42\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 2 条\n延续跟踪线索：国内 5 条｜国际 13 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-01] 英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapynu3284861.shtml\n   角度：Frame the policy through technology competition, dialogue and supply-chain consequences, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报” against primary-source evidence.\n\n2. [2026-12-01] 英伟达正考虑撤换现任董事\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkapynx3105799.shtml\n   角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达正考虑撤换现任董事” against primary-source evidence.\n\n3. [2026-12-01] 英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD1CDRQH05198CJN.html\n   角度：Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU” against primary-source evidence.\n\n4. [2026-12-01] Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapyny9875394.shtml\n   角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段” against primary-source evidence.\n\n5. [2026-12-01] AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD1FIK3C05198CJN.html\n   角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri” against primary-source evidence.\n\n本次新增线索：\n- 英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU｜网易科技｜https://www.163.com/dy/article/LD1CDRQH05198CJN.html\n- AI时代争夺优质内容 苹果携20多家新闻出版商升级Siri｜网易科技｜https://www.163.com/dy/article/LD1FIK3C05198CJN.html\n- UK says cyberattack on welfare department was ‘AI-enabled’｜TechCrunch｜https://techcrunch.com/2026/11/30/uk-says-cyberattack-on-welfare-department-was-ai-enabled/\n- Anthropic CEO Amodei outlines plan to put ‘speed limit’ on AI improving itself｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-ceo-amodei-outlines-plan-175409904.html\n\n今日热点方向：\n- AI 应用：AI动态（2 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n国际科技背景：\n1. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027｜Yahoo News Technology｜https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\n2. India’s Astrobase raises $75M to build SpaceX-style reusable rockets｜TechCrunch｜https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/\n3. Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia｜TechCrunch｜https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/\n4. Greater Zurich: A frontier lab for physical AI｜MIT Technology Review｜https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/\n5. Google backtracks on controversial AI training policy｜TechCrunch｜https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-01｜V3\n生成时间：2026/12/1 03:24:12\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2540｜确认今日 7｜国际背景 15\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 7 条｜国际 15 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-01] 英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报\n   新浪科技｜2026-12-01｜https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapynu3284861.shtml\n   报道角度：Frame the policy through technology competition, dialogue and supply-chain consequences, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报” against primary-source evidence.\n\n2. [2026-12-01] 英伟达正考虑撤换现任董事\n   新浪科技｜2026-12-01｜https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkapynx3105799.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达正考虑撤换现任董事” against primary-source evidence.\n\n3. [2026-12-01] Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段\n   新浪科技｜2026-12-01｜https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapyny9875394.shtml\n   报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段” against primary-source evidence.\n\n4. [2026-12-01] 英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU\n   网易科技｜2026-12-01｜https://www.163.com/dy/article/LD1CDRQH05198CJN.html\n   报道角度：Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU” against primary-source evidence.\n\n5. [2026-12-01] 生命科学与多领域深度融合 留下未来健康新蓝图\n   新浪科技｜2026-12-01｜https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapyny9876483.shtml\n   报道角度：Use researchers and facilities as reporting anchors, with research infrastructure and long-term innovation capacity, peer context and limitations clearly stated. For this item, test the claim behind “生命科学与多领域深度融合 留下未来健康新蓝图” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（2 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027｜Yahoo News Technology｜https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\n2. India’s Astrobase raises $75M to build SpaceX-style reusable rockets｜TechCrunch｜https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/\n3. Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia｜TechCrunch｜https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/\n4. Greater Zurich: A frontier lab for physical AI｜MIT Technology Review｜https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/\n5. Google backtracks on controversial AI training policy｜TechCrunch｜https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-01｜V3\n生成时间：2026/12/1 03:24:12\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2540｜确认今日 7｜国际背景 15\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 7 条｜国际 15 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-01] 英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报\n   新浪科技｜2026-12-01｜https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapynu3284861.shtml\n   报道角度：Frame the policy through technology competition, dialogue and supply-chain consequences, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报” against primary-source evidence.\n\n2. [2026-12-01] 英伟达正考虑撤换现任董事\n   新浪科技｜2026-12-01｜https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkapynx3105799.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达正考虑撤换现任董事” against primary-source evidence.\n\n3. [2026-12-01] Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段\n   新浪科技｜2026-12-01｜https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapyny9875394.shtml\n   报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段” against primary-source evidence.\n\n4. [2026-12-01] 英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU\n   网易科技｜2026-12-01｜https://www.163.com/dy/article/LD1CDRQH05198CJN.html\n   报道角度：Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU” against primary-source evidence.\n\n5. [2026-12-01] 生命科学与多领域深度融合 留下未来健康新蓝图\n   新浪科技｜2026-12-01｜https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapyny9876483.shtml\n   报道角度：Use researchers and facilities as reporting anchors, with research infrastructure and long-term innovation capacity, peer context and limitations clearly stated. For this item, test the claim behind “生命科学与多领域深度融合 留下未来健康新蓝图” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（2 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027｜Yahoo News Technology｜https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\n2. India’s Astrobase raises $75M to build SpaceX-style reusable rockets｜TechCrunch｜https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/\n3. Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia｜TechCrunch｜https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/\n4. Greater Zurich: A frontier lab for physical AI｜MIT Technology Review｜https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/\n5. Google backtracks on controversial AI training policy｜TechCrunch｜https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-01｜生成时间：2026/12/1 03:24:12｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2540｜确认今日 7｜国际背景 15</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 0 条<br>延续跟踪线索：国内 7 条｜国际 15 条<br>本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-01] 英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报</strong>\n      <span>新浪科技｜2026-12-01｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapynu3284861.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：100｜记者分：201｜需核验来源</span>\n      <p>报道角度：Frame the policy through technology competition, dialogue and supply-chain consequences, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-01] 英伟达正考虑撤换现任董事</strong>\n      <span>新浪科技｜2026-12-01｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkapynx3105799.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达正考虑撤换现任董事” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-01] Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段</strong>\n      <span>新浪科技｜2026-12-01｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapyny9875394.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：172｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-01] 英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU</strong>\n      <span>网易科技｜2026-12-01｜<a href=\"https://www.163.com/dy/article/LD1CDRQH05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-01] 生命科学与多领域深度融合 留下未来健康新蓝图</strong>\n      <span>新浪科技｜2026-12-01｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapyny9876483.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：162｜需核验来源</span>\n      <p>报道角度：Use researchers and facilities as reporting anchors, with research infrastructure and long-term innovation capacity, peer context and limitations clearly stated. For this item, test the claim behind “生命科学与多领域深度融合 留下未来健康新蓝图” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027</strong>\n      <span>时间：2026-12-01｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Samsung is reportedly gearing up to debut its first humanoid robot at CE” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. India’s Astrobase raises $75M to build SpaceX-style reusable rockets</strong>\n      <span>时间：Mon, 30 Nov 2026 00:00:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use commercial space, low-altitude economy and satellite infrastructure to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “India’s Astrobase raises $75M to build SpaceX-style reusable rockets” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia</strong>\n      <span>时间：Mon, 30 Nov 2026 15:45:19 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped t” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Greater Zurich: A frontier lab for physical AI</strong>\n      <span>时间：Mon, 30 Nov 2026 13:00:00 +0000｜来源：MIT Technology Review｜<a href=\"https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Greater Zurich: A frontier lab for physical AI” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Google backtracks on controversial AI training policy</strong>\n      <span>时间：Mon, 30 Nov 2026 16:44:41 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Google backtracks on controversial AI training policy” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/1 03:24:12\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 7 条｜国际 15 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-01] 英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapynu3284861.shtml\n   角度：Frame the policy through technology competition, dialogue and supply-chain consequences, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “英伟达扩大出口管制合规计划：新设首席合规官职位 直接向黄仁勋汇报” against primary-source evidence.\n\n2. [2026-12-01] 英伟达正考虑撤换现任董事\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkapynx3105799.shtml\n   角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达正考虑撤换现任董事” against primary-source evidence.\n\n3. [2026-12-01] Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapyny9875394.shtml\n   角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic突踩刹车！下一代AI模型推迟至少6周：CEO警告人类进入最危险阶段” against primary-source evidence.\n\n4. [2026-12-01] 英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD1CDRQH05198CJN.html\n   角度：Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “英伟达宣布在以色列大规模建设人工智能基础设施 部署超过20万颗NVIDIA GPU” against primary-source evidence.\n\n5. [2026-12-01] 生命科学与多领域深度融合 留下未来健康新蓝图\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkapyny9876483.shtml\n   角度：Use researchers and facilities as reporting anchors, with research infrastructure and long-term innovation capacity, peer context and limitations clearly stated. For this item, test the claim behind “生命科学与多领域深度融合 留下未来健康新蓝图” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（2 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n国际科技背景：\n1. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027｜Yahoo News Technology｜https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\n2. India’s Astrobase raises $75M to build SpaceX-style reusable rockets｜TechCrunch｜https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/\n3. Taiwan’s Gigabyte says Nvidia servers reportedly in China were shipped to Malaysia｜TechCrunch｜https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/\n4. Greater Zurich: A frontier lab for physical AI｜MIT Technology Review｜https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/\n5. Google backtracks on controversial AI training policy｜TechCrunch｜https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
