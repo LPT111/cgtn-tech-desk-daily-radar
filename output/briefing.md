@@ -3,14 +3,14 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/1 19:42:05
+生成时间：2026/12/1 19:55:02
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 17 条｜国际 1 条
-延续跟踪线索：国内 50 条｜国际 25 条
-本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
+新增核心线索：国内 0 条｜国际 0 条
+延续跟踪线索：国内 66 条｜国际 26 条
+本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。
 
 最值得关注：
 1. [2026-12-01] 部分腿式机器人实施出口管制，优必选：本次政策对公司整体业务和产品无直接影响
@@ -23,31 +23,26 @@ ChenChen 今日 Briefing｜V3
    链接：https://finance.sina.com.cn/roll/2026-12-01/doc-inkarhhi2937205.shtml
    角度：Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “灵衢昇腾950智算集群服务在海外市场商用，华为轮值董事长徐直军：昇腾中国份额已超英伟达” against primary-source evidence.
 
-3. [2026-12-01] 加密流量检测技术研究取得进展
-   来源：中国科学院
-   链接：https://www.cas.cn/syky/202612/t20261201_5125374.shtml
-   角度：Explain the finding in plain language, clarify the evidence and uncertainty, and connect frontier science, research infrastructure and scientific discovery to China’s wider innovation capacity. For this item, test the claim behind “加密流量检测技术研究取得进展” against primary-source evidence.
-
-4. [2026-12-01] 美国东北大学与英伟达拟合作建设6G超算测试平台
+3. [2026-12-01] 美国东北大学与英伟达拟合作建设6G超算测试平台
    来源：网易科技
    链接：https://www.163.com/dy/article/LD37GDSJ0534A4SC.html
    角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “美国东北大学与英伟达拟合作建设6G超算测试平台” against primary-source evidence.
 
-5. [2026-12-01] 英伟达：德州仪器计划投资超600亿美元建设美国芯片工厂
+4. [2026-12-01] 英伟达：德州仪器计划投资超600亿美元建设美国芯片工厂
    来源：网易科技
    链接：https://www.163.com/dy/article/LD37A4P205198CJN.html
    角度：Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “英伟达：德州仪器计划投资超600亿美元建设美国芯片工厂” against primary-source evidence.
 
+5. [2026-12-01] 力箭一号正式打通海陆两条发射通路 广东商业航天政策链三年加密
+   来源：网易科技
+   链接：https://www.163.com/dy/article/LD32EGO005198CJN.html
+   角度：Pair launch or flight visuals with evidence on mission capability and commercial sustainability, customers, regulation and operational readiness. For this item, test the claim behind “力箭一号正式打通海陆两条发射通路 广东商业航天政策链三年加密” against primary-source evidence.
+
 本次新增线索：
-- 加密流量检测技术研究取得进展｜中国科学院｜https://www.cas.cn/syky/202612/t20261201_5125374.shtml
-- 英伟达及合作伙伴计划在美国生产最高5000亿美元AI基础设施｜网易科技｜https://www.163.com/dy/article/LD36ATS105198CJN.html
-- 三层架构贯通全链生态，光合空间打造江苏算力生态创新高地｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkarsvy7417792.shtml
-- 鸿利智汇下属公司获三项发明专利｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-01/doc-inkarswe9707311.shtml
-- 连SpaceX都被评表现不佳？美国“金穹”天基拦截网络传出新消息｜网易科技｜https://www.163.com/dy/article/LD39G6GK05198CJN.html
-- OpenAI and Google models vanish from Baidu's new AI marketplace｜Yahoo News Technology｜https://tech.yahoo.com/ai/gemini/articles/openai-google-models-vanish-baidus-112505677.html
+- 暂无新增核心线索。
 
 今日热点方向：
-- AI 应用：AI动态（11 条，5 个来源）
+- AI 应用：AI动态（10 条，5 个来源）
 - 芯片/半导体：半导体供应链（4 条，2 个来源）
 - 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）
 - 新能源车/智能驾驶：新能源车动态（6 条，3 个来源）
