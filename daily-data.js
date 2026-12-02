@@ -1,20 +1,14 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-12-02T18:07:27.759Z",
+  "generatedAt": "2026-12-02T18:17:03.851Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-03",
   "changeSummary": {
     "domesticNew": 0,
-    "globalNew": 1,
+    "globalNew": 0,
     "domesticContinued": 9,
-    "globalContinued": 28,
+    "globalContinued": 29,
     "topNewDomestic": [],
-    "topNewGlobal": [
-      {
-        "title": "AI is a mirror, not an oracle",
-        "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/ai/chatgpt/articles/ai-mirror-not-oracle-180115327.html"
-      }
-    ],
+    "topNewGlobal": [],
     "hasPrevious": true
   },
   "qualityMetrics": {
@@ -36,7 +30,7 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 28,
+  "successSources": 27,
   "failedSources": [
     {
       "name": "中国科学院",
@@ -50,6 +44,11 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "name": "工信部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "工信部-政策文件",
       "error": "fetch failed",
       "optional": false
     },
@@ -87,6 +86,11 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "name": "工信部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "工信部-政策文件",
       "error": "fetch failed",
       "optional": false
     },
@@ -287,7 +291,8 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -548,7 +553,8 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -792,6 +798,11 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "name": "工信部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "工信部-政策文件",
       "error": "fetch failed",
       "optional": false
     },
@@ -1677,73 +1688,6 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
-      "id": "aHR0cHM6Ly93d3cucWJp",
-      "title": "MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前排围观！MEET2027报名通道正式开启",
-      "summary": "MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前排围观！MEET2027报名通道正式开启，首批重磅嘉宾已就位 量子位 2026-10-30 MEET2027 量子位2026人工智能年度榜单，正式启动！ 报名通道已开启，欢迎参",
-      "source": "量子位",
-      "sources": [
-        "量子位"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.qbitai.com/tag/meet2027",
-      "sourceUrls": [
-        "https://www.qbitai.com/tag/meet2027"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 150,
-      "reporterScore": 166,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": -10,
-        "sourceAuthority": 8,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 0,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 6,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 115
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "package",
-      "angle": "Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前排围观！MEET2027报名通道正式开启，首批重磅嘉宾已就位 量子位 2026-10-30 MEET2027 量子位2026人工智能年度榜单，正式启动！ 报名通道已开启，欢迎参与！ 量子位 2026-09-16 MEET2027 量子位「MEET2027智能未来大会」启动！年度榜单征集进行中 今年12月，北京，MEET2027智能未来大会！ 量子位 2026-09-11 MEET2027 热门文章 百度无人车搞出“黑客帝国”！世界模型实时推演全局，跑一天抵三年 抢跑DeepSeek！硅谷华人把下一代Agent Harness造出来了！？ 资本正在撤离“世界模型” Linux内核被挖出948个漏洞！OpenAI花120万美元找到的 99.4%登顶全球第一！这个中国AI师承世界冠军",
-      "relatedTitles": [
-        "MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前排围观！MEET2027报名通道正式开启"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "深扒Anthropic如何把“造福全人类”做成华盛顿生意",
       "summary": "美国国家安全建制正在日益影响Anthropic，同时Anthropic也在反过来影响国家安全体系。Anthropic所理解的人类长期利益，深受当代美国外交政策中干涉主义、反民主和反隐私倾向的影响。",
@@ -2347,6 +2291,73 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
+      "id": "aHR0cHM6Ly93d3cucWJp",
+      "title": "MEET2027 量子位2026人工智能年度榜单",
+      "summary": "MEET2027 量子位2026人工智能年度榜单，正式启动！ 报名通道已开启，欢迎参与！ 量子位 2026-09-16 MEET2027 量子位「MEET2027智能未来大会」启动！年度榜单征集进行中 今年12月，北京，MEET2027智能未来大会！ 量子位 2026-09-11 MEET2027 热门文章 刚刚，Hi",
+      "source": "量子位",
+      "sources": [
+        "量子位"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.qbitai.com/tag/meet2027",
+      "sourceUrls": [
+        "https://www.qbitai.com/tag/meet2027"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 4,
+      "score": 115,
+      "reporterScore": 131,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 6,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": -35,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": true,
+        "marketing": true,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 80
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "package",
+      "angle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “MEET2027 量子位2026人工智能年度榜单” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "MEET2027 量子位2026人工智能年度榜单，正式启动！ 报名通道已开启，欢迎参与！ 量子位 2026-09-16 MEET2027 量子位「MEET2027智能未来大会」启动！年度榜单征集进行中 今年12月，北京，MEET2027智能未来大会！ 量子位 2026-09-11 MEET2027 热门文章 刚刚，Hinton发了首篇RSI论文 限时28天！OpenAI承诺没新功能就重置，网友：只想要Opus OpenAI一夜甩出722篇数学论文！黎曼霍奇BSD全上阵，数学家：读不过来 刚刚，诺贝尔奖颁给光遗传学！ 特斯拉FSD，在欧洲被打回原形",
+      "relatedTitles": [
+        "MEET2027 量子位2026人工智能年度榜单"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "谁拥有财富？冯骥提出了AI永远无法决定的问题",
       "summary": "冯骥看到了AI革命可能改变生产关系的方向，却过早地把这种变化推演成了人的劳动价值消失，并且低估了更现实的问题。 技术革命创造的财富，究竟通过什么机制流向普通人？",
@@ -2549,7 +2560,7 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "阅读 26916",
+      "title": "阅读 27088",
       "summary": "11月30日凌晨，杭州市临平区花园路一辆新能源汽车在路边泊位内起火，车内一男子和一女子下车求救。央视新闻从临",
       "source": "观察者网-产业科技",
       "sources": [
@@ -2606,12 +2617,12 @@ window.CHENCHEN_DAILY_DATA = {
       "hasVisualValue": false,
       "hasInternationalValue": false,
       "format": "video",
-      "angle": "Report the industrial consequence of EVs, smart mobility, batteries and autonomous driving: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “阅读 26916” against primary-source evidence.",
+      "angle": "Move beyond launch coverage by testing EVs, smart mobility, batteries and autonomous driving, cost, reliability and consumer value. For this item, test the claim behind “阅读 27088” against primary-source evidence.",
       "status": "suspected_today",
       "matchedTopic": "新能源车与智能驾驶",
       "rawText": "11月30日凌晨，杭州市临平区花园路一辆新能源汽车在路边泊位内起火，车内一男子和一女子下车求救。央视新闻从临",
       "relatedTitles": [
-        "阅读 26916"
+        "阅读 27088"
       ]
     }
   ],
@@ -2970,38 +2981,6 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "AI is a mirror, not an oracle",
-      "summary": "Today, some 1.2 billion people use OpenAI's ChatGPT every week, yet many of us have never had a real conversation with it.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/ai/chatgpt/articles/ai-mirror-not-oracle-180115327.html",
-      "publishedAt": "2026-12-03",
-      "date": "2026-12-03",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI is a mirror, not an oracle” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Building the next cognitive network",
       "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for ",
       "source": "MIT Technology Review",
@@ -3322,6 +3301,38 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "AI is a mirror, not an oracle",
+      "summary": "Today, some 1.2 billion people use OpenAI's ChatGPT every week, yet many of us have never had a real conversation with it.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/ai/chatgpt/articles/ai-mirror-not-oracle-180115327.html",
+      "publishedAt": "2026-12-03",
+      "date": "2026-12-03",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI is a mirror, not an oracle” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "status": "confirmed_today",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
       "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
       "source": "CNBC Technology",
@@ -3545,8 +3556,8 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-03｜V3\n生成时间：2026/12/3 02:07:27\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2414｜确认今日 9｜国际背景 29\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 9 条｜国际 28 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-03] 男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门\n   新浪科技｜2026-12-03｜https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkaunsz0731142.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门” against primary-source evidence.\n\n2. [2026-12-03] 微软发布面向学校的AI产品使用指南\n   网易科技｜2026-12-03｜https://www.163.com/dy/article/LD6EDLF205198CJN.html\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “微软发布面向学校的AI产品使用指南” against primary-source evidence.\n\n3. [16:15] 鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿\n   IT之家｜2026-12-03｜https://www.ithome.com/1/036/049.htm\n   报道角度：Explain who benefits from digital infrastructure, data flows and the platform economy, what scales nationally and what barriers remain. For this item, test the claim behind “鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿” against primary-source evidence.\n\n4. [2026-12-03] 特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色\n   新浪科技｜2026-12-03｜https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunss6665409.shtml\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色” against primary-source evidence.\n\n5. [2026-12-03] 城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡\n   新浪科技｜2026-12-03｜https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsw9248996.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡” against primary-source evidence.\n\n本次新增线索：\n- AI is a mirror, not an oracle｜Yahoo News Technology｜https://tech.yahoo.com/ai/chatgpt/articles/ai-mirror-not-oracle-180115327.html\n\n今日热点方向：\n- AI 应用：AI动态（3 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. UK prime minister urges global safeguards against losing control of AI｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631\n2. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027｜Yahoo News Technology｜https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\n3. Amazon releases open-weight AI model as potential China crackdown looms｜CNBC Technology｜https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html\n4. Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date｜WIRED Business｜https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/\n5. UK ministers blame AI-assisted hackers for benefits system meltdown｜The Register｜https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-03｜V3\n生成时间：2026/12/3 02:07:27\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2414｜确认今日 9｜国际背景 29\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 9 条｜国际 28 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-03] 男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门\n   新浪科技｜2026-12-03｜https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkaunsz0731142.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门” against primary-source evidence.\n\n2. [2026-12-03] 微软发布面向学校的AI产品使用指南\n   网易科技｜2026-12-03｜https://www.163.com/dy/article/LD6EDLF205198CJN.html\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “微软发布面向学校的AI产品使用指南” against primary-source evidence.\n\n3. [16:15] 鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿\n   IT之家｜2026-12-03｜https://www.ithome.com/1/036/049.htm\n   报道角度：Explain who benefits from digital infrastructure, data flows and the platform economy, what scales nationally and what barriers remain. For this item, test the claim behind “鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿” against primary-source evidence.\n\n4. [2026-12-03] 特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色\n   新浪科技｜2026-12-03｜https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunss6665409.shtml\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色” against primary-source evidence.\n\n5. [2026-12-03] 城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡\n   新浪科技｜2026-12-03｜https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsw9248996.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡” against primary-source evidence.\n\n本次新增线索：\n- AI is a mirror, not an oracle｜Yahoo News Technology｜https://tech.yahoo.com/ai/chatgpt/articles/ai-mirror-not-oracle-180115327.html\n\n今日热点方向：\n- AI 应用：AI动态（3 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. UK prime minister urges global safeguards against losing control of AI｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631\n2. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027｜Yahoo News Technology｜https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\n3. Amazon releases open-weight AI model as potential China crackdown looms｜CNBC Technology｜https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html\n4. Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date｜WIRED Business｜https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/\n5. UK ministers blame AI-assisted hackers for benefits system meltdown｜The Register｜https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-03｜生成时间：2026/12/3 02:07:27｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2414｜确认今日 9｜国际背景 29</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 1 条<br>延续跟踪线索：国内 9 条｜国际 28 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-03] 男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门</strong>\n      <span>新浪科技｜2026-12-03｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkaunsz0731142.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-03] 微软发布面向学校的AI产品使用指南</strong>\n      <span>网易科技｜2026-12-03｜<a href=\"https://www.163.com/dy/article/LD6EDLF205198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：185｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “微软发布面向学校的AI产品使用指南” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [16:15] 鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿</strong>\n      <span>IT之家｜2026-12-03｜<a href=\"https://www.ithome.com/1/036/049.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：70｜记者分：173｜需核验来源</span>\n      <p>报道角度：Explain who benefits from digital infrastructure, data flows and the platform economy, what scales nationally and what barriers remain. For this item, test the claim behind “鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-03] 特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色</strong>\n      <span>新浪科技｜2026-12-03｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunss6665409.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：172｜需核验来源</span>\n      <p>报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-03] 城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡</strong>\n      <span>新浪科技｜2026-12-03｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsw9248996.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. UK prime minister urges global safeguards against losing control of AI</strong>\n      <span>时间：Tue, 01 Dec 2026 13:14:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “UK prime minister urges global safeguards against losing control of AI” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027</strong>\n      <span>时间：2026-12-01｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Samsung is reportedly gearing up to debut its first humanoid robot at CE” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Amazon releases open-weight AI model as potential China crackdown looms</strong>\n      <span>时间：Tue, 01 Dec 2026 17:45:01 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Amazon releases open-weight AI model as potential China crackdown looms” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date</strong>\n      <span>时间：Tue, 01 Dec 2026 17:35:16 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. UK ministers blame AI-assisted hackers for benefits system meltdown</strong>\n      <span>时间：Tue, 01 Dec 2026 11:00:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “UK ministers blame AI-assisted hackers for benefits system meltdown” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/3 02:07:27\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 9 条｜国际 28 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-03] 男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkaunsz0731142.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门” against primary-source evidence.\n\n2. [2026-12-03] 微软发布面向学校的AI产品使用指南\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD6EDLF205198CJN.html\n   角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “微软发布面向学校的AI产品使用指南” against primary-source evidence.\n\n3. [16:15] 鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿\n   来源：IT之家\n   链接：https://www.ithome.com/1/036/049.htm\n   角度：Explain who benefits from digital infrastructure, data flows and the platform economy, what scales nationally and what barriers remain. For this item, test the claim behind “鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿” against primary-source evidence.\n\n4. [2026-12-03] 特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunss6665409.shtml\n   角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色” against primary-source evidence.\n\n5. [2026-12-03] 城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsw9248996.shtml\n   角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡” against primary-source evidence.\n\n本次新增线索：\n- AI is a mirror, not an oracle｜Yahoo News Technology｜https://tech.yahoo.com/ai/chatgpt/articles/ai-mirror-not-oracle-180115327.html\n\n今日热点方向：\n- AI 应用：AI动态（3 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：\n\n国际科技背景：\n1. UK prime minister urges global safeguards against losing control of AI｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631\n2. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027｜Yahoo News Technology｜https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\n3. Amazon releases open-weight AI model as potential China crackdown looms｜CNBC Technology｜https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html\n4. Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date｜WIRED Business｜https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/\n5. UK ministers blame AI-assisted hackers for benefits system meltdown｜The Register｜https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-03｜V3\n生成时间：2026/12/3 02:17:03\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2414｜确认今日 9｜国际背景 29\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 9 条｜国际 29 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-03] 男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门\n   新浪科技｜2026-12-03｜https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkaunsz0731142.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门” against primary-source evidence.\n\n2. [2026-12-03] 微软发布面向学校的AI产品使用指南\n   网易科技｜2026-12-03｜https://www.163.com/dy/article/LD6EDLF205198CJN.html\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “微软发布面向学校的AI产品使用指南” against primary-source evidence.\n\n3. [16:15] 鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿\n   IT之家｜2026-12-03｜https://www.ithome.com/1/036/049.htm\n   报道角度：Explain who benefits from digital infrastructure, data flows and the platform economy, what scales nationally and what barriers remain. For this item, test the claim behind “鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿” against primary-source evidence.\n\n4. [2026-12-03] 特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色\n   新浪科技｜2026-12-03｜https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunss6665409.shtml\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色” against primary-source evidence.\n\n5. [2026-12-03] 城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡\n   新浪科技｜2026-12-03｜https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsw9248996.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（3 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. UK prime minister urges global safeguards against losing control of AI｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631\n2. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027｜Yahoo News Technology｜https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\n3. Amazon releases open-weight AI model as potential China crackdown looms｜CNBC Technology｜https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html\n4. Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date｜WIRED Business｜https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/\n5. UK ministers blame AI-assisted hackers for benefits system meltdown｜The Register｜https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-03｜V3\n生成时间：2026/12/3 02:17:03\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2414｜确认今日 9｜国际背景 29\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 9 条｜国际 29 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-03] 男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门\n   新浪科技｜2026-12-03｜https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkaunsz0731142.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门” against primary-source evidence.\n\n2. [2026-12-03] 微软发布面向学校的AI产品使用指南\n   网易科技｜2026-12-03｜https://www.163.com/dy/article/LD6EDLF205198CJN.html\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “微软发布面向学校的AI产品使用指南” against primary-source evidence.\n\n3. [16:15] 鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿\n   IT之家｜2026-12-03｜https://www.ithome.com/1/036/049.htm\n   报道角度：Explain who benefits from digital infrastructure, data flows and the platform economy, what scales nationally and what barriers remain. For this item, test the claim behind “鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿” against primary-source evidence.\n\n4. [2026-12-03] 特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色\n   新浪科技｜2026-12-03｜https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunss6665409.shtml\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色” against primary-source evidence.\n\n5. [2026-12-03] 城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡\n   新浪科技｜2026-12-03｜https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsw9248996.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（3 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. UK prime minister urges global safeguards against losing control of AI｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631\n2. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027｜Yahoo News Technology｜https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\n3. Amazon releases open-weight AI model as potential China crackdown looms｜CNBC Technology｜https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html\n4. Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date｜WIRED Business｜https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/\n5. UK ministers blame AI-assisted hackers for benefits system meltdown｜The Register｜https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-03｜生成时间：2026/12/3 02:17:03｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2414｜确认今日 9｜国际背景 29</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 0 条<br>延续跟踪线索：国内 9 条｜国际 29 条<br>本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-03] 男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门</strong>\n      <span>新浪科技｜2026-12-03｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkaunsz0731142.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-03] 微软发布面向学校的AI产品使用指南</strong>\n      <span>网易科技｜2026-12-03｜<a href=\"https://www.163.com/dy/article/LD6EDLF205198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：185｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “微软发布面向学校的AI产品使用指南” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [16:15] 鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿</strong>\n      <span>IT之家｜2026-12-03｜<a href=\"https://www.ithome.com/1/036/049.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：70｜记者分：173｜需核验来源</span>\n      <p>报道角度：Explain who benefits from digital infrastructure, data flows and the platform economy, what scales nationally and what barriers remain. For this item, test the claim behind “鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-03] 特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色</strong>\n      <span>新浪科技｜2026-12-03｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunss6665409.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：172｜需核验来源</span>\n      <p>报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-03] 城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡</strong>\n      <span>新浪科技｜2026-12-03｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsw9248996.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. UK prime minister urges global safeguards against losing control of AI</strong>\n      <span>时间：Tue, 01 Dec 2026 13:14:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “UK prime minister urges global safeguards against losing control of AI” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027</strong>\n      <span>时间：2026-12-01｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Samsung is reportedly gearing up to debut its first humanoid robot at CE” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Amazon releases open-weight AI model as potential China crackdown looms</strong>\n      <span>时间：Tue, 01 Dec 2026 17:45:01 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Amazon releases open-weight AI model as potential China crackdown looms” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date</strong>\n      <span>时间：Tue, 01 Dec 2026 17:35:16 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. UK ministers blame AI-assisted hackers for benefits system meltdown</strong>\n      <span>时间：Tue, 01 Dec 2026 11:00:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “UK ministers blame AI-assisted hackers for benefits system meltdown” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/3 02:17:03\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 9 条｜国际 29 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-03] 男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-03/doc-inkaunsz0731142.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “男子扬言炸毁Anthropic总部！聊天记录被上报FBI 韩国警方找上门” against primary-source evidence.\n\n2. [2026-12-03] 微软发布面向学校的AI产品使用指南\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD6EDLF205198CJN.html\n   角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “微软发布面向学校的AI产品使用指南” against primary-source evidence.\n\n3. [16:15] 鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿\n   来源：IT之家\n   链接：https://www.ithome.com/1/036/049.htm\n   角度：Explain who benefits from digital infrastructure, data flows and the platform economy, what scales nationally and what barriers remain. For this item, test the claim behind “鸿蒙出海加速：华为海外官宣 HarmonyOS 终端设备数突破 1 亿” against primary-source evidence.\n\n4. [2026-12-03] 特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunss6665409.shtml\n   角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “特朗普：卢特尼克愿就英伟达赴国会作证 相信他会表现出色” against primary-source evidence.\n\n5. [2026-12-03] 城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-03/doc-inkaunsw9248996.shtml\n   角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “城堡和Millennium等对冲基金11月逆市上涨 AI交易平仓引发市场震荡” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（3 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：\n\n国际科技背景：\n1. UK prime minister urges global safeguards against losing control of AI｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/01/uk-prime-minister-urges-global-safeguards-against-losing-control-of-ai/5313631\n2. Samsung is reportedly gearing up to debut its first humanoid robot at CES 2027｜Yahoo News Technology｜https://tech.yahoo.com/general/article/samsung-is-reportedly-gearing-up-to-debut-its-first-humanoid-robot-at-ces-2027-163330806.html\n3. Amazon releases open-weight AI model as potential China crackdown looms｜CNBC Technology｜https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html\n4. Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date｜WIRED Business｜https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/\n5. UK ministers blame AI-assisted hackers for benefits system meltdown｜The Register｜https://www.theregister.com/public-sector/2026/12/01/uk-ministers-blame-ai-assisted-hackers-for-benefits-system-meltdown/5313605\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
