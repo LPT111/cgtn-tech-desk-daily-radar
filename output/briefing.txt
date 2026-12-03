@@ -1,13 +1,13 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/4 05:51:51
+生成时间：2026/12/4 06:03:08
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 10 条｜国际 14 条
-延续跟踪线索：国内 0 条｜国际 8 条
+新增核心线索：国内 0 条｜国际 2 条
+延续跟踪线索：国内 10 条｜国际 21 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
@@ -37,12 +37,8 @@ ChenChen 今日 Briefing｜V3
    角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.
 
 本次新增线索：
-- 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密｜网易科技｜https://www.163.com/dy/article/LD9ENDDO05198CJN.html
-- 量子计算威胁逼近传统加密，美国八大科技巨头联｜网易科技｜https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html
-- 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类｜网易科技｜https://www.163.com/dy/article/LD9D9JF305198CJN.html
-- 对标Vision Pro、压上自研芯片，PICO Space Pro｜网易科技｜https://www.163.com/dy/article/LD906ADI0512B07B.html
-- 超高层灭火迈入“无人机主攻”阶段｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml
-- How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html
+- Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398
+- Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/
 
 今日热点方向：
 - AI 应用：AI 应用与智能体（2 条，1 个来源）
@@ -56,8 +52,8 @@ ChenChen 今日 Briefing｜V3
 1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html
 2. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/
 3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/
-4. The most important indicator in AI hasn’t turned red yet｜TechCrunch｜https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/
-5. Apple’s iPhone App of the Year is a playful camera app that shuns AI｜TechCrunch｜https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/
+4. Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398
+5. Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/
 
 发稿前核验提示：
 官方来源、企业回应、数据口径、国际背景、可视化素材。

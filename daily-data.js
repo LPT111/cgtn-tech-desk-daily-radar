@@ -1,64 +1,23 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-12-03T21:51:51.496Z",
+  "generatedAt": "2026-12-03T22:03:08.115Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-04",
   "changeSummary": {
-    "domesticNew": 10,
-    "globalNew": 14,
-    "domesticContinued": 0,
-    "globalContinued": 8,
-    "topNewDomestic": [
-      {
-        "title": "据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LD9ENDDO05198CJN.html"
-      },
-      {
-        "title": "量子计算威胁逼近传统加密，美国八大科技巨头联",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html"
-      },
-      {
-        "title": "亚马逊与Pixelwerks合作 共同打造豪华个人出行品类",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LD9D9JF305198CJN.html"
-      },
-      {
-        "title": "对标Vision Pro、压上自研芯片，PICO Space Pro",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LD906ADI0512B07B.html"
-      },
-      {
-        "title": "超高层灭火迈入“无人机主攻”阶段",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml"
-      }
-    ],
+    "domesticNew": 0,
+    "globalNew": 2,
+    "domesticContinued": 10,
+    "globalContinued": 21,
+    "topNewDomestic": [],
     "topNewGlobal": [
       {
-        "title": "How the U.S. crackdown on China is reshaping the market for Nvidia’s chips",
-        "source": "CNBC Technology",
-        "url": "https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html"
+        "title": "Nvidia ransomed again, crew claims execs didn’t care",
+        "source": "The Register",
+        "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398"
       },
       {
-        "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+        "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
         "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
-      },
-      {
-        "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/"
-      },
-      {
-        "title": "The most important indicator in AI hasn’t turned red yet",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/"
-      },
-      {
-        "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/"
+        "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
       }
     ],
     "hasPrevious": true
@@ -68,7 +27,7 @@ window.CHENCHEN_DAILY_DATA = {
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
     "domesticRejected": 890,
-    "globalRejected": 878,
+    "globalRejected": 877,
     "targets": {
       "classificationValidationRate": ">90%",
       "globalWhitelistRate": ">85%",
@@ -380,11 +339,11 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "itemsSeen": 1509,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 254,
-  "itemsAfterDedupe": 187,
+  "itemsAfterRelevantFilter": 252,
+  "itemsAfterDedupe": 185,
   "todayItemsSeen": 10,
-  "suspectedItemsSeen": 17,
-  "skippedNonToday": 161,
+  "suspectedItemsSeen": 16,
+  "skippedNonToday": 160,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
@@ -837,7 +796,7 @@ window.CHENCHEN_DAILY_DATA = {
   "globalSuccessSources": 17,
   "globalItemsSeen": 978,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 186,
+  "globalItemsAfterRelevantFilter": 187,
   "topics": [
     {
       "topic": "AI 应用与智能体",
@@ -1007,7 +966,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1075,7 +1034,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "量子计算威胁逼近传统加密，美国八大科技巨头联"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1143,7 +1102,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "亚马逊与Pixelwerks合作 共同打造豪华个人出行品类"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1211,7 +1170,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "对标Vision Pro、压上自研芯片，PICO Space Pro"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1279,7 +1238,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "超高层灭火迈入“无人机主攻”阶段"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1347,7 +1306,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "Meta把AI智能体装进“钥匙扣”：299美元的Muse Charm在美开售"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1415,7 +1374,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "广东机器人从“展品”变“员工” 组团“上岗”APEC"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1483,7 +1442,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "中信百信银行App因违规被通报"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1551,7 +1510,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "我国科研团队攻关新一代煤电清洁关键技术"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1619,7 +1578,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "拉丁美洲关键矿产：从资源禀赋走向价值创造"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     }
   ],
   "suspectedLeads": [
@@ -1959,6 +1918,73 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
+      "id": "aHR0cHM6Ly93d3cucWJp",
+      "title": "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 具身智能“高考”难疯了！人类100分",
+      "summary": "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 具身智能“高考”难疯了！人类100分，最强模型12.8 具身测评界的珠峰来了：RoboDojo 邓思邈 2026-07-08 benchmark RoboDojo RoboTwin 具身智能 o3-pro通关“推",
+      "source": "量子位",
+      "sources": [
+        "量子位"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.qbitai.com/2026/12/514496.html",
+      "sourceUrls": [
+        "https://www.qbitai.com/2026/12/514496.html"
+      ],
+      "publishedAt": "2026-12-51",
+      "date": "2026-12-51",
+      "category": "机器人",
+      "classificationConfidence": 0.85,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "robotics, embodied intelligence and smart manufacturing",
+      "priority": 4,
+      "score": 144,
+      "reporterScore": 158,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": -10,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 6,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 108
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": true,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 具身智能“高考”难疯了！人类100分” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 具身智能“高考”难疯了！人类100分，最强模型12.8 具身测评界的珠峰来了：RoboDojo 邓思邈 2026-07-08 benchmark RoboDojo RoboTwin 具身智能 o3-pro通关“推箱子”，人类怀旧小游戏成了大模型新Benchmark 测评负责人还是大模型竞技场顾问 克雷西 2025-06-17 benchmark Auto Research时代，47个没有标准答案的任务成了Agent能力必测榜 正式进入“迭代优化”时代 邓思邈 2026-05-13 Agent Auto Research benchmark Einsia AI 拜拜了SWE-Bench！Cursor刚发了个AI Coding评测基准，难哭Claude 专门评价Cursor中不同模型谁更“智能体” 西风 2026-03-14 benchmark 智能体 别让大模型被基准评估坑了！测试集乱入预训练，分数虚高，模型变傻 来自人民大学等最新研究 明敏 2023-11-09 benchmar",
+      "relatedTitles": [
+        "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 具身智能“高考”难疯了！人类100分"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "忍了美国7年，荷兰这次为了卖光刻机硬刚？",
       "summary": "美国要遏制中国芯片产业，却要求荷兰拿自己最具竞争力的产业来配合，而在目前公开的方案中，看不到美国为荷兰提供经济补偿或替代市场的安排。再深厚的盟友关系，也经不住“只让干活，不给肉吃”。",
@@ -2227,73 +2253,6 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
-      "id": "aHR0cHM6Ly93d3cucWJp",
-      "title": "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 Auto Research时代",
-      "summary": "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 Auto Research时代，47个没有标准答案的任务成了Agent能力必测榜 正式进入“迭代优化”时代 邓思邈 2026-05-13 Agent Auto Research benchmark Einsia ",
-      "source": "量子位",
-      "sources": [
-        "量子位"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.qbitai.com/2026/12/514496.html",
-      "sourceUrls": [
-        "https://www.qbitai.com/2026/12/514496.html"
-      ],
-      "publishedAt": "2026-12-51",
-      "date": "2026-12-51",
-      "category": "AI",
-      "classificationConfidence": 0.88,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 4,
-      "score": 141,
-      "reporterScore": 149,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": -10,
-        "sourceAuthority": 8,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 6,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 105
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Ask whether this changes China’s AI competitiveness through deployment evidence and productivity gains, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 Auto Research时代” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 Auto Research时代，47个没有标准答案的任务成了Agent能力必测榜 正式进入“迭代优化”时代 邓思邈 2026-05-13 Agent Auto Research benchmark Einsia AI o3-pro通关“推箱子”，人类怀旧小游戏成了大模型新Benchmark 测评负责人还是大模型竞技场顾问 克雷西 2025-06-17 benchmark 别让大模型被基准评估坑了！测试集乱入预训练，分数虚高，模型变傻 来自人民大学等最新研究 明敏 2023-11-09 benchmark 刷榜 大语言模型 拜拜了SWE-Bench！Cursor刚发了个AI Coding评测基准，难哭Claude 专门评价Cursor中不同模型谁更“智能体” 西风 2026-03-14 benchmark 智能体 具身智能“高考”难疯了！人类100分，最强模型12.8 具身测评界的珠峰来了：RoboDojo 邓思邈 2026-07-08 benchmark RoboDojo Rob",
-      "relatedTitles": [
-        "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 Auto Research时代"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "汽车出海难在哪？业内人士道破中国车企仍缺四项能力",
       "summary": "中国汽车出海不能停留在以价格和销量为中心的竞争，而须转向全生命周期管理。企业至少需补齐四项能力：保障生产经营；推动全生命周期成本核算透明化；以智能驾驶和主动安全技术降低事故率，提升车辆残值；完善保险与金融生态。",
@@ -2425,73 +2384,6 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 我国拟制定标准规范人形机器人伦理设计要求 分享到： 据央视新闻消息，工业和信息化部12月2日发布公示，将公开征求《人形机器人 伦理设计要求》强制性国家标准制修订计划项目意见。本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系，补齐国内人形机器人伦理领域强制标准空白。 当前人形机器人依托大模型、多模态感知与云边端协同技术快速渗透家庭陪护、养老医疗、儿童看护、公共服务等高频人机贴身交互场景，行业长期缺少统一刚性伦理规范。 本次拟制定的标准将围绕人形机器人伦理治理需求，制定覆盖数据隐私、算法、人机交互、社会公平、责任追溯等伦理设计规范，划定研发、生产、运营、监管、回收各方管理框架，规范数据隐私全流程管控，落实知情授权、私密场景自动防护、生物特征加密存储、数据限时清理、报废整机数据不可逆销毁等强制条款，明确人机交互硬性边界，要求开机持续提示机器人身份、限制过度情感陪伴、亲密肢体交互需用户主动确认、配备情感模式一键关闭功能、禁止诱导用户产生情感依赖，要求设备绑定唯一不可篡改编码等。",
       "relatedTitles": [
         "我国拟制定标准规范人形机器人伦理设计要求"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJp",
-      "title": "上海创智学院",
-      "summary": "上海创智学院 τ0-WM：最大规模预训练的开源具身世界模型来了 17800小时的真机数据 衡宇 2026-05-31 上海创智学院 具身智能 数据 热门文章 刚刚，DeepSeek重磅开源：Agent底座架构！ 刚刚，Gemini 4 Carbon全面超越Opus 5.5！首发Token半价 小米开源了个150元的AI",
-      "source": "量子位",
-      "sources": [
-        "量子位"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.qbitai.com/tag/%e4%b8%8a%e6%b5%b7%e5%88%9b%e6%99%ba%e5%ad%a6%e9%99%a2",
-      "sourceUrls": [
-        "https://www.qbitai.com/tag/%e4%b8%8a%e6%b5%b7%e5%88%9b%e6%99%ba%e5%ad%a6%e9%99%a2"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "机器人",
-      "classificationConfidence": 0.76,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 90,
-      "keywords": "robotics, embodied intelligence and smart manufacturing",
-      "priority": 4,
-      "score": 137,
-      "reporterScore": 145,
-      "scoreBreakdown": {
-        "hardTech": 90,
-        "today": -10,
-        "sourceAuthority": 8,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 0,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 6,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 100
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "video",
-      "angle": "Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “上海创智学院” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "上海创智学院 τ0-WM：最大规模预训练的开源具身世界模型来了 17800小时的真机数据 衡宇 2026-05-31 上海创智学院 具身智能 数据 热门文章 刚刚，DeepSeek重磅开源：Agent底座架构！ 刚刚，Gemini 4 Carbon全面超越Opus 5.5！首发Token半价 小米开源了个150元的AI小玩意，火到配件都涨价了 榜一，拿来吧你！智元这波双模型杀穿多榜榜单 Claude紧急叫停！暗改Harness禁止逆向游戏",
-      "relatedTitles": [
-        "上海创智学院"
       ]
     },
     {
@@ -2794,7 +2686,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 113
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -2826,7 +2718,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 105
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -2858,216 +2750,24 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 105
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "publishedAt": "Thu, 03 Dec 2026 19:59:55 +0000",
-      "date": "2026-12-03",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.74,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “The most important indicator in AI hasn’t turned red yet” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
-      "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, filmlike photography, and playful design -- but not AI.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
-      "publishedAt": "Thu, 03 Dec 2026 15:44:54 +0000",
-      "date": "2026-12-03",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Apple’s iPhone App of the Year is a playful camera app that shuns AI” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
-      "summary": "France’s Roland Lescure says Europe can still win the AI race.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html",
-      "publishedAt": "Thu, 03 Dec 2026 13:22:17 GMT",
-      "date": "2026-12-03",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 65,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Ask whether this changes China’s AI competitiveness through governance, safety and public trust, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Bessent says Europe is doing ‘nothing’ on AI. This French minister spell” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
-      "summary": "Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real",
+      "title": "Nvidia ransomed again, crew claims execs didn’t care",
+      "summary": "Proprietary chip-related software, Meta and other customer projects, and Vera Rubin platform details purportedly swiped",
       "source": "The Register",
-      "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
-      "publishedAt": "Thu, 03 Dec 2026 16:30:00 +0000",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
+      "publishedAt": "Thu, 03 Dec 2026 20:07:51 +0000",
       "date": "2026-12-03",
       "region": "Europe",
-      "category": "AI",
-      "classificationConfidence": 0.97,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 m” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
-      "summary": "Kibitizing with Claude doesn",
-      "source": "The Register",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
-      "publishedAt": "Wed, 02 Dec 2026 18:41:14 +0000",
-      "date": "2026-12-02",
-      "region": "Europe",
-      "category": "AI",
-      "classificationConfidence": 0.8,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AWS will let you run Claude on-prem so you don't have to trust Anthropic” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
-      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
-      "publishedAt": "Thu, 03 Dec 2026 21:38:30 +0000",
-      "date": "2026-12-04",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Amazon tightens safety rules after AI toys teach kids about knives and s” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
-      "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
-      "publishedAt": "Thu, 03 Dec 2026 12:15:38 +0000",
-      "date": "2026-12-03",
-      "region": "US",
       "category": "芯片",
       "classificationConfidence": 0.62,
       "hardTechPriority": 95,
       "globalWhitelistScore": 60,
       "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “AMD gives Ryzen 8000 lineup a second run with 7 new variants” against primary-source evidence.",
+      "relevanceToChina": "high",
+      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Nvidia ransomed again, crew claims execs didn’t care” against primary-source evidence.",
       "priority": 5,
       "score": 144,
       "reporterScore": 144,
@@ -3086,75 +2786,11 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-      "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-      "publishedAt": "Thu, 03 Dec 2026 20:49:14 GMT",
-      "date": "2026-12-03",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI is fueling a cyberattack explosion. The cryptography finding is a 'ma” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-      "summary": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
-      "publishedAt": "Thu, 03 Dec 2026 21:37:14 GMT",
-      "date": "2026-12-03",
-      "region": "US",
-      "category": "太空与低空",
-      "classificationConfidence": 0.58,
-      "hardTechPriority": 90,
-      "globalWhitelistScore": 60,
-      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Use commercial space, low-altitude economy and satellite infrastructure to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “Tesla Chair Robyn Denholm says company hasn't reached merger agreement w” against primary-source evidence.",
-      "priority": 5,
-      "score": 138,
-      "reporterScore": 138,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 90
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+      "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
       "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
-      "publishedAt": "Thu, 03 Dec 2026 19:55:57 GMT",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "publishedAt": "Thu, 03 Dec 2026 21:58:21 +0000",
       "date": "2026-12-03",
       "region": "US",
       "category": "太空与低空",
@@ -3163,10 +2799,10 @@ window.CHENCHEN_DAILY_DATA = {
       "globalWhitelistScore": 60,
       "keywords": "commercial space, low-altitude economy and satellite infrastructure",
       "relevanceToChina": "high",
-      "cgtAngle": "Use commercial space, low-altitude economy and satellite infrastructure to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “Tesla and SpaceX aiming to announce merger by Christmas, sources tell CN” against primary-source evidence.",
+      "cgtAngle": "Frame the item through commercial space, low-altitude economy and satellite infrastructure, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’” against primary-source evidence.",
       "priority": 5,
-      "score": 138,
-      "reporterScore": 138,
+      "score": 139,
+      "reporterScore": 139,
       "reporterSignals": {
         "primary": false,
         "visual": false,
@@ -3246,23 +2882,23 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-      "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
-      "publishedAt": "Thu, 03 Dec 2026 19:02:41 +0000",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "publishedAt": "Thu, 03 Dec 2026 19:59:55 +0000",
       "date": "2026-12-03",
       "region": "US",
-      "category": "新能源车",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 85,
+      "category": "芯片",
+      "classificationConfidence": 0.74,
+      "hardTechPriority": 95,
       "globalWhitelistScore": 60,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
       "relevanceToChina": "high",
-      "cgtAngle": "Report the industrial consequence of EVs, smart mobility, batteries and autonomous driving: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “Tesla is revamping service centers for the Cybercab, and existing custom” against primary-source evidence.",
+      "cgtAngle": "Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “The most important indicator in AI hasn’t turned red yet” against primary-source evidence.",
       "priority": 5,
-      "score": 134,
-      "reporterScore": 134,
+      "score": 144,
+      "reporterScore": 144,
       "reporterSignals": {
         "primary": false,
         "visual": false,
@@ -3270,11 +2906,43 @@ window.CHENCHEN_DAILY_DATA = {
         "interview": false,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 85
+        "hardTechWeight": 95,
+        "reporterScore": 95
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
+      "summary": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, filmlike photography, and playful design -- but not AI.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
+      "publishedAt": "Thu, 03 Dec 2026 15:44:54 +0000",
+      "date": "2026-12-03",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Apple’s iPhone App of the Year is a playful camera app that shuns AI” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -3342,6 +3010,70 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
+      "summary": "France’s Roland Lescure says Europe can still win the AI race.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/03/roland-lescure-bessent-europe-ai.html",
+      "publishedAt": "Thu, 03 Dec 2026 13:22:17 GMT",
+      "date": "2026-12-03",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 65,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Ask whether this changes China’s AI competitiveness through governance, safety and public trust, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Bessent says Europe is doing ‘nothing’ on AI. This French minister spell” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 minutes",
+      "summary": "Luckily, it was a honeypot sensor - not a real MCP server - but it shows the threat is very, very, real",
+      "source": "The Register",
+      "url": "https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115",
+      "publishedAt": "Thu, 03 Dec 2026 16:30:00 +0000",
+      "date": "2026-12-03",
+      "region": "Europe",
+      "category": "AI",
+      "classificationConfidence": 0.97,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Amazon watched AI agent complete a 94-action intrusion attempt in 12.7 m” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Context AI is already a crucial part of most people’s daily routines.",
       "summary": "Artificial Intelligence drives many parts of our daily routines, sometimes in ways we may not realise. As AI rapidly permeates our societies, it brings many opportunities and risks",
       "source": "OECD AI Policy",
@@ -3356,6 +3088,102 @@ window.CHENCHEN_DAILY_DATA = {
       "keywords": "AI applications, foundation models, agents and governance",
       "relevanceToChina": "medium",
       "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Context AI is already a crucial part of most people’s daily routines.” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
+      "summary": "Kibitizing with Claude doesn",
+      "source": "The Register",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
+      "publishedAt": "Wed, 02 Dec 2026 18:41:14 +0000",
+      "date": "2026-12-02",
+      "region": "Europe",
+      "category": "AI",
+      "classificationConfidence": 0.8,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AWS will let you run Claude on-prem so you don't have to trust Anthropic” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "publishedAt": "Thu, 03 Dec 2026 21:38:30 +0000",
+      "date": "2026-12-04",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Amazon tightens safety rules after AI toys teach kids about knives and s” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "status": "confirmed_today",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+      "summary": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+      "publishedAt": "Thu, 03 Dec 2026 12:15:38 +0000",
+      "date": "2026-12-03",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “AMD gives Ryzen 8000 lineup a second run with 7 new variants” against primary-source evidence.",
       "priority": 5,
       "score": 144,
       "reporterScore": 144,
@@ -3406,6 +3234,38 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+      "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+      "publishedAt": "Thu, 03 Dec 2026 20:49:14 GMT",
+      "date": "2026-12-03",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI is fueling a cyberattack explosion. The cryptography finding is a 'ma” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
       "summary": "Huang had been absent from the conference's first day as he testified on Capitol Hill.",
       "source": "CNBC Technology",
@@ -3432,6 +3292,70 @@ window.CHENCHEN_DAILY_DATA = {
         "softNews": false,
         "hardTechWeight": 95,
         "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+      "summary": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+      "publishedAt": "Thu, 03 Dec 2026 21:37:14 GMT",
+      "date": "2026-12-03",
+      "region": "US",
+      "category": "太空与低空",
+      "classificationConfidence": 0.58,
+      "hardTechPriority": 90,
+      "globalWhitelistScore": 60,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Use commercial space, low-altitude economy and satellite infrastructure to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “Tesla Chair Robyn Denholm says company hasn't reached merger agreement w” against primary-source evidence.",
+      "priority": 5,
+      "score": 138,
+      "reporterScore": 138,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 90
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+      "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+      "publishedAt": "Thu, 03 Dec 2026 19:02:41 +0000",
+      "date": "2026-12-03",
+      "region": "US",
+      "category": "新能源车",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 85,
+      "globalWhitelistScore": 60,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "relevanceToChina": "high",
+      "cgtAngle": "Report the industrial consequence of EVs, smart mobility, batteries and autonomous driving: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “Tesla is revamping service centers for the Cybercab, and existing custom” against primary-source evidence.",
+      "priority": 5,
+      "score": 134,
+      "reporterScore": 134,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 85
       },
       "status": "recent_48h",
       "isNewSinceLastRun": false
@@ -3469,8 +3393,8 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-04｜V3\n生成时间：2026/12/4 05:51:51\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2487｜确认今日 10｜国际背景 22\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 10 条｜国际 14 条\n延续跟踪线索：国内 0 条｜国际 8 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9ENDDO05198CJN.html\n   报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.\n\n2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.\n\n3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9D9JF305198CJN.html\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.\n\n4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD906ADI0512B07B.html\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.\n\n5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段\n   新浪科技｜2026-12-04｜https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\n   报道角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.\n\n本次新增线索：\n- 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密｜网易科技｜https://www.163.com/dy/article/LD9ENDDO05198CJN.html\n- 量子计算威胁逼近传统加密，美国八大科技巨头联｜网易科技｜https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\n- 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类｜网易科技｜https://www.163.com/dy/article/LD9D9JF305198CJN.html\n- 对标Vision Pro、压上自研芯片，PICO Space Pro｜网易科技｜https://www.163.com/dy/article/LD906ADI0512B07B.html\n- 超高层灭火迈入“无人机主攻”阶段｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\n- How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：机器人动态（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\n2. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\n3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\n4. The most important indicator in AI hasn’t turned red yet｜TechCrunch｜https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/\n5. Apple’s iPhone App of the Year is a playful camera app that shuns AI｜TechCrunch｜https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-04｜V3\n生成时间：2026/12/4 05:51:51\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2487｜确认今日 10｜国际背景 22\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 10 条｜国际 14 条\n延续跟踪线索：国内 0 条｜国际 8 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9ENDDO05198CJN.html\n   报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.\n\n2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.\n\n3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9D9JF305198CJN.html\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.\n\n4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD906ADI0512B07B.html\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.\n\n5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段\n   新浪科技｜2026-12-04｜https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\n   报道角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.\n\n本次新增线索：\n- 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密｜网易科技｜https://www.163.com/dy/article/LD9ENDDO05198CJN.html\n- 量子计算威胁逼近传统加密，美国八大科技巨头联｜网易科技｜https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\n- 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类｜网易科技｜https://www.163.com/dy/article/LD9D9JF305198CJN.html\n- 对标Vision Pro、压上自研芯片，PICO Space Pro｜网易科技｜https://www.163.com/dy/article/LD906ADI0512B07B.html\n- 超高层灭火迈入“无人机主攻”阶段｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\n- How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：机器人动态（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\n2. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\n3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\n4. The most important indicator in AI hasn’t turned red yet｜TechCrunch｜https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/\n5. Apple’s iPhone App of the Year is a playful camera app that shuns AI｜TechCrunch｜https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-04｜生成时间：2026/12/4 05:51:51｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2487｜确认今日 10｜国际背景 22</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 10 条｜国际 14 条<br>延续跟踪线索：国内 0 条｜国际 8 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD9ENDDO05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：174｜需核验来源</span>\n      <p>报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD9D9JF305198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD906ADI0512B07B.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段</strong>\n      <span>新浪科技｜2026-12-04｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：164｜需核验来源</span>\n      <p>报道角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips</strong>\n      <span>时间：Thu, 03 Dec 2026 14:48:20 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “How the U.S. crackdown on China is reshaping the market for Nvidia’s chi” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Huang explains why Nvidia banned Megaspeed in June 2025</strong>\n      <span>时间：Thu, 03 Dec 2026 16:40:08 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Huang explains why Nvidia banned Megaspeed in June 2025” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling</strong>\n      <span>时间：Thu, 03 Dec 2026 19:52:11 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smugglin” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. The most important indicator in AI hasn’t turned red yet</strong>\n      <span>时间：Thu, 03 Dec 2026 19:59:55 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “The most important indicator in AI hasn’t turned red yet” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Apple’s iPhone App of the Year is a playful camera app that shuns AI</strong>\n      <span>时间：Thu, 03 Dec 2026 15:44:54 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Apple’s iPhone App of the Year is a playful camera app that shuns AI” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/4 05:51:51\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 10 条｜国际 14 条\n延续跟踪线索：国内 0 条｜国际 8 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD9ENDDO05198CJN.html\n   角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.\n\n2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\n   角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.\n\n3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD9D9JF305198CJN.html\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.\n\n4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD906ADI0512B07B.html\n   角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.\n\n5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\n   角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.\n\n本次新增线索：\n- 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密｜网易科技｜https://www.163.com/dy/article/LD9ENDDO05198CJN.html\n- 量子计算威胁逼近传统加密，美国八大科技巨头联｜网易科技｜https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\n- 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类｜网易科技｜https://www.163.com/dy/article/LD9D9JF305198CJN.html\n- 对标Vision Pro、压上自研芯片，PICO Space Pro｜网易科技｜https://www.163.com/dy/article/LD906ADI0512B07B.html\n- 超高层灭火迈入“无人机主攻”阶段｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\n- How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：机器人动态（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n国际科技背景：\n1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\n2. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\n3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\n4. The most important indicator in AI hasn’t turned red yet｜TechCrunch｜https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/\n5. Apple’s iPhone App of the Year is a playful camera app that shuns AI｜TechCrunch｜https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-04｜V3\n生成时间：2026/12/4 06:03:08\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2487｜确认今日 10｜国际背景 23\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 2 条\n延续跟踪线索：国内 10 条｜国际 21 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9ENDDO05198CJN.html\n   报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.\n\n2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.\n\n3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9D9JF305198CJN.html\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.\n\n4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD906ADI0512B07B.html\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.\n\n5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段\n   新浪科技｜2026-12-04｜https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\n   报道角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.\n\n本次新增线索：\n- Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398\n- Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：机器人动态（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\n2. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\n3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\n4. Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398\n5. Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-04｜V3\n生成时间：2026/12/4 06:03:08\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2487｜确认今日 10｜国际背景 23\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 2 条\n延续跟踪线索：国内 10 条｜国际 21 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9ENDDO05198CJN.html\n   报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.\n\n2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.\n\n3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9D9JF305198CJN.html\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.\n\n4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD906ADI0512B07B.html\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.\n\n5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段\n   新浪科技｜2026-12-04｜https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\n   报道角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.\n\n本次新增线索：\n- Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398\n- Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：机器人动态（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\n2. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\n3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\n4. Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398\n5. Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-04｜生成时间：2026/12/4 06:03:08｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2487｜确认今日 10｜国际背景 23</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 2 条<br>延续跟踪线索：国内 10 条｜国际 21 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD9ENDDO05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：174｜需核验来源</span>\n      <p>报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD9D9JF305198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD906ADI0512B07B.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段</strong>\n      <span>新浪科技｜2026-12-04｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：164｜需核验来源</span>\n      <p>报道角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips</strong>\n      <span>时间：Thu, 03 Dec 2026 14:48:20 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “How the U.S. crackdown on China is reshaping the market for Nvidia’s chi” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Huang explains why Nvidia banned Megaspeed in June 2025</strong>\n      <span>时间：Thu, 03 Dec 2026 16:40:08 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Huang explains why Nvidia banned Megaspeed in June 2025” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling</strong>\n      <span>时间：Thu, 03 Dec 2026 19:52:11 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smugglin” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Nvidia ransomed again, crew claims execs didn’t care</strong>\n      <span>时间：Thu, 03 Dec 2026 20:07:51 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Nvidia ransomed again, crew claims execs didn’t care” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’</strong>\n      <span>时间：Thu, 03 Dec 2026 21:58:21 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame the item through commercial space, low-altitude economy and satellite infrastructure, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/4 06:03:08\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 2 条\n延续跟踪线索：国内 10 条｜国际 21 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD9ENDDO05198CJN.html\n   角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.\n\n2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\n   角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.\n\n3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD9D9JF305198CJN.html\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.\n\n4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD906ADI0512B07B.html\n   角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.\n\n5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\n   角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.\n\n本次新增线索：\n- Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398\n- Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：机器人动态（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n国际科技背景：\n1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\n2. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\n3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\n4. Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398\n5. Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
