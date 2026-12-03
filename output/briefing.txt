@@ -1,14 +1,14 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/4 06:03:08
+生成时间：2026/12/4 06:09:18
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 0 条｜国际 2 条
-延续跟踪线索：国内 10 条｜国际 21 条
-本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
+新增核心线索：国内 0 条｜国际 0 条
+延续跟踪线索：国内 10 条｜国际 23 条
+本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。
 
 最值得关注：
 1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密
@@ -37,8 +37,7 @@ ChenChen 今日 Briefing｜V3
    角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.
 
 本次新增线索：
-- Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398
-- Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/
+- 暂无新增核心线索。
 
 今日热点方向：
 - AI 应用：AI 应用与智能体（2 条，1 个来源）
@@ -52,8 +51,8 @@ ChenChen 今日 Briefing｜V3
 1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html
 2. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/
 3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/
-4. Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398
-5. Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/
+4. Waymo promises extra Zen ride with AMD tie-up｜The Register｜https://www.theregister.com/systems/2026/12/02/waymo-promises-extra-zen-ride-with-amd-tie-up/5314119
+5. New Human Rights Complaint Targets OpenAI’s Emissions｜WIRED Science｜https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/
 
 发稿前核验提示：
 官方来源、企业回应、数据口径、国际背景、可视化素材。

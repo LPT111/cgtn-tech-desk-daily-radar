@@ -1,25 +1,14 @@
 {
-  "generatedAt": "2026-12-03T22:03:08.115Z",
+  "generatedAt": "2026-12-03T22:09:18.648Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-04",
   "changeSummary": {
     "domesticNew": 0,
-    "globalNew": 2,
+    "globalNew": 0,
     "domesticContinued": 10,
-    "globalContinued": 21,
+    "globalContinued": 23,
     "topNewDomestic": [],
-    "topNewGlobal": [
-      {
-        "title": "Nvidia ransomed again, crew claims execs didn’t care",
-        "source": "The Register",
-        "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398"
-      },
-      {
-        "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/"
-      }
-    ],
+    "topNewGlobal": [],
     "hasPrevious": true
   },
   "qualityMetrics": {
@@ -50,7 +39,7 @@
     },
     {
       "name": "科技部-国际合作",
-      "error": "404 ",
+      "error": "fetch failed",
       "optional": true
     },
     {
@@ -72,7 +61,7 @@
     },
     {
       "name": "科技部-国际合作",
-      "error": "404 ",
+      "error": "fetch failed",
       "optional": true
     },
     {
@@ -275,7 +264,7 @@
       "tier": "official",
       "parsed": 0,
       "failed": true,
-      "error": "404 ",
+      "error": "fetch failed",
       "optional": true
     },
     {
@@ -339,11 +328,11 @@
   ],
   "itemsSeen": 1509,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 252,
-  "itemsAfterDedupe": 185,
+  "itemsAfterRelevantFilter": 248,
+  "itemsAfterDedupe": 184,
   "todayItemsSeen": 10,
   "suspectedItemsSeen": 16,
-  "skippedNonToday": 160,
+  "skippedNonToday": 159,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
@@ -533,7 +522,7 @@
       "tier": "official",
       "parsed": 0,
       "failed": true,
-      "error": "404 ",
+      "error": "fetch failed",
       "optional": true
     },
     {
@@ -756,7 +745,7 @@
     },
     {
       "name": "科技部-国际合作",
-      "error": "404 ",
+      "error": "fetch failed",
       "optional": true
     },
     {
@@ -796,7 +785,7 @@
   "globalSuccessSources": 17,
   "globalItemsSeen": 978,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 187,
+  "globalItemsAfterRelevantFilter": 186,
   "topics": [
     {
       "topic": "AI 应用与智能体",
@@ -1650,73 +1639,6 @@
       ]
     },
     {
-      "id": "aHR0cHM6Ly93d3cucWJp",
-      "title": "MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前排围观！MEET2027报名通道正式开启",
-      "summary": "MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前排围观！MEET2027报名通道正式开启，首批重磅嘉宾已就位 量子位 2026-10-30 MEET2027 量子位2026人工智能年度榜单，正式启动！ 报名通道已开启，欢迎参",
-      "source": "量子位",
-      "sources": [
-        "量子位"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.qbitai.com/tag/meet2027",
-      "sourceUrls": [
-        "https://www.qbitai.com/tag/meet2027"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 150,
-      "reporterScore": 166,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": -10,
-        "sourceAuthority": 8,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 0,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 6,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 115
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "package",
-      "angle": "Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前排围观！MEET2027报名通道正式开启，首批重磅嘉宾已就位 量子位 2026-10-30 MEET2027 量子位2026人工智能年度榜单，正式启动！ 报名通道已开启，欢迎参与！ 量子位 2026-09-16 MEET2027 量子位「MEET2027智能未来大会」启动！年度榜单征集进行中 今年12月，北京，MEET2027智能未来大会！ 量子位 2026-09-11 MEET2027 热门文章 百度无人车搞出“黑客帝国”！世界模型实时推演全局，跑一天抵三年 抢跑DeepSeek！硅谷华人把下一代Agent Harness造出来了！？ 资本正在撤离“世界模型” Linux内核被挖出948个漏洞！OpenAI花120万美元找到的 99.4%登顶全球第一！这个中国AI师承世界冠军",
-      "relatedTitles": [
-        "MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前排围观！MEET2027报名通道正式开启"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "美国有AI、中国有规模、日本有精密制造，韩国的机器人靠什么？",
       "summary": "在具身智能时代的人形机器人赛道，这个擅长传统“人造人”的国度，起步晚了不止半拍。",
@@ -1915,73 +1837,6 @@
       "rawText": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 好货难出大山？AI让长白山下的县城人“鼓起勇气” 刘媛媛 （文/刘媛媛 编辑/吕栋） 十一月末的吉林延边敦化，气温已经跌到零下十一二度。上午十点多，太阳才刚把长白山腹地这座小城的雪晒得有些刺眼，屋檐下的冰溜子还没开始滴水。 城郊一座玉米加工厂里，几万棒真空包装的鲜食玉米码成齐腰高的墙。观察者网在当地走访时，厂里的生产线已经停了，鲜食玉米从地里掰下来六个小时内必须加工完，东北一年一季，十月底收完最后一批玉米，机器就要安静一整个冬天。 仓库另一头，59岁的孙女士正在盘算自己刚开张的网店。她退休前曾在房管局上班，后半辈子扎进了鲜食玉米行当，跟十几户养牛大户签约收玉米，过去全部走线下批发。今年，她在网上开出了人生第一家店，店里从页面到客服话术，大部分是AI帮她做的。 “我就是抱着试试的态度，因为这么大年龄，之前也不敢学、不敢尝试。”她告诉观察者网，“但是AI让我鼓起勇气来学了。” 延边不缺好货，这里有寒地黑土种出的大米和玉米，有人参、木耳和明太鱼。但长期以来，好货难出大山，人才难过山海关。 如今，地方政府搭的台",
       "relatedTitles": [
         "好货难出大山？AI让长白山下的县城人“鼓起勇气”"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cucWJp",
-      "title": "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 具身智能“高考”难疯了！人类100分",
-      "summary": "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 具身智能“高考”难疯了！人类100分，最强模型12.8 具身测评界的珠峰来了：RoboDojo 邓思邈 2026-07-08 benchmark RoboDojo RoboTwin 具身智能 o3-pro通关“推",
-      "source": "量子位",
-      "sources": [
-        "量子位"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.qbitai.com/2026/12/514496.html",
-      "sourceUrls": [
-        "https://www.qbitai.com/2026/12/514496.html"
-      ],
-      "publishedAt": "2026-12-51",
-      "date": "2026-12-51",
-      "category": "机器人",
-      "classificationConfidence": 0.85,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 90,
-      "keywords": "robotics, embodied intelligence and smart manufacturing",
-      "priority": 4,
-      "score": 144,
-      "reporterScore": 158,
-      "scoreBreakdown": {
-        "hardTech": 90,
-        "today": -10,
-        "sourceAuthority": 8,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 8,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 6,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 108
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": true,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 具身智能“高考”难疯了！人类100分” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 具身智能“高考”难疯了！人类100分，最强模型12.8 具身测评界的珠峰来了：RoboDojo 邓思邈 2026-07-08 benchmark RoboDojo RoboTwin 具身智能 o3-pro通关“推箱子”，人类怀旧小游戏成了大模型新Benchmark 测评负责人还是大模型竞技场顾问 克雷西 2025-06-17 benchmark Auto Research时代，47个没有标准答案的任务成了Agent能力必测榜 正式进入“迭代优化”时代 邓思邈 2026-05-13 Agent Auto Research benchmark Einsia AI 拜拜了SWE-Bench！Cursor刚发了个AI Coding评测基准，难哭Claude 专门评价Cursor中不同模型谁更“智能体” 西风 2026-03-14 benchmark 智能体 别让大模型被基准评估坑了！测试集乱入预训练，分数虚高，模型变傻 来自人民大学等最新研究 明敏 2023-11-09 benchmar",
-      "relatedTitles": [
-        "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 具身智能“高考”难疯了！人类100分"
       ]
     },
     {
@@ -2253,6 +2108,73 @@
       ]
     },
     {
+      "id": "aHR0cHM6Ly93d3cucWJp",
+      "title": "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 Auto Research时代",
+      "summary": "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 Auto Research时代，47个没有标准答案的任务成了Agent能力必测榜 正式进入“迭代优化”时代 邓思邈 2026-05-13 Agent Auto Research benchmark Einsia ",
+      "source": "量子位",
+      "sources": [
+        "量子位"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.qbitai.com/2026/12/514496.html",
+      "sourceUrls": [
+        "https://www.qbitai.com/2026/12/514496.html"
+      ],
+      "publishedAt": "2026-12-51",
+      "date": "2026-12-51",
+      "category": "AI",
+      "classificationConfidence": 0.88,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 4,
+      "score": 141,
+      "reporterScore": 149,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 6,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Ask whether this changes China’s AI competitiveness through deployment evidence and productivity gains, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 Auto Research时代” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 Auto Research时代，47个没有标准答案的任务成了Agent能力必测榜 正式进入“迭代优化”时代 邓思邈 2026-05-13 Agent Auto Research benchmark Einsia AI o3-pro通关“推箱子”，人类怀旧小游戏成了大模型新Benchmark 测评负责人还是大模型竞技场顾问 克雷西 2025-06-17 benchmark 别让大模型被基准评估坑了！测试集乱入预训练，分数虚高，模型变傻 来自人民大学等最新研究 明敏 2023-11-09 benchmark 刷榜 大语言模型 拜拜了SWE-Bench！Cursor刚发了个AI Coding评测基准，难哭Claude 专门评价Cursor中不同模型谁更“智能体” 西风 2026-03-14 benchmark 智能体 具身智能“高考”难疯了！人类100分，最强模型12.8 具身测评界的珠峰来了：RoboDojo 邓思邈 2026-07-08 benchmark RoboDojo Rob",
+      "relatedTitles": [
+        "啥？连影视飓风也开始做benchmark了？ 程浅 2026-12-02 14:44:06 来源： 量子位 Auto Research时代"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "汽车出海难在哪？业内人士道破中国车企仍缺四项能力",
       "summary": "中国汽车出海不能停留在以价格和销量为中心的竞争，而须转向全生命周期管理。企业至少需补齐四项能力：保障生产经营；推动全生命周期成本核算透明化；以智能驾驶和主动安全技术降低事故率，提升车辆残值；完善保险与金融生态。",
@@ -2521,6 +2443,73 @@
       ]
     },
     {
+      "id": "aHR0cHM6Ly93d3cucWJp",
+      "title": "MEET2027 量子位2026人工智能年度榜单",
+      "summary": "MEET2027 量子位2026人工智能年度榜单，正式启动！ 报名通道已开启，欢迎参与！ 量子位 2026-09-16 MEET2027 量子位「MEET2027智能未来大会」启动！年度榜单征集进行中 今年12月，北京，MEET2027智能未来大会！ 量子位 2026-09-11 MEET2027 热门文章 刚刚，Hi",
+      "source": "量子位",
+      "sources": [
+        "量子位"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.qbitai.com/tag/meet2027",
+      "sourceUrls": [
+        "https://www.qbitai.com/tag/meet2027"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 4,
+      "score": 115,
+      "reporterScore": 131,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 6,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": -35,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": true,
+        "marketing": true,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 80
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "package",
+      "angle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “MEET2027 量子位2026人工智能年度榜单” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "MEET2027 量子位2026人工智能年度榜单，正式启动！ 报名通道已开启，欢迎参与！ 量子位 2026-09-16 MEET2027 量子位「MEET2027智能未来大会」启动！年度榜单征集进行中 今年12月，北京，MEET2027智能未来大会！ 量子位 2026-09-11 MEET2027 热门文章 刚刚，Hinton发了首篇RSI论文 限时28天！OpenAI承诺没新功能就重置，网友：只想要Opus OpenAI一夜甩出722篇数学论文！黎曼霍奇BSD全上阵，数学家：读不过来 刚刚，诺贝尔奖颁给光遗传学！ 特斯拉FSD，在欧洲被打回原形",
+      "relatedTitles": [
+        "MEET2027 量子位2026人工智能年度榜单"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "谁拥有财富？冯骥提出了AI永远无法决定的问题",
       "summary": "冯骥看到了AI革命可能改变生产关系的方向，却过早地把这种变化推演成了人的劳动价值消失，并且低估了更现实的问题。 技术革命创造的财富，究竟通过什么机制流向普通人？",
@@ -2754,70 +2743,6 @@
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Nvidia ransomed again, crew claims execs didn’t care",
-      "summary": "Proprietary chip-related software, Meta and other customer projects, and Vera Rubin platform details purportedly swiped",
-      "source": "The Register",
-      "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
-      "publishedAt": "Thu, 03 Dec 2026 20:07:51 +0000",
-      "date": "2026-12-03",
-      "region": "Europe",
-      "category": "芯片",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Nvidia ransomed again, crew claims execs didn’t care” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
-      "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-      "publishedAt": "Thu, 03 Dec 2026 21:58:21 +0000",
-      "date": "2026-12-03",
-      "region": "US",
-      "category": "太空与低空",
-      "classificationConfidence": 0.58,
-      "hardTechPriority": 90,
-      "globalWhitelistScore": 60,
-      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Frame the item through commercial space, low-altitude economy and satellite infrastructure, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’” against primary-source evidence.",
-      "priority": 5,
-      "score": 139,
-      "reporterScore": 139,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 90
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Waymo promises extra Zen ride with AMD tie-up",
       "summary": "Google-backed robotaxi service to deploy embedded x86 processors in its vehicles",
       "source": "The Register",
@@ -2972,6 +2897,38 @@
         "softNews": false,
         "hardTechWeight": 95,
         "reporterScore": 110
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Nvidia ransomed again, crew claims execs didn’t care",
+      "summary": "Proprietary chip-related software, Meta and other customer projects, and Vera Rubin platform details purportedly swiped",
+      "source": "The Register",
+      "url": "https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398",
+      "publishedAt": "Thu, 03 Dec 2026 20:07:51 +0000",
+      "date": "2026-12-03",
+      "region": "Europe",
+      "category": "芯片",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Nvidia ransomed again, crew claims execs didn’t care” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
       },
       "status": "recent_48h",
       "isNewSinceLastRun": false
@@ -3298,6 +3255,38 @@
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+      "summary": "Tesla and SpaceX are in \"heated negotiations\" and aiming to agree to a merger by Christmas, sources told CNBC's David Faber.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+      "publishedAt": "Thu, 03 Dec 2026 21:58:21 +0000",
+      "date": "2026-12-03",
+      "region": "US",
+      "category": "太空与低空",
+      "classificationConfidence": 0.58,
+      "hardTechPriority": 90,
+      "globalWhitelistScore": 60,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Frame the item through commercial space, low-altitude economy and satellite infrastructure, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’” against primary-source evidence.",
+      "priority": 5,
+      "score": 139,
+      "reporterScore": 139,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 90
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
       "summary": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
       "source": "CNBC Technology",
@@ -3393,8 +3382,8 @@
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-04｜V3\n生成时间：2026/12/4 06:03:08\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2487｜确认今日 10｜国际背景 23\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 2 条\n延续跟踪线索：国内 10 条｜国际 21 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9ENDDO05198CJN.html\n   报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.\n\n2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.\n\n3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9D9JF305198CJN.html\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.\n\n4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD906ADI0512B07B.html\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.\n\n5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段\n   新浪科技｜2026-12-04｜https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\n   报道角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.\n\n本次新增线索：\n- Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398\n- Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：机器人动态（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\n2. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\n3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\n4. Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398\n5. Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-04｜V3\n生成时间：2026/12/4 06:03:08\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2487｜确认今日 10｜国际背景 23\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 2 条\n延续跟踪线索：国内 10 条｜国际 21 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9ENDDO05198CJN.html\n   报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.\n\n2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.\n\n3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9D9JF305198CJN.html\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.\n\n4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD906ADI0512B07B.html\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.\n\n5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段\n   新浪科技｜2026-12-04｜https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\n   报道角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.\n\n本次新增线索：\n- Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398\n- Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：机器人动态（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\n2. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\n3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\n4. Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398\n5. Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-04｜生成时间：2026/12/4 06:03:08｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2487｜确认今日 10｜国际背景 23</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 2 条<br>延续跟踪线索：国内 10 条｜国际 21 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD9ENDDO05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：174｜需核验来源</span>\n      <p>报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD9D9JF305198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD906ADI0512B07B.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段</strong>\n      <span>新浪科技｜2026-12-04｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：164｜需核验来源</span>\n      <p>报道角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips</strong>\n      <span>时间：Thu, 03 Dec 2026 14:48:20 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “How the U.S. crackdown on China is reshaping the market for Nvidia’s chi” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Huang explains why Nvidia banned Megaspeed in June 2025</strong>\n      <span>时间：Thu, 03 Dec 2026 16:40:08 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Huang explains why Nvidia banned Megaspeed in June 2025” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling</strong>\n      <span>时间：Thu, 03 Dec 2026 19:52:11 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smugglin” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Nvidia ransomed again, crew claims execs didn’t care</strong>\n      <span>时间：Thu, 03 Dec 2026 20:07:51 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Nvidia ransomed again, crew claims execs didn’t care” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’</strong>\n      <span>时间：Thu, 03 Dec 2026 21:58:21 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame the item through commercial space, low-altitude economy and satellite infrastructure, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/4 06:03:08\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 2 条\n延续跟踪线索：国内 10 条｜国际 21 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD9ENDDO05198CJN.html\n   角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.\n\n2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\n   角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.\n\n3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD9D9JF305198CJN.html\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.\n\n4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD906ADI0512B07B.html\n   角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.\n\n5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\n   角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.\n\n本次新增线索：\n- Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398\n- Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：机器人动态（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n国际科技背景：\n1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\n2. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\n3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\n4. Nvidia ransomed again, crew claims execs didn’t care｜The Register｜https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398\n5. Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’｜TechCrunch｜https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-04｜V3\n生成时间：2026/12/4 06:09:18\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2487｜确认今日 10｜国际背景 23\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 10 条｜国际 23 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9ENDDO05198CJN.html\n   报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.\n\n2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.\n\n3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9D9JF305198CJN.html\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.\n\n4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD906ADI0512B07B.html\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.\n\n5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段\n   新浪科技｜2026-12-04｜https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\n   报道角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：机器人动态（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\n2. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\n3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\n4. Waymo promises extra Zen ride with AMD tie-up｜The Register｜https://www.theregister.com/systems/2026/12/02/waymo-promises-extra-zen-ride-with-amd-tie-up/5314119\n5. New Human Rights Complaint Targets OpenAI’s Emissions｜WIRED Science｜https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-04｜V3\n生成时间：2026/12/4 06:09:18\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2487｜确认今日 10｜国际背景 23\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 10 条｜国际 23 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9ENDDO05198CJN.html\n   报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.\n\n2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.\n\n3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD9D9JF305198CJN.html\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.\n\n4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro\n   网易科技｜2026-12-04｜https://www.163.com/dy/article/LD906ADI0512B07B.html\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.\n\n5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段\n   新浪科技｜2026-12-04｜https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\n   报道角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：机器人动态（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\n2. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\n3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\n4. Waymo promises extra Zen ride with AMD tie-up｜The Register｜https://www.theregister.com/systems/2026/12/02/waymo-promises-extra-zen-ride-with-amd-tie-up/5314119\n5. New Human Rights Complaint Targets OpenAI’s Emissions｜WIRED Science｜https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-04｜生成时间：2026/12/4 06:09:18｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2487｜确认今日 10｜国际背景 23</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 0 条<br>延续跟踪线索：国内 10 条｜国际 23 条<br>本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD9ENDDO05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：174｜需核验来源</span>\n      <p>报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD9D9JF305198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro</strong>\n      <span>网易科技｜2026-12-04｜<a href=\"https://www.163.com/dy/article/LD906ADI0512B07B.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段</strong>\n      <span>新浪科技｜2026-12-04｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：164｜需核验来源</span>\n      <p>报道角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips</strong>\n      <span>时间：Thu, 03 Dec 2026 14:48:20 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “How the U.S. crackdown on China is reshaping the market for Nvidia’s chi” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Huang explains why Nvidia banned Megaspeed in June 2025</strong>\n      <span>时间：Thu, 03 Dec 2026 16:40:08 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Huang explains why Nvidia banned Megaspeed in June 2025” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling</strong>\n      <span>时间：Thu, 03 Dec 2026 19:52:11 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smugglin” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Waymo promises extra Zen ride with AMD tie-up</strong>\n      <span>时间：Wed, 02 Dec 2026 23:14:18 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/systems/2026/12/02/waymo-promises-extra-zen-ride-with-amd-tie-up/5314119\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report the industrial consequence of deployment safety, regulation and user adoption: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “Waymo promises extra Zen ride with AMD tie-up” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. New Human Rights Complaint Targets OpenAI’s Emissions</strong>\n      <span>时间：Thu, 03 Dec 2026 00:00:00 +0000｜来源：WIRED Science｜<a href=\"https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “New Human Rights Complaint Targets OpenAI’s Emissions” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/4 06:09:18\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 10 条｜国际 23 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD9ENDDO05198CJN.html\n   角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.\n\n2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html\n   角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.\n\n3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD9D9JF305198CJN.html\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.\n\n4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LD906ADI0512B07B.html\n   角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.\n\n5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml\n   角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：机器人动态（1 条，1 个来源）\n- 新能源车/智能驾驶：\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n国际科技背景：\n1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html\n2. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/\n3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/\n4. Waymo promises extra Zen ride with AMD tie-up｜The Register｜https://www.theregister.com/systems/2026/12/02/waymo-promises-extra-zen-ride-with-amd-tie-up/5314119\n5. New Human Rights Complaint Targets OpenAI’s Emissions｜WIRED Science｜https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 }
