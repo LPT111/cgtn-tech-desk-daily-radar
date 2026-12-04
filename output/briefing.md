@@ -3,58 +3,63 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/4 06:09:18
+生成时间：2026/12/4 14:21:28
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 0 条｜国际 0 条
-延续跟踪线索：国内 10 条｜国际 23 条
-本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。
+新增核心线索：国内 55 条｜国际 4 条
+延续跟踪线索：国内 0 条｜国际 20 条
+本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
-1. [2026-12-04] 据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密
-   来源：网易科技
-   链接：https://www.163.com/dy/article/LD9ENDDO05198CJN.html
-   角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “据悉OpenAI与Anthropic的研究结果未危及RSA-2048加密” against primary-source evidence.
-
-2. [2026-12-04] 量子计算威胁逼近传统加密，美国八大科技巨头联
-   来源：网易科技
-   链接：https://www.163.com/dy/article/LD8UVQ3Q05198CJN.html
-   角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “量子计算威胁逼近传统加密，美国八大科技巨头联” against primary-source evidence.
-
-3. [2026-12-04] 亚马逊与Pixelwerks合作 共同打造豪华个人出行品类
-   来源：网易科技
-   链接：https://www.163.com/dy/article/LD9D9JF305198CJN.html
-   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “亚马逊与Pixelwerks合作 共同打造豪华个人出行品类” against primary-source evidence.
-
-4. [2026-12-04] 对标Vision Pro、压上自研芯片，PICO Space Pro
-   来源：网易科技
-   链接：https://www.163.com/dy/article/LD906ADI0512B07B.html
-   角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “对标Vision Pro、压上自研芯片，PICO Space Pro” against primary-source evidence.
-
-5. [2026-12-04] 超高层灭火迈入“无人机主攻”阶段
+1. [2026-12-04] 马斯克：特斯拉辅助驾驶全球付费用户达170万，人形机器人预计2027年Q4实现规模化生产
    来源：新浪科技
-   链接：https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkawrsc0017120.shtml
-   角度：Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “超高层灭火迈入“无人机主攻”阶段” against primary-source evidence.
+   链接：https://finance.sina.com.cn/tech/shenji/2026-12-04/doc-inkaxnvn8681145.shtml
+   角度：Assess the robotics value chain through production scale and real industrial adoption, including components, cost, reliability and export potential. For this item, test the claim behind “马斯克：特斯拉辅助驾驶全球付费用户达170万，人形机器人预计2027年Q4实现规模化生产” against primary-source evidence.
+
+2. [2026-12-04] 别慌，DeepSeek 没打算闭源！以后模型越强，开源门槛越高
+   来源：新浪科技
+   链接：https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkaxhpp1944813.shtml
+   角度：Turn the item into a reporting test of model capability, access and ecosystem effects: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “别慌，DeepSeek 没打算闭源！以后模型越强，开源门槛越高” against primary-source evidence.
+
+3. [2026-12-04] 阿里巴巴：向全球科学家开放“百慕大”科研大模型服务
+   来源：新浪科技
+   链接：https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxxmr5781509.shtml
+   角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “阿里巴巴：向全球科学家开放“百慕大”科研大模型服务” against primary-source evidence.
+
+4. [2026-12-04] MiniMax发布3T级开源旗舰M4 在国产芯片上实现高
+   来源：网易科技
+   链接：https://www.163.com/dy/article/LDAADJK105198CJN.html
+   角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “MiniMax发布3T级开源旗舰M4 在国产芯片上实现高” against primary-source evidence.
+
+5. [2026-12-04] Momenta获颁长沙自动驾驶汽车测试号牌，Robotaxi版图再添一城
+   来源：新浪科技
+   链接：https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxtct5818892.shtml
+   角度：Report the industrial consequence of deployment safety, regulation and user adoption: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “Momenta获颁长沙自动驾驶汽车测试号牌，Robotaxi版图再添一城” against primary-source evidence.
 
 本次新增线索：
-- 暂无新增核心线索。
+- 马斯克：特斯拉辅助驾驶全球付费用户达170万，人形机器人预计2027年Q4实现规模化生产｜新浪科技｜https://finance.sina.com.cn/tech/shenji/2026-12-04/doc-inkaxnvn8681145.shtml
+- 别慌，DeepSeek 没打算闭源！以后模型越强，开源门槛越高｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkaxhpp1944813.shtml
+- 阿里巴巴：向全球科学家开放“百慕大”科研大模型服务｜新浪科技｜https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxxmr5781509.shtml
+- MiniMax发布3T级开源旗舰M4 在国产芯片上实现高｜网易科技｜https://www.163.com/dy/article/LDAADJK105198CJN.html
+- Momenta获颁长沙自动驾驶汽车测试号牌，Robotaxi版图再添一城｜新浪科技｜https://finance.sina.com.cn/tob/2026-12-04/doc-inkaxtct5818892.shtml
+- Google's Pillowfort AI Game Tool Launches With Ustwo Aboard｜Yahoo News Technology｜https://tech.yahoo.com/ai/gemini/articles/googles-pillowfort-ai-game-tool-004800652.html
 
 今日热点方向：
-- AI 应用：AI 应用与智能体（2 条，1 个来源）
-- 芯片/半导体：
-- 机器人/具身智能：机器人动态（1 条，1 个来源）
-- 新能源车/智能驾驶：
-- 太空与低空经济：低空经济与无人机（1 条，1 个来源）
-- 科学前沿：科学前沿与科研设施（1 条，1 个来源）
+- AI 应用：AI动态（5 条，4 个来源）
+- 芯片/半导体：半导体供应链（2 条，2 个来源）
+- 机器人/具身智能：人形机器人与具身智能（2 条，1 个来源）
+- 新能源车/智能驾驶：新能源车动态（7 条，3 个来源）
+- 太空与低空经济：太空与低空动态（1 条，1 个来源）
+- 科学前沿：科学前沿与科研设施（5 条，2 个来源）
 
 国际科技背景：
 1. How the U.S. crackdown on China is reshaping the market for Nvidia’s chips｜CNBC Technology｜https://www.cnbc.com/2026/12/03/nvidia-china-chip-access-rules.html
-2. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/
-3. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/
-4. Waymo promises extra Zen ride with AMD tie-up｜The Register｜https://www.theregister.com/systems/2026/12/02/waymo-promises-extra-zen-ride-with-amd-tie-up/5314119
-5. New Human Rights Complaint Targets OpenAI’s Emissions｜WIRED Science｜https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/
+2. Google's Pillowfort AI Game Tool Launches With Ustwo Aboard｜Yahoo News Technology｜https://tech.yahoo.com/ai/gemini/articles/googles-pillowfort-ai-game-tool-004800652.html
+3. Huang explains why Nvidia banned Megaspeed in June 2025｜TechCrunch｜https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/
+4. Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date｜WIRED Business｜https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/
+5. Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling｜TechCrunch｜https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/
 
 发稿前核验提示：
 官方来源、企业回应、数据口径、国际背景、可视化素材。
