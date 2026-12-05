@@ -1,31 +1,30 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-12-05T04:13:04.065Z",
+  "generatedAt": "2026-12-05T04:29:13.331Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-05",
   "changeSummary": {
-    "domesticNew": 1,
-    "globalNew": 2,
-    "domesticContinued": 38,
+    "domesticNew": 3,
+    "globalNew": 0,
+    "domesticContinued": 36,
     "globalContinued": 20,
     "topNewDomestic": [
       {
-        "title": "国家级脑机接口数据中心启动筹建",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LDCQ61T005198CJN.html"
-      }
-    ],
-    "topNewGlobal": [
-      {
-        "title": "Nvidia CEO admits sensitive chips are smuggled overseas in first public testimony",
-        "source": "France24 Technology",
-        "url": "https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role"
+        "title": "东南大学发布微波段可编程衍射神经网络",
+        "source": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/discovery/2026-12-05/doc-inkcaakt4737259.shtml"
       },
       {
-        "title": "'Central role in ecosystem: If something happens to Nvidia, it's going to be a catastrophe'",
-        "source": "France24 Technology",
-        "url": "https://www.france24.com/en/central-role-in-ecosystem-if-something-happens-to-nvidia-it-s-going-to-be-a-catastrophe"
+        "title": "特斯拉FSD V14国内版首测！博主称三项能力国内第一，但不建议现在买",
+        "source": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkcaaky4982545.shtml"
+      },
+      {
+        "title": "特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”",
+        "source": "IT之家",
+        "url": "https://www.ithome.com/1/037/363.htm"
       }
     ],
+    "topNewGlobal": [],
     "hasPrevious": true
   },
   "qualityMetrics": {
@@ -33,7 +32,7 @@ window.CHENCHEN_DAILY_DATA = {
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
     "domesticRejected": 861,
-    "globalRejected": 878,
+    "globalRejected": 880,
     "targets": {
       "classificationValidationRate": ">90%",
       "globalWhitelistRate": ">85%",
@@ -47,22 +46,32 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 28,
+  "successSources": 27,
   "failedSources": [
+    {
+      "name": "快科技-综合",
+      "error": "This operation was aborted",
+      "optional": false
+    },
+    {
+      "name": "快科技-科学",
+      "error": "This operation was aborted",
+      "optional": false
+    },
+    {
+      "name": "中国科学报",
+      "error": "429 Too Many Requests",
+      "optional": false
+    },
+    {
+      "name": "中国日报-科技",
+      "error": "429 Too Many Requests",
+      "optional": false
+    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
-    },
-    {
-      "name": "工信部",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
-      "name": "工信部-政策文件",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "科技部-国际合作",
@@ -70,13 +79,8 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
-      "name": "国家网信办",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "国家网信办-政策",
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
     },
     {
@@ -87,19 +91,29 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "failures": [
     {
+      "name": "快科技-综合",
+      "error": "This operation was aborted",
+      "optional": false
+    },
+    {
+      "name": "快科技-科学",
+      "error": "This operation was aborted",
+      "optional": false
+    },
+    {
+      "name": "中国科学报",
+      "error": "429 Too Many Requests",
+      "optional": false
+    },
+    {
+      "name": "中国日报-科技",
+      "error": "429 Too Many Requests",
+      "optional": false
+    },
+    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
-    },
-    {
-      "name": "工信部",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
-      "name": "工信部-政策文件",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "科技部-国际合作",
@@ -107,13 +121,8 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
-      "name": "国家网信办",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "国家网信办-政策",
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
     },
     {
@@ -141,7 +150,8 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-综合",
       "tier": "industry",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "This operation was aborted",
       "optional": false
     },
     {
@@ -155,7 +165,8 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "This operation was aborted",
       "optional": false
     },
     {
@@ -231,8 +242,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "中国科学报",
       "tier": "research",
-      "parsed": 115,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "429 Too Many Requests",
       "optional": false
     },
     {
@@ -266,8 +278,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "中国日报-科技",
       "tier": "mainstream",
-      "parsed": 49,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "429 Too Many Requests",
       "optional": false
     },
     {
@@ -289,16 +302,14 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
@@ -319,9 +330,8 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "国家网信办",
       "tier": "official",
-      "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "parsed": 10,
+      "failed": false,
       "optional": false
     },
     {
@@ -329,7 +339,7 @@ window.CHENCHEN_DAILY_DATA = {
       "tier": "official",
       "parsed": 0,
       "failed": true,
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
     },
     {
@@ -376,13 +386,13 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": false
     }
   ],
-  "itemsSeen": 1501,
+  "itemsSeen": 1347,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 237,
-  "itemsAfterDedupe": 177,
+  "itemsAfterRelevantFilter": 242,
+  "itemsAfterDedupe": 173,
   "todayItemsSeen": 39,
   "suspectedItemsSeen": 10,
-  "skippedNonToday": 127,
+  "skippedNonToday": 125,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
@@ -402,7 +412,8 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-综合",
       "tier": "industry",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "This operation was aborted",
       "optional": false
     },
     {
@@ -416,7 +427,8 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "This operation was aborted",
       "optional": false
     },
     {
@@ -492,8 +504,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "中国科学报",
       "tier": "research",
-      "parsed": 115,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "429 Too Many Requests",
       "optional": false
     },
     {
@@ -527,8 +540,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "中国日报-科技",
       "tier": "mainstream",
-      "parsed": 49,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "429 Too Many Requests",
       "optional": false
     },
     {
@@ -550,16 +564,14 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
@@ -580,9 +592,8 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "国家网信办",
       "tier": "official",
-      "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "parsed": 10,
+      "failed": false,
       "optional": false
     },
     {
@@ -590,7 +601,7 @@ window.CHENCHEN_DAILY_DATA = {
       "tier": "official",
       "parsed": 0,
       "failed": true,
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
     },
     {
@@ -792,19 +803,29 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "domesticFailedSources": [
     {
+      "name": "快科技-综合",
+      "error": "This operation was aborted",
+      "optional": false
+    },
+    {
+      "name": "快科技-科学",
+      "error": "This operation was aborted",
+      "optional": false
+    },
+    {
+      "name": "中国科学报",
+      "error": "429 Too Many Requests",
+      "optional": false
+    },
+    {
+      "name": "中国日报-科技",
+      "error": "429 Too Many Requests",
+      "optional": false
+    },
+    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
-    },
-    {
-      "name": "工信部",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
-      "name": "工信部-政策文件",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "科技部-国际合作",
@@ -812,13 +833,8 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
-      "name": "国家网信办",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "国家网信办-政策",
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
     },
     {
@@ -853,7 +869,7 @@ window.CHENCHEN_DAILY_DATA = {
   "globalSuccessSources": 17,
   "globalItemsSeen": 979,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 180,
+  "globalItemsAfterRelevantFilter": 183,
   "topics": [
     {
       "topic": "芯片动态",
@@ -890,47 +906,35 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
-      "topic": "国产 GPU / 算力基础设施",
-      "count": 3,
+      "topic": "AI动态",
+      "count": 5,
       "sourceCount": 3,
       "sources": [
-        "网易科技",
-        "新浪科技",
-        "IT之家"
-      ],
-      "items": [
-        "国家级脑机接口数据中心启动筹建",
-        "显卡太贵换不起！AMD再演战未来神操作：RX 6000系老卡也能白嫖新版FSR",
-        "第三方 PC 版《GTA 6》项目更新，重点应对 16GB 内存机型崩溃问题"
-      ]
-    },
-    {
-      "topic": "AI动态",
-      "count": 4,
-      "sourceCount": 2,
-      "sources": [
         "IT之家",
+        "新浪科技",
         "网易科技"
       ],
       "items": [
         "目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器",
+        "东南大学发布微波段可编程衍射神经网络",
         "AI抛售潮席卷华尔街 金价大幅反弹比特币失守5万美元 | 环球市场",
         "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成",
         "达人用 AI“接管”32 岁 Jeep 切诺基，ChatGPT 可启动发动机、控制雨刷"
       ]
     },
     {
-      "topic": "半导体供应链",
+      "topic": "国产 GPU / 算力基础设施",
       "count": 3,
-      "sourceCount": 2,
+      "sourceCount": 3,
       "sources": [
         "新浪科技",
+        "网易科技",
         "IT之家"
       ],
       "items": [
-        "曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月",
-        "大客户黄仁勋缺席！台积电美厂五期动土 库克苏姿丰齐聚力挺",
-        "苏姿丰当场向魏哲家要晶圆，AMD 承诺协助台积电美国新厂满产"
+        "显卡太贵换不起！AMD再演战未来神操作：RX 6000系老卡也能白嫖新版FSR",
+        "国家级脑机接口数据中心启动筹建",
+        "第三方 PC 版《GTA 6》项目更新，重点应对 16GB 内存机型崩溃问题"
       ]
     },
     {
@@ -948,6 +952,20 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
+      "topic": "新能源车动态",
+      "count": 3,
+      "sourceCount": 2,
+      "sources": [
+        "新浪科技",
+        "IT之家"
+      ],
+      "items": [
+        "特斯拉FSD V14国内版首测！博主称三项能力国内第一，但不建议现在买",
+        "特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”",
+        "马斯克确认将为特斯拉引入车载投屏功能，暂不为汽车推出独立 App 应用商店"
+      ]
+    },
+    {
       "topic": "监管与安全动态",
       "count": 3,
       "sourceCount": 2,
@@ -959,6 +977,19 @@ window.CHENCHEN_DAILY_DATA = {
         "汇添富基金旗下小程序被点名通报 首席信息官李骁有何看法？",
         "电脑硬件制造商芝奇官网遭黑客入侵，下载链接被篡改用于分发恶意软件",
         "德国慕尼黑医疗机构 Sonnen Gesundheitszentrum 遭黑客勒索软件攻击，22.5 万患者数据泄露"
+      ]
+    },
+    {
+      "topic": "半导体供应链",
+      "count": 2,
+      "sourceCount": 2,
+      "sources": [
+        "新浪科技",
+        "IT之家"
+      ],
+      "items": [
+        "曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月",
+        "苏姿丰当场向魏哲家要晶圆，AMD 承诺协助台积电美国新厂满产"
       ]
     },
     {
@@ -975,19 +1006,6 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
-      "topic": "新能源车动态",
-      "count": 2,
-      "sourceCount": 2,
-      "sources": [
-        "新浪科技",
-        "IT之家"
-      ],
-      "items": [
-        "特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”",
-        "马斯克确认将为特斯拉引入车载投屏功能，暂不为汽车推出独立 App 应用商店"
-      ]
-    },
-    {
       "topic": "机器人动态",
       "count": 1,
       "sourceCount": 1,
@@ -996,17 +1014,6 @@ window.CHENCHEN_DAILY_DATA = {
       ],
       "items": [
         "不用自建厂房也能试产，国地中心帮机器人企业跨"
-      ]
-    },
-    {
-      "topic": "新能源车与智能驾驶",
-      "count": 1,
-      "sourceCount": 1,
-      "sources": [
-        "新浪科技"
-      ],
-      "items": [
-        "博威合金高性能材料筑基，支撑电力储能与新能源汽车产业升级"
       ]
     },
     {
@@ -1310,74 +1317,6 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "大客户黄仁勋缺席！台积电美厂五期动土 库克苏姿丰齐聚力挺",
-      "summary": "12月4日台积电于美国亚利桑那州凤凰城举行第五期工程动土仪式，特朗普及多位芯片巨头高管出席。台积电在美投资已从最初120亿美元扩增至2650亿美元，该厂区预计创造1.8万个直接就业岗位，带动2万个间接就业岗位。美方计划将本土先进芯片自制比例从不足2%，逐步提升至40%、50%。台积电承担全球逾九成先进芯片代工，还规划在",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwav4823896.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwav4823896.shtml"
-      ],
-      "publishedAt": "2026-12-05",
-      "date": "2026-12-05",
-      "category": "芯片",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "priority": 5,
-      "score": 176,
-      "reporterScore": 184,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 0,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 120
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "graphic",
-      "angle": "Place the development in the semiconductor value chain, focusing on manufacturing capability and bottlenecks, production evidence and implications for global supply. For this item, test the claim behind “大客户黄仁勋缺席！台积电美厂五期动土 库克苏姿丰齐聚力挺” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "半导体供应链",
-      "rawText": "12月4日台积电于美国亚利桑那州凤凰城举行第五期工程动土仪式，特朗普及多位芯片巨头高管出席。台积电在美投资已从最初120亿美元扩增至2650亿美元，该厂区预计创造1.8万个直接就业岗位，带动2万个间接就业岗位。美方计划将本土先进芯片自制比例从不足2%，逐步提升至40%、50%。台积电承担全球逾九成先进芯片代工，还规划在亚利桑那州兴建至少两座先进封装厂。(AI生成)",
-      "relatedTitles": [
-        "大客户黄仁勋缺席！台积电美厂五期动土 库克苏姿丰齐聚力挺"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuMTYz",
       "title": "预测市场：黄仁勋2028年前离职的概率升至接近‌50%‌",
       "summary": "预测市场：黄仁勋2028年前离职的概率升至接近‌50%‌,离职,黄仁勋,英伟达,特朗普,新芯片,美国总统",
@@ -1582,6 +1521,74 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "东南大学发布微波段可编程衍射神经网络",
+      "summary": "中新网南京12月4日电(吴涵玉徐珊珊)12月3日，由中国科学院院士、东南大学教授崔铁军指导，东南大学马骞、刘彻副研究员共同研发的微波段可编程电磁衍射神经网络正式发布。该技术突破传统数字计算瓶颈，以电磁衍射神经网络开辟“光速立交桥”式的高速低...",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/discovery/2026-12-05/doc-inkcaakt4737259.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/discovery/2026-12-05/doc-inkcaakt4737259.shtml"
+      ],
+      "publishedAt": "2026-12-05",
+      "date": "2026-12-05",
+      "category": "AI",
+      "classificationConfidence": 0.68,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 163,
+      "reporterScore": 171,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 120
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “东南大学发布微波段可编程衍射神经网络” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI动态",
+      "rawText": "中新网南京12月4日电(吴涵玉徐珊珊)12月3日，由中国科学院院士、东南大学教授崔铁军指导，东南大学马骞、刘彻副研究员共同研发的微波段可编程电磁衍射神经网络正式发布。该技术突破传统数字计算瓶颈，以电磁衍射神经网络开辟“光速立交桥”式的高速低...",
+      "relatedTitles": [
+        "东南大学发布微波段可编程衍射神经网络"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
       "id": "aHR0cHM6Ly93d3cuMTYz",
       "title": "为机器人“大脑”配上开源“躯干”，萝博派对在",
       "summary": "为机器人“大脑”配上开源“躯干”，萝博派对在张江打造具身智能开发底座 ｜ 大咖聊营商,张江,算法,机器人,萝博派对,高吞吐量内核",
@@ -1718,22 +1725,22 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "国家级脑机接口数据中心启动筹建",
-      "summary": "国家级脑机接口数据中心启动筹建,脑机接口,生命周期,高吞吐量内核",
-      "source": "网易科技",
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "特斯拉FSD V14国内版首测！博主称三项能力国内第一，但不建议现在买",
+      "summary": "【TechWeb】12月5日消息，今日凌晨，汽车博主“常岩CY”分享了特斯拉FSD V14国内版的首测体验。经过两个小时的测试，车上三名体验者整体感受是“比较有惊喜的”，超出了各自的预期。该博主认为，特斯拉FSD V14在情绪价值、车控能力...",
+      "source": "新浪科技",
       "sources": [
-        "网易科技"
+        "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LDCQ61T005198CJN.html",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkcaaky4982545.shtml",
       "sourceUrls": [
-        "https://www.163.com/dy/article/LDCQ61T005198CJN.html"
+        "https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkcaaky4982545.shtml"
       ],
       "publishedAt": "2026-12-05",
       "date": "2026-12-05",
-      "category": "科学前沿",
-      "classificationConfidence": 0.88,
+      "category": "新能源车",
+      "classificationConfidence": 0.75,
       "classificationEvidence": [
         "title",
         "summary",
@@ -1741,7 +1748,7 @@ window.CHENCHEN_DAILY_DATA = {
         "source"
       ],
       "hardTechPriority": 85,
-      "keywords": "frontier science, research infrastructure and scientific discovery",
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
       "priority": 5,
       "score": 153,
       "reporterScore": 161,
@@ -1775,13 +1782,13 @@ window.CHENCHEN_DAILY_DATA = {
       "hasInterviewValue": true,
       "hasVisualValue": false,
       "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “国家级脑机接口数据中心启动筹建” against primary-source evidence.",
+      "format": "video",
+      "angle": "Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “特斯拉FSD V14国内版首测！博主称三项能力国内第一，但不建议现在买” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "国产 GPU / 算力基础设施",
-      "rawText": "国家级脑机接口数据中心启动筹建,脑机接口,生命周期,高吞吐量内核",
+      "matchedTopic": "新能源车动态",
+      "rawText": "【TechWeb】12月5日消息，今日凌晨，汽车博主“常岩CY”分享了特斯拉FSD V14国内版的首测体验。经过两个小时的测试，车上三名体验者整体感受是“比较有惊喜的”，超出了各自的预期。该博主认为，特斯拉FSD V14在情绪价值、车控能力...",
       "relatedTitles": [
-        "国家级脑机接口数据中心启动筹建"
+        "特斯拉FSD V14国内版首测！博主称三项能力国内第一，但不建议现在买"
       ],
       "isNewSinceLastRun": true
     },
@@ -2534,6 +2541,74 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”",
+      "summary": "马斯克认为，如果将生产线改为生产无方向盘的无人驾驶汽车 Cybercab，特斯拉的车辆产量可以达到原来的 5 倍，利润更可达到原来的约 10 倍。",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/037/363.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/037/363.htm"
+      ],
+      "publishedAt": "Sat, 05 Dec 2026 01:51:13 GMT",
+      "date": "2026-12-05",
+      "category": "新能源车",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "priority": 5,
+      "score": 149,
+      "reporterScore": 155,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 108
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": true,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "新能源车动态",
+      "rawText": "马斯克认为，如果将生产线改为生产无方向盘的无人驾驶汽车 Cybercab，特斯拉的车辆产量可以达到原来的 5 倍，利润更可达到原来的约 10 倍。",
+      "relatedTitles": [
+        "特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
       "id": "aHR0cHM6Ly9maW5hbmNl",
       "title": "首发｜朱啸虎连投两轮的灵巧手公司，又融资了",
       "summary": "达显身手（Tsensei）完成数亿元人民币融资。投中网获悉，灵巧手公司“达显身手机器人”（Tsensei Robot，以下简称“达显身手”）已于近日完成数亿元人民币融资。本轮由老股东顺为资本持续加注，中关村资本、慧目资本等跟投。资金将用于核...",
@@ -2806,6 +2881,74 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "国家级脑机接口数据中心启动筹建",
+      "summary": "国家级脑机接口数据中心启动筹建,脑机接口,生命周期,高吞吐量内核",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LDCQ61T005198CJN.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LDCQ61T005198CJN.html"
+      ],
+      "publishedAt": "2026-12-05",
+      "date": "2026-12-05",
+      "category": "科学前沿",
+      "classificationConfidence": 0.88,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "frontier science, research infrastructure and scientific discovery",
+      "priority": 5,
+      "score": 153,
+      "reporterScore": 161,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “国家级脑机接口数据中心启动筹建” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "国产 GPU / 算力基础设施",
+      "rawText": "国家级脑机接口数据中心启动筹建,脑机接口,生命周期,高吞吐量内核",
+      "relatedTitles": [
+        "国家级脑机接口数据中心启动筹建"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
       "id": "aHR0cHM6Ly93d3cuaXRo",
       "title": "电脑硬件制造商芝奇官网遭黑客入侵，下载链接被篡改用于分发恶意软件",
       "summary": "攻击者篡改官方下载链接，诱导用户下载带后门的恶意安装包，可远程执行代码、窃取设备信息。#网络安全# 官方建议用户暂避官网下载，已中招用户需断网改密排查。",
@@ -3006,6 +3149,74 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "不用自建厂房也能试产，国地中心帮机器人企业跨过“0 到 1” ｜ 大咖聊营商,张江,试产,国地,自建厂房,机器人企业,智能机器人",
       "relatedTitles": [
         "不用自建厂房也能试产，国地中心帮机器人企业跨"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "马斯克要烧毁1000颗卫星",
+      "summary": "马斯克要烧毁1000颗卫星,卫星,马斯克",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LDBI6AUM0512B07B.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LDBI6AUM0512B07B.html"
+      ],
+      "publishedAt": "2026-12-05",
+      "date": "2026-12-05",
+      "category": "太空与低空",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "priority": 5,
+      "score": 148,
+      "reporterScore": 154,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 12,
+        "cgtFocus": 0,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 113
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": true,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Link the story to mission capability and commercial sustainability, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “马斯克要烧毁1000颗卫星” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "太空与低空动态",
+      "rawText": "马斯克要烧毁1000颗卫星,卫星,马斯克",
+      "relatedTitles": [
+        "马斯克要烧毁1000颗卫星"
       ],
       "isNewSinceLastRun": false
     },
@@ -3282,142 +3493,6 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "博威合金高性能材料筑基，支撑电力储能与新能源汽车产业升级",
-      "summary": "当前中国电力、储能与新能源汽车产业链，正在经历一场系统性升级。源网荷储深度协同、虚拟电厂毫秒级调度、独立储能百万千瓦集群并网、兆瓦级闪充场景规模化落地，对电力能源系统的运行效率与安全性提出了近乎苛刻的要求。此前行业的优化重心长期锚定功率器...",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwcm1785597.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwcm1785597.shtml"
-      ],
-      "publishedAt": "2026-12-05",
-      "date": "2026-12-05",
-      "category": "新能源车",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "priority": 5,
-      "score": 145,
-      "reporterScore": 145,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 100
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Move beyond launch coverage by testing EVs, smart mobility, batteries and autonomous driving, cost, reliability and consumer value. For this item, test the claim behind “博威合金高性能材料筑基，支撑电力储能与新能源汽车产业升级” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "新能源车与智能驾驶",
-      "rawText": "当前中国电力、储能与新能源汽车产业链，正在经历一场系统性升级。源网荷储深度协同、虚拟电厂毫秒级调度、独立储能百万千瓦集群并网、兆瓦级闪充场景规模化落地，对电力能源系统的运行效率与安全性提出了近乎苛刻的要求。此前行业的优化重心长期锚定功率器...",
-      "relatedTitles": [
-        "博威合金高性能材料筑基，支撑电力储能与新能源汽车产业升级"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”",
-      "summary": "IT之家 12 月 5 日消息，据《商业内幕》报道，特斯拉股东大会上，Cybertruck 俨然成为了一头身披不锈钢外壳的“巨象”，是全场无法回避的话题。投资者急切等待特斯拉与 SpaceX 潜在合并事宜的更多消息，以及 Optimus 机...",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-05/doc-inkazway8268280.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-12-05/doc-inkazway8268280.shtml"
-      ],
-      "publishedAt": "2026-12-05",
-      "date": "2026-12-05",
-      "category": "新能源车",
-      "classificationConfidence": 0.68,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "priority": 5,
-      "score": 145,
-      "reporterScore": 145,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 100
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Use EVs, smart mobility, batteries and autonomous driving to connect the product news with China’s mobility supply chain, competition and international expansion. For this item, test the claim behind “特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "新能源车动态",
-      "rawText": "IT之家 12 月 5 日消息，据《商业内幕》报道，特斯拉股东大会上，Cybertruck 俨然成为了一头身披不锈钢外壳的“巨象”，是全场无法回避的话题。投资者急切等待特斯拉与 SpaceX 潜在合并事宜的更多消息，以及 Optimus 机...",
-      "relatedTitles": [
-        "特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuaXRo",
       "title": "德国慕尼黑医疗机构 Sonnen Gesundheitszentrum 遭黑客勒索软件攻击，22.5 万患者数据泄露",
       "summary": "攻击者窃取该机构约 22.5 万名患者个人及医疗记录并索要赎金，该机构仅承认少量数据泄露，11 月就已察觉入侵但延迟披露。#网络安全#",
@@ -3482,74 +3557,6 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "攻击者窃取该机构约 22.5 万名患者个人及医疗记录并索要赎金，该机构仅承认少量数据泄露，11 月就已察觉入侵但延迟披露。#网络安全#",
       "relatedTitles": [
         "德国慕尼黑医疗机构 Sonnen Gesundheitszentrum 遭黑客勒索软件攻击，22.5 万患者数据泄露"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "马斯克要烧毁1000颗卫星",
-      "summary": "马斯克要烧毁1000颗卫星,卫星,马斯克",
-      "source": "网易科技",
-      "sources": [
-        "网易科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LDBI6AUM0512B07B.html",
-      "sourceUrls": [
-        "https://www.163.com/dy/article/LDBI6AUM0512B07B.html"
-      ],
-      "publishedAt": "2026-12-05",
-      "date": "2026-12-05",
-      "category": "太空与低空",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 90,
-      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
-      "priority": 4,
-      "score": 136,
-      "reporterScore": 142,
-      "scoreBreakdown": {
-        "hardTech": 90,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 0,
-        "cgtFocus": 0,
-        "visual": 8,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 113
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": true,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Link the story to mission capability and commercial sustainability, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “马斯克要烧毁1000颗卫星” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "太空与低空动态",
-      "rawText": "马斯克要烧毁1000颗卫星,卫星,马斯克",
-      "relatedTitles": [
-        "马斯克要烧毁1000颗卫星"
       ],
       "isNewSinceLastRun": false
     },
@@ -4397,23 +4404,23 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Nvidia CEO admits sensitive chips are smuggled overseas in first public testimony",
-      "summary": "a Senate Banking Committee hearing on December 3, 2026\" loading=\"eager\" class=\"a-img \" > Nvidia CEO admits sensitive chips are smuggled overseas in first public testimony 03/12/202",
-      "source": "France24 Technology",
-      "url": "https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role",
-      "publishedAt": "Wed, 02 Dec 2026 13:10:00 +0000",
-      "date": "2026-12-03",
-      "region": "Europe",
-      "category": "芯片",
-      "classificationConfidence": 0.75,
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary": "FRANCE 24's Monte Francis speaks with Dr. R. David Edelman, Senior Fellow at the Brookings Institution, also former Director for Cybersecurity on the National Security Council unde",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "publishedAt": "Fri, 04 Dec 2026 21:02:42 +0000",
+      "date": "2026-12-04",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.88,
       "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "globalWhitelistScore": 75,
+      "keywords": "AI applications, foundation models, agents and governance",
       "relevanceToChina": "high",
-      "cgtAngle": "Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Nvidia CEO admits sensitive chips are smuggled overseas in first public ” against primary-source evidence.",
+      "cgtAngle": "Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI is restricting its independent evaluators, Apollo Research exec s” against primary-source evidence.",
       "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
+      "score": 148,
+      "reporterScore": 148,
       "reporterSignals": {
         "primary": false,
         "visual": false,
@@ -4425,39 +4432,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 95
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "'Central role in ecosystem: If something happens to Nvidia, it's going to be a catastrophe'",
-      "summary": "ns to Nvidia, it's going to be a catastrophe'\" loading=\"lazy\" class=\"a-img \" > 'Central role in ecosystem: If something happens to Nvidia, it's going to be a catastrophe' 10/11/202",
-      "source": "France24 Technology",
-      "url": "https://www.france24.com/en/central-role-in-ecosystem-if-something-happens-to-nvidia-it-s-going-to-be-a-catastrophe",
-      "publishedAt": "Fri, 04 Dec 2026 13:58:13 GMT",
-      "date": "2026-12-03",
-      "region": "Europe",
-      "category": "芯片",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “'Central role in ecosystem: If something happens to Nvidia, it's going t” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -4494,7 +4469,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "summary": "In a stunning U-turn, Nvidia's board has reinstated Jensen Huang as the company's president and CEO. The announcement came just days after the board rejected a petition calling for",
+      "summary": "Nvidia's Jensen Huang admitted Thursday that computers carrying the company's chips were being smuggled out of the US. He made the admission before the Senate Banking Committee, hi",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
       "publishedAt": "Fri, 04 Dec 2026 18:52:15 +0000",
@@ -4571,38 +4546,6 @@ window.CHENCHEN_DAILY_DATA = {
       "keywords": "AI applications, foundation models, agents and governance",
       "relevanceToChina": "high",
       "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OpenAI’s annualized revenue reportedly hovers at $50B” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "summary": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "publishedAt": "Fri, 04 Dec 2026 21:02:42 +0000",
-      "date": "2026-12-04",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI is restricting its independent evaluators, Apollo Research exec s” against primary-source evidence.",
       "priority": 5,
       "score": 144,
       "reporterScore": 144,
@@ -5068,8 +5011,8 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-05｜V3\n生成时间：2026/12/5 12:13:04\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2480｜确认今日 39｜国际背景 22\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 2 条\n延续跟踪线索：国内 38 条｜国际 20 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-05] 曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月\n   新浪科技｜2026-12-05｜https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwcm1797455.shtml\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月” against primary-source evidence.\n\n2. [01:38] 今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户\n   IT之家｜2026-12-05｜https://www.ithome.com/1/037/361.htm\n   报道角度：Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户” against primary-source evidence.\n\n3. [2026-12-05] Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境\n   新浪科技｜2026-12-05｜https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境” against primary-source evidence.\n\n4. [2026-12-05] 高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里\n   新浪科技｜2026-12-05｜https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkayyxk8536249.shtml\n   报道角度：Turn the item into a reporting test of compute economics and infrastructure demand: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里” against primary-source evidence.\n\n5. [2026-12-05] 大客户黄仁勋缺席！台积电美厂五期动土 库克苏姿丰齐聚力挺\n   新浪科技｜2026-12-05｜https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwav4823896.shtml\n   报道角度：Place the development in the semiconductor value chain, focusing on manufacturing capability and bottlenecks, production evidence and implications for global supply. For this item, test the claim behind “大客户黄仁勋缺席！台积电美厂五期动土 库克苏姿丰齐聚力挺” against primary-source evidence.\n\n本次新增线索：\n- 国家级脑机接口数据中心启动筹建｜网易科技｜https://www.163.com/dy/article/LDCQ61T005198CJN.html\n- Nvidia CEO admits sensitive chips are smuggled overseas in first public testimony｜France24 Technology｜https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role\n- 'Central role in ecosystem: If something happens to Nvidia, it's going to be a catastrophe'｜France24 Technology｜https://www.france24.com/en/central-role-in-ecosystem-if-something-happens-to-nvidia-it-s-going-to-be-a-catastrophe\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（7 条，3 个来源）\n- 芯片/半导体：半导体供应链（3 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（2 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿动态（2 条，2 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. TSMC adds $100B to Arizona factory because everyone is thirsty for chips｜TechCrunch｜https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\n2. Nvidia CEO admits sensitive chips are smuggled overseas in first public testimony｜France24 Technology｜https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role\n3. 'Central role in ecosystem: If something happens to Nvidia, it's going to be a catastrophe'｜France24 Technology｜https://www.france24.com/en/central-role-in-ecosystem-if-something-happens-to-nvidia-it-s-going-to-be-a-catastrophe\n4. New Human Rights Complaint Targets OpenAI’s Emissions｜WIRED Science｜https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/\n5. Jensen Huang’s testimony has made Nvidia’s mess a lot bigger｜TechCrunch｜https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-05｜V3\n生成时间：2026/12/5 12:13:04\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2480｜确认今日 39｜国际背景 22\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 2 条\n延续跟踪线索：国内 38 条｜国际 20 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-05] 曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月\n   新浪科技｜2026-12-05｜https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwcm1797455.shtml\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月” against primary-source evidence.\n\n2. [01:38] 今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户\n   IT之家｜2026-12-05｜https://www.ithome.com/1/037/361.htm\n   报道角度：Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户” against primary-source evidence.\n\n3. [2026-12-05] Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境\n   新浪科技｜2026-12-05｜https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境” against primary-source evidence.\n\n4. [2026-12-05] 高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里\n   新浪科技｜2026-12-05｜https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkayyxk8536249.shtml\n   报道角度：Turn the item into a reporting test of compute economics and infrastructure demand: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里” against primary-source evidence.\n\n5. [2026-12-05] 大客户黄仁勋缺席！台积电美厂五期动土 库克苏姿丰齐聚力挺\n   新浪科技｜2026-12-05｜https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwav4823896.shtml\n   报道角度：Place the development in the semiconductor value chain, focusing on manufacturing capability and bottlenecks, production evidence and implications for global supply. For this item, test the claim behind “大客户黄仁勋缺席！台积电美厂五期动土 库克苏姿丰齐聚力挺” against primary-source evidence.\n\n本次新增线索：\n- 国家级脑机接口数据中心启动筹建｜网易科技｜https://www.163.com/dy/article/LDCQ61T005198CJN.html\n- Nvidia CEO admits sensitive chips are smuggled overseas in first public testimony｜France24 Technology｜https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role\n- 'Central role in ecosystem: If something happens to Nvidia, it's going to be a catastrophe'｜France24 Technology｜https://www.france24.com/en/central-role-in-ecosystem-if-something-happens-to-nvidia-it-s-going-to-be-a-catastrophe\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（7 条，3 个来源）\n- 芯片/半导体：半导体供应链（3 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（2 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿动态（2 条，2 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. TSMC adds $100B to Arizona factory because everyone is thirsty for chips｜TechCrunch｜https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\n2. Nvidia CEO admits sensitive chips are smuggled overseas in first public testimony｜France24 Technology｜https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role\n3. 'Central role in ecosystem: If something happens to Nvidia, it's going to be a catastrophe'｜France24 Technology｜https://www.france24.com/en/central-role-in-ecosystem-if-something-happens-to-nvidia-it-s-going-to-be-a-catastrophe\n4. New Human Rights Complaint Targets OpenAI’s Emissions｜WIRED Science｜https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/\n5. Jensen Huang’s testimony has made Nvidia’s mess a lot bigger｜TechCrunch｜https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-05｜生成时间：2026/12/5 12:13:04｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2480｜确认今日 39｜国际背景 22</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 1 条｜国际 2 条<br>延续跟踪线索：国内 38 条｜国际 20 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-05] 曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月</strong>\n      <span>新浪科技｜2026-12-05｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwcm1797455.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：214｜需核验来源</span>\n      <p>报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [01:38] 今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户</strong>\n      <span>IT之家｜2026-12-05｜<a href=\"https://www.ithome.com/1/037/361.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：210｜需核验来源</span>\n      <p>报道角度：Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-05] Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境</strong>\n      <span>新浪科技｜2026-12-05｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-05] 高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里</strong>\n      <span>新浪科技｜2026-12-05｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkayyxk8536249.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of compute economics and infrastructure demand: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-05] 大客户黄仁勋缺席！台积电美厂五期动土 库克苏姿丰齐聚力挺</strong>\n      <span>新浪科技｜2026-12-05｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwav4823896.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Place the development in the semiconductor value chain, focusing on manufacturing capability and bottlenecks, production evidence and implications for global supply. For this item, test the claim behind “大客户黄仁勋缺席！台积电美厂五期动土 库克苏姿丰齐聚力挺” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. TSMC adds $100B to Arizona factory because everyone is thirsty for chips</strong>\n      <span>时间：Fri, 04 Dec 2026 22:07:35 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “TSMC adds $100B to Arizona factory because everyone is thirsty for chips” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Nvidia CEO admits sensitive chips are smuggled overseas in first public testimony</strong>\n      <span>时间：Wed, 02 Dec 2026 13:10:00 +0000｜来源：France24 Technology｜<a href=\"https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Nvidia CEO admits sensitive chips are smuggled overseas in first public ” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. 'Central role in ecosystem: If something happens to Nvidia, it's going to be a catastrophe'</strong>\n      <span>时间：Fri, 04 Dec 2026 13:58:13 GMT｜来源：France24 Technology｜<a href=\"https://www.france24.com/en/central-role-in-ecosystem-if-something-happens-to-nvidia-it-s-going-to-be-a-catastrophe\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “'Central role in ecosystem: If something happens to Nvidia, it's going t” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. New Human Rights Complaint Targets OpenAI’s Emissions</strong>\n      <span>时间：Thu, 03 Dec 2026 00:00:00 +0000｜来源：WIRED Science｜<a href=\"https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “New Human Rights Complaint Targets OpenAI’s Emissions” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</strong>\n      <span>时间：Fri, 04 Dec 2026 18:52:15 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “Jensen Huang’s testimony has made Nvidia’s mess a lot bigger” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/5 12:13:04\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 2 条\n延续跟踪线索：国内 38 条｜国际 20 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-05] 曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwcm1797455.shtml\n   角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月” against primary-source evidence.\n\n2. [01:38] 今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户\n   来源：IT之家\n   链接：https://www.ithome.com/1/037/361.htm\n   角度：Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户” against primary-source evidence.\n\n3. [2026-12-05] Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml\n   角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境” against primary-source evidence.\n\n4. [2026-12-05] 高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkayyxk8536249.shtml\n   角度：Turn the item into a reporting test of compute economics and infrastructure demand: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里” against primary-source evidence.\n\n5. [2026-12-05] 大客户黄仁勋缺席！台积电美厂五期动土 库克苏姿丰齐聚力挺\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwav4823896.shtml\n   角度：Place the development in the semiconductor value chain, focusing on manufacturing capability and bottlenecks, production evidence and implications for global supply. For this item, test the claim behind “大客户黄仁勋缺席！台积电美厂五期动土 库克苏姿丰齐聚力挺” against primary-source evidence.\n\n本次新增线索：\n- 国家级脑机接口数据中心启动筹建｜网易科技｜https://www.163.com/dy/article/LDCQ61T005198CJN.html\n- Nvidia CEO admits sensitive chips are smuggled overseas in first public testimony｜France24 Technology｜https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role\n- 'Central role in ecosystem: If something happens to Nvidia, it's going to be a catastrophe'｜France24 Technology｜https://www.france24.com/en/central-role-in-ecosystem-if-something-happens-to-nvidia-it-s-going-to-be-a-catastrophe\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（7 条，3 个来源）\n- 芯片/半导体：半导体供应链（3 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（2 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿动态（2 条，2 个来源）\n\n国际科技背景：\n1. TSMC adds $100B to Arizona factory because everyone is thirsty for chips｜TechCrunch｜https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\n2. Nvidia CEO admits sensitive chips are smuggled overseas in first public testimony｜France24 Technology｜https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role\n3. 'Central role in ecosystem: If something happens to Nvidia, it's going to be a catastrophe'｜France24 Technology｜https://www.france24.com/en/central-role-in-ecosystem-if-something-happens-to-nvidia-it-s-going-to-be-a-catastrophe\n4. New Human Rights Complaint Targets OpenAI’s Emissions｜WIRED Science｜https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/\n5. Jensen Huang’s testimony has made Nvidia’s mess a lot bigger｜TechCrunch｜https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-05｜V3\n生成时间：2026/12/5 12:29:13\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2326｜确认今日 39｜国际背景 20\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 3 条｜国际 0 条\n延续跟踪线索：国内 36 条｜国际 20 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-05] 曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月\n   新浪科技｜2026-12-05｜https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwcm1797455.shtml\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月” against primary-source evidence.\n\n2. [01:38] 今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户\n   IT之家｜2026-12-05｜https://www.ithome.com/1/037/361.htm\n   报道角度：Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户” against primary-source evidence.\n\n3. [2026-12-05] Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境\n   新浪科技｜2026-12-05｜https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境” against primary-source evidence.\n\n4. [2026-12-05] 高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里\n   新浪科技｜2026-12-05｜https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkayyxk8536249.shtml\n   报道角度：Turn the item into a reporting test of compute economics and infrastructure demand: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里” against primary-source evidence.\n\n5. [2026-12-05] 预测市场：黄仁勋2028年前离职的概率升至接近‌50%‌\n   网易科技｜2026-12-05｜https://www.163.com/dy/article/LDCGTFO30519DDQ2.html\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “预测市场：黄仁勋2028年前离职的概率升至接近‌50%‌” against primary-source evidence.\n\n本次新增线索：\n- 东南大学发布微波段可编程衍射神经网络｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-05/doc-inkcaakt4737259.shtml\n- 特斯拉FSD V14国内版首测！博主称三项能力国内第一，但不建议现在买｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkcaaky4982545.shtml\n- 特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”｜IT之家｜https://www.ithome.com/1/037/363.htm\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（7 条，3 个来源）\n- 芯片/半导体：半导体供应链（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿动态（2 条，2 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. TSMC adds $100B to Arizona factory because everyone is thirsty for chips｜TechCrunch｜https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\n2. OpenAI is restricting its independent evaluators, Apollo Research exec says｜TechCrunch｜https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/\n3. New Human Rights Complaint Targets OpenAI’s Emissions｜WIRED Science｜https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/\n4. Jensen Huang’s testimony has made Nvidia’s mess a lot bigger｜TechCrunch｜https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/\n5. In new SEC filing, Nvidia faults its own bosses as Huang probe continues｜TechCrunch｜https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-05｜V3\n生成时间：2026/12/5 12:29:13\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2326｜确认今日 39｜国际背景 20\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 3 条｜国际 0 条\n延续跟踪线索：国内 36 条｜国际 20 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-05] 曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月\n   新浪科技｜2026-12-05｜https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwcm1797455.shtml\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月” against primary-source evidence.\n\n2. [01:38] 今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户\n   IT之家｜2026-12-05｜https://www.ithome.com/1/037/361.htm\n   报道角度：Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户” against primary-source evidence.\n\n3. [2026-12-05] Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境\n   新浪科技｜2026-12-05｜https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境” against primary-source evidence.\n\n4. [2026-12-05] 高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里\n   新浪科技｜2026-12-05｜https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkayyxk8536249.shtml\n   报道角度：Turn the item into a reporting test of compute economics and infrastructure demand: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里” against primary-source evidence.\n\n5. [2026-12-05] 预测市场：黄仁勋2028年前离职的概率升至接近‌50%‌\n   网易科技｜2026-12-05｜https://www.163.com/dy/article/LDCGTFO30519DDQ2.html\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “预测市场：黄仁勋2028年前离职的概率升至接近‌50%‌” against primary-source evidence.\n\n本次新增线索：\n- 东南大学发布微波段可编程衍射神经网络｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-05/doc-inkcaakt4737259.shtml\n- 特斯拉FSD V14国内版首测！博主称三项能力国内第一，但不建议现在买｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkcaaky4982545.shtml\n- 特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”｜IT之家｜https://www.ithome.com/1/037/363.htm\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（7 条，3 个来源）\n- 芯片/半导体：半导体供应链（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿动态（2 条，2 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. TSMC adds $100B to Arizona factory because everyone is thirsty for chips｜TechCrunch｜https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\n2. OpenAI is restricting its independent evaluators, Apollo Research exec says｜TechCrunch｜https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/\n3. New Human Rights Complaint Targets OpenAI’s Emissions｜WIRED Science｜https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/\n4. Jensen Huang’s testimony has made Nvidia’s mess a lot bigger｜TechCrunch｜https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/\n5. In new SEC filing, Nvidia faults its own bosses as Huang probe continues｜TechCrunch｜https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-05｜生成时间：2026/12/5 12:29:13｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2326｜确认今日 39｜国际背景 20</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 3 条｜国际 0 条<br>延续跟踪线索：国内 36 条｜国际 20 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-05] 曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月</strong>\n      <span>新浪科技｜2026-12-05｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwcm1797455.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：214｜需核验来源</span>\n      <p>报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [01:38] 今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户</strong>\n      <span>IT之家｜2026-12-05｜<a href=\"https://www.ithome.com/1/037/361.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：210｜需核验来源</span>\n      <p>报道角度：Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-05] Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境</strong>\n      <span>新浪科技｜2026-12-05｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-05] 高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里</strong>\n      <span>新浪科技｜2026-12-05｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkayyxk8536249.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of compute economics and infrastructure demand: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-05] 预测市场：黄仁勋2028年前离职的概率升至接近‌50%‌</strong>\n      <span>网易科技｜2026-12-05｜<a href=\"https://www.163.com/dy/article/LDCGTFO30519DDQ2.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “预测市场：黄仁勋2028年前离职的概率升至接近‌50%‌” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. TSMC adds $100B to Arizona factory because everyone is thirsty for chips</strong>\n      <span>时间：Fri, 04 Dec 2026 22:07:35 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “TSMC adds $100B to Arizona factory because everyone is thirsty for chips” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. OpenAI is restricting its independent evaluators, Apollo Research exec says</strong>\n      <span>时间：Fri, 04 Dec 2026 21:02:42 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI is restricting its independent evaluators, Apollo Research exec s” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. New Human Rights Complaint Targets OpenAI’s Emissions</strong>\n      <span>时间：Thu, 03 Dec 2026 00:00:00 +0000｜来源：WIRED Science｜<a href=\"https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “New Human Rights Complaint Targets OpenAI’s Emissions” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</strong>\n      <span>时间：Fri, 04 Dec 2026 18:52:15 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “Jensen Huang’s testimony has made Nvidia’s mess a lot bigger” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. In new SEC filing, Nvidia faults its own bosses as Huang probe continues</strong>\n      <span>时间：Sat, 05 Dec 2026 01:29:08 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “In new SEC filing, Nvidia faults its own bosses as Huang probe continues” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/5 12:29:13\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 3 条｜国际 0 条\n延续跟踪线索：国内 36 条｜国际 20 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-05] 曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkazwcm1797455.shtml\n   角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “曝台积电重构先进制程研发模式！1nm芯片开发周期从28个月缩至22个月” against primary-source evidence.\n\n2. [01:38] 今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户\n   来源：IT之家\n   链接：https://www.ithome.com/1/037/361.htm\n   角度：Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “今年供应超 1 亿颗尖端芯片，库克称苹果是台积电美国工厂首个也是最大客户” against primary-source evidence.\n\n3. [2026-12-05] Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-05/doc-inkazffh8473593.shtml\n   角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic和OpenAI料将面临欧盟正式调查 涉AI智能体突破测试环境” against primary-source evidence.\n\n4. [2026-12-05] 高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkayyxk8536249.shtml\n   角度：Turn the item into a reporting test of compute economics and infrastructure demand: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “高通首款独立AI芯片明年登场：将桌面级AI算力装进手机里” against primary-source evidence.\n\n5. [2026-12-05] 预测市场：黄仁勋2028年前离职的概率升至接近‌50%‌\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDCGTFO30519DDQ2.html\n   角度：Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “预测市场：黄仁勋2028年前离职的概率升至接近‌50%‌” against primary-source evidence.\n\n本次新增线索：\n- 东南大学发布微波段可编程衍射神经网络｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-05/doc-inkcaakt4737259.shtml\n- 特斯拉FSD V14国内版首测！博主称三项能力国内第一，但不建议现在买｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkcaaky4982545.shtml\n- 特斯拉股东大会现场观众呼吁暂缓停产 Cybertruck，马斯克松口“到时候再看”｜IT之家｜https://www.ithome.com/1/037/363.htm\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（7 条，3 个来源）\n- 芯片/半导体：半导体供应链（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿动态（2 条，2 个来源）\n\n国际科技背景：\n1. TSMC adds $100B to Arizona factory because everyone is thirsty for chips｜TechCrunch｜https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\n2. OpenAI is restricting its independent evaluators, Apollo Research exec says｜TechCrunch｜https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/\n3. New Human Rights Complaint Targets OpenAI’s Emissions｜WIRED Science｜https://www.wired.com/story/new-human-rights-complaint-targets-openais-emissions/\n4. Jensen Huang’s testimony has made Nvidia’s mess a lot bigger｜TechCrunch｜https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/\n5. In new SEC filing, Nvidia faults its own bosses as Huang probe continues｜TechCrunch｜https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
