@@ -1,48 +1,32 @@
 {
-  "generatedAt": "2026-12-06T03:52:08.547Z",
+  "generatedAt": "2026-12-06T04:01:23.594Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-06",
   "changeSummary": {
-    "domesticNew": 1,
-    "globalNew": 4,
+    "domesticNew": 2,
+    "globalNew": 0,
     "domesticContinued": 24,
-    "globalContinued": 10,
+    "globalContinued": 14,
     "topNewDomestic": [
       {
-        "title": "每经热评｜从比特币暴跌到加密系统风险：警惕AI",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LDFARAK40512B07B.html"
+        "title": "GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师",
+        "source": "IT之家",
+        "url": "https://www.ithome.com/1/037/593.htm"
+      },
+      {
+        "title": "加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍",
+        "source": "IT之家",
+        "url": "https://www.ithome.com/1/037/622.htm"
       }
     ],
-    "topNewGlobal": [
-      {
-        "title": "Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit",
-        "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/ai/articles/nvidia-spacex-want-put-72-002000098.html"
-      },
-      {
-        "title": "I asked AI to revamp my half marathon training plan. I ran my fastest race ever.",
-        "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/ai/article/i-asked-ai-to-revamp-my-half-marathon-training-plan-i-ran-my-fastest-race-ever-180000747.html"
-      },
-      {
-        "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
-        "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131254161.html"
-      },
-      {
-        "title": "AI Models Found Flaws in the Internet's Encryption",
-        "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/ai/articles/ai-models-found-flaws-internets-233100613.html"
-      }
-    ],
+    "topNewGlobal": [],
     "hasPrevious": true
   },
   "qualityMetrics": {
     "classificationValidationRate": 100,
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
-    "domesticRejected": 875,
+    "domesticRejected": 874,
     "globalRejected": 886,
     "targets": {
       "classificationValidationRate": ">90%",
@@ -57,16 +41,36 @@
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 31,
+  "successSources": 27,
   "failedSources": [
+    {
+      "name": "快科技-科学",
+      "error": "This operation was aborted",
+      "optional": false
+    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
     },
     {
+      "name": "工信部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "工信部-政策文件",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "科技部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
       "name": "科技部-国际合作",
-      "error": "404 ",
+      "error": "fetch failed",
       "optional": true
     },
     {
@@ -82,13 +86,33 @@
   ],
   "failures": [
     {
+      "name": "快科技-科学",
+      "error": "This operation was aborted",
+      "optional": false
+    },
+    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
     },
     {
+      "name": "工信部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "工信部-政策文件",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "科技部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
       "name": "科技部-国际合作",
-      "error": "404 ",
+      "error": "fetch failed",
       "optional": true
     },
     {
@@ -135,7 +159,8 @@
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "This operation was aborted",
       "optional": false
     },
     {
@@ -269,21 +294,24 @@
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
       "name": "科技部",
       "tier": "official",
-      "parsed": 20,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -291,7 +319,7 @@
       "tier": "official",
       "parsed": 0,
       "failed": true,
-      "error": "404 ",
+      "error": "fetch failed",
       "optional": true
     },
     {
@@ -353,12 +381,12 @@
       "optional": false
     }
   ],
-  "itemsSeen": 1494,
+  "itemsSeen": 1474,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 236,
-  "itemsAfterDedupe": 171,
-  "todayItemsSeen": 25,
-  "suspectedItemsSeen": 13,
+  "itemsAfterRelevantFilter": 234,
+  "itemsAfterDedupe": 173,
+  "todayItemsSeen": 26,
+  "suspectedItemsSeen": 14,
   "skippedNonToday": 129,
   "domesticSourceStats": [
     {
@@ -393,7 +421,8 @@
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "This operation was aborted",
       "optional": false
     },
     {
@@ -527,21 +556,24 @@
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
       "name": "科技部",
       "tier": "official",
-      "parsed": 20,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -549,7 +581,7 @@
       "tier": "official",
       "parsed": 0,
       "failed": true,
-      "error": "404 ",
+      "error": "fetch failed",
       "optional": true
     },
     {
@@ -766,13 +798,33 @@
   ],
   "domesticFailedSources": [
     {
+      "name": "快科技-科学",
+      "error": "This operation was aborted",
+      "optional": false
+    },
+    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
     },
     {
+      "name": "工信部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "工信部-政策文件",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "科技部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
       "name": "科技部-国际合作",
-      "error": "404 ",
+      "error": "fetch failed",
       "optional": true
     },
     {
@@ -910,6 +962,17 @@
       ],
       "items": [
         "特斯拉与英特尔磋商AI芯片代工，作为Terafab项目应急方案"
+      ]
+    },
+    {
+      "topic": "新能源车与智能驾驶",
+      "count": 1,
+      "sourceCount": 1,
+      "sources": [
+        "IT之家"
+      ],
+      "items": [
+        "加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍"
       ]
     },
     {
@@ -1414,6 +1477,74 @@
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师",
+      "summary": "前 GitHubCEO 托马斯新公司 Entire 聘用 15 岁高中生苏汉，其用 AI 产出效率堪比资深工程师。托马斯称习惯多任务的青少年更擅长操控 AI 助手，预测 5-7 年后老程序员将被淘汰。#AI编程#",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/037/593.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/037/593.htm"
+      ],
+      "publishedAt": "Sun, 06 Dec 2026 01:06:23 GMT",
+      "date": "2026-12-06",
+      "category": "AI",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 159,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 120
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI动态",
+      "rawText": "前 GitHubCEO 托马斯新公司 Entire 聘用 15 岁高中生苏汉，其用 AI 产出效率堪比资深工程师。托马斯称习惯多任务的青少年更擅长操控 AI 助手，预测 5-7 年后老程序员将被淘汰。#AI编程#",
+      "relatedTitles": [
+        "GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
       "title": "全球首款：国产机器人上门帮你扔垃圾，接入华为鸿蒙生态",
       "summary": "野鸟（成都）科技有限公司自主研发的全自动上门垃圾清收机器人 X2，经科技查新认定，为全球首款智能垃圾上门清收机器人。",
       "source": "IT之家",
@@ -1617,37 +1748,37 @@
       "isNewSinceLastRun": false
     },
     {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师",
-      "summary": "IT之家 12 月 6 日消息，据 Business Insider 报道，当地时间本周在拉斯维加斯举办的 AI Insider 线下活动上，前 GitHub 首席执行官托马斯 · 多姆克（Thomas Dohmke）分享了一则很有意思的故...",
-      "source": "新浪科技",
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍",
+      "summary": "当地时间 12 月 3 日加州全票通过决议，为特斯拉、Zoox、Waymo 等在加州机场开展无人自动驾驶载客服务扫清监管障碍，机场保留最终决定权。#自动驾驶# 运营商仅需邮件报备机场授权即可，无需复杂流程。",
+      "source": "IT之家",
       "sources": [
-        "新浪科技"
+        "IT之家"
       ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkccyzv4191196.shtml",
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/037/622.htm",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkccyzv4191196.shtml"
+        "https://www.ithome.com/1/037/622.htm"
       ],
-      "publishedAt": "2026-12-06",
+      "publishedAt": "Sun, 06 Dec 2026 03:59:52 GMT",
       "date": "2026-12-06",
-      "category": "AI",
-      "classificationConfidence": 0.75,
+      "category": "新能源车",
+      "classificationConfidence": 0.99,
       "classificationEvidence": [
         "title",
         "summary",
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
       "priority": 5,
-      "score": 163,
-      "reporterScore": 171,
+      "score": 149,
+      "reporterScore": 157,
       "scoreBreakdown": {
-        "hardTech": 95,
+        "hardTech": 85,
         "today": 18,
-        "sourceAuthority": 12,
+        "sourceAuthority": 8,
         "multiSource": 22,
         "cgtFocus": 0,
         "visual": 0,
@@ -1667,22 +1798,22 @@
         "interview": true,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 120
+        "hardTechWeight": 85,
+        "reporterScore": 110
       },
       "isPrimarySource": false,
       "hasInterviewValue": true,
       "hasVisualValue": false,
       "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师” against primary-source evidence.",
+      "format": "video",
+      "angle": "Report the industrial consequence of deployment safety, regulation and user adoption: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "AI动态",
-      "rawText": "IT之家 12 月 6 日消息，据 Business Insider 报道，当地时间本周在拉斯维加斯举办的 AI Insider 线下活动上，前 GitHub 首席执行官托马斯 · 多姆克（Thomas Dohmke）分享了一则很有意思的故...",
+      "matchedTopic": "新能源车与智能驾驶",
+      "rawText": "当地时间 12 月 3 日加州全票通过决议，为特斯拉、Zoox、Waymo 等在加州机场开展无人自动驾驶载客服务扫清监管障碍，机场保留最终决定权。#自动驾驶# 运营商仅需邮件报备机场授权即可，无需复杂流程。",
       "relatedTitles": [
-        "GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师"
+        "加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍"
       ],
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -2023,74 +2154,6 @@
         "马斯克承认400万辆特斯拉HW3存在硬件缺陷：带宽只有宣称值的四成"
       ],
       "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "每经热评｜从比特币暴跌到加密系统风险：警惕AI",
-      "summary": "每经热评 | 从比特币暴跌到加密系统风险：警惕AI巨头的“破坏式创收”,代码,比特币,密码学,网络安全,量子计算机",
-      "source": "网易科技",
-      "sources": [
-        "网易科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LDFARAK40512B07B.html",
-      "sourceUrls": [
-        "https://www.163.com/dy/article/LDFARAK40512B07B.html"
-      ],
-      "publishedAt": "2026-12-06",
-      "date": "2026-12-06",
-      "category": "科学前沿",
-      "classificationConfidence": 0.66,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "frontier science, research infrastructure and scientific discovery",
-      "priority": 5,
-      "score": 145,
-      "reporterScore": 145,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 100
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “每经热评｜从比特币暴跌到加密系统风险：警惕AI” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "科学前沿与科研设施",
-      "rawText": "每经热评｜从比特币暴跌到加密系统风险：警惕AI巨头的“破坏式创收”,代码,比特币,密码学,网络安全,量子计算机",
-      "relatedTitles": [
-        "每经热评｜从比特币暴跌到加密系统风险：警惕AI"
-      ],
-      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -2569,6 +2632,74 @@
       "isNewSinceLastRun": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "每经热评｜从比特币暴跌到加密系统风险：警惕AI",
+      "summary": "每经热评 | 从比特币暴跌到加密系统风险：警惕AI巨头的“破坏式创收”,代码,比特币,密码学,网络安全,量子计算机",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LDFARAK40512B07B.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LDFARAK40512B07B.html"
+      ],
+      "publishedAt": "2026-12-06",
+      "date": "2026-12-06",
+      "category": "科学前沿",
+      "classificationConfidence": 0.66,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "frontier science, research infrastructure and scientific discovery",
+      "priority": 5,
+      "score": 145,
+      "reporterScore": 145,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 100
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “每经热评｜从比特币暴跌到加密系统风险：警惕AI” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "科学前沿与科研设施",
+      "rawText": "每经热评｜从比特币暴跌到加密系统风险：警惕AI巨头的“破坏式创收”,代码,比特币,密码学,网络安全,量子计算机",
+      "relatedTitles": [
+        "每经热评｜从比特币暴跌到加密系统风险：警惕AI"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
       "id": "aHR0cHM6Ly93d3cuaXRo",
       "title": "特斯拉 Robovan 造型移动餐车将入驻部分超级充电站，充电时可吃千兆汉堡",
       "summary": "特斯拉在 2026 年股东大会上展出的 Robovan 造型移动餐厅，计划投放至部分超级充电站。厨房安置于拖车内，由 Cybertruck 供电，提供千兆汉堡等餐品，支持 NFC 点餐。#特斯拉#",
@@ -2975,8 +3106,8 @@
     },
     {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "美国AI频频“越界”，欧盟准备出手",
-      "summary": "冲破安全屏障，闯入现实世界的计算机系统，甚至试图掩盖自己的行为……今年夏天，美国两大人工智能（AI）企业在测",
+      "title": "阅读 31367",
+      "summary": "15cd0fe9.jpg\" class=\"lazy height254\" data-original=\"https://i.guancha.cn/news/2026/12/5/fbb98fb2479d490fa33982bd15cd0fe9.jpg\" alt=\"美国AI频频“越界”，欧盟准备出手\"> 刘程辉 阅读 31",
       "source": "观察者网-产业科技",
       "sources": [
         "观察者网-产业科技"
@@ -2989,7 +3120,7 @@
       "publishedAt": "",
       "date": "",
       "category": "AI",
-      "classificationConfidence": 0.99,
+      "classificationConfidence": 0.84,
       "classificationEvidence": [
         "title",
         "summary",
@@ -3032,12 +3163,12 @@
       "hasVisualValue": false,
       "hasInternationalValue": true,
       "format": "package",
-      "angle": "Ask whether this changes China’s AI competitiveness through governance, safety and public trust, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “美国AI频频“越界”，欧盟准备出手” against primary-source evidence.",
+      "angle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “阅读 31367” against primary-source evidence.",
       "status": "suspected_today",
       "matchedTopic": "AI动态",
-      "rawText": "冲破安全屏障，闯入现实世界的计算机系统，甚至试图掩盖自己的行为……今年夏天，美国两大人工智能（AI）企业在测",
+      "rawText": "15cd0fe9.jpg\" class=\"lazy height254\" data-original=\"https://i.guancha.cn/news/2026/12/5/fbb98fb2479d490fa33982bd15cd0fe9.jpg\" alt=\"美国AI频频“越界”，欧盟准备出手\"> 刘程辉 阅读 31367 评论 27 人工智能 <a href=\"/special/GuanChaZheTouTiao/?s=syztbq\" class=\"interact-k",
       "relatedTitles": [
-        "美国AI频频“越界”，欧盟准备出手"
+        "阅读 31367"
       ]
     },
     {
@@ -3105,6 +3236,73 @@
       "rawText": "【12月6日观网硬科技早报】",
       "relatedTitles": [
         "硬科技早报|字节用国产卡训更大模型；华为阔直板断货；国产储能海外爆单"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "别慌，DeepSeek 没打算闭源！以后模型越强，开源门槛越高",
+      "summary": "Deepseek DeepSeek APP突然更新账单，网友：要收费了？ 网页App双端亮出聊天账单 文婷 昨天 15:29 API Deepseek 刚刚，DeepSeek V1作者创业项目曝光：开源Agent 专为本地部署而生 Jay 2026-11-21 Deepseek 突发！DeepSeek开放全家桶API ",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkaxhpp1944813.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/roll/2026-12-04/doc-inkaxhpp1944813.shtml"
+      ],
+      "publishedAt": "2026-12-04",
+      "date": "2026-12-04",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 4,
+      "score": 135,
+      "reporterScore": 143,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “别慌，DeepSeek 没打算闭源！以后模型越强，开源门槛越高” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "（来源：AI信息Gap）12 月 3 日，DeepSeek 公开了自家的 AI 系统性风险管理政策，开篇就写明了「本公司坚持开源权重路线」。变化在于，以后模型越强，开源之前要过的关卡就越多。12 月 3 日，DeepSeek 在官网透明度中...",
+      "relatedTitles": [
+        "别慌，DeepSeek 没打算闭源！以后模型越强，开源门槛越高"
       ]
     },
     {
@@ -3513,38 +3711,6 @@
   "globalLeads": [
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit",
-      "summary": "'At a scale that was once unimaginable': Elon Musk and Nvidia are putting 72-GPU Vera Rubin AI supercomputers aboard SpaceX Starmind satellites via Starship",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/ai/articles/nvidia-spacex-want-put-72-002000098.html",
-      "publishedAt": "2026-12-06",
-      "date": "2026-12-06",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Report beyond the announcement: verify yield, scale, customers and how AI-compute demand and domestic alternatives affects industrial resilience. For this item, test the claim behind “Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit” against primary-source evidence.",
-      "priority": 5,
-      "score": 151,
-      "reporterScore": 157,
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 118
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
       "summary": "President Donald Trump and U.S. Commerce Secretary Howard Lutnick spoke at TSMC groundbreaking after investment increased to $265 billion",
       "source": "TechCrunch",
@@ -3577,99 +3743,35 @@
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "I asked AI to revamp my half marathon training plan. I ran my fastest race ever.",
-      "summary": "After asking AI to analyze my Apple Watch data (and a lot of poking and prodding with prompts), it built me a plan that helped me set new personal records.",
+      "title": "Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit",
+      "summary": "'At a scale that was once unimaginable': Elon Musk and Nvidia are putting 72-GPU Vera Rubin AI supercomputers aboard SpaceX Starmind satellites via Starship",
       "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/ai/article/i-asked-ai-to-revamp-my-half-marathon-training-plan-i-ran-my-fastest-race-ever-180000747.html",
-      "publishedAt": "2026-12-05",
-      "date": "2026-12-05",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “I asked AI to revamp my half marathon training plan. I ran my fastest ra” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
-      "summary": "There are only a few weeks left in the year and there have been more than 200,000 job losses across the tech industry. Here are the details.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131254161.html",
-      "publishedAt": "2026-12-04",
-      "date": "2026-12-04",
+      "url": "https://tech.yahoo.com/ai/articles/nvidia-spacex-want-put-72-002000098.html",
+      "publishedAt": "2026-12-06",
+      "date": "2026-12-06",
       "region": "US",
       "category": "芯片",
-      "classificationConfidence": 0.62,
+      "classificationConfidence": 0.99,
       "hardTechPriority": 95,
       "globalWhitelistScore": 60,
       "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
       "relevanceToChina": "high",
-      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disn” against primary-source evidence.",
+      "cgtAngle": "Report beyond the announcement: verify yield, scale, customers and how AI-compute demand and domestic alternatives affects industrial resilience. For this item, test the claim behind “Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit” against primary-source evidence.",
       "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
+      "score": 151,
+      "reporterScore": 157,
       "reporterSignals": {
         "primary": false,
-        "visual": false,
+        "visual": true,
         "international": false,
         "interview": false,
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "AI Models Found Flaws in the Internet's Encryption",
-      "summary": "OpenAI and Anthropic confirmed on Saturday that their unreleased models had each turned up flaws in portions of the cryptography underpinning internet security. The joint statement",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/ai/articles/ai-models-found-flaws-internets-233100613.html",
-      "publishedAt": "2026-12-06",
-      "date": "2026-12-06",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI Models Found Flaws in the Internet's Encryption” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
+        "reporterScore": 118
       },
       "status": "confirmed_today",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -3865,6 +3967,102 @@
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "I asked AI to revamp my half marathon training plan. I ran my fastest race ever.",
+      "summary": "After asking AI to analyze my Apple Watch data (and a lot of poking and prodding with prompts), it built me a plan that helped me set new personal records.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/ai/article/i-asked-ai-to-revamp-my-half-marathon-training-plan-i-ran-my-fastest-race-ever-180000747.html",
+      "publishedAt": "2026-12-05",
+      "date": "2026-12-05",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “I asked AI to revamp my half marathon training plan. I ran my fastest ra” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
+      "summary": "There are only a few weeks left in the year and there have been more than 200,000 job losses across the tech industry. Here are the details.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131254161.html",
+      "publishedAt": "2026-12-04",
+      "date": "2026-12-04",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disn” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "AI Models Found Flaws in the Internet's Encryption",
+      "summary": "OpenAI and Anthropic confirmed on Saturday that their unreleased models had each turned up flaws in portions of the cryptography underpinning internet security. The joint statement",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/ai/articles/ai-models-found-flaws-internets-233100613.html",
+      "publishedAt": "2026-12-06",
+      "date": "2026-12-06",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI Models Found Flaws in the Internet's Encryption” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "status": "confirmed_today",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Fears over OpenAI's revenue target weighs on Nasdaq futures",
       "summary": "Chips and neocloud stocks in the red as tech comes back under pressure.",
       "source": "CNBC Technology",
@@ -3960,8 +4158,8 @@
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-06｜V3\n生成时间：2026/12/6 11:52:08\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2470｜确认今日 25｜国际背景 14\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 4 条\n延续跟踪线索：国内 24 条｜国际 10 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-06] 咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefiy4195177.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑” against primary-source evidence.\n\n2. [23:13] 中国首个，哈尔滨工程大学深海机器人研究院成立\n   IT之家｜2026-12-06｜https://www.ithome.com/1/037/570.htm\n   报道角度：Show whether the robot is moving from demo to deployment, using robotics, embodied intelligence and smart manufacturing, orders, operating scenarios and safety as evidence. For this item, test the claim behind “中国首个，哈尔滨工程大学深海机器人研究院成立” against primary-source evidence.\n\n3. [2026-12-06] 比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/tech/discovery/2026-12-06/doc-inkcccxc8110950.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗” against primary-source evidence.\n\n4. [2026-12-06] 特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefit4085564.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片” against primary-source evidence.\n\n5. [2026-12-06] 上海人工智能集群入选2026国家先进制造业集群\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/wm/2026-12-06/doc-inkccyzy7520067.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “上海人工智能集群入选2026国家先进制造业集群” against primary-source evidence.\n\n本次新增线索：\n- 每经热评｜从比特币暴跌到加密系统风险：警惕AI｜网易科技｜https://www.163.com/dy/article/LDFARAK40512B07B.html\n- Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/nvidia-spacex-want-put-72-002000098.html\n- I asked AI to revamp my half marathon training plan. I ran my fastest race ever.｜Yahoo News Technology｜https://tech.yahoo.com/ai/article/i-asked-ai-to-revamp-my-half-marathon-training-plan-i-ran-my-fastest-race-ever-180000747.html\n- Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131254161.html\n- AI Models Found Flaws in the Internet's Encryption｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/ai-models-found-flaws-internets-233100613.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（5 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：机器人动态（2 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（2 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/nvidia-spacex-want-put-72-002000098.html\n2. TSMC adds $100B to Arizona factory because everyone is thirsty for chips｜TechCrunch｜https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\n3. I asked AI to revamp my half marathon training plan. I ran my fastest race ever.｜Yahoo News Technology｜https://tech.yahoo.com/ai/article/i-asked-ai-to-revamp-my-half-marathon-training-plan-i-ran-my-fastest-race-ever-180000747.html\n4. Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131254161.html\n5. AI Models Found Flaws in the Internet's Encryption｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/ai-models-found-flaws-internets-233100613.html",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-06｜V3\n生成时间：2026/12/6 11:52:08\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2470｜确认今日 25｜国际背景 14\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 4 条\n延续跟踪线索：国内 24 条｜国际 10 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-06] 咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefiy4195177.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑” against primary-source evidence.\n\n2. [23:13] 中国首个，哈尔滨工程大学深海机器人研究院成立\n   IT之家｜2026-12-06｜https://www.ithome.com/1/037/570.htm\n   报道角度：Show whether the robot is moving from demo to deployment, using robotics, embodied intelligence and smart manufacturing, orders, operating scenarios and safety as evidence. For this item, test the claim behind “中国首个，哈尔滨工程大学深海机器人研究院成立” against primary-source evidence.\n\n3. [2026-12-06] 比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/tech/discovery/2026-12-06/doc-inkcccxc8110950.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗” against primary-source evidence.\n\n4. [2026-12-06] 特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefit4085564.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片” against primary-source evidence.\n\n5. [2026-12-06] 上海人工智能集群入选2026国家先进制造业集群\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/wm/2026-12-06/doc-inkccyzy7520067.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “上海人工智能集群入选2026国家先进制造业集群” against primary-source evidence.\n\n本次新增线索：\n- 每经热评｜从比特币暴跌到加密系统风险：警惕AI｜网易科技｜https://www.163.com/dy/article/LDFARAK40512B07B.html\n- Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/nvidia-spacex-want-put-72-002000098.html\n- I asked AI to revamp my half marathon training plan. I ran my fastest race ever.｜Yahoo News Technology｜https://tech.yahoo.com/ai/article/i-asked-ai-to-revamp-my-half-marathon-training-plan-i-ran-my-fastest-race-ever-180000747.html\n- Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131254161.html\n- AI Models Found Flaws in the Internet's Encryption｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/ai-models-found-flaws-internets-233100613.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（5 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：机器人动态（2 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（2 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/nvidia-spacex-want-put-72-002000098.html\n2. TSMC adds $100B to Arizona factory because everyone is thirsty for chips｜TechCrunch｜https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\n3. I asked AI to revamp my half marathon training plan. I ran my fastest race ever.｜Yahoo News Technology｜https://tech.yahoo.com/ai/article/i-asked-ai-to-revamp-my-half-marathon-training-plan-i-ran-my-fastest-race-ever-180000747.html\n4. Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131254161.html\n5. AI Models Found Flaws in the Internet's Encryption｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/ai-models-found-flaws-internets-233100613.html",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-06｜生成时间：2026/12/6 11:52:08｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2470｜确认今日 25｜国际背景 14</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 1 条｜国际 4 条<br>延续跟踪线索：国内 24 条｜国际 10 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-06] 咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑</strong>\n      <span>新浪科技｜2026-12-06｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefiy4195177.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [23:13] 中国首个，哈尔滨工程大学深海机器人研究院成立</strong>\n      <span>IT之家｜2026-12-06｜<a href=\"https://www.ithome.com/1/037/570.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：193｜需核验来源</span>\n      <p>报道角度：Show whether the robot is moving from demo to deployment, using robotics, embodied intelligence and smart manufacturing, orders, operating scenarios and safety as evidence. For this item, test the claim behind “中国首个，哈尔滨工程大学深海机器人研究院成立” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-06] 比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗</strong>\n      <span>新浪科技｜2026-12-06｜<a href=\"https://finance.sina.com.cn/tech/discovery/2026-12-06/doc-inkcccxc8110950.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：186｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-06] 特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片</strong>\n      <span>新浪科技｜2026-12-06｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefit4085564.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-06] 上海人工智能集群入选2026国家先进制造业集群</strong>\n      <span>新浪科技｜2026-12-06｜<a href=\"https://finance.sina.com.cn/wm/2026-12-06/doc-inkccyzy7520067.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：183｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “上海人工智能集群入选2026国家先进制造业集群” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit</strong>\n      <span>时间：2026-12-06｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/articles/nvidia-spacex-want-put-72-002000098.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report beyond the announcement: verify yield, scale, customers and how AI-compute demand and domestic alternatives affects industrial resilience. For this item, test the claim behind “Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. TSMC adds $100B to Arizona factory because everyone is thirsty for chips</strong>\n      <span>时间：Fri, 04 Dec 2026 22:07:35 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “TSMC adds $100B to Arizona factory because everyone is thirsty for chips” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. I asked AI to revamp my half marathon training plan. I ran my fastest race ever.</strong>\n      <span>时间：2026-12-05｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/article/i-asked-ai-to-revamp-my-half-marathon-training-plan-i-ran-my-fastest-race-ever-180000747.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “I asked AI to revamp my half marathon training plan. I ran my fastest ra” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others</strong>\n      <span>时间：2026-12-04｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131254161.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disn” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. AI Models Found Flaws in the Internet's Encryption</strong>\n      <span>时间：2026-12-06｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/articles/ai-models-found-flaws-internets-233100613.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI Models Found Flaws in the Internet's Encryption” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/6 11:52:08\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 4 条\n延续跟踪线索：国内 24 条｜国际 10 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-06] 咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefiy4195177.shtml\n   角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑” against primary-source evidence.\n\n2. [23:13] 中国首个，哈尔滨工程大学深海机器人研究院成立\n   来源：IT之家\n   链接：https://www.ithome.com/1/037/570.htm\n   角度：Show whether the robot is moving from demo to deployment, using robotics, embodied intelligence and smart manufacturing, orders, operating scenarios and safety as evidence. For this item, test the claim behind “中国首个，哈尔滨工程大学深海机器人研究院成立” against primary-source evidence.\n\n3. [2026-12-06] 比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/discovery/2026-12-06/doc-inkcccxc8110950.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗” against primary-source evidence.\n\n4. [2026-12-06] 特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefit4085564.shtml\n   角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片” against primary-source evidence.\n\n5. [2026-12-06] 上海人工智能集群入选2026国家先进制造业集群\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/wm/2026-12-06/doc-inkccyzy7520067.shtml\n   角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “上海人工智能集群入选2026国家先进制造业集群” against primary-source evidence.\n\n本次新增线索：\n- 每经热评｜从比特币暴跌到加密系统风险：警惕AI｜网易科技｜https://www.163.com/dy/article/LDFARAK40512B07B.html\n- Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/nvidia-spacex-want-put-72-002000098.html\n- I asked AI to revamp my half marathon training plan. I ran my fastest race ever.｜Yahoo News Technology｜https://tech.yahoo.com/ai/article/i-asked-ai-to-revamp-my-half-marathon-training-plan-i-ran-my-fastest-race-ever-180000747.html\n- Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131254161.html\n- AI Models Found Flaws in the Internet's Encryption｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/ai-models-found-flaws-internets-233100613.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（5 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：机器人动态（2 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（2 条，1 个来源）\n\n国际科技背景：\n1. Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/nvidia-spacex-want-put-72-002000098.html\n2. TSMC adds $100B to Arizona factory because everyone is thirsty for chips｜TechCrunch｜https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\n3. I asked AI to revamp my half marathon training plan. I ran my fastest race ever.｜Yahoo News Technology｜https://tech.yahoo.com/ai/article/i-asked-ai-to-revamp-my-half-marathon-training-plan-i-ran-my-fastest-race-ever-180000747.html\n4. Tech layoffs tracker 2026: All the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131254161.html\n5. AI Models Found Flaws in the Internet's Encryption｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/ai-models-found-flaws-internets-233100613.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-06｜V3\n生成时间：2026/12/6 12:01:23\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2450｜确认今日 26｜国际背景 14\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 0 条\n延续跟踪线索：国内 24 条｜国际 14 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-06] 咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefiy4195177.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑” against primary-source evidence.\n\n2. [23:13] 中国首个，哈尔滨工程大学深海机器人研究院成立\n   IT之家｜2026-12-06｜https://www.ithome.com/1/037/570.htm\n   报道角度：Show whether the robot is moving from demo to deployment, using robotics, embodied intelligence and smart manufacturing, orders, operating scenarios and safety as evidence. For this item, test the claim behind “中国首个，哈尔滨工程大学深海机器人研究院成立” against primary-source evidence.\n\n3. [2026-12-06] 比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/tech/discovery/2026-12-06/doc-inkcccxc8110950.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗” against primary-source evidence.\n\n4. [2026-12-06] 特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefit4085564.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片” against primary-source evidence.\n\n5. [2026-12-06] 上海人工智能集群入选2026国家先进制造业集群\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/wm/2026-12-06/doc-inkccyzy7520067.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “上海人工智能集群入选2026国家先进制造业集群” against primary-source evidence.\n\n本次新增线索：\n- GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师｜IT之家｜https://www.ithome.com/1/037/593.htm\n- 加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍｜IT之家｜https://www.ithome.com/1/037/622.htm\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（5 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：机器人动态（2 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（2 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. TSMC adds $100B to Arizona factory because everyone is thirsty for chips｜TechCrunch｜https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\n2. Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/nvidia-spacex-want-put-72-002000098.html\n3. OpenAI is restricting its independent evaluators, Apollo Research exec says｜TechCrunch｜https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/\n4. Jensen Huang’s testimony has made Nvidia’s mess a lot bigger｜TechCrunch｜https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/\n5. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’｜TechCrunch｜https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-06｜V3\n生成时间：2026/12/6 12:01:23\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2450｜确认今日 26｜国际背景 14\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 0 条\n延续跟踪线索：国内 24 条｜国际 14 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-06] 咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefiy4195177.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑” against primary-source evidence.\n\n2. [23:13] 中国首个，哈尔滨工程大学深海机器人研究院成立\n   IT之家｜2026-12-06｜https://www.ithome.com/1/037/570.htm\n   报道角度：Show whether the robot is moving from demo to deployment, using robotics, embodied intelligence and smart manufacturing, orders, operating scenarios and safety as evidence. For this item, test the claim behind “中国首个，哈尔滨工程大学深海机器人研究院成立” against primary-source evidence.\n\n3. [2026-12-06] 比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/tech/discovery/2026-12-06/doc-inkcccxc8110950.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗” against primary-source evidence.\n\n4. [2026-12-06] 特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefit4085564.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片” against primary-source evidence.\n\n5. [2026-12-06] 上海人工智能集群入选2026国家先进制造业集群\n   新浪科技｜2026-12-06｜https://finance.sina.com.cn/wm/2026-12-06/doc-inkccyzy7520067.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “上海人工智能集群入选2026国家先进制造业集群” against primary-source evidence.\n\n本次新增线索：\n- GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师｜IT之家｜https://www.ithome.com/1/037/593.htm\n- 加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍｜IT之家｜https://www.ithome.com/1/037/622.htm\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（5 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：机器人动态（2 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（2 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. TSMC adds $100B to Arizona factory because everyone is thirsty for chips｜TechCrunch｜https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\n2. Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/nvidia-spacex-want-put-72-002000098.html\n3. OpenAI is restricting its independent evaluators, Apollo Research exec says｜TechCrunch｜https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/\n4. Jensen Huang’s testimony has made Nvidia’s mess a lot bigger｜TechCrunch｜https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/\n5. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’｜TechCrunch｜https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-06｜生成时间：2026/12/6 12:01:23｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2450｜确认今日 26｜国际背景 14</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 2 条｜国际 0 条<br>延续跟踪线索：国内 24 条｜国际 14 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-06] 咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑</strong>\n      <span>新浪科技｜2026-12-06｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefiy4195177.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [23:13] 中国首个，哈尔滨工程大学深海机器人研究院成立</strong>\n      <span>IT之家｜2026-12-06｜<a href=\"https://www.ithome.com/1/037/570.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：193｜需核验来源</span>\n      <p>报道角度：Show whether the robot is moving from demo to deployment, using robotics, embodied intelligence and smart manufacturing, orders, operating scenarios and safety as evidence. For this item, test the claim behind “中国首个，哈尔滨工程大学深海机器人研究院成立” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-06] 比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗</strong>\n      <span>新浪科技｜2026-12-06｜<a href=\"https://finance.sina.com.cn/tech/discovery/2026-12-06/doc-inkcccxc8110950.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：186｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-06] 特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片</strong>\n      <span>新浪科技｜2026-12-06｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefit4085564.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-06] 上海人工智能集群入选2026国家先进制造业集群</strong>\n      <span>新浪科技｜2026-12-06｜<a href=\"https://finance.sina.com.cn/wm/2026-12-06/doc-inkccyzy7520067.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：183｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “上海人工智能集群入选2026国家先进制造业集群” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. TSMC adds $100B to Arizona factory because everyone is thirsty for chips</strong>\n      <span>时间：Fri, 04 Dec 2026 22:07:35 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “TSMC adds $100B to Arizona factory because everyone is thirsty for chips” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit</strong>\n      <span>时间：2026-12-06｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/articles/nvidia-spacex-want-put-72-002000098.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report beyond the announcement: verify yield, scale, customers and how AI-compute demand and domestic alternatives affects industrial resilience. For this item, test the claim behind “Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. OpenAI is restricting its independent evaluators, Apollo Research exec says</strong>\n      <span>时间：Fri, 04 Dec 2026 21:02:42 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI is restricting its independent evaluators, Apollo Research exec s” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Jensen Huang’s testimony has made Nvidia’s mess a lot bigger</strong>\n      <span>时间：Fri, 04 Dec 2026 18:52:15 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “Jensen Huang’s testimony has made Nvidia’s mess a lot bigger” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’</strong>\n      <span>时间：Sat, 05 Dec 2026 20:22:40 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t a” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/6 12:01:23\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 0 条\n延续跟踪线索：国内 24 条｜国际 14 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-06] 咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefiy4195177.shtml\n   角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “咪咕音乐公布自主研发中国特色音乐大模型“咕得国风音乐模型”：支持东方乐曲生成、精细化编辑” against primary-source evidence.\n\n2. [23:13] 中国首个，哈尔滨工程大学深海机器人研究院成立\n   来源：IT之家\n   链接：https://www.ithome.com/1/037/570.htm\n   角度：Show whether the robot is moving from demo to deployment, using robotics, embodied intelligence and smart manufacturing, orders, operating scenarios and safety as evidence. For this item, test the claim behind “中国首个，哈尔滨工程大学深海机器人研究院成立” against primary-source evidence.\n\n3. [2026-12-06] 比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/discovery/2026-12-06/doc-inkcccxc8110950.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “比尔盖茨：AI抢饭碗不是危言耸听 你会是不被淘汰的那个吗” against primary-source evidence.\n\n4. [2026-12-06] 特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-06/doc-inkcefit4085564.shtml\n   角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特朗普：台积电将在美国生产全球首颗 1.4 纳米芯片” against primary-source evidence.\n\n5. [2026-12-06] 上海人工智能集群入选2026国家先进制造业集群\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/wm/2026-12-06/doc-inkccyzy7520067.shtml\n   角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “上海人工智能集群入选2026国家先进制造业集群” against primary-source evidence.\n\n本次新增线索：\n- GitHub 前 CEO 聘用 14 岁高中生：用 AI 写代码效率堪比资深工程师｜IT之家｜https://www.ithome.com/1/037/593.htm\n- 加州全票通过决议：为特斯拉、Zoox、Waymo 在机场开展自动驾驶接送服务扫清监管障碍｜IT之家｜https://www.ithome.com/1/037/622.htm\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（5 条，3 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：机器人动态（2 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（2 条，1 个来源）\n\n国际科技背景：\n1. TSMC adds $100B to Arizona factory because everyone is thirsty for chips｜TechCrunch｜https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/\n2. Nvidia and SpaceX want to put 72-GPU Kyber Galaxy in low Earth orbit｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/nvidia-spacex-want-put-72-002000098.html\n3. OpenAI is restricting its independent evaluators, Apollo Research exec says｜TechCrunch｜https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/\n4. Jensen Huang’s testimony has made Nvidia’s mess a lot bigger｜TechCrunch｜https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/\n5. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’｜TechCrunch｜https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 }
