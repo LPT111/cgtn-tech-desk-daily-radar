@@ -3,60 +3,63 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/7 12:20:11
+生成时间：2026/12/8 01:34:21
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 3 条｜国际 0 条
-延续跟踪线索：国内 58 条｜国际 7 条
+新增核心线索：国内 5 条｜国际 5 条
+延续跟踪线索：国内 0 条｜国际 2 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
-1. [2026-12-07] 国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑
+1. [2026-12-08] 哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%
    来源：新浪科技
-   链接：https://finance.sina.com.cn/tech/roll/2026-12-07/doc-inkchqqu6695973.shtml
-   角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑” against primary-source evidence.
+   链接：https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisah6496116.shtml
+   角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%” against primary-source evidence.
 
-2. [02:00] 身高 2.05 米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布
-   来源：IT之家
-   链接：https://www.ithome.com/1/037/853.htm
-   角度：Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “身高 2.05 米，全球最高全尺寸双足人形机器人“鸿鹄贰号”发布” against primary-source evidence.
-
-3. [2026-12-07] FBI警告AI网络攻击加速蔓延，敦促机构启用自动化响应
+2. [2026-12-08] 中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言
    来源：新浪科技
-   链接：https://finance.sina.com.cn/tech/roll/2026-12-07/doc-inkchqqw3456498.shtml
-   角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “FBI警告AI网络攻击加速蔓延，敦促机构启用自动化响应” against primary-source evidence.
+   链接：https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcisac3378084.shtml
+   角度：Explain the finding in plain language, clarify the evidence and uncertainty, and connect the scientific mechanism, evidence and translational boundary to China’s wider innovation capacity. For this item, test the claim behind “中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言” against primary-source evidence.
 
-4. [2026-12-07] 全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！
+3. [2026-12-08] 95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%
    来源：新浪科技
-   链接：https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkchkir7122473.shtml
-   角度：Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “全球芯片厂“催单”设备！半导体设备出货额连创三季新高，台积电、特斯拉、中芯国际最新表态！” against primary-source evidence.
+   链接：https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisac3372842.shtml
+   角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%” against primary-source evidence.
 
-5. [2026-12-07] 人工智能列入全球主要央行观察清单 支持人工智能企业发展需构建多层次全周期融资体系
+4. [2026-12-08] 英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通
    来源：网易科技
-   链接：https://www.163.com/dy/article/LDHB9TNI05198CJN.html
-   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “人工智能列入全球主要央行观察清单 支持人工智能企业发展需构建多层次全周期融资体系” against primary-source evidence.
+   链接：https://www.163.com/dy/article/LDJA0GK805198CJN.html
+   角度：Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通” against primary-source evidence.
+
+5. [2026-12-08] 因担忧网络攻击，富豪改持实物金条！密码学恐慌
+   来源：网易科技
+   链接：https://www.163.com/dy/article/LDJAL78D0512B07B.html
+   角度：Use researchers and facilities as reporting anchors, with the scientific mechanism, evidence and translational boundary, peer context and limitations clearly stated. For this item, test the claim behind “因担忧网络攻击，富豪改持实物金条！密码学恐慌” against primary-source evidence.
 
 本次新增线索：
-- 国产安全大模型的最强扫地僧！跨越从发现到利用漏洞的天堑｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-07/doc-inkchqqu6695973.shtml
-- 热设计：3D 芯片时代的多维挑战｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-07/doc-inkchqqr3494263.shtml
-- 美的美享家冰箱新品场景智慧重构，引领行业迈入“真AI智能”冰箱时代｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-07/doc-inkchqqu6700445.shtml
+- 哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisah6496116.shtml
+- 中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcisac3378084.shtml
+- 95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisac3372842.shtml
+- 英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通｜网易科技｜https://www.163.com/dy/article/LDJA0GK805198CJN.html
+- 因担忧网络攻击，富豪改持实物金条！密码学恐慌｜网易科技｜https://www.163.com/dy/article/LDJAL78D0512B07B.html
+- OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
 
 今日热点方向：
-- AI 应用：AI动态（15 条，4 个来源）
-- 芯片/半导体：半导体供应链（5 条，2 个来源）
-- 机器人/具身智能：人形机器人与具身智能（5 条，2 个来源）
-- 新能源车/智能驾驶：新能源车与智能驾驶（3 条，2 个来源）
-- 太空与低空经济：太空与低空动态（2 条，2 个来源）
-- 科学前沿：科学前沿动态（2 条，2 个来源）
+- AI 应用：AI 应用与智能体（2 条，2 个来源）
+- 芯片/半导体：半导体供应链（1 条，1 个来源）
+- 机器人/具身智能：
+- 新能源车/智能驾驶：
+- 太空与低空经济：
+- 科学前沿：科学前沿动态（1 条，1 个来源）
 
 国际科技背景：
-1. OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’｜TechCrunch｜https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/
-2. This Open-Source Alternative Could Give NVIDIA's DLSS A Run For Its Money｜Yahoo News Technology｜https://tech.yahoo.com/gaming/articles/open-source-alternative-could-nvidias-000000918.html
-3. Attorney General Todd Blanche doesn’t think Nvidia committed any crimes｜TechCrunch｜https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/
-4. I asked AI to revamp my half marathon training plan. I ran my fastest race ever.｜Yahoo News Technology｜https://tech.yahoo.com/ai/article/i-asked-ai-to-revamp-my-half-marathon-training-plan-i-ran-my-fastest-race-ever-180000747.html
-5. How Google Maps Uses AI To Forecast Traffic｜Yahoo News Technology｜https://tech.yahoo.com/ai/gemini/articles/google-maps-uses-ai-forecast-211500289.html
+1. OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+2. Vitalik Buterin Sees Limited Risk of AI Breaking Cryptographic Systems｜Yahoo News Technology｜https://tech.yahoo.com/science/articles/vitalik-buterin-sees-limited-risk-160600167.html
+3. OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations｜TechCrunch｜https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
+4. Desperate to Catch Up on AI, Apple Mulls iOS App Store for AI Agents｜Yahoo News Technology｜https://tech.yahoo.com/ai/apple-intelligence/articles/desperate-catch-ai-apple-mulls-154435725.html
+5. Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low｜CNBC Technology｜https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html
 
 发稿前核验提示：
 官方来源、企业回应、数据口径、国际背景、可视化素材。
