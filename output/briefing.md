@@ -3,13 +3,13 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/8 01:34:21
+生成时间：2026/12/8 02:41:03
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 5 条｜国际 5 条
-延续跟踪线索：国内 0 条｜国际 2 条
+新增核心线索：国内 0 条｜国际 3 条
+延续跟踪线索：国内 5 条｜国际 5 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
@@ -39,12 +39,9 @@ ChenChen 今日 Briefing｜V3
    角度：Use researchers and facilities as reporting anchors, with the scientific mechanism, evidence and translational boundary, peer context and limitations clearly stated. For this item, test the claim behind “因担忧网络攻击，富豪改持实物金条！密码学恐慌” against primary-source evidence.
 
 本次新增线索：
-- 哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisah6496116.shtml
-- 中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcisac3378084.shtml
-- 95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisac3372842.shtml
-- 英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通｜网易科技｜https://www.163.com/dy/article/LDJA0GK805198CJN.html
-- 因担忧网络攻击，富豪改持实物金条！密码学恐慌｜网易科技｜https://www.163.com/dy/article/LDJAL78D0512B07B.html
-- OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+- AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html
+- Bridging frameworks: How HAIP 2.0 supports interoperability with the EU AI Act｜OECD AI Policy｜https://oecd.ai/en/wonk/bridging-frameworks-how-haip-2-0-supports-interoperability-with-the-eu-ai-act
+- Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street｜TechCrunch｜https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/
 
 今日热点方向：
 - AI 应用：AI 应用与智能体（2 条，2 个来源）
@@ -55,11 +52,11 @@ ChenChen 今日 Briefing｜V3
 - 科学前沿：科学前沿动态（1 条，1 个来源）
 
 国际科技背景：
-1. OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
-2. Vitalik Buterin Sees Limited Risk of AI Breaking Cryptographic Systems｜Yahoo News Technology｜https://tech.yahoo.com/science/articles/vitalik-buterin-sees-limited-risk-160600167.html
-3. OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations｜TechCrunch｜https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
-4. Desperate to Catch Up on AI, Apple Mulls iOS App Store for AI Agents｜Yahoo News Technology｜https://tech.yahoo.com/ai/apple-intelligence/articles/desperate-catch-ai-apple-mulls-154435725.html
-5. Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low｜CNBC Technology｜https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html
+1. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html
+2. Bridging frameworks: How HAIP 2.0 supports interoperability with the EU AI Act｜OECD AI Policy｜https://oecd.ai/en/wonk/bridging-frameworks-how-haip-2-0-supports-interoperability-with-the-eu-ai-act
+3. Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street｜TechCrunch｜https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/
+4. OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+5. OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations｜TechCrunch｜https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
 
 发稿前核验提示：
 官方来源、企业回应、数据口径、国际背景、可视化素材。

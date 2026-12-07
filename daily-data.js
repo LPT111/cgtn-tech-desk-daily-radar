@@ -1,64 +1,28 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-12-07T17:34:21.044Z",
+  "generatedAt": "2026-12-07T18:41:03.897Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-08",
   "changeSummary": {
-    "domesticNew": 5,
-    "globalNew": 5,
-    "domesticContinued": 0,
-    "globalContinued": 2,
-    "topNewDomestic": [
-      {
-        "title": "哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisah6496116.shtml"
-      },
-      {
-        "title": "中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcisac3378084.shtml"
-      },
-      {
-        "title": "95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisac3372842.shtml"
-      },
-      {
-        "title": "英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LDJA0GK805198CJN.html"
-      },
-      {
-        "title": "因担忧网络攻击，富豪改持实物金条！密码学恐慌",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LDJAL78D0512B07B.html"
-      }
-    ],
+    "domesticNew": 0,
+    "globalNew": 3,
+    "domesticContinued": 5,
+    "globalContinued": 5,
+    "topNewDomestic": [],
     "topNewGlobal": [
       {
-        "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-        "source": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/"
-      },
-      {
-        "title": "Vitalik Buterin Sees Limited Risk of AI Breaking Cryptographic Systems",
-        "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/science/articles/vitalik-buterin-sees-limited-risk-160600167.html"
-      },
-      {
-        "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
-      },
-      {
-        "title": "Desperate to Catch Up on AI, Apple Mulls iOS App Store for AI Agents",
-        "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/ai/apple-intelligence/articles/desperate-catch-ai-apple-mulls-154435725.html"
-      },
-      {
-        "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
+        "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
         "source": "CNBC Technology",
-        "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html"
+        "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html"
+      },
+      {
+        "title": "Bridging frameworks: How HAIP 2.0 supports interoperability with the EU AI Act",
+        "source": "OECD AI Policy",
+        "url": "https://oecd.ai/en/wonk/bridging-frameworks-how-haip-2-0-supports-interoperability-with-the-eu-ai-act"
+      },
+      {
+        "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+        "source": "TechCrunch",
+        "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/"
       }
     ],
     "hasPrevious": true
@@ -68,7 +32,7 @@ window.CHENCHEN_DAILY_DATA = {
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
     "domesticRejected": 895,
-    "globalRejected": 893,
+    "globalRejected": 892,
     "targets": {
       "classificationValidationRate": ">90%",
       "globalWhitelistRate": ">85%",
@@ -82,13 +46,8 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 30,
+  "successSources": 31,
   "failedSources": [
-    {
-      "name": "快科技-科学",
-      "error": "This operation was aborted",
-      "optional": false
-    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
@@ -111,11 +70,6 @@ window.CHENCHEN_DAILY_DATA = {
     }
   ],
   "failures": [
-    {
-      "name": "快科技-科学",
-      "error": "This operation was aborted",
-      "optional": false
-    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
@@ -170,8 +124,7 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
@@ -391,11 +344,11 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "itemsSeen": 1509,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 233,
-  "itemsAfterDedupe": 177,
+  "itemsAfterRelevantFilter": 225,
+  "itemsAfterDedupe": 171,
   "todayItemsSeen": 5,
   "suspectedItemsSeen": 14,
-  "skippedNonToday": 158,
+  "skippedNonToday": 152,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
@@ -429,8 +382,7 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
@@ -803,11 +755,6 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "domesticFailedSources": [
     {
-      "name": "快科技-科学",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
@@ -854,7 +801,7 @@ window.CHENCHEN_DAILY_DATA = {
   "globalSuccessSources": 17,
   "globalItemsSeen": 975,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 177,
+  "globalItemsAfterRelevantFilter": 176,
   "topics": [
     {
       "topic": "AI 应用与智能体",
@@ -970,7 +917,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1038,7 +985,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1106,7 +1053,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1174,7 +1121,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1242,7 +1189,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "因担忧网络攻击，富豪改持实物金条！密码学恐慌"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     }
   ],
   "suspectedLeads": [
@@ -1784,73 +1731,6 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "机器人的技能点，怎么点？",
-      "summary": "机器人能否规模化落地，既取决于它能够创造多少岗位价值，也受到节拍、泛化能力、算力和部署成本的制约。逐际动力提出的机器人净值RNV和“技能产线”，为衡量机器人的商业价值和探索规模化应用提供了新的思路。",
-      "source": "观察者网-产业科技",
-      "sources": [
-        "观察者网-产业科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.guancha.cn/kegongliliang/2026_12_04_911116.shtml",
-      "sourceUrls": [
-        "https://www.guancha.cn/kegongliliang/2026_12_04_911116.shtml"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "机器人",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 90,
-      "keywords": "robotics, embodied intelligence and smart manufacturing",
-      "priority": 4,
-      "score": 130,
-      "reporterScore": 136,
-      "scoreBreakdown": {
-        "hardTech": 90,
-        "today": -10,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 8,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 98
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": true,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Assess the robotics value chain through production scale and real industrial adoption, including components, cost, reliability and export potential. For this item, test the claim behind “机器人的技能点，怎么点？” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "机器人动态",
-      "rawText": "机器人能否规模化落地，既取决于它能够创造多少岗位价值，也受到节拍、泛化能力、算力和部署成本的制约。逐际动力提出的机器人净值RNV和“技能产线”，为衡量机器人的商业价值和探索规模化应用提供了新的思路。",
-      "relatedTitles": [
-        "机器人的技能点，怎么点？"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "印度也在拼AI算力，但面临一个意想不到的难题",
       "summary": "印度的AI雄心最终将如何被评价，不仅取决于它能建设多大规模的算力基础设施，也取决于它能否以负责任的方式管理维持这些设施运行所需的资源。",
       "source": "观察者网-产业科技",
@@ -2183,9 +2063,172 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "后AI时代最重要的问题"
       ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "机器人的技能点，怎么点？",
+      "summary": "机器人能否规模化落地，既取决于它能够创造多少岗位价值，也受到节拍、泛化能力、算力和部署成本的制约。逐际动力提出的机器人净值RNV和“技能产线”，为衡量机器人的商业价值和探索规模化应用提供了新的思路。",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/kegongliliang/2026_12_04_911116.shtml",
+      "sourceUrls": [
+        "https://www.guancha.cn/kegongliliang/2026_12_04_911116.shtml"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "机器人",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "robotics, embodied intelligence and smart manufacturing",
+      "priority": 4,
+      "score": 120,
+      "reporterScore": 126,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 12,
+        "cgtFocus": 0,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 98
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": true,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Assess the robotics value chain through production scale and real industrial adoption, including components, cost, reliability and export potential. For this item, test the claim behind “机器人的技能点，怎么点？” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "机器人动态",
+      "rawText": "机器人能否规模化落地，既取决于它能够创造多少岗位价值，也受到节拍、泛化能力、算力和部署成本的制约。逐际动力提出的机器人净值RNV和“技能产线”，为衡量机器人的商业价值和探索规模化应用提供了新的思路。",
+      "relatedTitles": [
+        "机器人的技能点，怎么点？"
+      ]
     }
   ],
   "globalLeads": [
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+      "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+      "publishedAt": "Mon, 07 Dec 2026 18:00:00 GMT",
+      "date": "2026-12-07",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 85,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “AMD is under scrutiny over China, but analysts say it’s not another Nvid” against primary-source evidence.",
+      "priority": 5,
+      "score": 158,
+      "reporterScore": 166,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Bridging frameworks: How HAIP 2.0 supports interoperability with the EU AI Act",
+      "summary": "Dec 7 (Reuters) - Nvidia, Microsoft and OpenAI are forming a consortium to help users exchange data between different artificial intelligence agents, Bloomberg News reported on Mon",
+      "source": "OECD AI Policy",
+      "url": "https://oecd.ai/en/wonk/bridging-frameworks-how-haip-2-0-supports-interoperability-with-the-eu-ai-act",
+      "publishedAt": "2026-12-08",
+      "date": "2026-12-08",
+      "region": "Global",
+      "category": "监管与安全",
+      "classificationConfidence": 0.79,
+      "hardTechPriority": 100,
+      "globalWhitelistScore": 75,
+      "keywords": "technology policy, AI governance, safety and standards",
+      "relevanceToChina": "high",
+      "cgtAngle": "Explain the rule, the implementation mechanism and the consequences for technology policy, AI governance, safety and standards, rather than repeating official language. For this item, test the claim behind “Bridging frameworks: How HAIP 2.0 supports interoperability with the EU ” against primary-source evidence.",
+      "priority": 5,
+      "score": 165,
+      "reporterScore": 165,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 100,
+        "reporterScore": 115
+      },
+      "status": "confirmed_today",
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
+      "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+      "publishedAt": "Mon, 07 Dec 2026 18:37:57 +0000",
+      "date": "2026-12-07",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.63,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wa” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": true
+    },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
@@ -2216,39 +2259,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 95
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Vitalik Buterin Sees Limited Risk of AI Breaking Cryptographic Systems",
-      "summary": "Ethereum (CRYPTO: $ETH) co-founder Vitalik Buterin expects advances in artificial intelligence to weaken existing c...",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/science/articles/vitalik-buterin-sees-limited-risk-160600167.html",
-      "publishedAt": "2026-12-08",
-      "date": "2026-12-08",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 70,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Vitalik Buterin Sees Limited Risk of AI Breaking Cryptographic Systems” against primary-source evidence.",
-      "priority": 5,
-      "score": 146,
-      "reporterScore": 146,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -2280,71 +2291,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 95
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Desperate to Catch Up on AI, Apple Mulls iOS App Store for AI Agents",
-      "summary": "Apps downloaded from the special store would bring their own AI agents.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/ai/apple-intelligence/articles/desperate-catch-ai-apple-mulls-154435725.html",
-      "publishedAt": "2026-12-07",
-      "date": "2026-12-07",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Desperate to Catch Up on AI, Apple Mulls iOS App Store for AI Agents” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
-      "summary": "U.S. stocks start near round-the-clock trading amid pockets of volatility.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
-      "publishedAt": "Mon, 07 Dec 2026 11:38:17 GMT",
-      "date": "2026-12-07",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -2365,6 +2312,38 @@ window.CHENCHEN_DAILY_DATA = {
       "priority": 5,
       "score": 144,
       "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
+      "summary": "U.S. stocks start near round-the-clock trading amid pockets of volatility.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
+      "publishedAt": "Mon, 07 Dec 2026 11:38:17 GMT",
+      "date": "2026-12-07",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
       "reporterSignals": {
         "primary": false,
         "visual": false,
@@ -2411,8 +2390,8 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-08｜V3\n生成时间：2026/12/8 01:34:21\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2484｜确认今日 5｜国际背景 7\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 5 条｜国际 5 条\n延续跟踪线索：国内 0 条｜国际 2 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-08] 哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%\n   新浪科技｜2026-12-08｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisah6496116.shtml\n   报道角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%” against primary-source evidence.\n\n2. [2026-12-08] 中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言\n   新浪科技｜2026-12-08｜https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcisac3378084.shtml\n   报道角度：Explain the finding in plain language, clarify the evidence and uncertainty, and connect the scientific mechanism, evidence and translational boundary to China’s wider innovation capacity. For this item, test the claim behind “中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言” against primary-source evidence.\n\n3. [2026-12-08] 95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%\n   新浪科技｜2026-12-08｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisac3372842.shtml\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%” against primary-source evidence.\n\n4. [2026-12-08] 英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通\n   网易科技｜2026-12-08｜https://www.163.com/dy/article/LDJA0GK805198CJN.html\n   报道角度：Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通” against primary-source evidence.\n\n5. [2026-12-08] 因担忧网络攻击，富豪改持实物金条！密码学恐慌\n   网易科技｜2026-12-08｜https://www.163.com/dy/article/LDJAL78D0512B07B.html\n   报道角度：Use researchers and facilities as reporting anchors, with the scientific mechanism, evidence and translational boundary, peer context and limitations clearly stated. For this item, test the claim behind “因担忧网络攻击，富豪改持实物金条！密码学恐慌” against primary-source evidence.\n\n本次新增线索：\n- 哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisah6496116.shtml\n- 中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcisac3378084.shtml\n- 95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisac3372842.shtml\n- 英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通｜网易科技｜https://www.163.com/dy/article/LDJA0GK805198CJN.html\n- 因担忧网络攻击，富豪改持实物金条！密码学恐慌｜网易科技｜https://www.163.com/dy/article/LDJAL78D0512B07B.html\n- OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，2 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n2. Vitalik Buterin Sees Limited Risk of AI Breaking Cryptographic Systems｜Yahoo News Technology｜https://tech.yahoo.com/science/articles/vitalik-buterin-sees-limited-risk-160600167.html\n3. OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations｜TechCrunch｜https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/\n4. Desperate to Catch Up on AI, Apple Mulls iOS App Store for AI Agents｜Yahoo News Technology｜https://tech.yahoo.com/ai/apple-intelligence/articles/desperate-catch-ai-apple-mulls-154435725.html\n5. Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low｜CNBC Technology｜https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-08｜V3\n生成时间：2026/12/8 01:34:21\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2484｜确认今日 5｜国际背景 7\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 5 条｜国际 5 条\n延续跟踪线索：国内 0 条｜国际 2 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-08] 哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%\n   新浪科技｜2026-12-08｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisah6496116.shtml\n   报道角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%” against primary-source evidence.\n\n2. [2026-12-08] 中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言\n   新浪科技｜2026-12-08｜https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcisac3378084.shtml\n   报道角度：Explain the finding in plain language, clarify the evidence and uncertainty, and connect the scientific mechanism, evidence and translational boundary to China’s wider innovation capacity. For this item, test the claim behind “中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言” against primary-source evidence.\n\n3. [2026-12-08] 95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%\n   新浪科技｜2026-12-08｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisac3372842.shtml\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%” against primary-source evidence.\n\n4. [2026-12-08] 英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通\n   网易科技｜2026-12-08｜https://www.163.com/dy/article/LDJA0GK805198CJN.html\n   报道角度：Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通” against primary-source evidence.\n\n5. [2026-12-08] 因担忧网络攻击，富豪改持实物金条！密码学恐慌\n   网易科技｜2026-12-08｜https://www.163.com/dy/article/LDJAL78D0512B07B.html\n   报道角度：Use researchers and facilities as reporting anchors, with the scientific mechanism, evidence and translational boundary, peer context and limitations clearly stated. For this item, test the claim behind “因担忧网络攻击，富豪改持实物金条！密码学恐慌” against primary-source evidence.\n\n本次新增线索：\n- 哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisah6496116.shtml\n- 中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcisac3378084.shtml\n- 95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisac3372842.shtml\n- 英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通｜网易科技｜https://www.163.com/dy/article/LDJA0GK805198CJN.html\n- 因担忧网络攻击，富豪改持实物金条！密码学恐慌｜网易科技｜https://www.163.com/dy/article/LDJAL78D0512B07B.html\n- OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，2 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n2. Vitalik Buterin Sees Limited Risk of AI Breaking Cryptographic Systems｜Yahoo News Technology｜https://tech.yahoo.com/science/articles/vitalik-buterin-sees-limited-risk-160600167.html\n3. OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations｜TechCrunch｜https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/\n4. Desperate to Catch Up on AI, Apple Mulls iOS App Store for AI Agents｜Yahoo News Technology｜https://tech.yahoo.com/ai/apple-intelligence/articles/desperate-catch-ai-apple-mulls-154435725.html\n5. Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low｜CNBC Technology｜https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-08｜生成时间：2026/12/8 01:34:21｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2484｜确认今日 5｜国际背景 7</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 5 条｜国际 5 条<br>延续跟踪线索：国内 0 条｜国际 2 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-08] 哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%</strong>\n      <span>新浪科技｜2026-12-08｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisah6496116.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-08] 中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言</strong>\n      <span>新浪科技｜2026-12-08｜<a href=\"https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcisac3378084.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：178｜需核验来源</span>\n      <p>报道角度：Explain the finding in plain language, clarify the evidence and uncertainty, and connect the scientific mechanism, evidence and translational boundary to China’s wider innovation capacity. For this item, test the claim behind “中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-08] 95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%</strong>\n      <span>新浪科技｜2026-12-08｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisac3372842.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：172｜需核验来源</span>\n      <p>报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-08] 英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通</strong>\n      <span>网易科技｜2026-12-08｜<a href=\"https://www.163.com/dy/article/LDJA0GK805198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：155｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-08] 因担忧网络攻击，富豪改持实物金条！密码学恐慌</strong>\n      <span>网易科技｜2026-12-08｜<a href=\"https://www.163.com/dy/article/LDJAL78D0512B07B.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：145｜需核验来源</span>\n      <p>报道角度：Use researchers and facilities as reporting anchors, with the scientific mechanism, evidence and translational boundary, peer context and limitations clearly stated. For this item, test the claim behind “因担忧网络攻击，富豪改持实物金条！密码学恐慌” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. OpenAI’s chief scientist: “We must establish a stopping point”</strong>\n      <span>时间：Mon, 07 Dec 2026 11:21:08 +0000｜来源：MIT Technology Review｜<a href=\"https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OpenAI’s chief scientist: “We must establish a stopping point”” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Vitalik Buterin Sees Limited Risk of AI Breaking Cryptographic Systems</strong>\n      <span>时间：2026-12-08｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/science/articles/vitalik-buterin-sees-limited-risk-160600167.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Vitalik Buterin Sees Limited Risk of AI Breaking Cryptographic Systems” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations</strong>\n      <span>时间：Mon, 07 Dec 2026 15:47:33 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “OpenAI moves to dismiss school shooting lawsuits after judge rejects bid” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Desperate to Catch Up on AI, Apple Mulls iOS App Store for AI Agents</strong>\n      <span>时间：2026-12-07｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/apple-intelligence/articles/desperate-catch-ai-apple-mulls-154435725.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Desperate to Catch Up on AI, Apple Mulls iOS App Store for AI Agents” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low</strong>\n      <span>时间：Mon, 07 Dec 2026 11:38:17 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/8 01:34:21\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 5 条｜国际 5 条\n延续跟踪线索：国内 0 条｜国际 2 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-08] 哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisah6496116.shtml\n   角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%” against primary-source evidence.\n\n2. [2026-12-08] 中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcisac3378084.shtml\n   角度：Explain the finding in plain language, clarify the evidence and uncertainty, and connect the scientific mechanism, evidence and translational boundary to China’s wider innovation capacity. For this item, test the claim behind “中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言” against primary-source evidence.\n\n3. [2026-12-08] 95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisac3372842.shtml\n   角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%” against primary-source evidence.\n\n4. [2026-12-08] 英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDJA0GK805198CJN.html\n   角度：Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通” against primary-source evidence.\n\n5. [2026-12-08] 因担忧网络攻击，富豪改持实物金条！密码学恐慌\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDJAL78D0512B07B.html\n   角度：Use researchers and facilities as reporting anchors, with the scientific mechanism, evidence and translational boundary, peer context and limitations clearly stated. For this item, test the claim behind “因担忧网络攻击，富豪改持实物金条！密码学恐慌” against primary-source evidence.\n\n本次新增线索：\n- 哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisah6496116.shtml\n- 中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcisac3378084.shtml\n- 95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisac3372842.shtml\n- 英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通｜网易科技｜https://www.163.com/dy/article/LDJA0GK805198CJN.html\n- 因担忧网络攻击，富豪改持实物金条！密码学恐慌｜网易科技｜https://www.163.com/dy/article/LDJAL78D0512B07B.html\n- OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，2 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n国际科技背景：\n1. OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n2. Vitalik Buterin Sees Limited Risk of AI Breaking Cryptographic Systems｜Yahoo News Technology｜https://tech.yahoo.com/science/articles/vitalik-buterin-sees-limited-risk-160600167.html\n3. OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations｜TechCrunch｜https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/\n4. Desperate to Catch Up on AI, Apple Mulls iOS App Store for AI Agents｜Yahoo News Technology｜https://tech.yahoo.com/ai/apple-intelligence/articles/desperate-catch-ai-apple-mulls-154435725.html\n5. Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low｜CNBC Technology｜https://www.cnbc.com/2026/12/07/tech-trade-volatility-nvidia-falls-bitcoin-bounces-after-nearing-three-year-low.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-08｜V3\n生成时间：2026/12/8 02:41:03\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2484｜确认今日 5｜国际背景 8\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 3 条\n延续跟踪线索：国内 5 条｜国际 5 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-08] 哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%\n   新浪科技｜2026-12-08｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisah6496116.shtml\n   报道角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%” against primary-source evidence.\n\n2. [2026-12-08] 中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言\n   新浪科技｜2026-12-08｜https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcisac3378084.shtml\n   报道角度：Explain the finding in plain language, clarify the evidence and uncertainty, and connect the scientific mechanism, evidence and translational boundary to China’s wider innovation capacity. For this item, test the claim behind “中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言” against primary-source evidence.\n\n3. [2026-12-08] 95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%\n   新浪科技｜2026-12-08｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisac3372842.shtml\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%” against primary-source evidence.\n\n4. [2026-12-08] 英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通\n   网易科技｜2026-12-08｜https://www.163.com/dy/article/LDJA0GK805198CJN.html\n   报道角度：Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通” against primary-source evidence.\n\n5. [2026-12-08] 因担忧网络攻击，富豪改持实物金条！密码学恐慌\n   网易科技｜2026-12-08｜https://www.163.com/dy/article/LDJAL78D0512B07B.html\n   报道角度：Use researchers and facilities as reporting anchors, with the scientific mechanism, evidence and translational boundary, peer context and limitations clearly stated. For this item, test the claim behind “因担忧网络攻击，富豪改持实物金条！密码学恐慌” against primary-source evidence.\n\n本次新增线索：\n- AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n- Bridging frameworks: How HAIP 2.0 supports interoperability with the EU AI Act｜OECD AI Policy｜https://oecd.ai/en/wonk/bridging-frameworks-how-haip-2-0-supports-interoperability-with-the-eu-ai-act\n- Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street｜TechCrunch｜https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，2 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n2. Bridging frameworks: How HAIP 2.0 supports interoperability with the EU AI Act｜OECD AI Policy｜https://oecd.ai/en/wonk/bridging-frameworks-how-haip-2-0-supports-interoperability-with-the-eu-ai-act\n3. Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street｜TechCrunch｜https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/\n4. OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n5. OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations｜TechCrunch｜https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-08｜V3\n生成时间：2026/12/8 02:41:03\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2484｜确认今日 5｜国际背景 8\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 3 条\n延续跟踪线索：国内 5 条｜国际 5 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-08] 哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%\n   新浪科技｜2026-12-08｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisah6496116.shtml\n   报道角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%” against primary-source evidence.\n\n2. [2026-12-08] 中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言\n   新浪科技｜2026-12-08｜https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcisac3378084.shtml\n   报道角度：Explain the finding in plain language, clarify the evidence and uncertainty, and connect the scientific mechanism, evidence and translational boundary to China’s wider innovation capacity. For this item, test the claim behind “中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言” against primary-source evidence.\n\n3. [2026-12-08] 95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%\n   新浪科技｜2026-12-08｜https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisac3372842.shtml\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%” against primary-source evidence.\n\n4. [2026-12-08] 英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通\n   网易科技｜2026-12-08｜https://www.163.com/dy/article/LDJA0GK805198CJN.html\n   报道角度：Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通” against primary-source evidence.\n\n5. [2026-12-08] 因担忧网络攻击，富豪改持实物金条！密码学恐慌\n   网易科技｜2026-12-08｜https://www.163.com/dy/article/LDJAL78D0512B07B.html\n   报道角度：Use researchers and facilities as reporting anchors, with the scientific mechanism, evidence and translational boundary, peer context and limitations clearly stated. For this item, test the claim behind “因担忧网络攻击，富豪改持实物金条！密码学恐慌” against primary-source evidence.\n\n本次新增线索：\n- AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n- Bridging frameworks: How HAIP 2.0 supports interoperability with the EU AI Act｜OECD AI Policy｜https://oecd.ai/en/wonk/bridging-frameworks-how-haip-2-0-supports-interoperability-with-the-eu-ai-act\n- Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street｜TechCrunch｜https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，2 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n2. Bridging frameworks: How HAIP 2.0 supports interoperability with the EU AI Act｜OECD AI Policy｜https://oecd.ai/en/wonk/bridging-frameworks-how-haip-2-0-supports-interoperability-with-the-eu-ai-act\n3. Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street｜TechCrunch｜https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/\n4. OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n5. OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations｜TechCrunch｜https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-08｜生成时间：2026/12/8 02:41:03｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2484｜确认今日 5｜国际背景 8</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 3 条<br>延续跟踪线索：国内 5 条｜国际 5 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-08] 哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%</strong>\n      <span>新浪科技｜2026-12-08｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisah6496116.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-08] 中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言</strong>\n      <span>新浪科技｜2026-12-08｜<a href=\"https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcisac3378084.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：178｜需核验来源</span>\n      <p>报道角度：Explain the finding in plain language, clarify the evidence and uncertainty, and connect the scientific mechanism, evidence and translational boundary to China’s wider innovation capacity. For this item, test the claim behind “中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-08] 95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%</strong>\n      <span>新浪科技｜2026-12-08｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisac3372842.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：172｜需核验来源</span>\n      <p>报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-08] 英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通</strong>\n      <span>网易科技｜2026-12-08｜<a href=\"https://www.163.com/dy/article/LDJA0GK805198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：155｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-08] 因担忧网络攻击，富豪改持实物金条！密码学恐慌</strong>\n      <span>网易科技｜2026-12-08｜<a href=\"https://www.163.com/dy/article/LDJAL78D0512B07B.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：145｜需核验来源</span>\n      <p>报道角度：Use researchers and facilities as reporting anchors, with the scientific mechanism, evidence and translational boundary, peer context and limitations clearly stated. For this item, test the claim behind “因担忧网络攻击，富豪改持实物金条！密码学恐慌” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. AMD is under scrutiny over China, but analysts say it’s not another Nvidia</strong>\n      <span>时间：Mon, 07 Dec 2026 18:00:00 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “AMD is under scrutiny over China, but analysts say it’s not another Nvid” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Bridging frameworks: How HAIP 2.0 supports interoperability with the EU AI Act</strong>\n      <span>时间：2026-12-08｜来源：OECD AI Policy｜<a href=\"https://oecd.ai/en/wonk/bridging-frameworks-how-haip-2-0-supports-interoperability-with-the-eu-ai-act\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Explain the rule, the implementation mechanism and the consequences for technology policy, AI governance, safety and standards, rather than repeating official language. For this item, test the claim behind “Bridging frameworks: How HAIP 2.0 supports interoperability with the EU ” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street</strong>\n      <span>时间：Mon, 07 Dec 2026 18:37:57 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wa” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. OpenAI’s chief scientist: “We must establish a stopping point”</strong>\n      <span>时间：Mon, 07 Dec 2026 11:21:08 +0000｜来源：MIT Technology Review｜<a href=\"https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OpenAI’s chief scientist: “We must establish a stopping point”” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations</strong>\n      <span>时间：Mon, 07 Dec 2026 15:47:33 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “OpenAI moves to dismiss school shooting lawsuits after judge rejects bid” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/8 02:41:03\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 3 条\n延续跟踪线索：国内 5 条｜国际 5 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-08] 哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisah6496116.shtml\n   角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%” against primary-source evidence.\n\n2. [2026-12-08] 中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/discovery/2026-12-08/doc-inkcisac3378084.shtml\n   角度：Explain the finding in plain language, clarify the evidence and uncertainty, and connect the scientific mechanism, evidence and translational boundary to China’s wider innovation capacity. For this item, test the claim behind “中国女科学家黄燕萍登上《自然》年度十大人物！耗时17年 终于证实半世纪前的预言” against primary-source evidence.\n\n3. [2026-12-08] 95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-08/doc-inkcisac3372842.shtml\n   角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “95岁张忠谋复盘台积电崛起：靠一个承诺 做到全球市场份额75%” against primary-source evidence.\n\n4. [2026-12-08] 英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDJA0GK805198CJN.html\n   角度：Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “英伟达、微软、OpenAI联手组建联盟 推进AI智能体互通” against primary-source evidence.\n\n5. [2026-12-08] 因担忧网络攻击，富豪改持实物金条！密码学恐慌\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDJAL78D0512B07B.html\n   角度：Use researchers and facilities as reporting anchors, with the scientific mechanism, evidence and translational boundary, peer context and limitations clearly stated. For this item, test the claim behind “因担忧网络攻击，富豪改持实物金条！密码学恐慌” against primary-source evidence.\n\n本次新增线索：\n- AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n- Bridging frameworks: How HAIP 2.0 supports interoperability with the EU AI Act｜OECD AI Policy｜https://oecd.ai/en/wonk/bridging-frameworks-how-haip-2-0-supports-interoperability-with-the-eu-ai-act\n- Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street｜TechCrunch｜https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，2 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n国际科技背景：\n1. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n2. Bridging frameworks: How HAIP 2.0 supports interoperability with the EU AI Act｜OECD AI Policy｜https://oecd.ai/en/wonk/bridging-frameworks-how-haip-2-0-supports-interoperability-with-the-eu-ai-act\n3. Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street｜TechCrunch｜https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/\n4. OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/\n5. OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations｜TechCrunch｜https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
