@@ -1,14 +1,14 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/8 02:41:03
+生成时间：2026/12/8 03:47:43
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 0 条｜国际 3 条
-延续跟踪线索：国内 5 条｜国际 5 条
-本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
+新增核心线索：国内 0 条｜国际 0 条
+延续跟踪线索：国内 5 条｜国际 8 条
+本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。
 
 最值得关注：
 1. [2026-12-08] 哈佛研究揭开AI付费真相：美国仅2.9%用户掏钱 ChatGPT一年留存率仅45%
@@ -37,9 +37,7 @@ ChenChen 今日 Briefing｜V3
    角度：Use researchers and facilities as reporting anchors, with the scientific mechanism, evidence and translational boundary, peer context and limitations clearly stated. For this item, test the claim behind “因担忧网络攻击，富豪改持实物金条！密码学恐慌” against primary-source evidence.
 
 本次新增线索：
-- AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html
-- Bridging frameworks: How HAIP 2.0 supports interoperability with the EU AI Act｜OECD AI Policy｜https://oecd.ai/en/wonk/bridging-frameworks-how-haip-2-0-supports-interoperability-with-the-eu-ai-act
-- Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street｜TechCrunch｜https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/
+- 暂无新增核心线索。
 
 今日热点方向：
 - AI 应用：AI 应用与智能体（2 条，2 个来源）
@@ -52,8 +50,8 @@ ChenChen 今日 Briefing｜V3
 国际科技背景：
 1. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html
 2. Bridging frameworks: How HAIP 2.0 supports interoperability with the EU AI Act｜OECD AI Policy｜https://oecd.ai/en/wonk/bridging-frameworks-how-haip-2-0-supports-interoperability-with-the-eu-ai-act
-3. Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street｜TechCrunch｜https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/
-4. OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+3. OpenAI’s chief scientist: “We must establish a stopping point”｜MIT Technology Review｜https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/
+4. Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street｜TechCrunch｜https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/
 5. OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations｜TechCrunch｜https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/
 
 发稿前核验提示：
