@@ -1,13 +1,13 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/9 01:12:18
+生成时间：2026/12/9 01:47:49
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 2 条｜国际 6 条
-延续跟踪线索：国内 0 条｜国际 7 条
+新增核心线索：国内 0 条｜国际 1 条
+延续跟踪线索：国内 2 条｜国际 13 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
@@ -22,12 +22,7 @@ ChenChen 今日 Briefing｜V3
    角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.
 
 本次新增线索：
-- 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml
-- 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml
-- US charges three men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/
-- An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/
-- 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html
-- Nvidia keeps finding out about chip diversion from journalists｜TechCrunch｜https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/
+- Fortnite maker Epic is ‘all in on AI,’ CEO Tim Sweeney says after artwork backlash｜Yahoo News Technology｜https://tech.yahoo.com/gaming/articles/fortnite-maker-epic-ai-ceo-170015354.html
 
 今日热点方向：
 - AI 应用：
@@ -39,10 +34,10 @@ ChenChen 今日 Briefing｜V3
 
 国际科技背景：
 1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up｜TechCrunch｜https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/
-2. US charges three men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/
-3. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/
-4. 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html
-5. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html
+2. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html
+3. US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/
+4. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/
+5. 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html
 
 发稿前核验提示：
 官方来源、企业回应、数据口径、国际背景、可视化素材。

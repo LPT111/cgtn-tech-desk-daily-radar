@@ -1,49 +1,18 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-12-08T17:12:18.888Z",
+  "generatedAt": "2026-12-08T17:47:49.749Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-09",
   "changeSummary": {
-    "domesticNew": 2,
-    "globalNew": 6,
-    "domesticContinued": 0,
-    "globalContinued": 7,
-    "topNewDomestic": [
-      {
-        "title": "低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml"
-      },
-      {
-        "title": "比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml"
-      }
-    ],
+    "domesticNew": 0,
+    "globalNew": 1,
+    "domesticContinued": 2,
+    "globalContinued": 13,
+    "topNewDomestic": [],
     "topNewGlobal": [
       {
-        "title": "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/"
-      },
-      {
-        "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-        "source": "WIRED Business",
-        "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
-      },
-      {
-        "title": "270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models",
+        "title": "Fortnite maker Epic is ‘all in on AI,’ CEO Tim Sweeney says after artwork backlash",
         "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html"
-      },
-      {
-        "title": "Nvidia keeps finding out about chip diversion from journalists",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/"
-      },
-      {
-        "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/"
+        "url": "https://tech.yahoo.com/gaming/articles/fortnite-maker-epic-ai-ceo-170015354.html"
       }
     ],
     "hasPrevious": true
@@ -53,7 +22,7 @@ window.CHENCHEN_DAILY_DATA = {
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
     "domesticRejected": 898,
-    "globalRejected": 887,
+    "globalRejected": 886,
     "targets": {
       "classificationValidationRate": ">90%",
       "globalWhitelistRate": ">85%",
@@ -711,7 +680,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "CNBC Technology",
       "tier": "international",
-      "parsed": 28,
+      "parsed": 29,
       "failed": false,
       "optional": false
     },
@@ -820,9 +789,9 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "globalSourcesChecked": 21,
   "globalSuccessSources": 17,
-  "globalItemsSeen": 977,
+  "globalItemsSeen": 978,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 180,
+  "globalItemsAfterRelevantFilter": 183,
   "topics": [
     {
       "topic": "新能源车与智能驾驶",
@@ -914,7 +883,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -982,7 +951,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     }
   ],
   "suspectedLeads": [
@@ -1182,7 +1151,7 @@ window.CHENCHEN_DAILY_DATA = {
       "angle": "Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前” against primary-source evidence.",
       "status": "suspected_today",
       "matchedTopic": "AI 应用与智能体",
-      "rawText": "MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前排围观！MEET2027报名通道正式开启，首批重磅嘉宾已就位 量子位 2026-10-30 MEET2027 量子位2026人工智能年度榜单，正式启动！ 报名通道已开启，欢迎参与！ 量子位 2026-09-16 MEET2027 量子位「MEET2027智能未来大会」启动！年度榜单征集进行中 今年12月，北京，MEET2027智能未来大会！ 量子位 2026-09-11 MEET2027 热门文章 百度无人车搞出“黑客帝国”！世界模型实时推演全局，跑一天抵三年 抢跑DeepSeek！硅谷华人把下一代Agent Harness造出来了！？ 资本正在撤离“世界模型” Linux内核被挖出948个漏洞！OpenAI花120万美元找到的 99.4%登顶全球第一！这个中国AI师承世界冠军",
+      "rawText": "MEET2027 量子位2026人工智能年度榜单，正式启动！ 报名通道已开启，欢迎参与！ 量子位 2026-09-16 MEET2027 量子位「MEET2027智能未来大会」启动！年度榜单征集进行中 今年12月，北京，MEET2027智能未来大会！ 量子位 2026-09-11 MEET2027 热门文章 刚刚，Hinton发了首篇RSI论文 限时28天！OpenAI承诺没新功能就重置，网友：只想要Opus OpenAI一夜甩出722篇数学论文！黎曼霍奇BSD全上阵，数学家：读不过来 刚刚，诺贝尔奖颁给光遗传学！ 特斯拉FSD，在欧洲被打回原形",
       "relatedTitles": [
         "MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前排围观！MEET2027报名通道正式开启"
       ]
@@ -1199,6 +1168,7 @@ window.CHENCHEN_DAILY_DATA = {
       "url": "https://www.qbitai.com/tag/%e7%ba%b8%e9%b8%a2ai%e5%bf%97%e6%84%bf%e5%a1%ab%e6%8a%a5%e5%8a%a9%e7%90%86",
       "sourceUrls": [
         "https://www.qbitai.com/tag/%e7%ba%b8%e9%b8%a2ai%e5%bf%97%e6%84%bf%e5%a1%ab%e6%8a%a5%e5%8a%a9%e7%90%86",
+        "https://www.qbitai.com/tag/omai%e8%81%94%e6%b1%87",
         "https://www.qbitai.com/tag/%e8%85%be%e5%86%b2%e7%a7%91%e5%ad%a6%e5%ae%b6%e8%ae%ba%e5%9d%9b",
         "https://www.qbitai.com/tag/loopbench"
       ],
@@ -1254,7 +1224,7 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "纸鸢AI志愿填报助理 高考志愿填报进入AI助理时代：一个AI如何串起升学规划全流程？ 20万用户验证、覆盖29省招录库 邓思邈 2分钟前 Agent 纸鸢AI志愿填报助理 高考志愿 热门文章 密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证 刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了 黄仁勋缺席GTC，英伟达照样放开源大招：旗舰开源模型更新，主攻Coding和Agent 阶跃发布全新旗舰Step 5，1T以下全球第一！5块钱直出《饥饿游戏》宣传片 豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样",
       "relatedTitles": [
         "纸鸢AI志愿填报助理",
-        "腾冲科学家论坛"
+        "OmAI联汇"
       ]
     },
     {
@@ -1896,8 +1866,40 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "US charges three men with diverting Nvidia GPUs to sell to Megaspeed",
-      "summary": "The men are charged with violating the Export Control Reform Act, conspiracy to smuggle goods, and conspiracy to defraud the United States.",
+      "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+      "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
+      "publishedAt": "Mon, 07 Dec 2026 19:34:51 GMT",
+      "date": "2026-12-07",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 85,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “AMD is under scrutiny over China, but analysts say it’s not another Nvid” against primary-source evidence.",
+      "priority": 5,
+      "score": 158,
+      "reporterScore": 166,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+      "summary": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
       "publishedAt": "Tue, 08 Dec 2026 17:00:38 +0000",
@@ -1909,7 +1911,7 @@ window.CHENCHEN_DAILY_DATA = {
       "globalWhitelistScore": 75,
       "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
       "relevanceToChina": "high",
-      "cgtAngle": "Report beyond the announcement: verify yield, scale, customers and how AI-compute demand and domestic alternatives affects industrial resilience. For this item, test the claim behind “US charges three men with diverting Nvidia GPUs to sell to Megaspeed” against primary-source evidence.",
+      "cgtAngle": "Use AI-compute demand and domestic alternatives as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed” against primary-source evidence.",
       "priority": 5,
       "score": 157,
       "reporterScore": 165,
@@ -1924,7 +1926,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 105
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -1956,7 +1958,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 105
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -1988,36 +1990,68 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 118
       },
       "status": "confirmed_today",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-      "summary": "AMD faces questions over revenue from China, as Nvidia CEO Jensen Huang's testimony shines light on the complicated chip supply chain.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
-      "publishedAt": "Mon, 07 Dec 2026 19:34:51 GMT",
-      "date": "2026-12-07",
+      "title": "Fortnite maker Epic is ‘all in on AI,’ CEO Tim Sweeney says after artwork backlash",
+      "summary": "Epic Games CEO Tim Sweeney doubled down on the company’s use of artificial intelligence after Fortnite players questioned how some of the game’s new artwork was made. When a commun",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/gaming/articles/fortnite-maker-epic-ai-ceo-170015354.html",
+      "publishedAt": "2026-12-09",
+      "date": "2026-12-09",
       "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.99,
+      "category": "AI",
+      "classificationConfidence": 0.75,
       "hardTechPriority": 95,
-      "globalWhitelistScore": 85,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “AMD is under scrutiny over China, but analysts say it’s not another Nvid” against primary-source evidence.",
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Fortnite maker Epic is ‘all in on AI,’ CEO Tim Sweeney says after artwor” against primary-source evidence.",
       "priority": 5,
-      "score": 158,
-      "reporterScore": 166,
+      "score": 143,
+      "reporterScore": 143,
       "reporterSignals": {
         "primary": false,
         "visual": false,
-        "international": true,
+        "international": false,
         "interview": false,
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 95,
-        "reporterScore": 105
+        "reporterScore": 110
+      },
+      "status": "confirmed_today",
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that ",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "publishedAt": "Mon, 07 Dec 2026 11:21:08 +0000",
+      "date": "2026-12-07",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 70,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OpenAI’s chief scientist: “We must establish a stopping point”” against primary-source evidence.",
+      "priority": 5,
+      "score": 147,
+      "reporterScore": 147,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
       },
       "status": "recent_48h",
       "isNewSinceLastRun": false
@@ -2052,7 +2086,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 95
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -2073,70 +2107,6 @@ window.CHENCHEN_DAILY_DATA = {
       "priority": 5,
       "score": 144,
       "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Tech layoffs 2026: Tracking the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
-      "summary": "There are only a few weeks left in the year and there have been more than 200,000 job losses across the tech industry. Here are the details.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131118570.html",
-      "publishedAt": "2026-12-08",
-      "date": "2026-12-08",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Tech layoffs 2026: Tracking the job losses across Amazon, Intel, Disney,” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that ",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
-      "publishedAt": "Mon, 07 Dec 2026 11:21:08 +0000",
-      "date": "2026-12-07",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 70,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OpenAI’s chief scientist: “We must establish a stopping point”” against primary-source evidence.",
-      "priority": 5,
-      "score": 147,
-      "reporterScore": 147,
       "reporterSignals": {
         "primary": false,
         "visual": false,
@@ -2216,6 +2186,38 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Tech layoffs 2026: Tracking the job losses across Amazon, Intel, Disney, Microsoft, Apple, Meta and others",
+      "summary": "There are only a few weeks left in the year and there have been more than 200,000 job losses across the tech industry. Here are the details.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-amazon-intel-disney-microsoft-apple-meta-and-others-131118570.html",
+      "publishedAt": "2026-12-08",
+      "date": "2026-12-08",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Tech layoffs 2026: Tracking the job losses across Amazon, Intel, Disney,” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Tech trade volatility: Nvidia falls, bitcoin bounces after nearing three-year low",
       "summary": "U.S. stocks start near round-the-clock trading amid pockets of volatility.",
       "source": "CNBC Technology",
@@ -2279,8 +2281,8 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-09｜V3\n生成时间：2026/12/9 01:12:18\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2496｜确认今日 2｜国际背景 13\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 6 条\n延续跟踪线索：国内 0 条｜国际 7 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\n   报道角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.\n\n2. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.\n\n本次新增线索：\n- 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\n- 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\n- US charges three men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\n- An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n- 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html\n- Nvidia keeps finding out about chip diversion from journalists｜TechCrunch｜https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up｜TechCrunch｜https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\n2. US charges three men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\n3. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n4. 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html\n5. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-09｜V3\n生成时间：2026/12/9 01:12:18\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2496｜确认今日 2｜国际背景 13\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 6 条\n延续跟踪线索：国内 0 条｜国际 7 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\n   报道角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.\n\n2. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.\n\n本次新增线索：\n- 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\n- 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\n- US charges three men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\n- An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n- 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html\n- Nvidia keeps finding out about chip diversion from journalists｜TechCrunch｜https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up｜TechCrunch｜https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\n2. US charges three men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\n3. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n4. 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html\n5. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-09｜生成时间：2026/12/9 01:12:18｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2496｜确认今日 2｜国际背景 13</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 2 条｜国际 6 条<br>延续跟踪线索：国内 0 条｜国际 7 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大</strong>\n      <span>新浪科技｜2026-12-09｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：175｜需核验来源</span>\n      <p>报道角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机</strong>\n      <span>新浪科技｜2026-12-09｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：145｜需核验来源</span>\n      <p>报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</strong>\n      <span>时间：Mon, 07 Dec 2026 21:23:35 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catc” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. US charges three men with diverting Nvidia GPUs to sell to Megaspeed</strong>\n      <span>时间：Tue, 08 Dec 2026 17:00:38 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report beyond the announcement: verify yield, scale, customers and how AI-compute demand and domestic alternatives affects industrial resilience. For this item, test the claim behind “US charges three men with diverting Nvidia GPUs to sell to Megaspeed” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing</strong>\n      <span>时间：Tue, 08 Dec 2026 08:53:06 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models</strong>\n      <span>时间：2026-12-09｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Start” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. AMD is under scrutiny over China, but analysts say it’s not another Nvidia</strong>\n      <span>时间：Mon, 07 Dec 2026 19:34:51 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “AMD is under scrutiny over China, but analysts say it’s not another Nvid” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/9 01:12:18\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 6 条\n延续跟踪线索：国内 0 条｜国际 7 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\n   角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.\n\n2. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\n   角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.\n\n本次新增线索：\n- 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\n- 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\n- US charges three men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\n- An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n- 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html\n- Nvidia keeps finding out about chip diversion from journalists｜TechCrunch｜https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n国际科技背景：\n1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up｜TechCrunch｜https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\n2. US charges three men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\n3. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n4. 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html\n5. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-09｜V3\n生成时间：2026/12/9 01:47:49\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2497｜确认今日 2｜国际背景 14\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 2 条｜国际 13 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\n   报道角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.\n\n2. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.\n\n本次新增线索：\n- Fortnite maker Epic is ‘all in on AI,’ CEO Tim Sweeney says after artwork backlash｜Yahoo News Technology｜https://tech.yahoo.com/gaming/articles/fortnite-maker-epic-ai-ceo-170015354.html\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up｜TechCrunch｜https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\n2. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n3. US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\n4. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n5. 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-09｜V3\n生成时间：2026/12/9 01:47:49\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2497｜确认今日 2｜国际背景 14\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 2 条｜国际 13 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\n   报道角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.\n\n2. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.\n\n本次新增线索：\n- Fortnite maker Epic is ‘all in on AI,’ CEO Tim Sweeney says after artwork backlash｜Yahoo News Technology｜https://tech.yahoo.com/gaming/articles/fortnite-maker-epic-ai-ceo-170015354.html\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up｜TechCrunch｜https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\n2. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n3. US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\n4. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n5. 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-09｜生成时间：2026/12/9 01:47:49｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2497｜确认今日 2｜国际背景 14</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 1 条<br>延续跟踪线索：国内 2 条｜国际 13 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大</strong>\n      <span>新浪科技｜2026-12-09｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：175｜需核验来源</span>\n      <p>报道角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机</strong>\n      <span>新浪科技｜2026-12-09｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：145｜需核验来源</span>\n      <p>报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</strong>\n      <span>时间：Mon, 07 Dec 2026 21:23:35 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catc” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. AMD is under scrutiny over China, but analysts say it’s not another Nvidia</strong>\n      <span>时间：Mon, 07 Dec 2026 19:34:51 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “AMD is under scrutiny over China, but analysts say it’s not another Nvid” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed</strong>\n      <span>时间：Tue, 08 Dec 2026 17:00:38 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use AI-compute demand and domestic alternatives as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing</strong>\n      <span>时间：Tue, 08 Dec 2026 08:53:06 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models</strong>\n      <span>时间：2026-12-09｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Start” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/9 01:47:49\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 2 条｜国际 13 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\n   角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.\n\n2. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\n   角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.\n\n本次新增线索：\n- Fortnite maker Epic is ‘all in on AI,’ CEO Tim Sweeney says after artwork backlash｜Yahoo News Technology｜https://tech.yahoo.com/gaming/articles/fortnite-maker-epic-ai-ceo-170015354.html\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n国际科技背景：\n1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up｜TechCrunch｜https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\n2. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n3. US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\n4. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n5. 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
