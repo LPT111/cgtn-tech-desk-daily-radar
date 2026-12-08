@@ -1,18 +1,29 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-12-08T17:47:49.749Z",
+  "generatedAt": "2026-12-08T18:39:37.722Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-09",
   "changeSummary": {
-    "domesticNew": 0,
+    "domesticNew": 2,
     "globalNew": 1,
     "domesticContinued": 2,
-    "globalContinued": 13,
-    "topNewDomestic": [],
+    "globalContinued": 12,
+    "topNewDomestic": [
+      {
+        "title": "Anthropic将禁止利用Claude研究破解加密技术的新方法",
+        "source": "新浪科技",
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5850193.shtml"
+      },
+      {
+        "title": "谷歌发布Nano Banana 3：精准生图和改稿，AI切",
+        "source": "网易科技",
+        "url": "https://www.163.com/dy/article/LDM37ID005198CJN.html"
+      }
+    ],
     "topNewGlobal": [
       {
-        "title": "Fortnite maker Epic is ‘all in on AI,’ CEO Tim Sweeney says after artwork backlash",
+        "title": "Anthropic to Ban Claude From Helping Break Encryption",
         "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/gaming/articles/fortnite-maker-epic-ai-ceo-170015354.html"
+        "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-ban-claude-helping-break-181800541.html"
       }
     ],
     "hasPrevious": true
@@ -21,8 +32,8 @@ window.CHENCHEN_DAILY_DATA = {
     "classificationValidationRate": 100,
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
-    "domesticRejected": 898,
-    "globalRejected": 886,
+    "domesticRejected": 896,
+    "globalRejected": 887,
     "targets": {
       "classificationValidationRate": ">90%",
       "globalWhitelistRate": ">85%",
@@ -36,12 +47,27 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 31,
+  "successSources": 28,
   "failedSources": [
+    {
+      "name": "中国科学院",
+      "error": "fetch failed",
+      "optional": false
+    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
+    },
+    {
+      "name": "工信部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "工信部-政策文件",
+      "error": "fetch failed",
+      "optional": false
     },
     {
       "name": "科技部-国际合作",
@@ -61,9 +87,24 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "failures": [
     {
+      "name": "中国科学院",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
+    },
+    {
+      "name": "工信部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "工信部-政策文件",
+      "error": "fetch failed",
+      "optional": false
     },
     {
       "name": "科技部-国际合作",
@@ -183,8 +224,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "中国科学院",
       "tier": "official",
-      "parsed": 63,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -248,14 +290,16 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -332,13 +376,13 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": false
     }
   ],
-  "itemsSeen": 1519,
+  "itemsSeen": 1456,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 240,
-  "itemsAfterDedupe": 173,
-  "todayItemsSeen": 2,
-  "suspectedItemsSeen": 13,
-  "skippedNonToday": 158,
+  "itemsAfterRelevantFilter": 194,
+  "itemsAfterDedupe": 153,
+  "todayItemsSeen": 4,
+  "suspectedItemsSeen": 14,
+  "skippedNonToday": 135,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
@@ -441,8 +485,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "中国科学院",
       "tier": "official",
-      "parsed": 63,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -506,14 +551,16 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -745,9 +792,24 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "domesticFailedSources": [
     {
+      "name": "中国科学院",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
+    },
+    {
+      "name": "工信部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "工信部-政策文件",
+      "error": "fetch failed",
+      "optional": false
     },
     {
       "name": "科技部-国际合作",
@@ -791,8 +853,30 @@ window.CHENCHEN_DAILY_DATA = {
   "globalSuccessSources": 17,
   "globalItemsSeen": 978,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 183,
+  "globalItemsAfterRelevantFilter": 181,
   "topics": [
+    {
+      "topic": "AI 应用与智能体",
+      "count": 1,
+      "sourceCount": 1,
+      "sources": [
+        "新浪科技"
+      ],
+      "items": [
+        "Anthropic将禁止利用Claude研究破解加密技术的新方法"
+      ]
+    },
+    {
+      "topic": "AI动态",
+      "count": 1,
+      "sourceCount": 1,
+      "sources": [
+        "网易科技"
+      ],
+      "items": [
+        "谷歌发布Nano Banana 3：精准生图和改稿，AI切"
+      ]
+    },
     {
       "topic": "新能源车与智能驾驶",
       "count": 1,
@@ -817,6 +901,142 @@ window.CHENCHEN_DAILY_DATA = {
     }
   ],
   "leads": [
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "Anthropic将禁止利用Claude研究破解加密技术的新方法",
+      "summary": "Anthropic发布声明称，公司已扩大网络安全防护措施，并正在更新使用政策，“以应对先进模型数学能力的加速提升”。 声明称：“这两项调整旨在防止有人进一步开发破解现实世界系统中广泛使用的加密技术的方法” “从今天起，我们的使用...",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5850193.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5850193.shtml"
+      ],
+      "publishedAt": "2026-12-09",
+      "date": "2026-12-09",
+      "category": "AI",
+      "classificationConfidence": 0.83,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 172,
+      "reporterScore": 188,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 130
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "package",
+      "angle": "Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic将禁止利用Claude研究破解加密技术的新方法” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "Anthropic发布声明称，公司已扩大网络安全防护措施，并正在更新使用政策，“以应对先进模型数学能力的加速提升”。 声明称：“这两项调整旨在防止有人进一步开发破解现实世界系统中广泛使用的加密技术的方法” “从今天起，我们的使用...",
+      "relatedTitles": [
+        "Anthropic将禁止利用Claude研究破解加密技术的新方法"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "谷歌发布Nano Banana 3：精准生图和改稿，AI切",
+      "summary": "谷歌发布Nano Banana 3：精准生图和改稿，AI切入设计工作全流程,谷歌,新模型,nano,知名企业,banana",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LDM37ID005198CJN.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LDM37ID005198CJN.html"
+      ],
+      "publishedAt": "2026-12-09",
+      "date": "2026-12-09",
+      "category": "AI",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 163,
+      "reporterScore": 171,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 120
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “谷歌发布Nano Banana 3：精准生图和改稿，AI切” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI动态",
+      "rawText": "谷歌发布Nano Banana 3：精准生图和改稿，AI切入设计工作全流程,谷歌,新模型,nano,知名企业,banana",
+      "relatedTitles": [
+        "谷歌发布Nano Banana 3：精准生图和改稿，AI切"
+      ],
+      "isNewSinceLastRun": true
+    },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
       "title": "低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大",
@@ -1151,7 +1371,7 @@ window.CHENCHEN_DAILY_DATA = {
       "angle": "Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前” against primary-source evidence.",
       "status": "suspected_today",
       "matchedTopic": "AI 应用与智能体",
-      "rawText": "MEET2027 量子位2026人工智能年度榜单，正式启动！ 报名通道已开启，欢迎参与！ 量子位 2026-09-16 MEET2027 量子位「MEET2027智能未来大会」启动！年度榜单征集进行中 今年12月，北京，MEET2027智能未来大会！ 量子位 2026-09-11 MEET2027 热门文章 刚刚，Hinton发了首篇RSI论文 限时28天！OpenAI承诺没新功能就重置，网友：只想要Opus OpenAI一夜甩出722篇数学论文！黎曼霍奇BSD全上阵，数学家：读不过来 刚刚，诺贝尔奖颁给光遗传学！ 特斯拉FSD，在欧洲被打回原形",
+      "rawText": "MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前排围观！MEET2027报名通道正式开启，首批重磅嘉宾已就位 量子位 2026-10-30 MEET2027 量子位2026人工智能年度榜单，正式启动！ 报名通道已开启，欢迎参与！ 量子位 2026-09-16 MEET2027 量子位「MEET2027智能未来大会」启动！年度榜单征集进行中 今年12月，北京，MEET2027智能未来大会！ 量子位 2026-09-11 MEET2027 热门文章 百度无人车搞出“黑客帝国”！世界模型实时推演全局，跑一天抵三年 抢跑DeepSeek！硅谷华人把下一代Agent Harness造出来了！？ 资本正在撤离“世界模型” Linux内核被挖出948个漏洞！OpenAI花120万美元找到的 99.4%登顶全球第一！这个中国AI师承世界冠军",
       "relatedTitles": [
         "MEET2027 倒计时一周｜量子位2026人工智能年度榜单征集即将截止！ 量子位在寻找“能干”的答案 量子位 21小时前 MEET2027 前排围观！MEET2027报名通道正式开启"
       ]
@@ -1159,7 +1379,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "id": "aHR0cHM6Ly93d3cucWJp",
       "title": "纸鸢AI志愿填报助理",
-      "summary": "AI4Sci平台 用不完的Token别浪费！现在可以拿去攻克世纪数学难题了 千禧年七大难题在ShoaI开启全网直播 邓思邈 2分钟前 Agent AI4Sci平台 ShoaI token 热门文章 密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证 刚刚，「云计算一哥」首个开源大模型发",
+      "summary": "AI4Sci平台 用不完的Token别浪费！现在可以拿去攻克世纪数学难题了 千禧年七大难题在ShoaI开启全网直播 邓思邈 3分钟前 Agent AI4Sci平台 ShoaI token 热门文章 密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证 刚刚，「云计算一哥」首个开源大模型发",
       "source": "量子位",
       "sources": [
         "量子位"
@@ -1426,6 +1646,73 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "12月8日，外交部发言人毛宁主持例行记者会。彭博社记者提问，美国人工智能企业Anthropic的CEO达里奥",
       "relatedTitles": [
         "中方是否支持各国协作讨论暂停AI开发的有关机制？外交部回应"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "千寻智能开源具身基础模型Spirit v1.8，破解“数据虚胖”难题",
+      "summary": "MiniMax 多模态“源神”！MiniMax开源SOTA生图模型，原生4K，一张两毛 「CAD拆解」 Jay 2026-11-12 MiniMax 英伟达团队基于 MiniMax H3 开源视频增强方案，最高支持 4K 重生成 英伟达与麻省理工学院团队，在 Hugging Face 发布了视频增强项目 Open-H3",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-08/doc-inkcktqp6662962.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/shenji/2026-12-08/doc-inkcktqp6662962.shtml"
+      ],
+      "publishedAt": "2026-12-08",
+      "date": "2026-12-08",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 147,
+      "reporterScore": 155,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Ask whether this changes China’s AI competitiveness through deployment evidence and productivity gains, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “千寻智能开源具身基础模型Spirit v1.8，破解“数据虚胖”难题” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI动态",
+      "rawText": "新浪科技讯 12月8日上午消息，千寻智能面向全球开源新一代具身基础模型Spirit v1.8。该模型针对操作数据持续增加、能力收益却未必同步增长的“数据虚胖”问题，从数据质量、多样性与训练配比三方面协同改进，目标是让数据增长更有效地转化...",
+      "relatedTitles": [
+        "千寻智能开源具身基础模型Spirit v1.8，破解“数据虚胖”难题"
       ]
     },
     {
@@ -1962,52 +2249,20 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models",
-      "summary": "Robots need training data, and egocentric human videos are gold. But that gold needs to be mined, and it's currently very expensive. Memories.ai says it has a solution.",
+      "title": "Anthropic to Ban Claude From Helping Break Encryption",
+      "summary": "Anthropic blocks Claude from helping break encryption, days after its AI found flaws in the math securing the internet.",
       "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html",
+      "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-ban-claude-helping-break-181800541.html",
       "publishedAt": "2026-12-09",
       "date": "2026-12-09",
       "region": "US",
       "category": "AI",
-      "classificationConfidence": 0.93,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Start” against primary-source evidence.",
-      "priority": 5,
-      "score": 151,
-      "reporterScore": 157,
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 118
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Fortnite maker Epic is ‘all in on AI,’ CEO Tim Sweeney says after artwork backlash",
-      "summary": "Epic Games CEO Tim Sweeney doubled down on the company’s use of artificial intelligence after Fortnite players questioned how some of the game’s new artwork was made. When a commun",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/gaming/articles/fortnite-maker-epic-ai-ceo-170015354.html",
-      "publishedAt": "2026-12-09",
-      "date": "2026-12-09",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.75,
+      "classificationConfidence": 0.99,
       "hardTechPriority": 95,
       "globalWhitelistScore": 60,
       "keywords": "AI applications, foundation models, agents and governance",
       "relevanceToChina": "medium",
-      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Fortnite maker Epic is ‘all in on AI,’ CEO Tim Sweeney says after artwor” against primary-source evidence.",
+      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Anthropic to Ban Claude From Helping Break Encryption” against primary-source evidence.",
       "priority": 5,
       "score": 143,
       "reporterScore": 143,
@@ -2122,38 +2377,6 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wall Street",
-      "summary": "This is the first external round for Blue Origin that included lead backers Jeff Bezos and Coatue and included Nvidia, OpenAI, and major investment banks and venture firms.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
-      "publishedAt": "Mon, 07 Dec 2026 18:37:57 +0000",
-      "date": "2026-12-07",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.63,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Bezos’ Blue Origin raises $10B from a who’s who of Silicon Valley and Wa” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Claude likes to silently change your contracts",
       "summary": "When asked to write legalese, Anthropic",
       "source": "The Register",
@@ -2250,6 +2473,38 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Fortnite maker Epic is ‘all in on AI,’ CEO Tim Sweeney says after artwork backlash",
+      "summary": "Epic Games CEO Tim Sweeney doubled down on the company’s use of artificial intelligence after Fortnite players questioned how some of the game’s new artwork was made. When a commun",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/gaming/articles/fortnite-maker-epic-ai-ceo-170015354.html",
+      "publishedAt": "2026-12-09",
+      "date": "2026-12-09",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Fortnite maker Epic is ‘all in on AI,’ CEO Tim Sweeney says after artwor” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "status": "confirmed_today",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
       "summary": "SpaceX could begin distributing shares to Trump Accounts within a week, CEO Elon Musk said Sunday.",
       "source": "CNBC Technology",
@@ -2281,8 +2536,8 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-09｜V3\n生成时间：2026/12/9 01:47:49\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2497｜确认今日 2｜国际背景 14\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 2 条｜国际 13 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\n   报道角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.\n\n2. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.\n\n本次新增线索：\n- Fortnite maker Epic is ‘all in on AI,’ CEO Tim Sweeney says after artwork backlash｜Yahoo News Technology｜https://tech.yahoo.com/gaming/articles/fortnite-maker-epic-ai-ceo-170015354.html\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up｜TechCrunch｜https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\n2. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n3. US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\n4. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n5. 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-09｜V3\n生成时间：2026/12/9 01:47:49\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2497｜确认今日 2｜国际背景 14\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 2 条｜国际 13 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\n   报道角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.\n\n2. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.\n\n本次新增线索：\n- Fortnite maker Epic is ‘all in on AI,’ CEO Tim Sweeney says after artwork backlash｜Yahoo News Technology｜https://tech.yahoo.com/gaming/articles/fortnite-maker-epic-ai-ceo-170015354.html\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up｜TechCrunch｜https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\n2. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n3. US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\n4. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n5. 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-09｜生成时间：2026/12/9 01:47:49｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2497｜确认今日 2｜国际背景 14</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 1 条<br>延续跟踪线索：国内 2 条｜国际 13 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大</strong>\n      <span>新浪科技｜2026-12-09｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：175｜需核验来源</span>\n      <p>报道角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机</strong>\n      <span>新浪科技｜2026-12-09｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：145｜需核验来源</span>\n      <p>报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</strong>\n      <span>时间：Mon, 07 Dec 2026 21:23:35 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catc” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. AMD is under scrutiny over China, but analysts say it’s not another Nvidia</strong>\n      <span>时间：Mon, 07 Dec 2026 19:34:51 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “AMD is under scrutiny over China, but analysts say it’s not another Nvid” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed</strong>\n      <span>时间：Tue, 08 Dec 2026 17:00:38 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use AI-compute demand and domestic alternatives as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing</strong>\n      <span>时间：Tue, 08 Dec 2026 08:53:06 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models</strong>\n      <span>时间：2026-12-09｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Start” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/9 01:47:49\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 2 条｜国际 13 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\n   角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.\n\n2. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\n   角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.\n\n本次新增线索：\n- Fortnite maker Epic is ‘all in on AI,’ CEO Tim Sweeney says after artwork backlash｜Yahoo News Technology｜https://tech.yahoo.com/gaming/articles/fortnite-maker-epic-ai-ceo-170015354.html\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n国际科技背景：\n1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up｜TechCrunch｜https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\n2. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n3. US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\n4. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n5. 270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/270x-faster-100x-cheaper-openai-160500697.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-09｜V3\n生成时间：2026/12/9 02:39:37\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2434｜确认今日 4｜国际背景 13\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 1 条\n延续跟踪线索：国内 2 条｜国际 12 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-09] Anthropic将禁止利用Claude研究破解加密技术的新方法\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5850193.shtml\n   报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic将禁止利用Claude研究破解加密技术的新方法” against primary-source evidence.\n\n2. [2026-12-09] 谷歌发布Nano Banana 3：精准生图和改稿，AI切\n   网易科技｜2026-12-09｜https://www.163.com/dy/article/LDM37ID005198CJN.html\n   报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “谷歌发布Nano Banana 3：精准生图和改稿，AI切” against primary-source evidence.\n\n3. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\n   报道角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.\n\n4. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.\n\n本次新增线索：\n- Anthropic将禁止利用Claude研究破解加密技术的新方法｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5850193.shtml\n- 谷歌发布Nano Banana 3：精准生图和改稿，AI切｜网易科技｜https://www.163.com/dy/article/LDM37ID005198CJN.html\n- Anthropic to Ban Claude From Helping Break Encryption｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-ban-claude-helping-break-181800541.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（1 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up｜TechCrunch｜https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\n2. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n3. US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\n4. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n5. Anthropic to Ban Claude From Helping Break Encryption｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-ban-claude-helping-break-181800541.html",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-09｜V3\n生成时间：2026/12/9 02:39:37\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2434｜确认今日 4｜国际背景 13\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 1 条\n延续跟踪线索：国内 2 条｜国际 12 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-09] Anthropic将禁止利用Claude研究破解加密技术的新方法\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5850193.shtml\n   报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic将禁止利用Claude研究破解加密技术的新方法” against primary-source evidence.\n\n2. [2026-12-09] 谷歌发布Nano Banana 3：精准生图和改稿，AI切\n   网易科技｜2026-12-09｜https://www.163.com/dy/article/LDM37ID005198CJN.html\n   报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “谷歌发布Nano Banana 3：精准生图和改稿，AI切” against primary-source evidence.\n\n3. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\n   报道角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.\n\n4. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机\n   新浪科技｜2026-12-09｜https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\n   报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.\n\n本次新增线索：\n- Anthropic将禁止利用Claude研究破解加密技术的新方法｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5850193.shtml\n- 谷歌发布Nano Banana 3：精准生图和改稿，AI切｜网易科技｜https://www.163.com/dy/article/LDM37ID005198CJN.html\n- Anthropic to Ban Claude From Helping Break Encryption｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-ban-claude-helping-break-181800541.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（1 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up｜TechCrunch｜https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\n2. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n3. US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\n4. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n5. Anthropic to Ban Claude From Helping Break Encryption｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-ban-claude-helping-break-181800541.html",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-09｜生成时间：2026/12/9 02:39:37｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2434｜确认今日 4｜国际背景 13</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 2 条｜国际 1 条<br>延续跟踪线索：国内 2 条｜国际 12 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-09] Anthropic将禁止利用Claude研究破解加密技术的新方法</strong>\n      <span>新浪科技｜2026-12-09｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5850193.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic将禁止利用Claude研究破解加密技术的新方法” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-09] 谷歌发布Nano Banana 3：精准生图和改稿，AI切</strong>\n      <span>网易科技｜2026-12-09｜<a href=\"https://www.163.com/dy/article/LDM37ID005198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：171｜需核验来源</span>\n      <p>报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “谷歌发布Nano Banana 3：精准生图和改稿，AI切” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大</strong>\n      <span>新浪科技｜2026-12-09｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：175｜需核验来源</span>\n      <p>报道角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机</strong>\n      <span>新浪科技｜2026-12-09｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：145｜需核验来源</span>\n      <p>报道角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up</strong>\n      <span>时间：Mon, 07 Dec 2026 21:23:35 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catc” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. AMD is under scrutiny over China, but analysts say it’s not another Nvidia</strong>\n      <span>时间：Mon, 07 Dec 2026 19:34:51 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “AMD is under scrutiny over China, but analysts say it’s not another Nvid” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed</strong>\n      <span>时间：Tue, 08 Dec 2026 17:00:38 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use AI-compute demand and domestic alternatives as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing</strong>\n      <span>时间：Tue, 08 Dec 2026 08:53:06 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Anthropic to Ban Claude From Helping Break Encryption</strong>\n      <span>时间：2026-12-09｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/claude/articles/anthropic-ban-claude-helping-break-181800541.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Anthropic to Ban Claude From Helping Break Encryption” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/9 02:39:37\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 1 条\n延续跟踪线索：国内 2 条｜国际 12 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-09] Anthropic将禁止利用Claude研究破解加密技术的新方法\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5850193.shtml\n   角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic将禁止利用Claude研究破解加密技术的新方法” against primary-source evidence.\n\n2. [2026-12-09] 谷歌发布Nano Banana 3：精准生图和改稿，AI切\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDM37ID005198CJN.html\n   角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “谷歌发布Nano Banana 3：精准生图和改稿，AI切” against primary-source evidence.\n\n3. [2026-12-09] 低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzix6588533.shtml\n   角度：Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “低空公务机！峰飞V5000天际龙载人版发布：1+9座国产最大” against primary-source evidence.\n\n4. [2026-12-09] 比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-09/doc-inkcmzih2720277.shtml\n   角度：Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “比特币创史上最长下跌纪录！连续9周下跌 AI与量子计算引发安全危机” against primary-source evidence.\n\n本次新增线索：\n- Anthropic将禁止利用Claude研究破解加密技术的新方法｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5850193.shtml\n- 谷歌发布Nano Banana 3：精准生图和改稿，AI切｜网易科技｜https://www.163.com/dy/article/LDM37ID005198CJN.html\n- Anthropic to Ban Claude From Helping Break Encryption｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-ban-claude-helping-break-181800541.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（1 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n国际科技背景：\n1. Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up｜TechCrunch｜https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/\n2. AMD is under scrutiny over China, but analysts say it’s not another Nvidia｜CNBC Technology｜https://www.cnbc.com/2026/12/07/amd-china-export-controls-nvidia.html\n3. US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed｜TechCrunch｜https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/\n4. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n5. Anthropic to Ban Claude From Helping Break Encryption｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-ban-claude-helping-break-181800541.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
