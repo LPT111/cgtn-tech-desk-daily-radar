@@ -1,64 +1,24 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-12-09T19:27:21.678Z",
+  "generatedAt": "2026-12-09T20:06:50.811Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-10",
   "changeSummary": {
-    "domesticNew": 8,
-    "globalNew": 10,
-    "domesticContinued": 0,
-    "globalContinued": 5,
+    "domesticNew": 1,
+    "globalNew": 1,
+    "domesticContinued": 8,
+    "globalContinued": 14,
     "topNewDomestic": [
       {
-        "title": "美联储加息25基点 预测明年再加息两次 道指下跌200点",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9846663.shtml"
-      },
-      {
-        "title": "Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqkra6702163.shtml"
-      },
-      {
-        "title": "美国参议员霍利将提议禁止新建人工智能数据中心 为期一年",
+        "title": "沃什：人工智能前景广阔 超级智能的进步正产生重大影响",
         "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LDOI5T8F05198CJN.html"
-      },
-      {
-        "title": "华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LDOHE3CI05198CJN.html"
-      },
-      {
-        "title": "完成星际空间三维“CT”扫描 我国科学家刷新银河系结构认知",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LDOJR2TJ05198CJN.html"
+        "url": "https://www.163.com/dy/article/LDOPAUCD05198CJN.html"
       }
     ],
     "topNewGlobal": [
       {
-        "title": "View All News and Updates",
-        "source": "NIST AI",
-        "url": "https://www.nist.gov/news-events/news-updates/topic/2753736"
-      },
-      {
-        "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
-        "source": "WIRED Business",
-        "url": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/"
-      },
-      {
-        "title": "Microsoft Purview Will Block Copilot From Sensitive Files",
-        "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/ai/copilot/articles/microsoft-purview-block-copilot-sensitive-191300014.html"
-      },
-      {
-        "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+        "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
         "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/"
-      },
-      {
-        "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+        "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
       }
     ],
     "hasPrevious": true
@@ -67,7 +27,7 @@ window.CHENCHEN_DAILY_DATA = {
     "classificationValidationRate": 100,
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
-    "domesticRejected": 892,
+    "domesticRejected": 891,
     "globalRejected": 885,
     "targets": {
       "classificationValidationRate": ">90%",
@@ -380,11 +340,11 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "itemsSeen": 1512,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 228,
-  "itemsAfterDedupe": 175,
-  "todayItemsSeen": 8,
+  "itemsAfterRelevantFilter": 241,
+  "itemsAfterDedupe": 182,
+  "todayItemsSeen": 9,
   "suspectedItemsSeen": 13,
-  "skippedNonToday": 155,
+  "skippedNonToday": 161,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
@@ -837,7 +797,7 @@ window.CHENCHEN_DAILY_DATA = {
   "globalSuccessSources": 17,
   "globalItemsSeen": 984,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 183,
+  "globalItemsAfterRelevantFilter": 186,
   "topics": [
     {
       "topic": "AI 应用与智能体",
@@ -854,12 +814,13 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "topic": "AI动态",
-      "count": 2,
+      "count": 3,
       "sourceCount": 1,
       "sources": [
         "网易科技"
       ],
       "items": [
+        "沃什：人工智能前景广阔 超级智能的进步正产生重大影响",
         "城堡证券警告AI使用量激增未能带动支出增长 杰文斯悖论效应或在减弱",
         "摩根大通成立AI实验室 开发用于金融市场的“基础模型”"
       ]
@@ -976,7 +937,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "美联储加息25基点 预测明年再加息两次 道指下跌200点"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1044,7 +1005,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1111,6 +1072,74 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "美国参议员霍利将提议禁止新建人工智能数据中心 为期一年,共和党,人工智能,美国政府,美国参议员,乔希·霍利",
       "relatedTitles": [
         "美国参议员霍利将提议禁止新建人工智能数据中心 为期一年"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "沃什：人工智能前景广阔 超级智能的进步正产生重大影响",
+      "summary": "沃什：人工智能前景广阔 超级智能的进步正产生重大影响,沃什,美联储,驱动力,人工智能,超级智能",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LDOPAUCD05198CJN.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LDOPAUCD05198CJN.html"
+      ],
+      "publishedAt": "2026-12-10",
+      "date": "2026-12-10",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 167,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “沃什：人工智能前景广阔 超级智能的进步正产生重大影响” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI动态",
+      "rawText": "沃什：人工智能前景广阔 超级智能的进步正产生重大影响,沃什,美联储,驱动力,人工智能,超级智能",
+      "relatedTitles": [
+        "沃什：人工智能前景广阔 超级智能的进步正产生重大影响"
       ],
       "isNewSinceLastRun": true
     },
@@ -1180,7 +1209,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1248,7 +1277,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "完成星际空间三维“CT”扫描 我国科学家刷新银河系结构认知"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1316,7 +1345,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "城堡证券警告AI使用量激增未能带动支出增长 杰文斯悖论效应或在减弱"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1384,7 +1413,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "摩根大通成立AI实验室 开发用于金融市场的“基础模型”"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1452,7 +1481,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "特斯拉劲敌！Rivian推出无人驾驶出租车D2：首批1万辆计划2028年上路"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     }
   ],
   "suspectedLeads": [
@@ -1727,7 +1756,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "id": "aHR0cHM6Ly93d3cucWJp",
       "title": "OmAI联汇",
-      "summary": "OmAI联汇 OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型 OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地 量子位 6分钟前 OmAI联汇 热门文章 顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一 刚刚，8192张昇腾训出285B大模型！权重开源，32页",
+      "summary": "OmAI联汇 OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型 OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地 量子位 8分钟前 OmAI联汇 热门文章 顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一 刚刚，8192张昇腾训出285B大模型！权重开源，32页",
       "source": "量子位",
       "sources": [
         "量子位"
@@ -1786,7 +1815,7 @@ window.CHENCHEN_DAILY_DATA = {
       "angle": "Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OmAI联汇” against primary-source evidence.",
       "status": "suspected_today",
       "matchedTopic": "AI 应用与智能体",
-      "rawText": "OmAI联汇 OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型 OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地 量子位 6分钟前 OmAI联汇 热门文章 顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一 刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开 腾讯AI赛马：WorkBuddy已立 刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑 密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
+      "rawText": "OmAI联汇 OmAI联汇再获资本青睐完成新一轮融资，加速领跑物理AI基础模型 OmAI 联汇正以端侧原生多模态基础模型，推动人工智能在真实物理世界的规模化落地 量子位 8分钟前 OmAI联汇 热门文章 顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一 刚刚，8192张昇腾训出285B大模型！权重开源，32页训练手册全公开 腾讯AI赛马：WorkBuddy已立 刚刚，首个带跨任务空间记忆的原生基模开源！机器人端侧就能跑 密码学突发大地震！Claude内部模型连发4篇论文，385个定理全部通过Lean验证",
       "relatedTitles": [
         "OmAI联汇"
       ]
@@ -2359,6 +2388,38 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 115
       },
       "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+      "summary": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate applicatio",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+      "publishedAt": "Wed, 09 Dec 2026 17:50:19 +0000",
+      "date": "2026-12-09",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger” against primary-source evidence.",
+      "priority": 5,
+      "score": 152,
+      "reporterScore": 160,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "status": "recent_48h",
       "isNewSinceLastRun": true
     },
     {
@@ -2391,7 +2452,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 105
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -2423,12 +2484,12 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 110
       },
       "status": "confirmed_today",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
-      "summary": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+      "summary": "ChatGPT topped the U.S. App Store free iPhone chart for the second year, with Google Gemini rising from 10th to 2nd in 2026.",
       "source": "TechCrunch",
       "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
       "publishedAt": "Wed, 09 Dec 2026 17:47:47 +0000",
@@ -2452,10 +2513,10 @@ window.CHENCHEN_DAILY_DATA = {
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 95,
-        "reporterScore": 95
+        "reporterScore": 110
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -2484,170 +2545,10 @@ window.CHENCHEN_DAILY_DATA = {
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
-      "summary": "The Gemini AI \"minis\" agents work across Microsoft 365 and Slack, and Google will support models from OpenAI and Anthropic alongside its own models.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
-      "publishedAt": "Wed, 09 Dec 2026 17:40:51 GMT",
-      "date": "2026-12-09",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Google looks to close AI agent gap with Gemini ‘minis’ virtual co-worker” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
         "reporterScore": 95
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
-      "summary": "There are only a few weeks left in the year and there have been more than 225,000 job losses across the tech industry. Here are the details.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-133948550.html",
-      "publishedAt": "2026-12-09",
-      "date": "2026-12-09",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, In” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Nvidia prioritized growth over governance. Now it's paying the price",
-      "summary": "As Jensen Huang grew Nvidia into the world's most valuable company, the chipmaker's corporate controls never matured.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
-      "publishedAt": "Wed, 09 Dec 2026 18:00:35 GMT",
-      "date": "2026-12-09",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Nvidia prioritized growth over governance. Now it's paying the price” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "You can now stream GTA VI for free on a Samsung TV",
-      "summary": "With Xbox Cloud Gaming's ad-supported option, the $79.99 game is the only thing you'll have to pay for to play on Samsung TVs from 2021 onward.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/gaming/articles/now-stream-gta-vi-free-185306766.html",
-      "publishedAt": "2026-12-10",
-      "date": "2026-12-10",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "low",
-      "cgtAngle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “You can now stream GTA VI for free on a Samsung TV” against primary-source evidence.",
-      "priority": 4,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
-      "summary": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their ",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
-      "publishedAt": "Wed, 09 Dec 2026 14:00:00 +0000",
-      "date": "2026-12-09",
-      "region": "US",
-      "category": "新能源车",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 85,
-      "globalWhitelistScore": 60,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "relevanceToChina": "high",
-      "cgtAngle": "Use EVs, smart mobility, batteries and autonomous driving to connect the product news with China’s mobility supply chain, competition and international expansion. For this item, test the claim behind “Rivian’s answer to Tesla FSD will unlock another $250M investment from U” against primary-source evidence.",
-      "priority": 5,
-      "score": 134,
-      "reporterScore": 134,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 85
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -2779,6 +2680,70 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
+      "summary": "There are only a few weeks left in the year and there have been more than 225,000 job losses across the tech industry. Here are the details.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-133948550.html",
+      "publishedAt": "2026-12-09",
+      "date": "2026-12-09",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, In” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+      "summary": "As Jensen Huang grew Nvidia into the world's most valuable company, the chipmaker's corporate controls never matured.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+      "publishedAt": "Wed, 09 Dec 2026 19:51:39 GMT",
+      "date": "2026-12-09",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Nvidia prioritized growth over governance. Now it's paying the price” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
       "summary": "Samsung is expanding its AI data center cooling business with a $14.5 billion acquisition of U.S.-based Modexus Solutions.",
       "source": "CNBC Technology",
@@ -2808,10 +2773,74 @@ window.CHENCHEN_DAILY_DATA = {
       },
       "status": "recent_48h",
       "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "You can now stream GTA VI for free on a Samsung TV",
+      "summary": "With Xbox Cloud Gaming's ad-supported option, the $79.99 game is the only thing you'll have to pay for to play on Samsung TVs from 2021 onward.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/gaming/articles/now-stream-gta-vi-free-185306766.html",
+      "publishedAt": "2026-12-10",
+      "date": "2026-12-10",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "low",
+      "cgtAngle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “You can now stream GTA VI for free on a Samsung TV” against primary-source evidence.",
+      "priority": 4,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "status": "confirmed_today",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Rivian’s answer to Tesla FSD will unlock another $250M investment from Uber",
+      "summary": "Rivian will begin rolling out what it hopes will be a compelling alternative to Tesla’s Full Self-Driving software — an automated driving feature that allows drivers to keep their ",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/09/rivians-answer-to-tesla-fsd-unlocks-an-investment-from-uber/",
+      "publishedAt": "Wed, 09 Dec 2026 14:00:00 +0000",
+      "date": "2026-12-09",
+      "region": "US",
+      "category": "新能源车",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 85,
+      "globalWhitelistScore": 60,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "relevanceToChina": "high",
+      "cgtAngle": "Use EVs, smart mobility, batteries and autonomous driving to connect the product news with China’s mobility supply chain, competition and international expansion. For this item, test the claim behind “Rivian’s answer to Tesla FSD will unlock another $250M investment from U” against primary-source evidence.",
+      "priority": 5,
+      "score": 134,
+      "reporterScore": 134,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 85
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-10｜V3\n生成时间：2026/12/10 03:27:21\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2496｜确认今日 8｜国际背景 15\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 8 条｜国际 10 条\n延续跟踪线索：国内 0 条｜国际 5 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-10] 美联储加息25基点 预测明年再加息两次 道指下跌200点\n   新浪科技｜2026-12-10｜https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9846663.shtml\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “美联储加息25基点 预测明年再加息两次 道指下跌200点” against primary-source evidence.\n\n2. [2026-12-10] Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD\n   新浪科技｜2026-12-10｜https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqkra6702163.shtml\n   报道角度：Move beyond launch coverage by testing deployment safety, regulation and user adoption, cost, reliability and consumer value. For this item, test the claim behind “Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD” against primary-source evidence.\n\n3. [2026-12-10] 美国参议员霍利将提议禁止新建人工智能数据中心 为期一年\n   网易科技｜2026-12-10｜https://www.163.com/dy/article/LDOI5T8F05198CJN.html\n   报道角度：Lead with compute economics and infrastructure demand; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “美国参议员霍利将提议禁止新建人工智能数据中心 为期一年” against primary-source evidence.\n\n4. [2026-12-10] 华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室\n   网易科技｜2026-12-10｜https://www.163.com/dy/article/LDOHE3CI05198CJN.html\n   报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室” against primary-source evidence.\n\n5. [2026-12-10] 完成星际空间三维“CT”扫描 我国科学家刷新银河系结构认知\n   网易科技｜2026-12-10｜https://www.163.com/dy/article/LDOJR2TJ05198CJN.html\n   报道角度：Ask what is genuinely new, how it was tested and whether frontier science, research infrastructure and scientific discovery creates a credible path toward application. For this item, test the claim behind “完成星际空间三维“CT”扫描 我国科学家刷新银河系结构认知” against primary-source evidence.\n\n本次新增线索：\n- 美联储加息25基点 预测明年再加息两次 道指下跌200点｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9846663.shtml\n- Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqkra6702163.shtml\n- 美国参议员霍利将提议禁止新建人工智能数据中心 为期一年｜网易科技｜https://www.163.com/dy/article/LDOI5T8F05198CJN.html\n- 华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室｜网易科技｜https://www.163.com/dy/article/LDOHE3CI05198CJN.html\n- 完成星际空间三维“CT”扫描 我国科学家刷新银河系结构认知｜网易科技｜https://www.163.com/dy/article/LDOJR2TJ05198CJN.html\n- View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n3. Microsoft Purview Will Block Copilot From Sensitive Files｜Yahoo News Technology｜https://tech.yahoo.com/ai/copilot/articles/microsoft-purview-block-copilot-sensitive-191300014.html\n4. ChatGPT is once again Apple’s most downloaded free iPhone app in the US｜TechCrunch｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/\n5. Claude’s new explore page will let you find artifacts created by your colleagues｜TechCrunch｜https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-10｜V3\n生成时间：2026/12/10 03:27:21\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2496｜确认今日 8｜国际背景 15\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 8 条｜国际 10 条\n延续跟踪线索：国内 0 条｜国际 5 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-10] 美联储加息25基点 预测明年再加息两次 道指下跌200点\n   新浪科技｜2026-12-10｜https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9846663.shtml\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “美联储加息25基点 预测明年再加息两次 道指下跌200点” against primary-source evidence.\n\n2. [2026-12-10] Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD\n   新浪科技｜2026-12-10｜https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqkra6702163.shtml\n   报道角度：Move beyond launch coverage by testing deployment safety, regulation and user adoption, cost, reliability and consumer value. For this item, test the claim behind “Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD” against primary-source evidence.\n\n3. [2026-12-10] 美国参议员霍利将提议禁止新建人工智能数据中心 为期一年\n   网易科技｜2026-12-10｜https://www.163.com/dy/article/LDOI5T8F05198CJN.html\n   报道角度：Lead with compute economics and infrastructure demand; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “美国参议员霍利将提议禁止新建人工智能数据中心 为期一年” against primary-source evidence.\n\n4. [2026-12-10] 华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室\n   网易科技｜2026-12-10｜https://www.163.com/dy/article/LDOHE3CI05198CJN.html\n   报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室” against primary-source evidence.\n\n5. [2026-12-10] 完成星际空间三维“CT”扫描 我国科学家刷新银河系结构认知\n   网易科技｜2026-12-10｜https://www.163.com/dy/article/LDOJR2TJ05198CJN.html\n   报道角度：Ask what is genuinely new, how it was tested and whether frontier science, research infrastructure and scientific discovery creates a credible path toward application. For this item, test the claim behind “完成星际空间三维“CT”扫描 我国科学家刷新银河系结构认知” against primary-source evidence.\n\n本次新增线索：\n- 美联储加息25基点 预测明年再加息两次 道指下跌200点｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9846663.shtml\n- Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqkra6702163.shtml\n- 美国参议员霍利将提议禁止新建人工智能数据中心 为期一年｜网易科技｜https://www.163.com/dy/article/LDOI5T8F05198CJN.html\n- 华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室｜网易科技｜https://www.163.com/dy/article/LDOHE3CI05198CJN.html\n- 完成星际空间三维“CT”扫描 我国科学家刷新银河系结构认知｜网易科技｜https://www.163.com/dy/article/LDOJR2TJ05198CJN.html\n- View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n3. Microsoft Purview Will Block Copilot From Sensitive Files｜Yahoo News Technology｜https://tech.yahoo.com/ai/copilot/articles/microsoft-purview-block-copilot-sensitive-191300014.html\n4. ChatGPT is once again Apple’s most downloaded free iPhone app in the US｜TechCrunch｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/\n5. Claude’s new explore page will let you find artifacts created by your colleagues｜TechCrunch｜https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-10｜生成时间：2026/12/10 03:27:21｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2496｜确认今日 8｜国际背景 15</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 8 条｜国际 10 条<br>延续跟踪线索：国内 0 条｜国际 5 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-10] 美联储加息25基点 预测明年再加息两次 道指下跌200点</strong>\n      <span>新浪科技｜2026-12-10｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9846663.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：214｜需核验来源</span>\n      <p>报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “美联储加息25基点 预测明年再加息两次 道指下跌200点” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-10] Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD</strong>\n      <span>新浪科技｜2026-12-10｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqkra6702163.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：187｜需核验来源</span>\n      <p>报道角度：Move beyond launch coverage by testing deployment safety, regulation and user adoption, cost, reliability and consumer value. For this item, test the claim behind “Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-10] 美国参议员霍利将提议禁止新建人工智能数据中心 为期一年</strong>\n      <span>网易科技｜2026-12-10｜<a href=\"https://www.163.com/dy/article/LDOI5T8F05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Lead with compute economics and infrastructure demand; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “美国参议员霍利将提议禁止新建人工智能数据中心 为期一年” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-10] 华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室</strong>\n      <span>网易科技｜2026-12-10｜<a href=\"https://www.163.com/dy/article/LDOHE3CI05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-10] 完成星际空间三维“CT”扫描 我国科学家刷新银河系结构认知</strong>\n      <span>网易科技｜2026-12-10｜<a href=\"https://www.163.com/dy/article/LDOJR2TJ05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：161｜需核验来源</span>\n      <p>报道角度：Ask what is genuinely new, how it was tested and whether frontier science, research infrastructure and scientific discovery creates a credible path toward application. For this item, test the claim behind “完成星际空间三维“CT”扫描 我国科学家刷新银河系结构认知” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. View All News and Updates</strong>\n      <span>时间：2026-12-09｜来源：NIST AI｜<a href=\"https://www.nist.gov/news-events/news-updates/topic/2753736\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use standards, implementation and international rule-setting to compare Chinese and international governance choices and identify points of cooperation or friction. For this item, test the claim behind “View All News and Updates” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing</strong>\n      <span>时间：Tue, 08 Dec 2026 08:53:06 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Microsoft Purview Will Block Copilot From Sensitive Files</strong>\n      <span>时间：2026-12-10｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/copilot/articles/microsoft-purview-block-copilot-sensitive-191300014.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Microsoft Purview Will Block Copilot From Sensitive Files” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. ChatGPT is once again Apple’s most downloaded free iPhone app in the US</strong>\n      <span>时间：Wed, 09 Dec 2026 17:47:47 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “ChatGPT is once again Apple’s most downloaded free iPhone app in the US” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Claude’s new explore page will let you find artifacts created by your colleagues</strong>\n      <span>时间：Wed, 09 Dec 2026 19:00:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Claude’s new explore page will let you find artifacts created by your co” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/10 03:27:21\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 8 条｜国际 10 条\n延续跟踪线索：国内 0 条｜国际 5 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-10] 美联储加息25基点 预测明年再加息两次 道指下跌200点\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9846663.shtml\n   角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “美联储加息25基点 预测明年再加息两次 道指下跌200点” against primary-source evidence.\n\n2. [2026-12-10] Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqkra6702163.shtml\n   角度：Move beyond launch coverage by testing deployment safety, regulation and user adoption, cost, reliability and consumer value. For this item, test the claim behind “Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD” against primary-source evidence.\n\n3. [2026-12-10] 美国参议员霍利将提议禁止新建人工智能数据中心 为期一年\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDOI5T8F05198CJN.html\n   角度：Lead with compute economics and infrastructure demand; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “美国参议员霍利将提议禁止新建人工智能数据中心 为期一年” against primary-source evidence.\n\n4. [2026-12-10] 华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDOHE3CI05198CJN.html\n   角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室” against primary-source evidence.\n\n5. [2026-12-10] 完成星际空间三维“CT”扫描 我国科学家刷新银河系结构认知\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDOJR2TJ05198CJN.html\n   角度：Ask what is genuinely new, how it was tested and whether frontier science, research infrastructure and scientific discovery creates a credible path toward application. For this item, test the claim behind “完成星际空间三维“CT”扫描 我国科学家刷新银河系结构认知” against primary-source evidence.\n\n本次新增线索：\n- 美联储加息25基点 预测明年再加息两次 道指下跌200点｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9846663.shtml\n- Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqkra6702163.shtml\n- 美国参议员霍利将提议禁止新建人工智能数据中心 为期一年｜网易科技｜https://www.163.com/dy/article/LDOI5T8F05198CJN.html\n- 华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室｜网易科技｜https://www.163.com/dy/article/LDOHE3CI05198CJN.html\n- 完成星际空间三维“CT”扫描 我国科学家刷新银河系结构认知｜网易科技｜https://www.163.com/dy/article/LDOJR2TJ05198CJN.html\n- View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n3. Microsoft Purview Will Block Copilot From Sensitive Files｜Yahoo News Technology｜https://tech.yahoo.com/ai/copilot/articles/microsoft-purview-block-copilot-sensitive-191300014.html\n4. ChatGPT is once again Apple’s most downloaded free iPhone app in the US｜TechCrunch｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/\n5. Claude’s new explore page will let you find artifacts created by your colleagues｜TechCrunch｜https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-10｜V3\n生成时间：2026/12/10 04:06:50\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2496｜确认今日 9｜国际背景 15\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 1 条\n延续跟踪线索：国内 8 条｜国际 14 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-10] 美联储加息25基点 预测明年再加息两次 道指下跌200点\n   新浪科技｜2026-12-10｜https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9846663.shtml\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “美联储加息25基点 预测明年再加息两次 道指下跌200点” against primary-source evidence.\n\n2. [2026-12-10] Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD\n   新浪科技｜2026-12-10｜https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqkra6702163.shtml\n   报道角度：Move beyond launch coverage by testing deployment safety, regulation and user adoption, cost, reliability and consumer value. For this item, test the claim behind “Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD” against primary-source evidence.\n\n3. [2026-12-10] 美国参议员霍利将提议禁止新建人工智能数据中心 为期一年\n   网易科技｜2026-12-10｜https://www.163.com/dy/article/LDOI5T8F05198CJN.html\n   报道角度：Lead with compute economics and infrastructure demand; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “美国参议员霍利将提议禁止新建人工智能数据中心 为期一年” against primary-source evidence.\n\n4. [2026-12-10] 沃什：人工智能前景广阔 超级智能的进步正产生重大影响\n   网易科技｜2026-12-10｜https://www.163.com/dy/article/LDOPAUCD05198CJN.html\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “沃什：人工智能前景广阔 超级智能的进步正产生重大影响” against primary-source evidence.\n\n5. [2026-12-10] 华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室\n   网易科技｜2026-12-10｜https://www.163.com/dy/article/LDOHE3CI05198CJN.html\n   报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室” against primary-source evidence.\n\n本次新增线索：\n- 沃什：人工智能前景广阔 超级智能的进步正产生重大影响｜网易科技｜https://www.163.com/dy/article/LDOPAUCD05198CJN.html\n- As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger｜TechCrunch｜https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger｜TechCrunch｜https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/\n3. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n4. Microsoft Purview Will Block Copilot From Sensitive Files｜Yahoo News Technology｜https://tech.yahoo.com/ai/copilot/articles/microsoft-purview-block-copilot-sensitive-191300014.html\n5. ChatGPT is once again Apple’s most downloaded free iPhone app in the US｜TechCrunch｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-10｜V3\n生成时间：2026/12/10 04:06:50\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2496｜确认今日 9｜国际背景 15\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 1 条\n延续跟踪线索：国内 8 条｜国际 14 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-10] 美联储加息25基点 预测明年再加息两次 道指下跌200点\n   新浪科技｜2026-12-10｜https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9846663.shtml\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “美联储加息25基点 预测明年再加息两次 道指下跌200点” against primary-source evidence.\n\n2. [2026-12-10] Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD\n   新浪科技｜2026-12-10｜https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqkra6702163.shtml\n   报道角度：Move beyond launch coverage by testing deployment safety, regulation and user adoption, cost, reliability and consumer value. For this item, test the claim behind “Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD” against primary-source evidence.\n\n3. [2026-12-10] 美国参议员霍利将提议禁止新建人工智能数据中心 为期一年\n   网易科技｜2026-12-10｜https://www.163.com/dy/article/LDOI5T8F05198CJN.html\n   报道角度：Lead with compute economics and infrastructure demand; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “美国参议员霍利将提议禁止新建人工智能数据中心 为期一年” against primary-source evidence.\n\n4. [2026-12-10] 沃什：人工智能前景广阔 超级智能的进步正产生重大影响\n   网易科技｜2026-12-10｜https://www.163.com/dy/article/LDOPAUCD05198CJN.html\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “沃什：人工智能前景广阔 超级智能的进步正产生重大影响” against primary-source evidence.\n\n5. [2026-12-10] 华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室\n   网易科技｜2026-12-10｜https://www.163.com/dy/article/LDOHE3CI05198CJN.html\n   报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室” against primary-source evidence.\n\n本次新增线索：\n- 沃什：人工智能前景广阔 超级智能的进步正产生重大影响｜网易科技｜https://www.163.com/dy/article/LDOPAUCD05198CJN.html\n- As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger｜TechCrunch｜https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger｜TechCrunch｜https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/\n3. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n4. Microsoft Purview Will Block Copilot From Sensitive Files｜Yahoo News Technology｜https://tech.yahoo.com/ai/copilot/articles/microsoft-purview-block-copilot-sensitive-191300014.html\n5. ChatGPT is once again Apple’s most downloaded free iPhone app in the US｜TechCrunch｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-10｜生成时间：2026/12/10 04:06:50｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2496｜确认今日 9｜国际背景 15</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 1 条｜国际 1 条<br>延续跟踪线索：国内 8 条｜国际 14 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-10] 美联储加息25基点 预测明年再加息两次 道指下跌200点</strong>\n      <span>新浪科技｜2026-12-10｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9846663.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：214｜需核验来源</span>\n      <p>报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “美联储加息25基点 预测明年再加息两次 道指下跌200点” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-10] Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD</strong>\n      <span>新浪科技｜2026-12-10｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqkra6702163.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：187｜需核验来源</span>\n      <p>报道角度：Move beyond launch coverage by testing deployment safety, regulation and user adoption, cost, reliability and consumer value. For this item, test the claim behind “Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-10] 美国参议员霍利将提议禁止新建人工智能数据中心 为期一年</strong>\n      <span>网易科技｜2026-12-10｜<a href=\"https://www.163.com/dy/article/LDOI5T8F05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Lead with compute economics and infrastructure demand; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “美国参议员霍利将提议禁止新建人工智能数据中心 为期一年” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-10] 沃什：人工智能前景广阔 超级智能的进步正产生重大影响</strong>\n      <span>网易科技｜2026-12-10｜<a href=\"https://www.163.com/dy/article/LDOPAUCD05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “沃什：人工智能前景广阔 超级智能的进步正产生重大影响” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-10] 华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室</strong>\n      <span>网易科技｜2026-12-10｜<a href=\"https://www.163.com/dy/article/LDOHE3CI05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. View All News and Updates</strong>\n      <span>时间：2026-12-09｜来源：NIST AI｜<a href=\"https://www.nist.gov/news-events/news-updates/topic/2753736\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use standards, implementation and international rule-setting to compare Chinese and international governance choices and identify points of cooperation or friction. For this item, test the claim behind “View All News and Updates” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger</strong>\n      <span>时间：Wed, 09 Dec 2026 17:50:19 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing</strong>\n      <span>时间：Tue, 08 Dec 2026 08:53:06 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Microsoft Purview Will Block Copilot From Sensitive Files</strong>\n      <span>时间：2026-12-10｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/copilot/articles/microsoft-purview-block-copilot-sensitive-191300014.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Microsoft Purview Will Block Copilot From Sensitive Files” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. ChatGPT is once again Apple’s most downloaded free iPhone app in the US</strong>\n      <span>时间：Wed, 09 Dec 2026 17:47:47 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “ChatGPT is once again Apple’s most downloaded free iPhone app in the US” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/10 04:06:50\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 1 条\n延续跟踪线索：国内 8 条｜国际 14 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-10] 美联储加息25基点 预测明年再加息两次 道指下跌200点\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9846663.shtml\n   角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “美联储加息25基点 预测明年再加息两次 道指下跌200点” against primary-source evidence.\n\n2. [2026-12-10] Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqkra6702163.shtml\n   角度：Move beyond launch coverage by testing deployment safety, regulation and user adoption, cost, reliability and consumer value. For this item, test the claim behind “Rivian推出全新“点对点”自动驾驶，正面对标特斯拉FSD” against primary-source evidence.\n\n3. [2026-12-10] 美国参议员霍利将提议禁止新建人工智能数据中心 为期一年\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDOI5T8F05198CJN.html\n   角度：Lead with compute economics and infrastructure demand; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “美国参议员霍利将提议禁止新建人工智能数据中心 为期一年” against primary-source evidence.\n\n4. [2026-12-10] 沃什：人工智能前景广阔 超级智能的进步正产生重大影响\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDOPAUCD05198CJN.html\n   角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “沃什：人工智能前景广阔 超级智能的进步正产生重大影响” against primary-source evidence.\n\n5. [2026-12-10] 华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDOHE3CI05198CJN.html\n   角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “华尔街交易迎来大模型时代！摩根大通官宣成立AI实验室” against primary-source evidence.\n\n本次新增线索：\n- 沃什：人工智能前景广阔 超级智能的进步正产生重大影响｜网易科技｜https://www.163.com/dy/article/LDOPAUCD05198CJN.html\n- As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger｜TechCrunch｜https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger｜TechCrunch｜https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/\n3. An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing｜WIRED Business｜https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/\n4. Microsoft Purview Will Block Copilot From Sensitive Files｜Yahoo News Technology｜https://tech.yahoo.com/ai/copilot/articles/microsoft-purview-block-copilot-sensitive-191300014.html\n5. ChatGPT is once again Apple’s most downloaded free iPhone app in the US｜TechCrunch｜https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
