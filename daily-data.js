@@ -1,64 +1,29 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-12-10T21:22:36.191Z",
+  "generatedAt": "2026-12-10T22:05:07.437Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-11",
   "changeSummary": {
-    "domesticNew": 13,
-    "globalNew": 13,
-    "domesticContinued": 0,
-    "globalContinued": 6,
+    "domesticNew": 2,
+    "globalNew": 1,
+    "domesticContinued": 13,
+    "globalContinued": 18,
     "topNewDomestic": [
       {
-        "title": "2026年世界无人机竞速锦标赛在穗开幕",
+        "title": "12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮",
         "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqf5309670.shtml"
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsycz5145954.shtml"
       },
       {
-        "title": "eVTOL扎堆珠海航展：订单火热背后行业祛魅，业",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LDR2EV7F0512B07B.html"
-      },
-      {
-        "title": "Gartner：2028年开始AI创造的岗位将多余被取代的",
+        "title": "12月11日热门中概股多数下跌 台积电跌超4% 富途跌超5% 蔚来、小鹏涨超7%",
         "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcstvy6186242.shtml"
-      },
-      {
-        "title": "广东省人工智能专家委员会 第一次会议在深圳举行",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqa6294772.shtml"
-      },
-      {
-        "title": "Meta宣布推出大脑感知解码器 可通过脑部扫描重建人眼所见画面",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LDR44ERP05198CJN.html"
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsyec6455343.shtml"
       }
     ],
     "topNewGlobal": [
       {
-        "title": "Google engineer resigns over ‘reckless pace of AI development’",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
-      },
-      {
-        "title": "Instinct brings its AI agent to Google Messages with RCS support",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/"
-      },
-      {
-        "title": "Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/"
-      },
-      {
-        "title": "'Quid pro quo’: Nvidia too big to fail or ‘too close to personal interest of people around Trump’?",
+        "title": "AI tools driving explosive growth of child sexual abuse material online, NGO warns",
         "source": "France24 Technology",
-        "url": "https://www.france24.com/en/quid-pro-quo-nvidia-too-big-to-fail-or-too-close-to-personal-interest-of-people-around-trump"
-      },
-      {
-        "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/"
+        "url": "https://www.france24.com/en/ai-tools-driving-explosive-growth-of-child-sexual-abuse-material-online-ngo-warns"
       }
     ],
     "hasPrevious": true
@@ -67,7 +32,7 @@ window.CHENCHEN_DAILY_DATA = {
     "classificationValidationRate": 100,
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
-    "domesticRejected": 887,
+    "domesticRejected": 885,
     "globalRejected": 881,
     "targets": {
       "classificationValidationRate": ">90%",
@@ -82,22 +47,12 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 28,
+  "successSources": 31,
   "failedSources": [
     {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
-    },
-    {
-      "name": "工信部",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
-      "name": "工信部-政策文件",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "科技部-国际合作",
@@ -108,11 +63,6 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "国家网信办-政策",
       "error": "404 Not Found",
       "optional": true
-    },
-    {
-      "name": "市场监管总局",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "国务院政策文件",
@@ -127,16 +77,6 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
-      "name": "工信部",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
-      "name": "工信部-政策文件",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "科技部-国际合作",
       "error": "404 ",
       "optional": true
@@ -145,11 +85,6 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "国家网信办-政策",
       "error": "404 Not Found",
       "optional": true
-    },
-    {
-      "name": "市场监管总局",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "国务院政策文件",
@@ -324,16 +259,14 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
@@ -376,9 +309,8 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "市场监管总局",
       "tier": "official",
-      "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "parsed": 61,
+      "failed": false,
       "optional": false
     },
     {
@@ -411,13 +343,13 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": false
     }
   ],
-  "itemsSeen": 1446,
+  "itemsSeen": 1507,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 278,
-  "itemsAfterDedupe": 174,
-  "todayItemsSeen": 13,
+  "itemsAfterRelevantFilter": 279,
+  "itemsAfterDedupe": 177,
+  "todayItemsSeen": 15,
   "suspectedItemsSeen": 16,
-  "skippedNonToday": 147,
+  "skippedNonToday": 148,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
@@ -585,16 +517,14 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
@@ -637,9 +567,8 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "市场监管总局",
       "tier": "official",
-      "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "parsed": 61,
+      "failed": false,
       "optional": false
     },
     {
@@ -832,16 +761,6 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
-      "name": "工信部",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
-      "name": "工信部-政策文件",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "科技部-国际合作",
       "error": "404 ",
       "optional": true
@@ -850,11 +769,6 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "国家网信办-政策",
       "error": "404 Not Found",
       "optional": true
-    },
-    {
-      "name": "市场监管总局",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "国务院政策文件",
@@ -888,7 +802,7 @@ window.CHENCHEN_DAILY_DATA = {
   "globalSuccessSources": 17,
   "globalItemsSeen": 984,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 180,
+  "globalItemsAfterRelevantFilter": 190,
   "topics": [
     {
       "topic": "AI动态",
@@ -917,6 +831,17 @@ window.CHENCHEN_DAILY_DATA = {
       "items": [
         "2026年世界无人机竞速锦标赛在穗开幕",
         "eVTOL扎堆珠海航展：订单火热背后行业祛魅，业"
+      ]
+    },
+    {
+      "topic": "国产 GPU / 算力基础设施",
+      "count": 1,
+      "sourceCount": 1,
+      "sources": [
+        "新浪科技"
+      ],
+      "items": [
+        "12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮"
       ]
     },
     {
@@ -950,6 +875,17 @@ window.CHENCHEN_DAILY_DATA = {
       ],
       "items": [
         "IBM画出“量子计算大饼”：10年内潜在年收入达300亿美元"
+      ]
+    },
+    {
+      "topic": "新能源车动态",
+      "count": 1,
+      "sourceCount": 1,
+      "sources": [
+        "新浪科技"
+      ],
+      "items": [
+        "12月11日热门中概股多数下跌 台积电跌超4% 富途跌超5% 蔚来、小鹏涨超7%"
       ]
     },
     {
@@ -987,6 +923,74 @@ window.CHENCHEN_DAILY_DATA = {
     }
   ],
   "leads": [
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮",
+      "summary": "周四美股多只热门个股交易数据及行业动态密集披露：成交额居前的美光科技跌3.97%成交338.73亿美元，英伟达跌5.46%成交334.39亿美元，博通成交181.61亿美元，苹果跌3.08%成交131.73亿美元，SpaceX成交129.60亿美元等。多家机构发布行业研报调整预期，企业披露业绩规划、业务合作、监管应对等",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsycz5145954.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsycz5145954.shtml"
+      ],
+      "publishedAt": "2026-12-11",
+      "date": "2026-12-11",
+      "category": "芯片",
+      "classificationConfidence": 0.84,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "priority": 5,
+      "score": 175,
+      "reporterScore": 183,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 120
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "graphic",
+      "angle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "国产 GPU / 算力基础设施",
+      "rawText": "周四美股多只热门个股交易数据及行业动态密集披露：成交额居前的美光科技跌3.97%成交338.73亿美元，英伟达跌5.46%成交334.39亿美元，博通成交181.61亿美元，苹果跌3.08%成交131.73亿美元，SpaceX成交129.60亿美元等。多家机构发布行业研报调整预期，企业披露业绩规划、业务合作、监管应对等相关动态，AI基础设施投资可持续性引发市场担忧，半导体、云计算、消费电子等多领域均有重要行业信息释放。(AI生成)",
+      "relatedTitles": [
+        "12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮"
+      ],
+      "isNewSinceLastRun": true
+    },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
       "title": "2026年世界无人机竞速锦标赛在穗开幕",
@@ -1053,7 +1057,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "2026年世界无人机竞速锦标赛在穗开幕"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1121,7 +1125,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "eVTOL扎堆珠海航展：订单火热背后行业祛魅，业"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1189,7 +1193,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "Gartner：2028年开始AI创造的岗位将多余被取代的"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1257,7 +1261,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "广东省人工智能专家委员会 第一次会议在深圳举行"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1325,7 +1329,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "Meta宣布推出大脑感知解码器 可通过脑部扫描重建人眼所见画面"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1393,7 +1397,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "大厂价格攻势压向AI视频模型 炫佳科技秦林：赛道不会走向赢者通吃"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1461,7 +1465,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "我国今年汽车出口量 已超1000万辆"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1528,6 +1532,74 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "IBM画出“量子计算大饼”：10年内潜在年收入达300亿美元,谷歌,费米,ibm,年收入,IBM,人工智能,知名企业,量子计算机,量子计算芯片",
       "relatedTitles": [
         "IBM画出“量子计算大饼”：10年内潜在年收入达300亿美元"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "12月11日热门中概股多数下跌 台积电跌超4% 富途跌超5% 蔚来、小鹏涨超7%",
+      "summary": "12月11日热门中概股多数下跌，纳斯达克中国金龙指数（HXC）跌0.16%。 上涨个股（成交额从高到低）：蔚来涨7.36%，携程涨1.14%，小鹏汽车涨7.15%，华住酒店集团涨0.83%，益盛鑫涨530.31%，网易涨0.99%，...",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsyec6455343.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsyec6455343.shtml"
+      ],
+      "publishedAt": "2026-12-11",
+      "date": "2026-12-11",
+      "category": "新能源车",
+      "classificationConfidence": 0.95,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "priority": 5,
+      "score": 145,
+      "reporterScore": 145,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 100
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Use EVs, smart mobility, batteries and autonomous driving to connect the product news with China’s mobility supply chain, competition and international expansion. For this item, test the claim behind “12月11日热门中概股多数下跌 台积电跌超4% 富途跌超5% 蔚来、小鹏涨超7%” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "新能源车动态",
+      "rawText": "12月11日热门中概股多数下跌，纳斯达克中国金龙指数（HXC）跌0.16%。 上涨个股（成交额从高到低）：蔚来涨7.36%，携程涨1.14%，小鹏汽车涨7.15%，华住酒店集团涨0.83%，益盛鑫涨530.31%，网易涨0.99%，...",
+      "relatedTitles": [
+        "12月11日热门中概股多数下跌 台积电跌超4% 富途跌超5% 蔚来、小鹏涨超7%"
       ],
       "isNewSinceLastRun": true
     },
@@ -1597,7 +1669,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "隐藏在员工总数中的真相：AI重估时代的劳动力转型现状"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1668,7 +1740,7 @@ window.CHENCHEN_DAILY_DATA = {
         "《TIME》2026年度人物揭晓！Anthropic CEO达里奥当选",
         "Anthropic首席执行官达里奥·阿莫代伊当选《时代》2026年度人物"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1736,7 +1808,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "松鼠Ai实际经营落地难吗？选址有指导，开业带教走进门店"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1804,7 +1876,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "黄仁勋：英伟达团队在获取和维持安全许可方面的流程需要加强"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1872,7 +1944,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "亚马逊再签火箭大单：锁定至少70次发射机会 剑指马斯克“星链”"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     }
   ],
   "suspectedLeads": [
@@ -3009,39 +3081,39 @@ window.CHENCHEN_DAILY_DATA = {
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 95,
-        "reporterScore": 105
+        "reporterScore": 120
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "summary": "Instinct is extending its AI agent to Google Messages, Android's native messaging app, where it will run over RCS, the modern texting standard that supersedes SMS. The partnership ",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "publishedAt": "Thu, 10 Dec 2026 16:39:55 +0000",
+      "title": "AI tools driving explosive growth of child sexual abuse material online, NGO warns",
+      "summary": "The use of artificial intelligence to generate images of child sexual abuse is continuing to increase in scale, sophistication and accessibility. That's according to the Internet W",
+      "source": "France24 Technology",
+      "url": "https://www.france24.com/en/ai-tools-driving-explosive-growth-of-child-sexual-abuse-material-online-ngo-warns",
+      "publishedAt": "2026-12-10",
       "date": "2026-12-10",
-      "region": "US",
+      "region": "Europe",
       "category": "AI",
-      "classificationConfidence": 0.99,
+      "classificationConfidence": 0.62,
       "hardTechPriority": 95,
       "globalWhitelistScore": 60,
       "keywords": "AI applications, foundation models, agents and governance",
       "relevanceToChina": "medium",
-      "cgtAngle": "Ask whether this changes China’s AI competitiveness through deployment evidence and productivity gains, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Instinct brings its AI agent to Google Messages with RCS support” against primary-source evidence.",
+      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI tools driving explosive growth of child sexual abuse material online,” against primary-source evidence.",
       "priority": 5,
-      "score": 152,
-      "reporterScore": 160,
+      "score": 144,
+      "reporterScore": 144,
       "reporterSignals": {
         "primary": false,
         "visual": false,
         "international": false,
-        "interview": true,
+        "interview": false,
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 95,
-        "reporterScore": 105
+        "reporterScore": 95
       },
       "status": "recent_48h",
       "isNewSinceLastRun": true
@@ -3076,295 +3148,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 93
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "'Quid pro quo’: Nvidia too big to fail or ‘too close to personal interest of people around Trump’?",
-      "summary": "This week on “Uncanny Valley,” we discuss the fallout of Jensen Huang’s congressional hearings, the sudden focus on post-quantum encryption, and the new ban on hemp-derived THC pro",
-      "source": "France24 Technology",
-      "url": "https://www.france24.com/en/quid-pro-quo-nvidia-too-big-to-fail-or-too-close-to-personal-interest-of-people-around-trump",
-      "publishedAt": "Thu, 10 Dec 2026 19:58:19 +0000",
-      "date": "2026-12-11",
-      "region": "Europe",
-      "category": "芯片",
-      "classificationConfidence": 0.67,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “'Quid pro quo’: Nvidia too big to fail or ‘too close to personal interes” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
-      "summary": "Erin Ogunkeye is pleased to welcome Raphaëlle d’Ornano, Founder and Managing Partner of D’Ornano + Co. “Nvidia has an absolutely central role in the ecosystem,” she explains, “If s",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
-      "publishedAt": "Thu, 10 Dec 2026 14:58:02 +0000",
-      "date": "2026-12-10",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.71,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Nscale’s Anthropic data center on hold as Nvidia’s austerity bites” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
-      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
-      "source": "WIRED Business",
-      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-      "publishedAt": "Thu, 10 Dec 2026 20:31:32 +0000",
-      "date": "2026-12-11",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.68,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "AI may have become dangerously radioactive, Microsoft president warns",
-      "summary": "Calls for government to take over research and cloudy rivals to vet users",
-      "source": "The Register",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
-      "publishedAt": "Wed, 09 Dec 2026 01:55:55 +0000",
-      "date": "2026-12-09",
-      "region": "Europe",
-      "category": "AI",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI may have become dangerously radioactive, Microsoft president warns” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
-      "summary": "Panos Panay hints at smart glasses and various form factors.",
-      "source": "Ars Technica",
-      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
-      "publishedAt": "Thu, 10 Dec 2026 19:48:22 +0000",
-      "date": "2026-12-11",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Amazon will release mobile AI gadgets in 2027. Customers “want it,” Pana” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus",
-      "summary": "Chaebol clearly thinks the datacenter boom has years to run",
-      "source": "The Register",
-      "url": "https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465",
-      "publishedAt": "Wed, 09 Dec 2026 04:40:12 +0000",
-      "date": "2026-12-09",
-      "region": "Europe",
-      "category": "芯片",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "low",
-      "cgtAngle": "Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit ” against primary-source evidence.",
-      "priority": 4,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Samsung's smart glasses are now available in the U.S., and they have a key difference from Meta Glasses",
-      "summary": "Google is touting them as \"audio glasses\" designed to be hands-free companions for Apple and Android phones.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/wearables/breaking-news/article/samsungs-smart-glasses-are-now-available-in-the-us-and-they-have-a-key-difference-from-meta-glasses-184642971.html",
-      "publishedAt": "2026-12-11",
-      "date": "2026-12-11",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Samsung's smart glasses are now available in the U.S., and they have a k” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Nvidia Reflex 2 Is Finally Here, and Only One Game Has It",
-      "summary": "Nvidia Reflex 2 is live in The Finals, cutting latency by up to 74% via Frame Warp, though click latency and other games remain unaffected.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/gaming/articles/nvidia-reflex-2-finally-only-194043923.html",
-      "publishedAt": "2026-12-11",
-      "date": "2026-12-11",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Nvidia Reflex 2 Is Finally Here, and Only One Game Has It” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
-      "summary": "The Gemini AI \"minis\" agents work across Microsoft 365 and Slack, and Google will support models from OpenAI and Anthropic alongside its own models.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
-      "publishedAt": "Wed, 09 Dec 2026 17:40:51 GMT",
-      "date": "2026-12-09",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Google looks to close AI agent gap with Gemini ‘minis’ virtual co-worker” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -3400,23 +3184,23 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
-      "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Techno",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
-      "publishedAt": "Thu, 10 Dec 2026 10:00:00 +0000",
+      "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+      "summary": "Erin Ogunkeye is pleased to welcome Raphaëlle d’Ornano, Founder and Managing Partner of D’Ornano + Co. “Nvidia has an absolutely central role in the ecosystem,” she explains, “If s",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "publishedAt": "Thu, 10 Dec 2026 14:58:02 +0000",
       "date": "2026-12-10",
       "region": "US",
-      "category": "科学前沿",
-      "classificationConfidence": 0.68,
-      "hardTechPriority": 85,
+      "category": "AI",
+      "classificationConfidence": 0.71,
+      "hardTechPriority": 95,
       "globalWhitelistScore": 60,
-      "keywords": "frontier science, research infrastructure and scientific discovery",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Explain the finding in plain language, clarify the evidence and uncertainty, and connect frontier science, research infrastructure and scientific discovery to China’s wider innovation capacity. For this item, test the claim behind “Roundtables: What’s Working, What’s Changing, What’s Next in 2027” against primary-source evidence.",
-      "priority": 4,
-      "score": 134,
-      "reporterScore": 134,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Nscale’s Anthropic data center on hold as Nvidia’s austerity bites” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
       "reporterSignals": {
         "primary": false,
         "visual": false,
@@ -3424,11 +3208,203 @@ window.CHENCHEN_DAILY_DATA = {
         "interview": false,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 85
+        "hardTechWeight": 95,
+        "reporterScore": 95
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model",
+      "summary": "Jensen Huang told US lawmakers that Nvidia would stop selling advanced AI systems outright to certain customers, giving it unprecedented oversight of their operations.",
+      "source": "WIRED Business",
+      "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+      "publishedAt": "Thu, 10 Dec 2026 20:31:32 +0000",
+      "date": "2026-12-11",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.68,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "status": "confirmed_today",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Instinct brings its AI agent to Google Messages with RCS support",
+      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
+      "publishedAt": "Thu, 10 Dec 2026 16:39:55 +0000",
+      "date": "2026-12-10",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Ask whether this changes China’s AI competitiveness through deployment evidence and productivity gains, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Instinct brings its AI agent to Google Messages with RCS support” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "AI may have become dangerously radioactive, Microsoft president warns",
+      "summary": "Calls for government to take over research and cloudy rivals to vet users",
+      "source": "The Register",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/09/ai-may-have-become-dangerously-radioactive-microsoft-president-warns/5315457",
+      "publishedAt": "Wed, 09 Dec 2026 01:55:55 +0000",
+      "date": "2026-12-09",
+      "region": "Europe",
+      "category": "AI",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI may have become dangerously radioactive, Microsoft president warns” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
+      "summary": "Panos Panay hints at smart glasses and various form factors.",
+      "source": "Ars Technica",
+      "url": "https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/",
+      "publishedAt": "Thu, 10 Dec 2026 19:48:22 +0000",
+      "date": "2026-12-11",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Amazon will release mobile AI gadgets in 2027. Customers “want it,” Pana” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "status": "confirmed_today",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus",
+      "summary": "Chaebol clearly thinks the datacenter boom has years to run",
+      "source": "The Register",
+      "url": "https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465",
+      "publishedAt": "Wed, 09 Dec 2026 04:40:12 +0000",
+      "date": "2026-12-09",
+      "region": "Europe",
+      "category": "芯片",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "low",
+      "cgtAngle": "Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit ” against primary-source evidence.",
+      "priority": 4,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Samsung's smart glasses are now available in the U.S., and they have a key difference from Meta Glasses",
+      "summary": "Google is touting them as \"audio glasses\" designed to be hands-free companions for Apple and Android phones.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/wearables/breaking-news/article/samsungs-smart-glasses-are-now-available-in-the-us-and-they-have-a-key-difference-from-meta-glasses-184642971.html",
+      "publishedAt": "2026-12-11",
+      "date": "2026-12-11",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Samsung's smart glasses are now available in the U.S., and they have a k” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "status": "confirmed_today",
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -3460,6 +3436,38 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 95
       },
       "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Nvidia Reflex 2 Is Finally Here, and Only One Game Has It",
+      "summary": "Nvidia Reflex 2 is live in The Finals, cutting latency by up to 74% via Frame Warp, though click latency and other games remain unaffected.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/gaming/articles/nvidia-reflex-2-finally-only-194043923.html",
+      "publishedAt": "2026-12-11",
+      "date": "2026-12-11",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Nvidia Reflex 2 Is Finally Here, and Only One Game Has It” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "status": "confirmed_today",
       "isNewSinceLastRun": false
     },
     {
@@ -3557,10 +3565,74 @@ window.CHENCHEN_DAILY_DATA = {
       },
       "status": "recent_48h",
       "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+      "summary": "The Gemini AI \"minis\" agents work across Microsoft 365 and Slack, and Google will support models from OpenAI and Anthropic alongside its own models.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html",
+      "publishedAt": "Wed, 09 Dec 2026 17:40:51 GMT",
+      "date": "2026-12-09",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Google looks to close AI agent gap with Gemini ‘minis’ virtual co-worker” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Techno",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/10/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "publishedAt": "Thu, 10 Dec 2026 10:00:00 +0000",
+      "date": "2026-12-10",
+      "region": "US",
+      "category": "科学前沿",
+      "classificationConfidence": 0.68,
+      "hardTechPriority": 85,
+      "globalWhitelistScore": 60,
+      "keywords": "frontier science, research infrastructure and scientific discovery",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Explain the finding in plain language, clarify the evidence and uncertainty, and connect frontier science, research infrastructure and scientific discovery to China’s wider innovation capacity. For this item, test the claim behind “Roundtables: What’s Working, What’s Changing, What’s Next in 2027” against primary-source evidence.",
+      "priority": 4,
+      "score": 134,
+      "reporterScore": 134,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 85
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-11｜V3\n生成时间：2026/12/11 05:22:36\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2430｜确认今日 13｜国际背景 19\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 13 条｜国际 13 条\n延续跟踪线索：国内 0 条｜国际 6 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-11] 2026年世界无人机竞速锦标赛在穗开幕\n   新浪科技｜2026-12-11｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqf5309670.shtml\n   报道角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “2026年世界无人机竞速锦标赛在穗开幕” against primary-source evidence.\n\n2. [2026-12-11] eVTOL扎堆珠海航展：订单火热背后行业祛魅，业\n   网易科技｜2026-12-11｜https://www.163.com/dy/article/LDR2EV7F0512B07B.html\n   报道角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “eVTOL扎堆珠海航展：订单火热背后行业祛魅，业” against primary-source evidence.\n\n3. [2026-12-11] Gartner：2028年开始AI创造的岗位将多余被取代的\n   新浪科技｜2026-12-11｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcstvy6186242.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Gartner：2028年开始AI创造的岗位将多余被取代的” against primary-source evidence.\n\n4. [2026-12-11] 广东省人工智能专家委员会 第一次会议在深圳举行\n   新浪科技｜2026-12-11｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqa6294772.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “广东省人工智能专家委员会 第一次会议在深圳举行” against primary-source evidence.\n\n5. [2026-12-11] Meta宣布推出大脑感知解码器 可通过脑部扫描重建人眼所见画面\n   网易科技｜2026-12-11｜https://www.163.com/dy/article/LDR44ERP05198CJN.html\n   报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Meta宣布推出大脑感知解码器 可通过脑部扫描重建人眼所见画面” against primary-source evidence.\n\n本次新增线索：\n- 2026年世界无人机竞速锦标赛在穗开幕｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqf5309670.shtml\n- eVTOL扎堆珠海航展：订单火热背后行业祛魅，业｜网易科技｜https://www.163.com/dy/article/LDR2EV7F0512B07B.html\n- Gartner：2028年开始AI创造的岗位将多余被取代的｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcstvy6186242.shtml\n- 广东省人工智能专家委员会 第一次会议在深圳举行｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqa6294772.shtml\n- Meta宣布推出大脑感知解码器 可通过脑部扫描重建人眼所见画面｜网易科技｜https://www.163.com/dy/article/LDR44ERP05198CJN.html\n- Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n\n今日热点方向：\n- AI 应用：AI动态（5 条，2 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：低空经济与无人机（2 条，2 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n3. Instinct brings its AI agent to Google Messages with RCS support｜TechCrunch｜https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/\n4. Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers｜TechCrunch｜https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/\n5. 'Quid pro quo’: Nvidia too big to fail or ‘too close to personal interest of people around Trump’?｜France24 Technology｜https://www.france24.com/en/quid-pro-quo-nvidia-too-big-to-fail-or-too-close-to-personal-interest-of-people-around-trump",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-11｜V3\n生成时间：2026/12/11 05:22:36\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2430｜确认今日 13｜国际背景 19\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 13 条｜国际 13 条\n延续跟踪线索：国内 0 条｜国际 6 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-11] 2026年世界无人机竞速锦标赛在穗开幕\n   新浪科技｜2026-12-11｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqf5309670.shtml\n   报道角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “2026年世界无人机竞速锦标赛在穗开幕” against primary-source evidence.\n\n2. [2026-12-11] eVTOL扎堆珠海航展：订单火热背后行业祛魅，业\n   网易科技｜2026-12-11｜https://www.163.com/dy/article/LDR2EV7F0512B07B.html\n   报道角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “eVTOL扎堆珠海航展：订单火热背后行业祛魅，业” against primary-source evidence.\n\n3. [2026-12-11] Gartner：2028年开始AI创造的岗位将多余被取代的\n   新浪科技｜2026-12-11｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcstvy6186242.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Gartner：2028年开始AI创造的岗位将多余被取代的” against primary-source evidence.\n\n4. [2026-12-11] 广东省人工智能专家委员会 第一次会议在深圳举行\n   新浪科技｜2026-12-11｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqa6294772.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “广东省人工智能专家委员会 第一次会议在深圳举行” against primary-source evidence.\n\n5. [2026-12-11] Meta宣布推出大脑感知解码器 可通过脑部扫描重建人眼所见画面\n   网易科技｜2026-12-11｜https://www.163.com/dy/article/LDR44ERP05198CJN.html\n   报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Meta宣布推出大脑感知解码器 可通过脑部扫描重建人眼所见画面” against primary-source evidence.\n\n本次新增线索：\n- 2026年世界无人机竞速锦标赛在穗开幕｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqf5309670.shtml\n- eVTOL扎堆珠海航展：订单火热背后行业祛魅，业｜网易科技｜https://www.163.com/dy/article/LDR2EV7F0512B07B.html\n- Gartner：2028年开始AI创造的岗位将多余被取代的｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcstvy6186242.shtml\n- 广东省人工智能专家委员会 第一次会议在深圳举行｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqa6294772.shtml\n- Meta宣布推出大脑感知解码器 可通过脑部扫描重建人眼所见画面｜网易科技｜https://www.163.com/dy/article/LDR44ERP05198CJN.html\n- Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n\n今日热点方向：\n- AI 应用：AI动态（5 条，2 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：低空经济与无人机（2 条，2 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n3. Instinct brings its AI agent to Google Messages with RCS support｜TechCrunch｜https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/\n4. Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers｜TechCrunch｜https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/\n5. 'Quid pro quo’: Nvidia too big to fail or ‘too close to personal interest of people around Trump’?｜France24 Technology｜https://www.france24.com/en/quid-pro-quo-nvidia-too-big-to-fail-or-too-close-to-personal-interest-of-people-around-trump",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-11｜生成时间：2026/12/11 05:22:36｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2430｜确认今日 13｜国际背景 19</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 13 条｜国际 13 条<br>延续跟踪线索：国内 0 条｜国际 6 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-11] 2026年世界无人机竞速锦标赛在穗开幕</strong>\n      <span>新浪科技｜2026-12-11｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqf5309670.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：181｜需核验来源</span>\n      <p>报道角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “2026年世界无人机竞速锦标赛在穗开幕” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-11] eVTOL扎堆珠海航展：订单火热背后行业祛魅，业</strong>\n      <span>网易科技｜2026-12-11｜<a href=\"https://www.163.com/dy/article/LDR2EV7F0512B07B.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：180｜需核验来源</span>\n      <p>报道角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “eVTOL扎堆珠海航展：订单火热背后行业祛魅，业” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-11] Gartner：2028年开始AI创造的岗位将多余被取代的</strong>\n      <span>新浪科技｜2026-12-11｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcstvy6186242.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Gartner：2028年开始AI创造的岗位将多余被取代的” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-11] 广东省人工智能专家委员会 第一次会议在深圳举行</strong>\n      <span>新浪科技｜2026-12-11｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqa6294772.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “广东省人工智能专家委员会 第一次会议在深圳举行” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-11] Meta宣布推出大脑感知解码器 可通过脑部扫描重建人眼所见画面</strong>\n      <span>网易科技｜2026-12-11｜<a href=\"https://www.163.com/dy/article/LDR44ERP05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Meta宣布推出大脑感知解码器 可通过脑部扫描重建人眼所见画面” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. View All News and Updates</strong>\n      <span>时间：2026-12-09｜来源：NIST AI｜<a href=\"https://www.nist.gov/news-events/news-updates/topic/2753736\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use standards, implementation and international rule-setting to compare Chinese and international governance choices and identify points of cooperation or friction. For this item, test the claim behind “View All News and Updates” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Google engineer resigns over ‘reckless pace of AI development’</strong>\n      <span>时间：Thu, 10 Dec 2026 21:14:59 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Google engineer resigns over ‘reckless pace of AI development’” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Instinct brings its AI agent to Google Messages with RCS support</strong>\n      <span>时间：Thu, 10 Dec 2026 16:39:55 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through deployment evidence and productivity gains, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Instinct brings its AI agent to Google Messages with RCS support” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers</strong>\n      <span>时间：Thu, 10 Dec 2026 14:00:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Move beyond launch coverage by testing deployment safety, regulation and user adoption, cost, reliability and consumer value. For this item, test the claim behind “Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI ” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. 'Quid pro quo’: Nvidia too big to fail or ‘too close to personal interest of people around Trump’?</strong>\n      <span>时间：Thu, 10 Dec 2026 19:58:19 +0000｜来源：France24 Technology｜<a href=\"https://www.france24.com/en/quid-pro-quo-nvidia-too-big-to-fail-or-too-close-to-personal-interest-of-people-around-trump\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “'Quid pro quo’: Nvidia too big to fail or ‘too close to personal interes” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/11 05:22:36\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 13 条｜国际 13 条\n延续跟踪线索：国内 0 条｜国际 6 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-11] 2026年世界无人机竞速锦标赛在穗开幕\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqf5309670.shtml\n   角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “2026年世界无人机竞速锦标赛在穗开幕” against primary-source evidence.\n\n2. [2026-12-11] eVTOL扎堆珠海航展：订单火热背后行业祛魅，业\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDR2EV7F0512B07B.html\n   角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “eVTOL扎堆珠海航展：订单火热背后行业祛魅，业” against primary-source evidence.\n\n3. [2026-12-11] Gartner：2028年开始AI创造的岗位将多余被取代的\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcstvy6186242.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Gartner：2028年开始AI创造的岗位将多余被取代的” against primary-source evidence.\n\n4. [2026-12-11] 广东省人工智能专家委员会 第一次会议在深圳举行\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqa6294772.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “广东省人工智能专家委员会 第一次会议在深圳举行” against primary-source evidence.\n\n5. [2026-12-11] Meta宣布推出大脑感知解码器 可通过脑部扫描重建人眼所见画面\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDR44ERP05198CJN.html\n   角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Meta宣布推出大脑感知解码器 可通过脑部扫描重建人眼所见画面” against primary-source evidence.\n\n本次新增线索：\n- 2026年世界无人机竞速锦标赛在穗开幕｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqf5309670.shtml\n- eVTOL扎堆珠海航展：订单火热背后行业祛魅，业｜网易科技｜https://www.163.com/dy/article/LDR2EV7F0512B07B.html\n- Gartner：2028年开始AI创造的岗位将多余被取代的｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcstvy6186242.shtml\n- 广东省人工智能专家委员会 第一次会议在深圳举行｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqa6294772.shtml\n- Meta宣布推出大脑感知解码器 可通过脑部扫描重建人眼所见画面｜网易科技｜https://www.163.com/dy/article/LDR44ERP05198CJN.html\n- Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n\n今日热点方向：\n- AI 应用：AI动态（5 条，2 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：低空经济与无人机（2 条，2 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n3. Instinct brings its AI agent to Google Messages with RCS support｜TechCrunch｜https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/\n4. Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers｜TechCrunch｜https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/\n5. 'Quid pro quo’: Nvidia too big to fail or ‘too close to personal interest of people around Trump’?｜France24 Technology｜https://www.france24.com/en/quid-pro-quo-nvidia-too-big-to-fail-or-too-close-to-personal-interest-of-people-around-trump\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-11｜V3\n生成时间：2026/12/11 06:05:07\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2491｜确认今日 15｜国际背景 19\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 1 条\n延续跟踪线索：国内 13 条｜国际 18 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-11] 12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮\n   新浪科技｜2026-12-11｜https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsycz5145954.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮” against primary-source evidence.\n\n2. [2026-12-11] 2026年世界无人机竞速锦标赛在穗开幕\n   新浪科技｜2026-12-11｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqf5309670.shtml\n   报道角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “2026年世界无人机竞速锦标赛在穗开幕” against primary-source evidence.\n\n3. [2026-12-11] eVTOL扎堆珠海航展：订单火热背后行业祛魅，业\n   网易科技｜2026-12-11｜https://www.163.com/dy/article/LDR2EV7F0512B07B.html\n   报道角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “eVTOL扎堆珠海航展：订单火热背后行业祛魅，业” against primary-source evidence.\n\n4. [2026-12-11] Gartner：2028年开始AI创造的岗位将多余被取代的\n   新浪科技｜2026-12-11｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcstvy6186242.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Gartner：2028年开始AI创造的岗位将多余被取代的” against primary-source evidence.\n\n5. [2026-12-11] 广东省人工智能专家委员会 第一次会议在深圳举行\n   新浪科技｜2026-12-11｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqa6294772.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “广东省人工智能专家委员会 第一次会议在深圳举行” against primary-source evidence.\n\n本次新增线索：\n- 12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsycz5145954.shtml\n- 12月11日热门中概股多数下跌 台积电跌超4% 富途跌超5% 蔚来、小鹏涨超7%｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsyec6455343.shtml\n- AI tools driving explosive growth of child sexual abuse material online, NGO warns｜France24 Technology｜https://www.france24.com/en/ai-tools-driving-explosive-growth-of-child-sexual-abuse-material-online-ngo-warns\n\n今日热点方向：\n- AI 应用：AI动态（5 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：低空经济与无人机（2 条，2 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n3. AI tools driving explosive growth of child sexual abuse material online, NGO warns｜France24 Technology｜https://www.france24.com/en/ai-tools-driving-explosive-growth-of-child-sexual-abuse-material-online-ngo-warns\n4. Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers｜TechCrunch｜https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/\n5. OpenAI ‘Power Users’ Are Driving Up Water and Energy Use｜WIRED Science｜https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-11｜V3\n生成时间：2026/12/11 06:05:07\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2491｜确认今日 15｜国际背景 19\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 1 条\n延续跟踪线索：国内 13 条｜国际 18 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-11] 12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮\n   新浪科技｜2026-12-11｜https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsycz5145954.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮” against primary-source evidence.\n\n2. [2026-12-11] 2026年世界无人机竞速锦标赛在穗开幕\n   新浪科技｜2026-12-11｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqf5309670.shtml\n   报道角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “2026年世界无人机竞速锦标赛在穗开幕” against primary-source evidence.\n\n3. [2026-12-11] eVTOL扎堆珠海航展：订单火热背后行业祛魅，业\n   网易科技｜2026-12-11｜https://www.163.com/dy/article/LDR2EV7F0512B07B.html\n   报道角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “eVTOL扎堆珠海航展：订单火热背后行业祛魅，业” against primary-source evidence.\n\n4. [2026-12-11] Gartner：2028年开始AI创造的岗位将多余被取代的\n   新浪科技｜2026-12-11｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcstvy6186242.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Gartner：2028年开始AI创造的岗位将多余被取代的” against primary-source evidence.\n\n5. [2026-12-11] 广东省人工智能专家委员会 第一次会议在深圳举行\n   新浪科技｜2026-12-11｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqa6294772.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “广东省人工智能专家委员会 第一次会议在深圳举行” against primary-source evidence.\n\n本次新增线索：\n- 12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsycz5145954.shtml\n- 12月11日热门中概股多数下跌 台积电跌超4% 富途跌超5% 蔚来、小鹏涨超7%｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsyec6455343.shtml\n- AI tools driving explosive growth of child sexual abuse material online, NGO warns｜France24 Technology｜https://www.france24.com/en/ai-tools-driving-explosive-growth-of-child-sexual-abuse-material-online-ngo-warns\n\n今日热点方向：\n- AI 应用：AI动态（5 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：低空经济与无人机（2 条，2 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n3. AI tools driving explosive growth of child sexual abuse material online, NGO warns｜France24 Technology｜https://www.france24.com/en/ai-tools-driving-explosive-growth-of-child-sexual-abuse-material-online-ngo-warns\n4. Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers｜TechCrunch｜https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/\n5. OpenAI ‘Power Users’ Are Driving Up Water and Energy Use｜WIRED Science｜https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-11｜生成时间：2026/12/11 06:05:07｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2491｜确认今日 15｜国际背景 19</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 2 条｜国际 1 条<br>延续跟踪线索：国内 13 条｜国际 18 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-11] 12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮</strong>\n      <span>新浪科技｜2026-12-11｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsycz5145954.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：183｜需核验来源</span>\n      <p>报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-11] 2026年世界无人机竞速锦标赛在穗开幕</strong>\n      <span>新浪科技｜2026-12-11｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqf5309670.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：181｜需核验来源</span>\n      <p>报道角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “2026年世界无人机竞速锦标赛在穗开幕” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-11] eVTOL扎堆珠海航展：订单火热背后行业祛魅，业</strong>\n      <span>网易科技｜2026-12-11｜<a href=\"https://www.163.com/dy/article/LDR2EV7F0512B07B.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：180｜需核验来源</span>\n      <p>报道角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “eVTOL扎堆珠海航展：订单火热背后行业祛魅，业” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-11] Gartner：2028年开始AI创造的岗位将多余被取代的</strong>\n      <span>新浪科技｜2026-12-11｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcstvy6186242.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Gartner：2028年开始AI创造的岗位将多余被取代的” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-11] 广东省人工智能专家委员会 第一次会议在深圳举行</strong>\n      <span>新浪科技｜2026-12-11｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqa6294772.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “广东省人工智能专家委员会 第一次会议在深圳举行” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. View All News and Updates</strong>\n      <span>时间：2026-12-09｜来源：NIST AI｜<a href=\"https://www.nist.gov/news-events/news-updates/topic/2753736\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use standards, implementation and international rule-setting to compare Chinese and international governance choices and identify points of cooperation or friction. For this item, test the claim behind “View All News and Updates” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Google engineer resigns over ‘reckless pace of AI development’</strong>\n      <span>时间：Thu, 10 Dec 2026 21:14:59 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Google engineer resigns over ‘reckless pace of AI development’” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. AI tools driving explosive growth of child sexual abuse material online, NGO warns</strong>\n      <span>时间：2026-12-10｜来源：France24 Technology｜<a href=\"https://www.france24.com/en/ai-tools-driving-explosive-growth-of-child-sexual-abuse-material-online-ngo-warns\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI tools driving explosive growth of child sexual abuse material online,” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers</strong>\n      <span>时间：Thu, 10 Dec 2026 14:00:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Move beyond launch coverage by testing deployment safety, regulation and user adoption, cost, reliability and consumer value. For this item, test the claim behind “Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI ” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. OpenAI ‘Power Users’ Are Driving Up Water and Energy Use</strong>\n      <span>时间：Wed, 09 Dec 2026 21:00:00 +0000｜来源：WIRED Science｜<a href=\"https://www.wired.com/story/openai-power-users-water-and-energy-use/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “OpenAI ‘Power Users’ Are Driving Up Water and Energy Use” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/11 06:05:07\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 1 条\n延续跟踪线索：国内 13 条｜国际 18 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-11] 12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsycz5145954.shtml\n   角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮” against primary-source evidence.\n\n2. [2026-12-11] 2026年世界无人机竞速锦标赛在穗开幕\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqf5309670.shtml\n   角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “2026年世界无人机竞速锦标赛在穗开幕” against primary-source evidence.\n\n3. [2026-12-11] eVTOL扎堆珠海航展：订单火热背后行业祛魅，业\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDR2EV7F0512B07B.html\n   角度：Link the story to urban services, logistics, safety and regulation, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “eVTOL扎堆珠海航展：订单火热背后行业祛魅，业” against primary-source evidence.\n\n4. [2026-12-11] Gartner：2028年开始AI创造的岗位将多余被取代的\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcstvy6186242.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Gartner：2028年开始AI创造的岗位将多余被取代的” against primary-source evidence.\n\n5. [2026-12-11] 广东省人工智能专家委员会 第一次会议在深圳举行\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcspqa6294772.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “广东省人工智能专家委员会 第一次会议在深圳举行” against primary-source evidence.\n\n本次新增线索：\n- 12月11日美股成交额前20：英伟达跌超5%，AI数据中心融资问题引发科技股抛售潮｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsycz5145954.shtml\n- 12月11日热门中概股多数下跌 台积电跌超4% 富途跌超5% 蔚来、小鹏涨超7%｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcsyec6455343.shtml\n- AI tools driving explosive growth of child sexual abuse material online, NGO warns｜France24 Technology｜https://www.france24.com/en/ai-tools-driving-explosive-growth-of-child-sexual-abuse-material-online-ngo-warns\n\n今日热点方向：\n- AI 应用：AI动态（5 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（1 条，1 个来源）\n- 太空与低空经济：低空经济与无人机（2 条，2 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n3. AI tools driving explosive growth of child sexual abuse material online, NGO warns｜France24 Technology｜https://www.france24.com/en/ai-tools-driving-explosive-growth-of-child-sexual-abuse-material-online-ngo-warns\n4. Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers｜TechCrunch｜https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/\n5. OpenAI ‘Power Users’ Are Driving Up Water and Energy Use｜WIRED Science｜https://www.wired.com/story/openai-power-users-water-and-energy-use/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
