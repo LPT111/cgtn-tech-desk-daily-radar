@@ -1,13 +1,13 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/10 19:12:58
+生成时间：2026/12/10 19:19:59
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 3 条｜国际 0 条
-延续跟踪线索：国内 71 条｜国际 18 条
+新增核心线索：国内 2 条｜国际 0 条
+延续跟踪线索：国内 72 条｜国际 18 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
@@ -37,9 +37,8 @@ ChenChen 今日 Briefing｜V3
    角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “港股收评：恒指跌0.08% 科指涨0.74% 汽车股普涨 应用软件板块走强” against primary-source evidence.
 
 本次新增线索：
-- 在推高租金之后 AI巨头出资2亿美元助力旧金山住房建设｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcsaym5372533.shtml
-- 雷诺与吉利扩大合作，将在阿根廷、韩国和巴西拓展汽车品牌分销业务｜IT之家｜https://www.ithome.com/1/040/093.htm
-- 游戏延迟骤降74%！NVIDIA Reflex 2正式发布：RTX 20老显卡也能用｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-10/doc-inkcsaym5374519.shtml
+- 通义千问发布 Qwen-SVG：用纯 SVG 代码统一生成图像、视频、文字与音频｜IT之家｜https://www.ithome.com/1/040/101.htm
+- 销量占比达八成，11月中国品牌乘用车“杀疯了”｜网易科技｜https://www.163.com/dy/article/LDQEUHMV0512B07B.html
 
 今日热点方向：
 - AI 应用：AI动态（16 条，4 个来源）
