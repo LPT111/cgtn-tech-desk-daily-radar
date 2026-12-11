@@ -1,13 +1,13 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/11 19:48:56
+生成时间：2026/12/11 19:58:55
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 64 条｜国际 8 条
-延续跟踪线索：国内 2 条｜国际 18 条
+新增核心线索：国内 2 条｜国际 0 条
+延续跟踪线索：国内 61 条｜国际 26 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
@@ -37,27 +37,23 @@ ChenChen 今日 Briefing｜V3
    角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “高德联合北京天文馆发布AI星空地图，可指引寻星、实时讲解眼前星空” against primary-source evidence.
 
 本次新增线索：
-- 从徐汇滨江出发，把华东算力“串”成一张网｜新浪科技｜https://finance.sina.com.cn/wm/2026-12-11/doc-inkcufxh5951134.shtml
-- 甲亢哥挑战中国机器人翻车：飞踢半天踢不倒 自己先累到认输｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-11/doc-inkcufxm4967910.shtml
-- 2026新一代人工智能(深圳)创业创新大赛｜网易科技｜https://tech.163.com/special/2026aiec/
-- 全球人形机器人市场Q3出货16000台 工业和商业应用正缓慢扩张｜网易科技｜https://www.163.com/dy/article/LDSRPJ8J05198CJN.html
-- 高德联合北京天文馆发布AI星空地图，可指引寻星、实时讲解眼前星空｜新浪科技｜https://finance.sina.com.cn/jjxw/2026-12-11/doc-inkctzrk5987031.shtml
-- Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china
+- 自由电子与光子首次实现量子纠缠，开辟量子光学与新型电子显微成像研究新方向｜科技日报｜https://www.stdaily.com/web/gjxw/2026-12/11/content_627834.html
+- NAND 闪存价格持续下跌，三星、SK 海力士、美光考虑削减资本支出｜IT之家｜https://www.ithome.com/1/040/734.htm
 
 今日热点方向：
-- AI 应用：AI 应用与智能体（14 条，5 个来源）
-- 芯片/半导体：半导体供应链（4 条，2 个来源）
+- AI 应用：AI 应用与智能体（13 条，5 个来源）
+- 芯片/半导体：半导体供应链（3 条，3 个来源）
 - 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）
 - 新能源车/智能驾驶：新能源车与智能驾驶（6 条，3 个来源）
 - 太空与低空经济：太空与低空动态（4 条，3 个来源）
-- 科学前沿：科学前沿动态（2 条，2 个来源）
+- 科学前沿：科学前沿动态（2 条，1 个来源）
 
 国际科技背景：
 1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736
 2. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china
 3. Nvidia unveils AI chip supply overhaul to stop China diversion｜France24 Technology｜https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion
 4. Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
-5. Nvidia’s stock gives back its Huang bump entirely｜TechCrunch｜https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/
+5. Tesla Supercharging veterans raise $20M to power EVs, robotaxis, and AI data centers｜TechCrunch｜https://techcrunch.com/2026/12/10/tesla-supercharging-veterans-raise-20m-to-power-evs-robotaxis-and-ai/
 
 发稿前核验提示：
 官方来源、企业回应、数据口径、国际背景、可视化素材。
