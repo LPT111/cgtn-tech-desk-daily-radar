@@ -2441,6 +2441,12 @@
       "displayTime": "2026-12-11 19:54",
       "scheduleSlot": "07:00",
       "runId": "48776543221"
+    },
+    "v3-2026-12-12-afternoon": {
+      "sentAt": "2026-12-11T22:29:57.335Z",
+      "displayTime": "2026-12-12 06:29",
+      "scheduleSlot": "14:00",
+      "runId": "48888876530"
     }
   }
 }
