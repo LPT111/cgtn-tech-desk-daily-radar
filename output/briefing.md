@@ -3,13 +3,13 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/12 06:25:56
+生成时间：2026/12/12 06:58:11
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 6 条｜国际 6 条
-延续跟踪线索：国内 0 条｜国际 13 条
+新增核心线索：国内 0 条｜国际 2 条
+延续跟踪线索：国内 6 条｜国际 19 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
@@ -39,12 +39,8 @@ ChenChen 今日 Briefing｜V3
    角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益” against primary-source evidence.
 
 本次新增线索：
-- AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvf6183601.shtml
-- GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天｜网易科技｜https://www.163.com/dy/article/LDU4NBQ305198CJN.html
-- 思必驰大模型怎么样？软硬协同如何让设备更懂人｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvcat3164241.shtml
-- 中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对｜网易科技｜https://www.163.com/dy/article/LDTTMQJL0512B07B.html
-- 投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvc4800812.shtml
-- It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/
+- Meta, Nvidia team up to juice PyTorch training performance for Muse｜The Register｜https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245
+- Crypto-wizards beg OpenAI and Anthropic for access to latest super-models｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228
 
 今日热点方向：
 - AI 应用：AI动态（3 条，2 个来源）
@@ -58,8 +54,8 @@ ChenChen 今日 Briefing｜V3
 1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china
 2. Nvidia unveils AI chip supply overhaul to stop China diversion｜France24 Technology｜https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion
 3. Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/
-4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/
-5. Anthropic co-founder Tom Brown is giving kids a piece of the AI boom｜TechCrunch｜https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/
+4. Meta, Nvidia team up to juice PyTorch training performance for Muse｜The Register｜https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245
+5. Crypto-wizards beg OpenAI and Anthropic for access to latest super-models｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228
 
 发稿前核验提示：
 官方来源、企业回应、数据口径、国际背景、可视化素材。

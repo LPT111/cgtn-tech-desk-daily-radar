@@ -1,64 +1,23 @@
 {
-  "generatedAt": "2026-12-11T22:25:56.283Z",
+  "generatedAt": "2026-12-11T22:58:11.209Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-12",
   "changeSummary": {
-    "domesticNew": 6,
-    "globalNew": 6,
-    "domesticContinued": 0,
-    "globalContinued": 13,
-    "topNewDomestic": [
-      {
-        "title": "AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvf6183601.shtml"
-      },
-      {
-        "title": "GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LDU4NBQ305198CJN.html"
-      },
-      {
-        "title": "思必驰大模型怎么样？软硬协同如何让设备更懂人",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvcat3164241.shtml"
-      },
-      {
-        "title": "中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LDTTMQJL0512B07B.html"
-      },
-      {
-        "title": "投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvc4800812.shtml"
-      }
-    ],
+    "domesticNew": 0,
+    "globalNew": 2,
+    "domesticContinued": 6,
+    "globalContinued": 19,
+    "topNewDomestic": [],
     "topNewGlobal": [
       {
-        "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
-        "source": "WIRED Business",
-        "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/"
+        "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
+        "source": "The Register",
+        "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245"
       },
       {
-        "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/"
-      },
-      {
-        "title": "Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
-        "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-142610830.html"
-      },
-      {
-        "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-        "source": "CNBC Technology",
-        "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html"
-      },
-      {
-        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
+        "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+        "source": "The Register",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228"
       }
     ],
     "hasPrevious": true
@@ -68,7 +27,7 @@
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
     "domesticRejected": 894,
-    "globalRejected": 881,
+    "globalRejected": 879,
     "targets": {
       "classificationValidationRate": ">90%",
       "globalWhitelistRate": ">85%",
@@ -82,7 +41,7 @@
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 28,
+  "successSources": 31,
   "failedSources": [
     {
       "name": "央视网-科技",
@@ -90,28 +49,13 @@
       "optional": true
     },
     {
-      "name": "工信部",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
-      "name": "工信部-政策文件",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "科技部-国际合作",
       "error": "404 ",
       "optional": true
     },
     {
-      "name": "国家网信办",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "国家网信办-政策",
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
     },
     {
@@ -127,28 +71,13 @@
       "optional": true
     },
     {
-      "name": "工信部",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
-      "name": "工信部-政策文件",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "科技部-国际合作",
       "error": "404 ",
       "optional": true
     },
     {
-      "name": "国家网信办",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "国家网信办-政策",
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
     },
     {
@@ -324,16 +253,14 @@
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
@@ -354,9 +281,8 @@
     {
       "name": "国家网信办",
       "tier": "official",
-      "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "parsed": 11,
+      "failed": false,
       "optional": false
     },
     {
@@ -364,7 +290,7 @@
       "tier": "official",
       "parsed": 0,
       "failed": true,
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
     },
     {
@@ -411,13 +337,13 @@
       "optional": false
     }
   ],
-  "itemsSeen": 1496,
+  "itemsSeen": 1507,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 231,
-  "itemsAfterDedupe": 177,
+  "itemsAfterRelevantFilter": 235,
+  "itemsAfterDedupe": 178,
   "todayItemsSeen": 6,
   "suspectedItemsSeen": 10,
-  "skippedNonToday": 158,
+  "skippedNonToday": 159,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
@@ -585,16 +511,14 @@
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
@@ -615,9 +539,8 @@
     {
       "name": "国家网信办",
       "tier": "official",
-      "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "parsed": 11,
+      "failed": false,
       "optional": false
     },
     {
@@ -625,7 +548,7 @@
       "tier": "official",
       "parsed": 0,
       "failed": true,
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
     },
     {
@@ -832,28 +755,13 @@
       "optional": true
     },
     {
-      "name": "工信部",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
-      "name": "工信部-政策文件",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "科技部-国际合作",
       "error": "404 ",
       "optional": true
     },
     {
-      "name": "国家网信办",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "国家网信办-政策",
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
     },
     {
@@ -996,7 +904,7 @@
       "relatedTitles": [
         "AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1064,7 +972,7 @@
       "relatedTitles": [
         "GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1132,7 +1040,7 @@
       "relatedTitles": [
         "思必驰大模型怎么样？软硬协同如何让设备更懂人"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1200,7 +1108,7 @@
       "relatedTitles": [
         "中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1268,7 +1176,7 @@
       "relatedTitles": [
         "投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -1336,7 +1244,7 @@
       "relatedTitles": [
         "IDC：全球服务器市场 Q3 收入几乎同比翻倍，2276 亿美元创历史新高，戴尔、Supermicro、联想前三"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     }
   ],
   "suspectedLeads": [
@@ -1968,14 +1876,14 @@
       ],
       "hardTechPriority": 90,
       "keywords": "commercial space, low-altitude economy and satellite infrastructure",
-      "priority": 3,
-      "score": 108,
-      "reporterScore": 114,
+      "priority": 4,
+      "score": 120,
+      "reporterScore": 126,
       "scoreBreakdown": {
         "hardTech": 90,
         "today": -10,
         "sourceAuthority": 12,
-        "multiSource": 0,
+        "multiSource": 12,
         "cgtFocus": 0,
         "visual": 8,
         "international": 0,
@@ -2110,20 +2018,20 @@
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
-      "summary": "Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.",
-      "source": "WIRED Business",
-      "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
-      "publishedAt": "Fri, 11 Dec 2026 16:50:02 +0000",
-      "date": "2026-12-12",
-      "region": "US",
+      "title": "Meta, Nvidia team up to juice PyTorch training performance for Muse",
+      "summary": "Tech titans claim up to 2x uplift in performance through software optimization alone. Up to 4x the perf on latest gen Vera Rubin GPUs",
+      "source": "The Register",
+      "url": "https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245",
+      "publishedAt": "Fri, 11 Dec 2026 21:56:04 +0000",
+      "date": "2026-12-11",
+      "region": "Europe",
       "category": "芯片",
       "classificationConfidence": 0.62,
       "hardTechPriority": 95,
       "globalWhitelistScore": 60,
       "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
       "relevanceToChina": "high",
-      "cgtAngle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “It’s Time for Nvidia to Grow Up—for Better or Worse” against primary-source evidence.",
+      "cgtAngle": "Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Meta, Nvidia team up to juice PyTorch training performance for Muse” against primary-source evidence.",
       "priority": 5,
       "score": 144,
       "reporterScore": 144,
@@ -2135,27 +2043,27 @@
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 95,
-        "reporterScore": 110
+        "reporterScore": 95
       },
-      "status": "confirmed_today",
+      "status": "recent_48h",
       "isNewSinceLastRun": true
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
-      "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-      "publishedAt": "Fri, 11 Dec 2026 18:35:40 +0000",
+      "title": "Crypto-wizards beg OpenAI and Anthropic for access to latest super-models",
+      "summary": "New limits on AI-assisted cryptanalysis hinder legitimate security research, signatories say in open letter",
+      "source": "The Register",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+      "publishedAt": "Fri, 11 Dec 2026 21:14:28 +0000",
       "date": "2026-12-11",
-      "region": "US",
+      "region": "Europe",
       "category": "AI",
       "classificationConfidence": 0.99,
       "hardTechPriority": 95,
       "globalWhitelistScore": 60,
       "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Anthropic co-founder Tom Brown is giving kids a piece of the AI boom” against primary-source evidence.",
+      "relevanceToChina": "high",
+      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Crypto-wizards beg OpenAI and Anthropic for access to latest super-model” against primary-source evidence.",
       "priority": 5,
       "score": 144,
       "reporterScore": 144,
@@ -2168,134 +2076,6 @@
         "softNews": false,
         "hardTechWeight": 95,
         "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
-      "summary": "There are only a few weeks left in the year and there have been more than 225,000 job losses across the tech industry. Here are the details.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-142610830.html",
-      "publishedAt": "2026-12-11",
-      "date": "2026-12-11",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-      "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
-      "publishedAt": "Fri, 11 Dec 2026 12:42:27 GMT",
-      "date": "2026-12-11",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.65,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scramblin” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "publishedAt": "Fri, 11 Dec 2026 20:57:05 +0000",
-      "date": "2026-12-11",
-      "region": "US",
-      "category": "太空与低空",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 90,
-      "globalWhitelistScore": 60,
-      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Use commercial space, low-altitude economy and satellite infrastructure to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “SpaceX is building a 64-foot wall around its data center. Will it stop c” against primary-source evidence.",
-      "priority": 4,
-      "score": 139,
-      "reporterScore": 139,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 90
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "publishedAt": "Fri, 11 Dec 2026 16:10:27 +0000",
-      "date": "2026-12-11",
-      "region": "US",
-      "category": "太空与低空",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 90,
-      "globalWhitelistScore": 60,
-      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Frame the item through commercial space, low-altitude economy and satellite infrastructure, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “SpaceX-inspired heat pump startup raises $320M to cool data centers” against primary-source evidence.",
-      "priority": 4,
-      "score": 139,
-      "reporterScore": 139,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 90
       },
       "status": "recent_48h",
       "isNewSinceLastRun": true
@@ -2362,6 +2142,38 @@
         "reporterScore": 95
       },
       "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "It’s Time for Nvidia to Grow Up—for Better or Worse",
+      "summary": "Current and former employees described the multitrillion-dollar company as having messy and outdated internal processes.",
+      "source": "WIRED Business",
+      "url": "https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/",
+      "publishedAt": "Fri, 11 Dec 2026 16:50:02 +0000",
+      "date": "2026-12-12",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “It’s Time for Nvidia to Grow Up—for Better or Worse” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "status": "confirmed_today",
       "isNewSinceLastRun": false
     },
     {
@@ -2462,6 +2274,38 @@
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Anthropic co-founder Tom Brown is giving kids a piece of the AI boom",
+      "summary": "Every American kid born from 2022 through 2026 is about to get a share of Anthropic, courtesy of one of its founders.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
+      "publishedAt": "Fri, 11 Dec 2026 18:35:40 +0000",
+      "date": "2026-12-11",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Anthropic co-founder Tom Brown is giving kids a piece of the AI boom” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.",
       "summary": "Panos Panay hints at smart glasses and various form factors.",
       "source": "Ars Technica",
@@ -2494,6 +2338,38 @@
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
+      "summary": "There are only a few weeks left in the year and there have been more than 225,000 job losses across the tech industry. Here are the details.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-142610830.html",
+      "publishedAt": "2026-12-11",
+      "date": "2026-12-11",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Tech layoffs 2026: Tracking the job losses across Spotify, Amazon, Intel” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Samsung's smart glasses are now available in the U.S., and they have a key difference from Meta Glasses",
       "summary": "Google is touting them as \"audio glasses\" designed to be hands-free companions for Apple and Android phones.",
       "source": "Yahoo News Technology",
@@ -2508,6 +2384,38 @@
       "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
       "relevanceToChina": "high",
       "cgtAngle": "Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Samsung's smart glasses are now available in the U.S., and they have a k” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+      "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+      "publishedAt": "Fri, 11 Dec 2026 12:42:27 GMT",
+      "date": "2026-12-11",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.65,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scramblin” against primary-source evidence.",
       "priority": 5,
       "score": 143,
       "reporterScore": 143,
@@ -2590,6 +2498,70 @@
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "summary": "SpaceX's Colossus data centers have been the target of lawsuits claiming they're noise nuisances. Maybe a wall will fix things?",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "publishedAt": "Fri, 11 Dec 2026 20:57:05 +0000",
+      "date": "2026-12-11",
+      "region": "US",
+      "category": "太空与低空",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 90,
+      "globalWhitelistScore": 60,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Use commercial space, low-altitude economy and satellite infrastructure to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “SpaceX is building a 64-foot wall around its data center. Will it stop c” against primary-source evidence.",
+      "priority": 4,
+      "score": 139,
+      "reporterScore": 139,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 90
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "publishedAt": "Fri, 11 Dec 2026 16:10:27 +0000",
+      "date": "2026-12-11",
+      "region": "US",
+      "category": "太空与低空",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 90,
+      "globalWhitelistScore": 60,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Frame the item through commercial space, low-altitude economy and satellite infrastructure, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “SpaceX-inspired heat pump startup raises $320M to cool data centers” against primary-source evidence.",
+      "priority": 4,
+      "score": 139,
+      "reporterScore": 139,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 90
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
       "summary": "Listen to the session or watch below As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Techno",
       "source": "MIT Technology Review",
@@ -2621,8 +2593,8 @@
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-12｜V3\n生成时间：2026/12/12 06:25:56\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2479｜确认今日 6｜国际背景 19\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 6 条｜国际 6 条\n延续跟踪线索：国内 0 条｜国际 13 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-12] AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势\n   新浪科技｜2026-12-12｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvf6183601.shtml\n   报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势” against primary-source evidence.\n\n2. [2026-12-12] GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天\n   网易科技｜2026-12-12｜https://www.163.com/dy/article/LDU4NBQ305198CJN.html\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天” against primary-source evidence.\n\n3. [2026-12-12] 思必驰大模型怎么样？软硬协同如何让设备更懂人\n   新浪科技｜2026-12-12｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvcat3164241.shtml\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “思必驰大模型怎么样？软硬协同如何让设备更懂人” against primary-source evidence.\n\n4. [2026-12-12] 中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对\n   网易科技｜2026-12-12｜https://www.163.com/dy/article/LDTTMQJL0512B07B.html\n   报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对” against primary-source evidence.\n\n5. [2026-12-12] 投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益\n   新浪科技｜2026-12-12｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvc4800812.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益” against primary-source evidence.\n\n本次新增线索：\n- AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvf6183601.shtml\n- GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天｜网易科技｜https://www.163.com/dy/article/LDU4NBQ305198CJN.html\n- 思必驰大模型怎么样？软硬协同如何让设备更懂人｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvcat3164241.shtml\n- 中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对｜网易科技｜https://www.163.com/dy/article/LDTTMQJL0512B07B.html\n- 投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvc4800812.shtml\n- It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n\n今日热点方向：\n- AI 应用：AI动态（3 条，2 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Nvidia unveils AI chip supply overhaul to stop China diversion｜France24 Technology｜https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion\n3. Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. Anthropic co-founder Tom Brown is giving kids a piece of the AI boom｜TechCrunch｜https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-12｜V3\n生成时间：2026/12/12 06:25:56\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2479｜确认今日 6｜国际背景 19\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 6 条｜国际 6 条\n延续跟踪线索：国内 0 条｜国际 13 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-12] AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势\n   新浪科技｜2026-12-12｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvf6183601.shtml\n   报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势” against primary-source evidence.\n\n2. [2026-12-12] GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天\n   网易科技｜2026-12-12｜https://www.163.com/dy/article/LDU4NBQ305198CJN.html\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天” against primary-source evidence.\n\n3. [2026-12-12] 思必驰大模型怎么样？软硬协同如何让设备更懂人\n   新浪科技｜2026-12-12｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvcat3164241.shtml\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “思必驰大模型怎么样？软硬协同如何让设备更懂人” against primary-source evidence.\n\n4. [2026-12-12] 中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对\n   网易科技｜2026-12-12｜https://www.163.com/dy/article/LDTTMQJL0512B07B.html\n   报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对” against primary-source evidence.\n\n5. [2026-12-12] 投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益\n   新浪科技｜2026-12-12｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvc4800812.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益” against primary-source evidence.\n\n本次新增线索：\n- AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvf6183601.shtml\n- GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天｜网易科技｜https://www.163.com/dy/article/LDU4NBQ305198CJN.html\n- 思必驰大模型怎么样？软硬协同如何让设备更懂人｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvcat3164241.shtml\n- 中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对｜网易科技｜https://www.163.com/dy/article/LDTTMQJL0512B07B.html\n- 投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvc4800812.shtml\n- It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n\n今日热点方向：\n- AI 应用：AI动态（3 条，2 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Nvidia unveils AI chip supply overhaul to stop China diversion｜France24 Technology｜https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion\n3. Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. Anthropic co-founder Tom Brown is giving kids a piece of the AI boom｜TechCrunch｜https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-12｜生成时间：2026/12/12 06:25:56｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2479｜确认今日 6｜国际背景 19</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 6 条｜国际 6 条<br>延续跟踪线索：国内 0 条｜国际 13 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-12] AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势</strong>\n      <span>新浪科技｜2026-12-12｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvf6183601.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：198｜需核验来源</span>\n      <p>报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-12] GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天</strong>\n      <span>网易科技｜2026-12-12｜<a href=\"https://www.163.com/dy/article/LDU4NBQ305198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：172｜需核验来源</span>\n      <p>报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-12] 思必驰大模型怎么样？软硬协同如何让设备更懂人</strong>\n      <span>新浪科技｜2026-12-12｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvcat3164241.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “思必驰大模型怎么样？软硬协同如何让设备更懂人” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-12] 中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对</strong>\n      <span>网易科技｜2026-12-12｜<a href=\"https://www.163.com/dy/article/LDTTMQJL0512B07B.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-12] 投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益</strong>\n      <span>新浪科技｜2026-12-12｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvc4800812.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：155｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China</strong>\n      <span>时间：2026-12-11｜来源：France24 Technology｜<a href=\"https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Nvidia's Huang pledges new safeguards to prevent chip smuggling to China” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Nvidia unveils AI chip supply overhaul to stop China diversion</strong>\n      <span>时间：2026-12-10｜来源：France24 Technology｜<a href=\"https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Nvidia unveils AI chip supply overhaul to stop China diversion” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Google engineer resigns over ‘reckless pace of AI development’</strong>\n      <span>时间：Thu, 10 Dec 2026 21:14:59 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Google engineer resigns over ‘reckless pace of AI development’” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. It’s Time for Nvidia to Grow Up—for Better or Worse</strong>\n      <span>时间：Fri, 11 Dec 2026 16:50:02 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “It’s Time for Nvidia to Grow Up—for Better or Worse” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Anthropic co-founder Tom Brown is giving kids a piece of the AI boom</strong>\n      <span>时间：Fri, 11 Dec 2026 18:35:40 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Anthropic co-founder Tom Brown is giving kids a piece of the AI boom” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/12 06:25:56\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 6 条｜国际 6 条\n延续跟踪线索：国内 0 条｜国际 13 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-12] AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvf6183601.shtml\n   角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势” against primary-source evidence.\n\n2. [2026-12-12] GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDU4NBQ305198CJN.html\n   角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天” against primary-source evidence.\n\n3. [2026-12-12] 思必驰大模型怎么样？软硬协同如何让设备更懂人\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvcat3164241.shtml\n   角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “思必驰大模型怎么样？软硬协同如何让设备更懂人” against primary-source evidence.\n\n4. [2026-12-12] 中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDTTMQJL0512B07B.html\n   角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对” against primary-source evidence.\n\n5. [2026-12-12] 投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvc4800812.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益” against primary-source evidence.\n\n本次新增线索：\n- AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvf6183601.shtml\n- GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天｜网易科技｜https://www.163.com/dy/article/LDU4NBQ305198CJN.html\n- 思必驰大模型怎么样？软硬协同如何让设备更懂人｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvcat3164241.shtml\n- 中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对｜网易科技｜https://www.163.com/dy/article/LDTTMQJL0512B07B.html\n- 投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvc4800812.shtml\n- It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n\n今日热点方向：\n- AI 应用：AI动态（3 条，2 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Nvidia unveils AI chip supply overhaul to stop China diversion｜France24 Technology｜https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion\n3. Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. Anthropic co-founder Tom Brown is giving kids a piece of the AI boom｜TechCrunch｜https://techcrunch.com/2026/12/11/anthropic-co-founder-tom-brown-is-giving-kids-a-piece-of-the-ai-boom/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-12｜V3\n生成时间：2026/12/12 06:58:11\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2490｜确认今日 6｜国际背景 21\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 2 条\n延续跟踪线索：国内 6 条｜国际 19 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-12] AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势\n   新浪科技｜2026-12-12｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvf6183601.shtml\n   报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势” against primary-source evidence.\n\n2. [2026-12-12] GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天\n   网易科技｜2026-12-12｜https://www.163.com/dy/article/LDU4NBQ305198CJN.html\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天” against primary-source evidence.\n\n3. [2026-12-12] 思必驰大模型怎么样？软硬协同如何让设备更懂人\n   新浪科技｜2026-12-12｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvcat3164241.shtml\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “思必驰大模型怎么样？软硬协同如何让设备更懂人” against primary-source evidence.\n\n4. [2026-12-12] 中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对\n   网易科技｜2026-12-12｜https://www.163.com/dy/article/LDTTMQJL0512B07B.html\n   报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对” against primary-source evidence.\n\n5. [2026-12-12] 投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益\n   新浪科技｜2026-12-12｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvc4800812.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益” against primary-source evidence.\n\n本次新增线索：\n- Meta, Nvidia team up to juice PyTorch training performance for Muse｜The Register｜https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245\n- Crypto-wizards beg OpenAI and Anthropic for access to latest super-models｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228\n\n今日热点方向：\n- AI 应用：AI动态（3 条，2 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Nvidia unveils AI chip supply overhaul to stop China diversion｜France24 Technology｜https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion\n3. Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n4. Meta, Nvidia team up to juice PyTorch training performance for Muse｜The Register｜https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245\n5. Crypto-wizards beg OpenAI and Anthropic for access to latest super-models｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-12｜V3\n生成时间：2026/12/12 06:58:11\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2490｜确认今日 6｜国际背景 21\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 2 条\n延续跟踪线索：国内 6 条｜国际 19 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-12] AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势\n   新浪科技｜2026-12-12｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvf6183601.shtml\n   报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势” against primary-source evidence.\n\n2. [2026-12-12] GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天\n   网易科技｜2026-12-12｜https://www.163.com/dy/article/LDU4NBQ305198CJN.html\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天” against primary-source evidence.\n\n3. [2026-12-12] 思必驰大模型怎么样？软硬协同如何让设备更懂人\n   新浪科技｜2026-12-12｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvcat3164241.shtml\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “思必驰大模型怎么样？软硬协同如何让设备更懂人” against primary-source evidence.\n\n4. [2026-12-12] 中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对\n   网易科技｜2026-12-12｜https://www.163.com/dy/article/LDTTMQJL0512B07B.html\n   报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对” against primary-source evidence.\n\n5. [2026-12-12] 投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益\n   新浪科技｜2026-12-12｜https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvc4800812.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益” against primary-source evidence.\n\n本次新增线索：\n- Meta, Nvidia team up to juice PyTorch training performance for Muse｜The Register｜https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245\n- Crypto-wizards beg OpenAI and Anthropic for access to latest super-models｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228\n\n今日热点方向：\n- AI 应用：AI动态（3 条，2 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Nvidia unveils AI chip supply overhaul to stop China diversion｜France24 Technology｜https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion\n3. Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n4. Meta, Nvidia team up to juice PyTorch training performance for Muse｜The Register｜https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245\n5. Crypto-wizards beg OpenAI and Anthropic for access to latest super-models｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-12｜生成时间：2026/12/12 06:58:11｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2490｜确认今日 6｜国际背景 21</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 2 条<br>延续跟踪线索：国内 6 条｜国际 19 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-12] AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势</strong>\n      <span>新浪科技｜2026-12-12｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvf6183601.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：198｜需核验来源</span>\n      <p>报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-12] GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天</strong>\n      <span>网易科技｜2026-12-12｜<a href=\"https://www.163.com/dy/article/LDU4NBQ305198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：172｜需核验来源</span>\n      <p>报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-12] 思必驰大模型怎么样？软硬协同如何让设备更懂人</strong>\n      <span>新浪科技｜2026-12-12｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvcat3164241.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “思必驰大模型怎么样？软硬协同如何让设备更懂人” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-12] 中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对</strong>\n      <span>网易科技｜2026-12-12｜<a href=\"https://www.163.com/dy/article/LDTTMQJL0512B07B.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-12] 投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益</strong>\n      <span>新浪科技｜2026-12-12｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvc4800812.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：155｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China</strong>\n      <span>时间：2026-12-11｜来源：France24 Technology｜<a href=\"https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Nvidia's Huang pledges new safeguards to prevent chip smuggling to China” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Nvidia unveils AI chip supply overhaul to stop China diversion</strong>\n      <span>时间：2026-12-10｜来源：France24 Technology｜<a href=\"https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Nvidia unveils AI chip supply overhaul to stop China diversion” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Google engineer resigns over ‘reckless pace of AI development’</strong>\n      <span>时间：Thu, 10 Dec 2026 21:14:59 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Google engineer resigns over ‘reckless pace of AI development’” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Meta, Nvidia team up to juice PyTorch training performance for Muse</strong>\n      <span>时间：Fri, 11 Dec 2026 21:56:04 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Explain which chip bottleneck this addresses and assess AI-compute demand and domestic alternatives, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Meta, Nvidia team up to juice PyTorch training performance for Muse” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Crypto-wizards beg OpenAI and Anthropic for access to latest super-models</strong>\n      <span>时间：Fri, 11 Dec 2026 21:14:28 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Crypto-wizards beg OpenAI and Anthropic for access to latest super-model” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/12 06:58:11\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 2 条\n延续跟踪线索：国内 6 条｜国际 19 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-12] AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvf6183601.shtml\n   角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI与机器人产业怎么走？ 逾3000嘉宾共探新趋势” against primary-source evidence.\n\n2. [2026-12-12] GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDU4NBQ305198CJN.html\n   角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “GPT-6.3亮相！首个原生理解音视频的前沿模型 可自主工作一整天” against primary-source evidence.\n\n3. [2026-12-12] 思必驰大模型怎么样？软硬协同如何让设备更懂人\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcvcat3164241.shtml\n   角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “思必驰大模型怎么样？软硬协同如何让设备更懂人” against primary-source evidence.\n\n4. [2026-12-12] 中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LDTTMQJL0512B07B.html\n   角度：Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “中央定调：就业优先 居民增收！加强对人工智能就业影响的评估和应对” against primary-source evidence.\n\n5. [2026-12-12] 投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-12/doc-inkcuwvc4800812.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “投资松鼠Ai门店的平均利润率是多少？从盈利实践看经营收益” against primary-source evidence.\n\n本次新增线索：\n- Meta, Nvidia team up to juice PyTorch training performance for Muse｜The Register｜https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245\n- Crypto-wizards beg OpenAI and Anthropic for access to latest super-models｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228\n\n今日热点方向：\n- AI 应用：AI动态（3 条，2 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Nvidia unveils AI chip supply overhaul to stop China diversion｜France24 Technology｜https://www.france24.com/en/tv-shows/a-propos/20261210-nvidia-unveils-ai-chip-supply-overhaul-to-stop-china-diversion\n3. Google engineer resigns over ‘reckless pace of AI development’｜TechCrunch｜https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/\n4. Meta, Nvidia team up to juice PyTorch training performance for Muse｜The Register｜https://www.theregister.com/systems/2026/12/11/meta-nvidia-team-up-to-juice-pytorch-training-performance-for-muse/5316245\n5. Crypto-wizards beg OpenAI and Anthropic for access to latest super-models｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/11/crypto-wizards-beg-openai-and-anthropic-for-access-to-latest-super-models/5316228\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 }
