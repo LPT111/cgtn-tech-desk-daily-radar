@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T21:42:59.027Z",
+  "generatedAt": "2026-12-12T22:20:22.584Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-13",
   "changeSummary": {
@@ -79,7 +79,7 @@
     {
       "name": "新浪科技",
       "tier": "mainstream",
-      "parsed": 174,
+      "parsed": 172,
       "failed": false,
       "optional": false
     },
@@ -326,18 +326,18 @@
       "optional": false
     }
   ],
-  "itemsSeen": 1498,
+  "itemsSeen": 1496,
   "itemsAfterEnrich": 900,
   "itemsAfterRelevantFilter": 245,
-  "itemsAfterDedupe": 173,
+  "itemsAfterDedupe": 175,
   "todayItemsSeen": 2,
   "suspectedItemsSeen": 12,
-  "skippedNonToday": 160,
+  "skippedNonToday": 162,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
       "tier": "mainstream",
-      "parsed": 174,
+      "parsed": 172,
       "failed": false,
       "optional": false
     },
@@ -785,7 +785,7 @@
   "globalSuccessSources": 17,
   "globalItemsSeen": 983,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 188,
+  "globalItemsAfterRelevantFilter": 189,
   "topics": [
     {
       "topic": "AI动态",
@@ -1487,73 +1487,6 @@
     },
     {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "成都国资，入局DeepSeek",
-      "summary": "本次更新新增代码审阅页面、MCP 与 CLI 连接器管理，支持 Linear、Notion、飞书等官方连接器；插件市场可将 Git 仓库作为插件来源，并新增 QQ、Telegram、飞书等即时通讯插件；同时前端升级至 React 19，Node.js 最低要求提高，部分旧接口弃用。#DeepSeek# #Harness",
-      "source": "观察者网-产业科技",
-      "sources": [
-        "观察者网-产业科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.guancha.cn/ChengShi/2026_12_12_912087.shtml",
-      "sourceUrls": [
-        "https://www.guancha.cn/ChengShi/2026_12_12_912087.shtml"
-      ],
-      "publishedAt": "Sat, 12 Dec 2026 12:31:45 GMT",
-      "date": "2026-12-12",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 4,
-      "score": 127,
-      "reporterScore": 127,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": -10,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “成都国资，入局DeepSeek” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "微信公众号“成都发布”消息，近日，成都产投旗下成都科创投集团通过参与基金，投资全球知名通用人工智能企业Dee",
-      "relatedTitles": [
-        "成都国资，入局DeepSeek"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "印度也在拼AI算力，但面临一个意想不到的难题",
       "summary": "印度的AI雄心最终将如何被评价，不仅取决于它能建设多大规模的算力基础设施，也取决于它能否以负责任的方式管理维持这些设施运行所需的资源。",
       "source": "观察者网-产业科技",
@@ -1751,6 +1684,73 @@
       "rawText": "这场AI革命真的会导致我所担忧的认知能力衰退吗？还是说，这其实只是人类大脑正在经历的下一次进化？",
       "relatedTitles": [
         "“AI可以进入教育，但不能进我的课堂”"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "成都国资，入局DeepSeek",
+      "summary": "120639cc50.jpg\" class=\"lazy height254\" data-original=\"https://i.guancha.cn/news/2026/12/12/7dcc51cacfcb4abfaee60c120639cc50.jpg\" alt=\"成都国资，入局DeepSeek\"> 张荃 阅读 22",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/ChengShi/2026_12_12_912087.shtml",
+      "sourceUrls": [
+        "https://www.guancha.cn/ChengShi/2026_12_12_912087.shtml"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 4,
+      "score": 127,
+      "reporterScore": 127,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “成都国资，入局DeepSeek” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "军事行动\"> 评论 10 成都国资，入局DeepSeek <img original=\"https://i.guancha.cn/news/2026/12/12/7dcc51cacfcb4abfaee60c120639cc50.jpg\" class=\"lazy height254\" data-original=\"https://i.guancha.c",
+      "relatedTitles": [
+        "成都国资，入局DeepSeek"
       ]
     }
   ],
@@ -2268,8 +2268,8 @@
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-13｜V3\n生成时间：2026/12/13 05:42:59\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2481｜确认今日 2｜国际背景 16\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 2 条｜国际 16 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-13] 《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcwzuc4141650.shtml\n   报道角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难” against primary-source evidence.\n\n2. [2026-12-13] “零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%\n   网易科技｜2026-12-13｜https://www.163.com/dy/article/LE0D372B05198CJN.html\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind ““零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（1 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model｜WIRED Business｜https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-13｜V3\n生成时间：2026/12/13 05:42:59\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2481｜确认今日 2｜国际背景 16\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 2 条｜国际 16 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-13] 《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcwzuc4141650.shtml\n   报道角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难” against primary-source evidence.\n\n2. [2026-12-13] “零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%\n   网易科技｜2026-12-13｜https://www.163.com/dy/article/LE0D372B05198CJN.html\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind ““零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（1 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model｜WIRED Business｜https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-13｜生成时间：2026/12/13 05:42:59｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2481｜确认今日 2｜国际背景 16</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 0 条<br>延续跟踪线索：国内 2 条｜国际 16 条<br>本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-13] 《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难</strong>\n      <span>新浪科技｜2026-12-13｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcwzuc4141650.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-13] “零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%</strong>\n      <span>网易科技｜2026-12-13｜<a href=\"https://www.163.com/dy/article/LE0D372B05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：155｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind ““零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China</strong>\n      <span>时间：2026-12-11｜来源：France24 Technology｜<a href=\"https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Nvidia's Huang pledges new safeguards to prevent chip smuggling to China” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</strong>\n      <span>时间：Sat, 12 Dec 2026 18:00:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in for” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. OpenAI reportedly sees major revenue slowdown</strong>\n      <span>时间：Sat, 12 Dec 2026 17:27:55 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OpenAI reportedly sees major revenue slowdown” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. It’s Time for Nvidia to Grow Up—for Better or Worse</strong>\n      <span>时间：Fri, 11 Dec 2026 16:50:02 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “It’s Time for Nvidia to Grow Up—for Better or Worse” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model</strong>\n      <span>时间：Thu, 10 Dec 2026 20:31:32 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/13 05:42:59\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 2 条｜国际 16 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-13] 《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcwzuc4141650.shtml\n   角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难” against primary-source evidence.\n\n2. [2026-12-13] “零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LE0D372B05198CJN.html\n   角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind ““零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（1 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model｜WIRED Business｜https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-13｜V3\n生成时间：2026/12/13 06:20:22\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2479｜确认今日 2｜国际背景 16\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 2 条｜国际 16 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-13] 《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcwzuc4141650.shtml\n   报道角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难” against primary-source evidence.\n\n2. [2026-12-13] “零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%\n   网易科技｜2026-12-13｜https://www.163.com/dy/article/LE0D372B05198CJN.html\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind ““零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（1 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model｜WIRED Business｜https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-13｜V3\n生成时间：2026/12/13 06:20:22\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2479｜确认今日 2｜国际背景 16\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 2 条｜国际 16 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-13] 《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcwzuc4141650.shtml\n   报道角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难” against primary-source evidence.\n\n2. [2026-12-13] “零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%\n   网易科技｜2026-12-13｜https://www.163.com/dy/article/LE0D372B05198CJN.html\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind ““零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（1 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model｜WIRED Business｜https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-13｜生成时间：2026/12/13 06:20:22｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2479｜确认今日 2｜国际背景 16</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 0 条<br>延续跟踪线索：国内 2 条｜国际 16 条<br>本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-13] 《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难</strong>\n      <span>新浪科技｜2026-12-13｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcwzuc4141650.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-13] “零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%</strong>\n      <span>网易科技｜2026-12-13｜<a href=\"https://www.163.com/dy/article/LE0D372B05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：155｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind ““零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China</strong>\n      <span>时间：2026-12-11｜来源：France24 Technology｜<a href=\"https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Nvidia's Huang pledges new safeguards to prevent chip smuggling to China” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</strong>\n      <span>时间：Sat, 12 Dec 2026 18:00:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in for” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. OpenAI reportedly sees major revenue slowdown</strong>\n      <span>时间：Sat, 12 Dec 2026 17:27:55 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OpenAI reportedly sees major revenue slowdown” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. It’s Time for Nvidia to Grow Up—for Better or Worse</strong>\n      <span>时间：Fri, 11 Dec 2026 16:50:02 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “It’s Time for Nvidia to Grow Up—for Better or Worse” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model</strong>\n      <span>时间：Thu, 10 Dec 2026 20:31:32 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/13 06:20:22\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 2 条｜国际 16 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-13] 《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcwzuc4141650.shtml\n   角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “《人民日报》痛批AI客服躲猫猫现象：一键转人工咋就这么难” against primary-source evidence.\n\n2. [2026-12-13] “零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LE0D372B05198CJN.html\n   角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind ““零护城河”之忧浮现！OpenAI内部财务数据揭示上代模型有多失败：三大客户支出锐减95%” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（1 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model｜WIRED Business｜https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 }
