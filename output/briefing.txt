@@ -1,13 +1,13 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/13 17:48:49
+生成时间：2026/12/13 17:57:54
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 35 条｜国际 4 条
-延续跟踪线索：国内 2 条｜国际 16 条
+新增核心线索：国内 4 条｜国际 0 条
+延续跟踪线索：国内 35 条｜国际 20 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
@@ -31,18 +31,16 @@ ChenChen 今日 Briefing｜V3
    链接：https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvc2202522.shtml
    角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲” against primary-source evidence.
 
-5. [2026-12-13] 优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架
-   来源：新浪科技
-   链接：https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcypvm3631838.shtml
-   角度：Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架” against primary-source evidence.
+5. [03:54] 国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警
+   来源：IT之家
+   链接：https://www.ithome.com/1/041/120.htm
+   角度：Explain the rule, the implementation mechanism and the consequences for technology policy, AI governance, safety and standards, rather than repeating official language. For this item, test the claim behind “国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警” against primary-source evidence.
 
 本次新增线索：
-- 雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载｜新浪科技｜https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcypvh4586374.shtml
-- OpenAI，炸场！｜新浪科技｜https://finance.sina.com.cn/tech/internet/2026-12-13/doc-inkcycfi2294800.shtml
-- LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuci3507393.shtml
-- SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvc2202522.shtml
-- 优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcypvm3631838.shtml
-- ChatGPT Dots could soon make the phone calls you keep putting off｜Yahoo News Technology｜https://tech.yahoo.com/ai/chatgpt/articles/chatgpt-dots-could-soon-phone-093620045.html
+- 国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警｜IT之家｜https://www.ithome.com/1/041/120.htm
+- 小赢科技旗下小程序因个人信息违规被通报 董事长唐越知道吗？｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuce4512778.shtml
+- 金山办公CEO章庆元：员工用AI写PPT 对企业价值并不大｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuci3528950.shtml
+- 魅族将于 2027 年起停止海外地区的 Flyme 云服务｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuce4515843.shtml
 
 今日热点方向：
 - AI 应用：AI动态（6 条，3 个来源）
@@ -54,10 +52,10 @@ ChenChen 今日 Briefing｜V3
 
 国际科技背景：
 1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china
-2. ChatGPT Dots could soon make the phone calls you keep putting off｜Yahoo News Technology｜https://tech.yahoo.com/ai/chatgpt/articles/chatgpt-dots-could-soon-phone-093620045.html
-3. Which NVIDIA GPU Is Closest To The Xbox Series X? The Answer Isn't That Simple｜Yahoo News Technology｜https://tech.yahoo.com/gaming/articles/nvidia-gpu-closest-xbox-series-004500661.html
-4. Google takes on Muse and Dots with Gemini minis, little AI coworkers for your team｜Yahoo News Technology｜https://tech.yahoo.com/ai/gemini/articles/google-takes-muse-dots-gemini-022559460.html
-5. I spent 4 months with the Galaxy Z Fold 8 — here’s what I really think about Samsung’s wide foldable｜Yahoo News Technology｜https://tech.yahoo.com/phones/articles/spent-4-months-galaxy-z-053000189.html
+2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/
+3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/
+4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/
+5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model｜WIRED Business｜https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/
 
 发稿前核验提示：
 官方来源、企业回应、数据口径、国际背景、可视化素材。
