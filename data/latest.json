@@ -1,56 +1,14 @@
 {
-  "generatedAt": "2026-12-13T20:23:19.073Z",
+  "generatedAt": "2026-12-13T21:00:08.292Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-14",
   "changeSummary": {
-    "domesticNew": 6,
-    "globalNew": 3,
-    "domesticContinued": 0,
-    "globalContinued": 3,
-    "topNewDomestic": [
-      {
-        "title": "苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/digi/2026-12-14/doc-inkczkyz3320871.shtml"
-      },
-      {
-        "title": "Gartner：2026年全球半导体收入预计将达到1.6万亿美元",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4358173.shtml"
-      },
-      {
-        "title": "AI时代，你的密码还安全吗",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245565.shtml"
-      },
-      {
-        "title": "AI进校园激起一池春水",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245562.shtml"
-      },
-      {
-        "title": "偷声易维权难，AI盗声融声乱象何时休？",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4318208.shtml"
-      }
-    ],
-    "topNewGlobal": [
-      {
-        "title": "Claude users’ biggest request is AI safety",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/"
-      },
-      {
-        "title": "About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.",
-        "source": "OECD AI Policy",
-        "url": "https://oecd.ai/en/about-oecd-ai"
-      },
-      {
-        "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
-        "source": "CNBC Technology",
-        "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html"
-      }
-    ],
+    "domesticNew": 0,
+    "globalNew": 0,
+    "domesticContinued": 6,
+    "globalContinued": 6,
+    "topNewDomestic": [],
+    "topNewGlobal": [],
     "hasPrevious": true
   },
   "qualityMetrics": {
@@ -58,7 +16,7 @@
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
     "domesticRejected": 894,
-    "globalRejected": 821,
+    "globalRejected": 894,
     "targets": {
       "classificationValidationRate": ">90%",
       "globalWhitelistRate": ">85%",
@@ -371,9 +329,9 @@
   "itemsSeen": 1473,
   "itemsAfterEnrich": 900,
   "itemsAfterRelevantFilter": 272,
-  "itemsAfterDedupe": 165,
+  "itemsAfterDedupe": 166,
   "todayItemsSeen": 6,
-  "suspectedItemsSeen": 16,
+  "suspectedItemsSeen": 17,
   "skippedNonToday": 144,
   "domesticSourceStats": [
     {
@@ -638,9 +596,8 @@
     {
       "name": "France24 Technology",
       "tier": "international",
-      "parsed": 0,
-      "failed": true,
-      "error": "403 Forbidden",
+      "parsed": 155,
+      "failed": false,
       "optional": false
     },
     {
@@ -696,7 +653,7 @@
     {
       "name": "The Register",
       "tier": "international",
-      "parsed": 50,
+      "parsed": 0,
       "failed": false,
       "optional": false
     },
@@ -755,7 +712,7 @@
       "tier": "international",
       "parsed": 0,
       "failed": true,
-      "error": "404 Not Found",
+      "error": "502 Bad Gateway",
       "optional": true
     },
     {
@@ -809,11 +766,6 @@
       "optional": false
     },
     {
-      "name": "France24 Technology",
-      "error": "403 Forbidden",
-      "optional": false
-    },
-    {
       "name": "Reuters Technology",
       "error": "401 HTTP Forbidden",
       "optional": false
@@ -825,15 +777,15 @@
     },
     {
       "name": "US Commerce BIS",
-      "error": "404 Not Found",
+      "error": "502 Bad Gateway",
       "optional": true
     }
   ],
   "globalSourcesChecked": 21,
-  "globalSuccessSources": 16,
-  "globalItemsSeen": 827,
+  "globalSuccessSources": 17,
+  "globalItemsSeen": 932,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 152,
+  "globalItemsAfterRelevantFilter": 181,
   "topics": [
     {
       "topic": "AI动态",
@@ -939,7 +891,7 @@
       "relatedTitles": [
         "苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1007,7 +959,7 @@
       "relatedTitles": [
         "Gartner：2026年全球半导体收入预计将达到1.6万亿美元"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1075,7 +1027,7 @@
       "relatedTitles": [
         "AI时代，你的密码还安全吗"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1143,7 +1095,7 @@
       "relatedTitles": [
         "AI进校园激起一池春水"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1211,7 +1163,7 @@
       "relatedTitles": [
         "偷声易维权难，AI盗声融声乱象何时休？"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1279,7 +1231,7 @@
       "relatedTitles": [
         "2026量子科技和产业大会举办"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     }
   ],
   "suspectedLeads": [
@@ -1621,7 +1573,7 @@
     {
       "id": "aHR0cHM6Ly93d3cucWJp",
       "title": "SenseNova Realita 刚刚",
-      "summary": "SenseNova Realita 刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜 SenseNova Realita 十三 12分钟前 AI视频生成 SenseNova Realita 商汤科技 直播 热门文章 MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness 刚刚，奥数金",
+      "summary": "SenseNova Realita 刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜 SenseNova Realita 十三 11分钟前 AI视频生成 SenseNova Realita 商汤科技 直播 热门文章 MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness 刚刚，奥数金",
       "source": "量子位",
       "sources": [
         "量子位"
@@ -1680,7 +1632,7 @@
       "angle": "Ask whether this changes China’s AI competitiveness through deployment evidence and productivity gains, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “SenseNova Realita 刚刚” against primary-source evidence.",
       "status": "suspected_today",
       "matchedTopic": "AI 应用与智能体",
-      "rawText": "SenseNova Realita 刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜 SenseNova Realita 十三 12分钟前 AI视频生成 SenseNova Realita 商汤科技 直播 热门文章 MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness 刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑 DeepSeek爆改成循环Transformer！4张GPU就能循环8轮 信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内 屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "rawText": "SenseNova Realita 刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜 SenseNova Realita 十三 11分钟前 AI视频生成 SenseNova Realita 商汤科技 直播 热门文章 MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness 刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑 DeepSeek爆改成循环Transformer！4张GPU就能循环8轮 信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内 屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
       "relatedTitles": [
         "SenseNova Realita 刚刚"
       ]
@@ -1884,6 +1836,73 @@
       "rawText": "科学的寒冬，有时不是因为人类无知，而是因为人类忘记了自己曾经知道什么、怀疑过什么，以及为什么怀疑。",
       "relatedTitles": [
         "盛夏里的冰河期：重读《人工智能简史》"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJp",
+      "title": "AI视频生成",
+      "summary": "AI视频生成 模型谁都买得到，拉开差距的是AI生产力系统 AI的下一程是生产力系统之争 十三 2026-11-03 AI生产力 AI视频生成 海马云 真香！做这个邪恶老奶版「GTA 6」，我只花了5元！ Vidu Q4预览版，了解一下~ 十三 2026-10-08 AI视频生成 Vidu Q4预览版 生数科技 刚刚，剪",
+      "source": "量子位",
+      "sources": [
+        "量子位"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.qbitai.com/tag/ai%e8%a7%86%e9%a2%91%e7%94%9f%e6%88%90",
+      "sourceUrls": [
+        "https://www.qbitai.com/tag/ai%e8%a7%86%e9%a2%91%e7%94%9f%e6%88%90"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "AI",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 4,
+      "score": 130,
+      "reporterScore": 138,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 6,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "package",
+      "angle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI视频生成” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI动态",
+      "rawText": "AI视频生成 模型谁都买得到，拉开差距的是AI生产力系统 AI的下一程是生产力系统之争 十三 2026-11-03 AI生产力 AI视频生成 海马云 真香！做这个邪恶老奶版「GTA 6」，我只花了5元！ Vidu Q4预览版，了解一下~ 十三 2026-10-08 AI视频生成 Vidu Q4预览版 生数科技 刚刚，剪映发了个大的：AI生视频和AI剪辑的壁，被打破了！ 剪映Hub+剪映助手，好用 十三 2026-09-20 AI视频生成 剪映 剪映Hub 刚刚，Top级的视频AI免费了！我反手做了个精致版《牛来》 Agnes Video 2.5 Flash 十三 2026-08-26 Agnes Video 2.5 Flash AI视频生成 免费 牛来 啥？做AI短剧可以免费，免费，免费了！ 我反手做了个修仙爽剧 十三 2026-06-29 Agnes AI AI短剧 AI视频生成 新Vidu Q3参考生，这是冲着「剧」来的！万物皆可参考：特效音效场景都备好了 参考生的纪录，Vidu自己超越自己 十三 2026-04-15 AI视频生成 Vidu Q3参考生 生数科技 中国第一，全球第",
+      "relatedTitles": [
+        "AI视频生成"
       ]
     },
     {
@@ -2387,71 +2406,7 @@
         "reporterScore": 110
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.",
-      "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
-      "source": "OECD AI Policy",
-      "url": "https://oecd.ai/en/about-oecd-ai",
-      "publishedAt": "Sun, 13 Dec 2026 15:46:31 GMT",
-      "date": "2026-12-13",
-      "region": "Global",
-      "category": "AI",
-      "classificationConfidence": 0.88,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “About OECD.AI OECD.AI is an online interactive platform dedicated to pro” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
-      "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
-      "publishedAt": "Sun, 13 Dec 2026 14:50:37 GMT",
-      "date": "2026-12-13",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “What is neuralese? Why Microsoft is worried about how AI agents communic” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -2548,10 +2503,74 @@
       },
       "status": "recent_48h",
       "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.",
+      "summary": "Anthropic CEO Dario Amodei said people in the chip and software industries, like Jensen Huang and Mark Zuckerberg, don't understand the nature of AI systems.",
+      "source": "OECD AI Policy",
+      "url": "https://oecd.ai/en/about-oecd-ai",
+      "publishedAt": "Sun, 13 Dec 2026 15:46:31 GMT",
+      "date": "2026-12-13",
+      "region": "Global",
+      "category": "AI",
+      "classificationConfidence": 0.88,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “About OECD.AI OECD.AI is an online interactive platform dedicated to pro” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+      "summary": "Microsoft's recent warning about mounting AI risks included use of a term that describes AI invention of language beyond human comprehension: neuralese.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+      "publishedAt": "Sun, 13 Dec 2026 14:50:37 GMT",
+      "date": "2026-12-13",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “What is neuralese? Why Microsoft is worried about how AI agents communic” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-14｜V3\n生成时间：2026/12/14 04:23:19\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2300｜确认今日 6｜国际背景 6\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 6 条｜国际 3 条\n延续跟踪线索：国内 0 条｜国际 3 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-14] 苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/digi/2026-12-14/doc-inkczkyz3320871.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等” against primary-source evidence.\n\n2. [2026-12-14] Gartner：2026年全球半导体收入预计将达到1.6万亿美元\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4358173.shtml\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Gartner：2026年全球半导体收入预计将达到1.6万亿美元” against primary-source evidence.\n\n3. [2026-12-14] AI时代，你的密码还安全吗\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245565.shtml\n   报道角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI时代，你的密码还安全吗” against primary-source evidence.\n\n4. [2026-12-14] AI进校园激起一池春水\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245562.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI进校园激起一池春水” against primary-source evidence.\n\n5. [2026-12-14] 偷声易维权难，AI盗声融声乱象何时休？\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4318208.shtml\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “偷声易维权难，AI盗声融声乱象何时休？” against primary-source evidence.\n\n本次新增线索：\n- 苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-14/doc-inkczkyz3320871.shtml\n- Gartner：2026年全球半导体收入预计将达到1.6万亿美元｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4358173.shtml\n- AI时代，你的密码还安全吗｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245565.shtml\n- AI进校园激起一池春水｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245562.shtml\n- 偷声易维权难，AI盗声融声乱象何时休？｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4318208.shtml\n- Claude users’ biggest request is AI safety｜TechCrunch｜https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\n\n今日热点方向：\n- AI 应用：AI动态（4 条，1 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Claude users’ biggest request is AI safety｜TechCrunch｜https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\n2. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.｜OECD AI Policy｜https://oecd.ai/en/about-oecd-ai\n3. What is neuralese? Why Microsoft is worried about how AI agents communicate｜CNBC Technology｜https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html\n4. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n5. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-14｜V3\n生成时间：2026/12/14 04:23:19\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2300｜确认今日 6｜国际背景 6\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 6 条｜国际 3 条\n延续跟踪线索：国内 0 条｜国际 3 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-14] 苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/digi/2026-12-14/doc-inkczkyz3320871.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等” against primary-source evidence.\n\n2. [2026-12-14] Gartner：2026年全球半导体收入预计将达到1.6万亿美元\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4358173.shtml\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Gartner：2026年全球半导体收入预计将达到1.6万亿美元” against primary-source evidence.\n\n3. [2026-12-14] AI时代，你的密码还安全吗\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245565.shtml\n   报道角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI时代，你的密码还安全吗” against primary-source evidence.\n\n4. [2026-12-14] AI进校园激起一池春水\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245562.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI进校园激起一池春水” against primary-source evidence.\n\n5. [2026-12-14] 偷声易维权难，AI盗声融声乱象何时休？\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4318208.shtml\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “偷声易维权难，AI盗声融声乱象何时休？” against primary-source evidence.\n\n本次新增线索：\n- 苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-14/doc-inkczkyz3320871.shtml\n- Gartner：2026年全球半导体收入预计将达到1.6万亿美元｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4358173.shtml\n- AI时代，你的密码还安全吗｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245565.shtml\n- AI进校园激起一池春水｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245562.shtml\n- 偷声易维权难，AI盗声融声乱象何时休？｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4318208.shtml\n- Claude users’ biggest request is AI safety｜TechCrunch｜https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\n\n今日热点方向：\n- AI 应用：AI动态（4 条，1 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Claude users’ biggest request is AI safety｜TechCrunch｜https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\n2. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.｜OECD AI Policy｜https://oecd.ai/en/about-oecd-ai\n3. What is neuralese? Why Microsoft is worried about how AI agents communicate｜CNBC Technology｜https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html\n4. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n5. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-14｜生成时间：2026/12/14 04:23:19｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2300｜确认今日 6｜国际背景 6</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 6 条｜国际 3 条<br>延续跟踪线索：国内 0 条｜国际 3 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-14] 苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等</strong>\n      <span>新浪科技｜2026-12-14｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-14/doc-inkczkyz3320871.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：185｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-14] Gartner：2026年全球半导体收入预计将达到1.6万亿美元</strong>\n      <span>新浪科技｜2026-12-14｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4358173.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Gartner：2026年全球半导体收入预计将达到1.6万亿美元” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-14] AI时代，你的密码还安全吗</strong>\n      <span>新浪科技｜2026-12-14｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245565.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：183｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI时代，你的密码还安全吗” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-14] AI进校园激起一池春水</strong>\n      <span>新浪科技｜2026-12-14｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245562.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI进校园激起一池春水” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-14] 偷声易维权难，AI盗声融声乱象何时休？</strong>\n      <span>新浪科技｜2026-12-14｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4318208.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：155｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “偷声易维权难，AI盗声融声乱象何时休？” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Claude users’ biggest request is AI safety</strong>\n      <span>时间：Sun, 13 Dec 2026 19:33:17 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Claude users’ biggest request is AI safety” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.</strong>\n      <span>时间：Sun, 13 Dec 2026 15:46:31 GMT｜来源：OECD AI Policy｜<a href=\"https://oecd.ai/en/about-oecd-ai\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “About OECD.AI OECD.AI is an online interactive platform dedicated to pro” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. What is neuralese? Why Microsoft is worried about how AI agents communicate</strong>\n      <span>时间：Sun, 13 Dec 2026 14:50:37 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “What is neuralese? Why Microsoft is worried about how AI agents communic” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</strong>\n      <span>时间：Sat, 12 Dec 2026 18:00:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in for” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. OpenAI reportedly sees major revenue slowdown</strong>\n      <span>时间：Sat, 12 Dec 2026 17:27:55 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OpenAI reportedly sees major revenue slowdown” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/14 04:23:19\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 6 条｜国际 3 条\n延续跟踪线索：国内 0 条｜国际 3 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-14] 苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-14/doc-inkczkyz3320871.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等” against primary-source evidence.\n\n2. [2026-12-14] Gartner：2026年全球半导体收入预计将达到1.6万亿美元\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4358173.shtml\n   角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Gartner：2026年全球半导体收入预计将达到1.6万亿美元” against primary-source evidence.\n\n3. [2026-12-14] AI时代，你的密码还安全吗\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245565.shtml\n   角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI时代，你的密码还安全吗” against primary-source evidence.\n\n4. [2026-12-14] AI进校园激起一池春水\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245562.shtml\n   角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI进校园激起一池春水” against primary-source evidence.\n\n5. [2026-12-14] 偷声易维权难，AI盗声融声乱象何时休？\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4318208.shtml\n   角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “偷声易维权难，AI盗声融声乱象何时休？” against primary-source evidence.\n\n本次新增线索：\n- 苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-14/doc-inkczkyz3320871.shtml\n- Gartner：2026年全球半导体收入预计将达到1.6万亿美元｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4358173.shtml\n- AI时代，你的密码还安全吗｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245565.shtml\n- AI进校园激起一池春水｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245562.shtml\n- 偷声易维权难，AI盗声融声乱象何时休？｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4318208.shtml\n- Claude users’ biggest request is AI safety｜TechCrunch｜https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\n\n今日热点方向：\n- AI 应用：AI动态（4 条，1 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n国际科技背景：\n1. Claude users’ biggest request is AI safety｜TechCrunch｜https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\n2. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.｜OECD AI Policy｜https://oecd.ai/en/about-oecd-ai\n3. What is neuralese? Why Microsoft is worried about how AI agents communicate｜CNBC Technology｜https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html\n4. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n5. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-14｜V3\n生成时间：2026/12/14 05:00:08\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2405｜确认今日 6｜国际背景 6\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 6 条｜国际 6 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-14] 苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/digi/2026-12-14/doc-inkczkyz3320871.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等” against primary-source evidence.\n\n2. [2026-12-14] Gartner：2026年全球半导体收入预计将达到1.6万亿美元\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4358173.shtml\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Gartner：2026年全球半导体收入预计将达到1.6万亿美元” against primary-source evidence.\n\n3. [2026-12-14] AI时代，你的密码还安全吗\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245565.shtml\n   报道角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI时代，你的密码还安全吗” against primary-source evidence.\n\n4. [2026-12-14] AI进校园激起一池春水\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245562.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI进校园激起一池春水” against primary-source evidence.\n\n5. [2026-12-14] 偷声易维权难，AI盗声融声乱象何时休？\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4318208.shtml\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “偷声易维权难，AI盗声融声乱象何时休？” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（4 条，1 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Claude users’ biggest request is AI safety｜TechCrunch｜https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.｜OECD AI Policy｜https://oecd.ai/en/about-oecd-ai",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-14｜V3\n生成时间：2026/12/14 05:00:08\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2405｜确认今日 6｜国际背景 6\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 6 条｜国际 6 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-14] 苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/digi/2026-12-14/doc-inkczkyz3320871.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等” against primary-source evidence.\n\n2. [2026-12-14] Gartner：2026年全球半导体收入预计将达到1.6万亿美元\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4358173.shtml\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Gartner：2026年全球半导体收入预计将达到1.6万亿美元” against primary-source evidence.\n\n3. [2026-12-14] AI时代，你的密码还安全吗\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245565.shtml\n   报道角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI时代，你的密码还安全吗” against primary-source evidence.\n\n4. [2026-12-14] AI进校园激起一池春水\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245562.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI进校园激起一池春水” against primary-source evidence.\n\n5. [2026-12-14] 偷声易维权难，AI盗声融声乱象何时休？\n   新浪科技｜2026-12-14｜https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4318208.shtml\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “偷声易维权难，AI盗声融声乱象何时休？” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（4 条，1 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Claude users’ biggest request is AI safety｜TechCrunch｜https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.｜OECD AI Policy｜https://oecd.ai/en/about-oecd-ai",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-14｜生成时间：2026/12/14 05:00:08｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2405｜确认今日 6｜国际背景 6</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 0 条<br>延续跟踪线索：国内 6 条｜国际 6 条<br>本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-14] 苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等</strong>\n      <span>新浪科技｜2026-12-14｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-14/doc-inkczkyz3320871.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：185｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-14] Gartner：2026年全球半导体收入预计将达到1.6万亿美元</strong>\n      <span>新浪科技｜2026-12-14｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4358173.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Gartner：2026年全球半导体收入预计将达到1.6万亿美元” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-14] AI时代，你的密码还安全吗</strong>\n      <span>新浪科技｜2026-12-14｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245565.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：183｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI时代，你的密码还安全吗” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-14] AI进校园激起一池春水</strong>\n      <span>新浪科技｜2026-12-14｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245562.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI进校园激起一池春水” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-14] 偷声易维权难，AI盗声融声乱象何时休？</strong>\n      <span>新浪科技｜2026-12-14｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4318208.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：155｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “偷声易维权难，AI盗声融声乱象何时休？” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Claude users’ biggest request is AI safety</strong>\n      <span>时间：Sun, 13 Dec 2026 19:33:17 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Claude users’ biggest request is AI safety” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</strong>\n      <span>时间：Sat, 12 Dec 2026 18:00:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in for” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. OpenAI reportedly sees major revenue slowdown</strong>\n      <span>时间：Sat, 12 Dec 2026 17:27:55 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OpenAI reportedly sees major revenue slowdown” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. It’s Time for Nvidia to Grow Up—for Better or Worse</strong>\n      <span>时间：Fri, 11 Dec 2026 16:50:02 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “It’s Time for Nvidia to Grow Up—for Better or Worse” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.</strong>\n      <span>时间：Sun, 13 Dec 2026 15:46:31 GMT｜来源：OECD AI Policy｜<a href=\"https://oecd.ai/en/about-oecd-ai\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “About OECD.AI OECD.AI is an online interactive platform dedicated to pro” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/14 05:00:08\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 6 条｜国际 6 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2026-12-14] 苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-14/doc-inkczkyz3320871.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “苹果 2027 年 AI 新品阵容曝光：首款智能眼镜、HomeView 机器人版本等” against primary-source evidence.\n\n2. [2026-12-14] Gartner：2026年全球半导体收入预计将达到1.6万亿美元\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4358173.shtml\n   角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Gartner：2026年全球半导体收入预计将达到1.6万亿美元” against primary-source evidence.\n\n3. [2026-12-14] AI时代，你的密码还安全吗\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245565.shtml\n   角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI时代，你的密码还安全吗” against primary-source evidence.\n\n4. [2026-12-14] AI进校园激起一池春水\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczrhu4245562.shtml\n   角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI进校园激起一池春水” against primary-source evidence.\n\n5. [2026-12-14] 偷声易维权难，AI盗声融声乱象何时休？\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-14/doc-inkczkyw4318208.shtml\n   角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “偷声易维权难，AI盗声融声乱象何时休？” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（4 条，1 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n国际科技背景：\n1. Claude users’ biggest request is AI safety｜TechCrunch｜https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.｜OECD AI Policy｜https://oecd.ai/en/about-oecd-ai\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 }
