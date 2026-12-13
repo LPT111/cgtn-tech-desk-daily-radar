@@ -1,32 +1,17 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-12-13T09:57:54.972Z",
+  "generatedAt": "2026-12-13T10:03:13.343Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-13",
   "changeSummary": {
-    "domesticNew": 4,
+    "domesticNew": 1,
     "globalNew": 0,
-    "domesticContinued": 35,
+    "domesticContinued": 39,
     "globalContinued": 20,
     "topNewDomestic": [
       {
-        "title": "国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警",
-        "source": "IT之家",
-        "url": "https://www.ithome.com/1/041/120.htm"
-      },
-      {
-        "title": "小赢科技旗下小程序因个人信息违规被通报 董事长唐越知道吗？",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuce4512778.shtml"
-      },
-      {
-        "title": "金山办公CEO章庆元：员工用AI写PPT 对企业价值并不大",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuci3528950.shtml"
-      },
-      {
-        "title": "魅族将于 2027 年起停止海外地区的 Flyme 云服务",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuce4515843.shtml"
+        "title": "不止代步 中国新能源汽车拓展多元生活场景",
+        "source": "科技日报",
+        "url": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629153.html"
       }
     ],
     "topNewGlobal": [],
@@ -36,7 +21,7 @@ window.CHENCHEN_DAILY_DATA = {
     "classificationValidationRate": 100,
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
-    "domesticRejected": 861,
+    "domesticRejected": 860,
     "globalRejected": 880,
     "targets": {
       "classificationValidationRate": ">90%",
@@ -51,10 +36,15 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 29,
+  "successSources": 24,
   "failedSources": [
     {
       "name": "快科技-硬件",
+      "error": "This operation was aborted",
+      "optional": false
+    },
+    {
+      "name": "快科技-科学",
       "error": "This operation was aborted",
       "optional": false
     },
@@ -69,14 +59,34 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
+      "name": "工信部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "工信部-政策文件",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
       "name": "科技部-国际合作",
       "error": "404 ",
       "optional": true
     },
     {
+      "name": "国家网信办",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
       "name": "国家网信办-政策",
       "error": "404 Not Found",
       "optional": true
+    },
+    {
+      "name": "市场监管总局",
+      "error": "fetch failed",
+      "optional": false
     },
     {
       "name": "国务院政策文件",
@@ -91,6 +101,11 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": false
     },
     {
+      "name": "快科技-科学",
+      "error": "This operation was aborted",
+      "optional": false
+    },
+    {
       "name": "财联社",
       "error": "fetch failed",
       "optional": true
@@ -101,14 +116,34 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
+      "name": "工信部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "工信部-政策文件",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
       "name": "科技部-国际合作",
       "error": "404 ",
       "optional": true
     },
     {
+      "name": "国家网信办",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
       "name": "国家网信办-政策",
       "error": "404 Not Found",
       "optional": true
+    },
+    {
+      "name": "市场监管总局",
+      "error": "fetch failed",
+      "optional": false
     },
     {
       "name": "国务院政策文件",
@@ -120,7 +155,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "新浪科技",
       "tier": "mainstream",
-      "parsed": 154,
+      "parsed": 153,
       "failed": false,
       "optional": false
     },
@@ -150,7 +185,8 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "This operation was aborted",
       "optional": false
     },
     {
@@ -285,14 +321,16 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -313,8 +351,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "国家网信办",
       "tier": "official",
-      "parsed": 11,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -335,8 +374,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "市场监管总局",
       "tier": "official",
-      "parsed": 61,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -369,18 +409,18 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": false
     }
   ],
-  "itemsSeen": 1485,
+  "itemsSeen": 1412,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 287,
-  "itemsAfterDedupe": 172,
-  "todayItemsSeen": 39,
-  "suspectedItemsSeen": 15,
-  "skippedNonToday": 115,
+  "itemsAfterRelevantFilter": 286,
+  "itemsAfterDedupe": 175,
+  "todayItemsSeen": 40,
+  "suspectedItemsSeen": 19,
+  "skippedNonToday": 113,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
       "tier": "mainstream",
-      "parsed": 154,
+      "parsed": 153,
       "failed": false,
       "optional": false
     },
@@ -410,7 +450,8 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "This operation was aborted",
       "optional": false
     },
     {
@@ -545,14 +586,16 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -573,8 +616,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "国家网信办",
       "tier": "official",
-      "parsed": 11,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -595,8 +639,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "市场监管总局",
       "tier": "official",
-      "parsed": 61,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -789,6 +834,11 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": false
     },
     {
+      "name": "快科技-科学",
+      "error": "This operation was aborted",
+      "optional": false
+    },
+    {
       "name": "财联社",
       "error": "fetch failed",
       "optional": true
@@ -799,14 +849,34 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
+      "name": "工信部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "工信部-政策文件",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
       "name": "科技部-国际合作",
       "error": "404 ",
       "optional": true
     },
     {
+      "name": "国家网信办",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
       "name": "国家网信办-政策",
       "error": "404 Not Found",
       "optional": true
+    },
+    {
+      "name": "市场监管总局",
+      "error": "fetch failed",
+      "optional": false
     },
     {
       "name": "国务院政策文件",
@@ -877,6 +947,21 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
+      "topic": "新能源车与智能驾驶",
+      "count": 3,
+      "sourceCount": 3,
+      "sources": [
+        "新浪科技",
+        "科技日报",
+        "IT之家"
+      ],
+      "items": [
+        "特斯拉 Cybercab 自动驾驶出租车在美国迈阿密遭猫咪拦停，马斯克回应“改进措施筹备中”",
+        "不止代步 中国新能源汽车拓展多元生活场景",
+        "比亚迪腾势汽车发布声明，提醒车主防范不法分子冒名发送的虚假召回短信"
+      ]
+    },
+    {
       "topic": "AI 应用与智能体",
       "count": 9,
       "sourceCount": 2,
@@ -888,8 +973,8 @@ window.CHENCHEN_DAILY_DATA = {
         "雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载",
         "OpenAI，炸场！",
         "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲",
-        "金山办公CEO章庆元：员工用AI写PPT 对企业价值并不大",
-        "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%"
+        "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
+        "软通动力发布基于华为MindAgent的智能体一体机"
       ]
     },
     {
@@ -907,19 +992,6 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
-      "topic": "监管与安全动态",
-      "count": 2,
-      "sourceCount": 2,
-      "sources": [
-        "IT之家",
-        "新浪科技"
-      ],
-      "items": [
-        "国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警",
-        "小赢科技旗下小程序因个人信息违规被通报 董事长唐越知道吗？"
-      ]
-    },
-    {
       "topic": "芯片动态",
       "count": 2,
       "sourceCount": 2,
@@ -930,6 +1002,19 @@ window.CHENCHEN_DAILY_DATA = {
       "items": [
         "三星电子会长李在镕长女，入职谷歌",
         "微软承认 12 月 Win11 更新存在任务管理器显示问题：CPU 频率不准确"
+      ]
+    },
+    {
+      "topic": "监管与安全动态",
+      "count": 2,
+      "sourceCount": 2,
+      "sources": [
+        "IT之家",
+        "新浪科技"
+      ],
+      "items": [
+        "国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警",
+        "小赢科技旗下小程序因个人信息违规被通报 董事长唐越知道吗？"
       ]
     },
     {
@@ -946,19 +1031,6 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
-      "topic": "数字经济动态",
-      "count": 2,
-      "sourceCount": 2,
-      "sources": [
-        "新浪科技",
-        "IT之家"
-      ],
-      "items": [
-        "魅族将于 2027 年起停止海外地区的 Flyme 云服务",
-        "一次性补齐多项能力：华为 WATCH 5 推 HarmonyOS 7.0.0.112 升级，表端接挂微信来电等上线"
-      ]
-    },
-    {
       "topic": "科学前沿与科研设施",
       "count": 2,
       "sourceCount": 2,
@@ -972,7 +1044,7 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
-      "topic": "新能源车与智能驾驶",
+      "topic": "数字经济动态",
       "count": 2,
       "sourceCount": 2,
       "sources": [
@@ -980,8 +1052,8 @@ window.CHENCHEN_DAILY_DATA = {
         "IT之家"
       ],
       "items": [
-        "特斯拉 Cybercab 自动驾驶出租车在美国迈阿密遭猫咪拦停，马斯克回应“改进措施筹备中”",
-        "比亚迪腾势汽车发布声明，提醒车主防范不法分子冒名发送的虚假召回短信"
+        "魅族将于 2027 年起停止海外地区的 Flyme 云服务",
+        "一次性补齐多项能力：华为 WATCH 5 推 HarmonyOS 7.0.0.112 升级，表端接挂微信来电等上线"
       ]
     },
     {
@@ -1290,74 +1362,6 @@ window.CHENCHEN_DAILY_DATA = {
         "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲"
       ],
       "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警",
-      "summary": "据国家网络安全通报中心通报，近日，TeamViewer 披露了一项严重安全漏洞（CVE-2026-125690），攻击者无需身份认证即可通过网络在受影响的设备上执行任意代码。国家网络安全通报中心提到，TeamViewer 远程控制软件在全球部署广泛，常用于远程运维场景，极易成为网络攻击的重点目标。",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/041/120.htm",
-      "sourceUrls": [
-        "https://www.ithome.com/1/041/120.htm"
-      ],
-      "publishedAt": "Sun, 13 Dec 2026 03:54:19 GMT",
-      "date": "2026-12-13",
-      "category": "监管与安全",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "technology policy, AI governance, safety and standards",
-      "priority": 5,
-      "score": 170,
-      "reporterScore": 186,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 8,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 9,
-        "policy": 12,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 120
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "live",
-      "angle": "Explain the rule, the implementation mechanism and the consequences for technology policy, AI governance, safety and standards, rather than repeating official language. For this item, test the claim behind “国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "监管与安全动态",
-      "rawText": "据国家网络安全通报中心通报，近日，TeamViewer 披露了一项严重安全漏洞（CVE-2026-125690），攻击者无需身份认证即可通过网络在受影响的设备上执行任意代码。国家网络安全通报中心提到，TeamViewer 远程控制软件在全球部署广泛，常用于远程运维场景，极易成为网络攻击的重点目标。",
-      "relatedTitles": [
-        "国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警"
-      ],
-      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1700,22 +1704,22 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "小赢科技旗下小程序因个人信息违规被通报 董事长唐越知道吗？",
-      "summary": "运营商财经网 齐宏莹/文11月24日，国家网络安全通报中心发布消息，根据发布的《关于开展2026年个人信息保护系列专项行动的公告》，经国家计算机病毒应急处理中心检测，深圳市小赢科技有限责任公司旗下的 “小赢卡贷借款”（微信小程序） 存在...",
-      "source": "新浪科技",
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警",
+      "summary": "据国家网络安全通报中心通报，近日，TeamViewer 披露了一项严重安全漏洞（CVE-2026-125690），攻击者无需身份认证即可通过网络在受影响的设备上执行任意代码。国家网络安全通报中心提到，TeamViewer 远程控制软件在全球部署广泛，常用于远程运维场景，极易成为网络攻击的重点目标。",
+      "source": "IT之家",
       "sources": [
-        "新浪科技"
+        "IT之家"
       ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuce4512778.shtml",
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/041/120.htm",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuce4512778.shtml"
+        "https://www.ithome.com/1/041/120.htm"
       ],
-      "publishedAt": "2026-12-13",
+      "publishedAt": "Sun, 13 Dec 2026 03:54:19 GMT",
       "date": "2026-12-13",
       "category": "监管与安全",
-      "classificationConfidence": 0.71,
+      "classificationConfidence": 0.99,
       "classificationEvidence": [
         "title",
         "summary",
@@ -1725,16 +1729,16 @@ window.CHENCHEN_DAILY_DATA = {
       "hardTechPriority": 85,
       "keywords": "technology policy, AI governance, safety and standards",
       "priority": 5,
-      "score": 165,
-      "reporterScore": 173,
+      "score": 170,
+      "reporterScore": 186,
       "scoreBreakdown": {
         "hardTech": 85,
         "today": 18,
-        "sourceAuthority": 12,
+        "sourceAuthority": 8,
         "multiSource": 22,
         "cgtFocus": 0,
         "visual": 0,
-        "international": 0,
+        "international": 9,
         "policy": 12,
         "sourceWeight": 8,
         "primarySource": 0,
@@ -1746,26 +1750,26 @@ window.CHENCHEN_DAILY_DATA = {
       "reporterSignals": {
         "primary": false,
         "visual": false,
-        "international": false,
+        "international": true,
         "interview": true,
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 85,
-        "reporterScore": 110
+        "reporterScore": 120
       },
       "isPrimarySource": false,
       "hasInterviewValue": true,
       "hasVisualValue": false,
-      "hasInternationalValue": false,
+      "hasInternationalValue": true,
       "format": "live",
-      "angle": "Frame the policy through technology policy, AI governance, safety and standards, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “小赢科技旗下小程序因个人信息违规被通报 董事长唐越知道吗？” against primary-source evidence.",
+      "angle": "Explain the rule, the implementation mechanism and the consequences for technology policy, AI governance, safety and standards, rather than repeating official language. For this item, test the claim behind “国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警” against primary-source evidence.",
       "status": "confirmed_today",
       "matchedTopic": "监管与安全动态",
-      "rawText": "运营商财经网 齐宏莹/文11月24日，国家网络安全通报中心发布消息，根据发布的《关于开展2026年个人信息保护系列专项行动的公告》，经国家计算机病毒应急处理中心检测，深圳市小赢科技有限责任公司旗下的 “小赢卡贷借款”（微信小程序） 存在...",
+      "rawText": "据国家网络安全通报中心通报，近日，TeamViewer 披露了一项严重安全漏洞（CVE-2026-125690），攻击者无需身份认证即可通过网络在受影响的设备上执行任意代码。国家网络安全通报中心提到，TeamViewer 远程控制软件在全球部署广泛，常用于远程运维场景，极易成为网络攻击的重点目标。",
       "relatedTitles": [
-        "小赢科技旗下小程序因个人信息违规被通报 董事长唐越知道吗？"
+        "国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1837,44 +1841,44 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "金山办公CEO章庆元：员工用AI写PPT 对企业价值并不大",
-      "summary": "12月13日快科技消息，在2026（第二十四届）《中国企业家》影响力企业家年会上，金山办公CEO章庆元谈及企业AI应用现状，称员工用AI写PPT、文档对企业实际价值有限，企业核心关注AI能否助力业务提效、增收、降本，实现安全可控规模化运营。他指出当前企业AI落地存两大难题：大模型缺乏企业业务上下文易产出无效内容，AI工",
+      "title": "特斯拉 Cybercab 自动驾驶出租车在美国迈阿密遭猫咪拦停，马斯克回应“改进措施筹备中”",
+      "summary": "IT之家 12 月 13 日消息，博主 Dylan Barket 于前天发布一段视频，配文称“Cybercab 被一只猫咪‘挟持’”，视频展示了显示一只猫咪坐在 Cybercab 前方，迟迟不肯离开，导致车辆无法继续前进。Barket 在评...",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuci3528950.shtml",
+      "url": "https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvh4595013.shtml",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuci3528950.shtml"
+        "https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvh4595013.shtml"
       ],
       "publishedAt": "2026-12-13",
       "date": "2026-12-13",
-      "category": "AI",
-      "classificationConfidence": 0.99,
+      "category": "新能源车",
+      "classificationConfidence": 0.97,
       "classificationEvidence": [
         "title",
         "summary",
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
       "priority": 5,
-      "score": 167,
-      "reporterScore": 167,
+      "score": 162,
+      "reporterScore": 178,
       "scoreBreakdown": {
-        "hardTech": 95,
+        "hardTech": 85,
         "today": 18,
         "sourceAuthority": 12,
         "multiSource": 22,
-        "cgtFocus": 12,
+        "cgtFocus": 0,
         "visual": 0,
-        "international": 0,
+        "international": 9,
         "policy": 0,
         "sourceWeight": 8,
         "primarySource": 0,
-        "interviewValue": 0,
+        "interviewValue": 8,
         "marketingPenalty": 0,
         "softNewsPenalty": 0,
         "lowValuePenalty": 0
@@ -1882,26 +1886,26 @@ window.CHENCHEN_DAILY_DATA = {
       "reporterSignals": {
         "primary": false,
         "visual": false,
-        "international": false,
-        "interview": false,
+        "international": true,
+        "interview": true,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
+        "hardTechWeight": 85,
+        "reporterScore": 120
       },
       "isPrimarySource": false,
-      "hasInterviewValue": false,
+      "hasInterviewValue": true,
       "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Ask whether this changes China’s AI competitiveness through governance, safety and public trust, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “金山办公CEO章庆元：员工用AI写PPT 对企业价值并不大” against primary-source evidence.",
+      "hasInternationalValue": true,
+      "format": "video",
+      "angle": "Move beyond launch coverage by testing deployment safety, regulation and user adoption, cost, reliability and consumer value. For this item, test the claim behind “特斯拉 Cybercab 自动驾驶出租车在美国迈阿密遭猫咪拦停，马斯克回应“改进措施筹备中”” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "12月13日快科技消息，在2026（第二十四届）《中国企业家》影响力企业家年会上，金山办公CEO章庆元谈及企业AI应用现状，称员工用AI写PPT、文档对企业实际价值有限，企业核心关注AI能否助力业务提效、增收、降本，实现安全可控规模化运营。他指出当前企业AI落地存两大难题：大模型缺乏企业业务上下文易产出无效内容，AI工具与业务系统分散缺统一管理平台。对此他提出需打通知识、数据、API三类链路，搭建统一管控平台，明确各项目、员工、部门的Token费用管控成本，防范核心数据外泄保障安全。(AI生成)",
+      "matchedTopic": "新能源车与智能驾驶",
+      "rawText": "IT之家 12 月 13 日消息，博主 Dylan Barket 于前天发布一段视频，配文称“Cybercab 被一只猫咪‘挟持’”，视频展示了显示一只猫咪坐在 Cybercab 前方，迟迟不肯离开，导致车辆无法继续前进。Barket 在评...",
       "relatedTitles": [
-        "金山办公CEO章庆元：员工用AI写PPT 对企业价值并不大"
+        "特斯拉 Cybercab 自动驾驶出租车在美国迈阿密遭猫咪拦停，马斯克回应“改进措施筹备中”"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1973,41 +1977,41 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "魅族将于 2027 年起停止海外地区的 Flyme 云服务",
-      "summary": "11月30日魅族于海外官网宣布，因业务调整，自2027年1月1日00:00（UTC+8）起，Flyme云服务将在相关地区停止运营，届时云端所有系统、应用、功能数据及用户存储的联系人、短信、照片等内容数据将被彻底永久删除，用户无法再登录云服务下载内容。即日起云同步功能已停止服务，不再支持内容同步上传。官方提供了数据导出工",
+      "title": "小赢科技旗下小程序因个人信息违规被通报 董事长唐越知道吗？",
+      "summary": "运营商财经网 齐宏莹/文11月24日，国家网络安全通报中心发布消息，根据发布的《关于开展2026年个人信息保护系列专项行动的公告》，经国家计算机病毒应急处理中心检测，深圳市小赢科技有限责任公司旗下的 “小赢卡贷借款”（微信小程序） 存在...",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuce4515843.shtml",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuce4512778.shtml",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuce4515843.shtml"
+        "https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuce4512778.shtml"
       ],
       "publishedAt": "2026-12-13",
       "date": "2026-12-13",
-      "category": "数字经济",
-      "classificationConfidence": 0.68,
+      "category": "监管与安全",
+      "classificationConfidence": 0.71,
       "classificationEvidence": [
         "title",
         "summary",
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 70,
-      "keywords": "digital infrastructure, data flows and the platform economy",
+      "hardTechPriority": 85,
+      "keywords": "technology policy, AI governance, safety and standards",
       "priority": 5,
-      "score": 147,
-      "reporterScore": 163,
+      "score": 165,
+      "reporterScore": 173,
       "scoreBreakdown": {
-        "hardTech": 70,
+        "hardTech": 85,
         "today": 18,
         "sourceAuthority": 12,
         "multiSource": 22,
         "cgtFocus": 0,
         "visual": 0,
-        "international": 9,
-        "policy": 0,
+        "international": 0,
+        "policy": 12,
         "sourceWeight": 8,
         "primarySource": 0,
         "interviewValue": 8,
@@ -2018,26 +2022,26 @@ window.CHENCHEN_DAILY_DATA = {
       "reporterSignals": {
         "primary": false,
         "visual": false,
-        "international": true,
+        "international": false,
         "interview": true,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 70,
-        "reporterScore": 105
+        "hardTechWeight": 85,
+        "reporterScore": 110
       },
       "isPrimarySource": false,
       "hasInterviewValue": true,
       "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "graphic",
-      "angle": "Frame this as infrastructure rather than consumer hype, using digital infrastructure and support for the real economy, adoption and measurable economic effects. For this item, test the claim behind “魅族将于 2027 年起停止海外地区的 Flyme 云服务” against primary-source evidence.",
+      "hasInternationalValue": false,
+      "format": "live",
+      "angle": "Frame the policy through technology policy, AI governance, safety and standards, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “小赢科技旗下小程序因个人信息违规被通报 董事长唐越知道吗？” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "数字经济动态",
-      "rawText": "11月30日魅族于海外官网宣布，因业务调整，自2027年1月1日00:00（UTC+8）起，Flyme云服务将在相关地区停止运营，届时云端所有系统、应用、功能数据及用户存储的联系人、短信、照片等内容数据将被彻底永久删除，用户无法再登录云服务下载内容。即日起云同步功能已停止服务，不再支持内容同步上传。官方提供了数据导出工具，下载导出服务仅在2027年1月1日前有效。停运后Flyme账号、查找手机等诸多相关在线功能及服务可能受影响。(AI生成)",
+      "matchedTopic": "监管与安全动态",
+      "rawText": "运营商财经网 齐宏莹/文11月24日，国家网络安全通报中心发布消息，根据发布的《关于开展2026年个人信息保护系列专项行动的公告》，经国家计算机病毒应急处理中心检测，深圳市小赢科技有限责任公司旗下的 “小赢卡贷借款”（微信小程序） 存在...",
       "relatedTitles": [
-        "魅族将于 2027 年起停止海外地区的 Flyme 云服务"
+        "小赢科技旗下小程序因个人信息违规被通报 董事长唐越知道吗？"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -2448,6 +2452,74 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "金山办公CEO章庆元：员工用AI写PPT 对企业价值并不大",
+      "summary": "12月13日快科技消息，在2026（第二十四届）《中国企业家》影响力企业家年会上，金山办公CEO章庆元谈及企业AI应用现状，称员工用AI写PPT、文档对企业实际价值有限，企业核心关注AI能否助力业务提效、增收、降本，实现安全可控规模化运营。他指出当前企业AI落地存两大难题：大模型缺乏企业业务上下文易产出无效内容，AI工",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuci3528950.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuci3528950.shtml"
+      ],
+      "publishedAt": "2026-12-13",
+      "date": "2026-12-13",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 167,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Ask whether this changes China’s AI competitiveness through governance, safety and public trust, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “金山办公CEO章庆元：员工用AI写PPT 对企业价值并不大” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "12月13日快科技消息，在2026（第二十四届）《中国企业家》影响力企业家年会上，金山办公CEO章庆元谈及企业AI应用现状，称员工用AI写PPT、文档对企业实际价值有限，企业核心关注AI能否助力业务提效、增收、降本，实现安全可控规模化运营。他指出当前企业AI落地存两大难题：大模型缺乏企业业务上下文易产出无效内容，AI工具与业务系统分散缺统一管理平台。对此他提出需打通知识、数据、API三类链路，搭建统一管控平台，明确各项目、员工、部门的Token费用管控成本，防范核心数据外泄保障安全。(AI生成)",
+      "relatedTitles": [
+        "金山办公CEO章庆元：员工用AI写PPT 对企业价值并不大"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
       "id": "aHR0cHM6Ly93d3cuMTYz",
       "title": "三星电子据称计划向Rebellions投资2.26亿美元",
       "summary": "IT之家 12 月 13 日消息，三星电子正考虑向韩国 AI 芯片设计企业 Rebellions 投资约 3000 亿韩元，以获取其股权，双方此前已在半导体生产领域展开合作。#人工智能#",
@@ -2722,6 +2794,74 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "华为举办 2026 昇腾开源软件大会，MiniMax、Kimi 等公布合作成果",
+      "summary": "大会以“AI 新时代共建新生态”为主题，华为公布昇腾生态最新进展，MiniMax、Kimi 等企业分享技术适配成果，还发布了《开放智算生态发展报告》。#华为昇腾#",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/041/126.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/041/126.htm"
+      ],
+      "publishedAt": "Sun, 13 Dec 2026 04:38:53 GMT",
+      "date": "2026-12-13",
+      "category": "AI",
+      "classificationConfidence": 0.71,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 159,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 120
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Turn the item into a reporting test of model capability, access and ecosystem effects: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “华为举办 2026 昇腾开源软件大会，MiniMax、Kimi 等公布合作成果” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "国产 GPU / 算力基础设施",
+      "rawText": "大会以“AI 新时代共建新生态”为主题，华为公布昇腾生态最新进展，MiniMax、Kimi 等企业分享技术适配成果，还发布了《开放智算生态发展报告》。#华为昇腾#",
+      "relatedTitles": [
+        "华为举办 2026 昇腾开源软件大会，MiniMax、Kimi 等公布合作成果"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
       "id": "aHR0cHM6Ly93d3cuMTYz",
       "title": "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相",
       "summary": "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相,人形,宇树,西门子,ces,LG集团,三星电子,知名企业,机器人展区",
@@ -2786,6 +2926,142 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相,人形,宇树,西门子,ces,LG集团,三星电子,知名企业,机器人展区",
       "relatedTitles": [
         "物理AI站上主舞台！CES 2027机器人展区扩容 三星、LG、宇树、智元将亮相"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuc3Rk",
+      "title": "不止代步 中国新能源汽车拓展多元生活场景",
+      "summary": "所在位置： 中国科技网首页 > 滚动 > 正文 不止代步 中国新能源汽车拓展多元生活场景 2026-12-13 17:59:05 来源: 中国新闻网 点击数： 热点",
+      "source": "科技日报",
+      "sources": [
+        "科技日报"
+      ],
+      "sourceTier": "official",
+      "url": "https://www.stdaily.com/web/gdxw/2026-12/13/content_629153.html",
+      "sourceUrls": [
+        "https://www.stdaily.com/web/gdxw/2026-12/13/content_629153.html"
+      ],
+      "publishedAt": "2026-12-13",
+      "date": "2026-12-13",
+      "category": "新能源车",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "priority": 5,
+      "score": 151,
+      "reporterScore": 151,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 18,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 100
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “不止代步 中国新能源汽车拓展多元生活场景” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "新能源车与智能驾驶",
+      "rawText": "所在位置： 中国科技网首页 > 滚动 > 正文 不止代步 中国新能源汽车拓展多元生活场景 2026-12-13 17:59:05 来源: 中国新闻网 点击数： 热点",
+      "relatedTitles": [
+        "不止代步 中国新能源汽车拓展多元生活场景"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "魅族将于 2027 年起停止海外地区的 Flyme 云服务",
+      "summary": "11月30日魅族于海外官网宣布，因业务调整，自2027年1月1日00:00（UTC+8）起，Flyme云服务将在相关地区停止运营，届时云端所有系统、应用、功能数据及用户存储的联系人、短信、照片等内容数据将被彻底永久删除，用户无法再登录云服务下载内容。即日起云同步功能已停止服务，不再支持内容同步上传。官方提供了数据导出工",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuce4515843.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuce4515843.shtml"
+      ],
+      "publishedAt": "2026-12-13",
+      "date": "2026-12-13",
+      "category": "数字经济",
+      "classificationConfidence": 0.68,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 70,
+      "keywords": "digital infrastructure, data flows and the platform economy",
+      "priority": 5,
+      "score": 147,
+      "reporterScore": 163,
+      "scoreBreakdown": {
+        "hardTech": 70,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 70,
+        "reporterScore": 105
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "graphic",
+      "angle": "Frame this as infrastructure rather than consumer hype, using digital infrastructure and support for the real economy, adoption and measurable economic effects. For this item, test the claim behind “魅族将于 2027 年起停止海外地区的 Flyme 云服务” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "数字经济动态",
+      "rawText": "11月30日魅族于海外官网宣布，因业务调整，自2027年1月1日00:00（UTC+8）起，Flyme云服务将在相关地区停止运营，届时云端所有系统、应用、功能数据及用户存储的联系人、短信、照片等内容数据将被彻底永久删除，用户无法再登录云服务下载内容。即日起云同步功能已停止服务，不再支持内容同步上传。官方提供了数据导出工具，下载导出服务仅在2027年1月1日前有效。停运后Flyme账号、查找手机等诸多相关在线功能及服务可能受影响。(AI生成)",
+      "relatedTitles": [
+        "魅族将于 2027 年起停止海外地区的 Flyme 云服务"
       ],
       "isNewSinceLastRun": false
     },
@@ -2859,76 +3135,8 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "特斯拉 Cybercab 自动驾驶出租车在美国迈阿密遭猫咪拦停，马斯克回应“改进措施筹备中”",
-      "summary": "12月13日特斯拉CEO埃隆·马斯克在X平台回应博主关于Cybercab的帖子时，再度提及多年前提出的比喻，称手动驾驶燃油车就像骑马时用翻盖手机，完全自动驾驶的电动汽车将承担约100%的行驶里程。该博主发帖表示Cybercab会让拥有私家车很不划算，无需车贷、保险等开支，每日开车的一小时可变为自由时间，安全性约为人类驾",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvh4595013.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvh4595013.shtml"
-      ],
-      "publishedAt": "2026-12-13",
-      "date": "2026-12-13",
-      "category": "新能源车",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "priority": 5,
-      "score": 154,
-      "reporterScore": 162,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 110
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "video",
-      "angle": "Move beyond launch coverage by testing deployment safety, regulation and user adoption, cost, reliability and consumer value. For this item, test the claim behind “特斯拉 Cybercab 自动驾驶出租车在美国迈阿密遭猫咪拦停，马斯克回应“改进措施筹备中”” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "新能源车与智能驾驶",
-      "rawText": "IT之家 12 月 13 日消息，博主 Dylan Barket 于前天发布一段视频，配文称“Cybercab 被一只猫咪‘挟持’”，视频展示了显示一只猫咪坐在 Cybercab 前方，迟迟不肯离开，导致车辆无法继续前进。Barket 在评...",
-      "relatedTitles": [
-        "特斯拉 Cybercab 自动驾驶出租车在美国迈阿密遭猫咪拦停，马斯克回应“改进措施筹备中”"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
       "title": "国盾量子发布国产量子计算操作系统 ez-Q OS，两条指令完成量子比特翻转再测量",
-      "summary": "IT之家 12 月 13 日消息，据上海证券报报道，12 月 13 日，国盾量子在 2026 量子科技和产业大会上正式发布国产量子计算操作系统 ez-Q OS，该项成果技术来源于中国科学技术大学。报道提到，长期以来，量子计算实验高度依赖科研...",
+      "summary": "12月13日，国盾量子在安徽合肥举办的2026量子科技和产业大会上，发布源自中国科学技术大学的国产量子计算操作系统ez-Q OS。以往“翻转量子比特再测量”的基础量子操作流程复杂，如今借助该系统用户仅需输入2条指令即可完成。该系统提供全栈式量子计算操作环境，覆盖自动校准等关键环节，可实现多台量子计算整机的资源调度与任务",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
@@ -2987,7 +3195,7 @@ window.CHENCHEN_DAILY_DATA = {
       "angle": "Ask what is genuinely new, how it was tested and whether the scientific mechanism, evidence and translational boundary creates a credible path toward application. For this item, test the claim behind “国盾量子发布国产量子计算操作系统 ez-Q OS，两条指令完成量子比特翻转再测量” against primary-source evidence.",
       "status": "confirmed_today",
       "matchedTopic": "科学前沿与科研设施",
-      "rawText": "IT之家 12 月 13 日消息，据上海证券报报道，12 月 13 日，国盾量子在 2026 量子科技和产业大会上正式发布国产量子计算操作系统 ez-Q OS，该项成果技术来源于中国科学技术大学。报道提到，长期以来，量子计算实验高度依赖科研...",
+      "rawText": "12月13日，国盾量子在安徽合肥举办的2026量子科技和产业大会上，发布源自中国科学技术大学的国产量子计算操作系统ez-Q OS。以往“翻转量子比特再测量”的基础量子操作流程复杂，如今借助该系统用户仅需输入2条指令即可完成。该系统提供全栈式量子计算操作环境，覆盖自动校准等关键环节，可实现多台量子计算整机的资源调度与任务编排，此前内测版本已在中电信量子集团、浙江大学等机构应用。国盾量子自2015年布局量子计算领域，是唯一参与“祖冲之号”超导量子计算系列实验的企业单位。(AI生成)",
       "relatedTitles": [
         "国盾量子发布国产量子计算操作系统 ez-Q OS，两条指令完成量子比特翻转再测量"
       ],
@@ -3126,74 +3334,6 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "比亚迪腾势汽车官方今日发布《关于防范不法分子冒用“腾势汽车召回”名义实施诈骗的郑重声明》，称近期发现有不法分子冒用“深圳腾势新能源汽车有限公司”名义，向多地车主发送诈骗信息。该类诈骗手段隐蔽性强，一旦用户点击陌生链接、扫描陌生二维码或泄露个人车辆、身份、银行卡信息，极易造成个人信息泄露、账户被盗、财产损失等风险，严重侵害车主合法权益。",
       "relatedTitles": [
         "比亚迪腾势汽车发布声明，提醒车主防范不法分子冒名发送的虚假召回短信"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "华为举办 2026 昇腾开源软件大会，MiniMax、Kimi 等公布合作成果",
-      "summary": "大会以“AI 新时代共建新生态”为主题，华为公布昇腾生态最新进展，MiniMax、Kimi 等企业分享技术适配成果，还发布了《开放智算生态发展报告》。#华为昇腾#",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/041/126.htm",
-      "sourceUrls": [
-        "https://www.ithome.com/1/041/126.htm"
-      ],
-      "publishedAt": "Sun, 13 Dec 2026 04:38:53 GMT",
-      "date": "2026-12-13",
-      "category": "AI",
-      "classificationConfidence": 0.71,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 149,
-      "reporterScore": 157,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 8,
-        "multiSource": 12,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 120
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Turn the item into a reporting test of model capability, access and ecosystem effects: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “华为举办 2026 昇腾开源软件大会，MiniMax、Kimi 等公布合作成果” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "国产 GPU / 算力基础设施",
-      "rawText": "大会以“AI 新时代共建新生态”为主题，华为公布昇腾生态最新进展，MiniMax、Kimi 等企业分享技术适配成果，还发布了《开放智算生态发展报告》。#华为昇腾#",
-      "relatedTitles": [
-        "华为举办 2026 昇腾开源软件大会，MiniMax、Kimi 等公布合作成果"
       ],
       "isNewSinceLastRun": false
     },
@@ -3877,6 +4017,140 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
+      "id": "aHR0cHM6Ly93d3cucWJp",
+      "title": "SenseNova Realita 刚刚",
+      "summary": "SenseNova Realita 刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜 SenseNova Realita 十三 12分钟前 AI视频生成 SenseNova Realita 商汤科技 直播 热门文章 MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness 刚刚，奥数金",
+      "source": "量子位",
+      "sources": [
+        "量子位"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.qbitai.com/tag/sensenova-realita",
+      "sourceUrls": [
+        "https://www.qbitai.com/tag/sensenova-realita"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "AI",
+      "classificationConfidence": 0.87,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 4,
+      "score": 142,
+      "reporterScore": 150,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 6,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "package",
+      "angle": "Ask whether this changes China’s AI competitiveness through deployment evidence and productivity gains, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “SenseNova Realita 刚刚” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "SenseNova Realita 刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜 SenseNova Realita 十三 12分钟前 AI视频生成 SenseNova Realita 商汤科技 直播 热门文章 MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness 刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑 DeepSeek爆改成循环Transformer！4张GPU就能循环8轮 信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内 屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
+      "relatedTitles": [
+        "SenseNova Realita 刚刚"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "全文！徐直军最新发声，2026年华为营收有望超万亿，昇腾发货量突破百万",
+      "summary": "12月12日上午据媒体报道，华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上透露，华为已经受住最严峻考验，2026年经营稳健，整体表现好于预期，全年营收规模有望突破历史最高值、超过万亿人民币。2026年昇腾发货量突破百万，超出年初预期，未来5年昇腾有望实现10倍增长。据华为2026年半年报显示，当年上半年公司营",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvtyq5494248.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/stock/roll/2026-12-12/doc-inkcvtyq5494248.shtml"
+      ],
+      "publishedAt": "2026-12-12",
+      "date": "2026-12-12",
+      "category": "芯片",
+      "classificationConfidence": 0.68,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "priority": 4,
+      "score": 136,
+      "reporterScore": 144,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "graphic",
+      "angle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “全文！徐直军最新发声，2026年华为营收有望超万亿，昇腾发货量突破百万” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "国产 GPU / 算力基础设施",
+      "rawText": "12月12日上午据媒体报道，华为轮值董事长徐直军在“2026全球核心供应伙伴大会”上透露，华为已经受住最严峻考验，2026年经营稳健，整体表现好于预期，全年营收规模有望突破历史最高值、超过万亿人民币。2026年昇腾发货量突破百万，超出年初预期，未来5年昇腾有望实现10倍增长。据华为2026年半年报显示，当年上半年公司营收4678.19亿元，同比增长9.55%；归母净利润234.28亿元，同比下降36.77%。(AI生成)",
+      "relatedTitles": [
+        "全文！徐直军最新发声，2026年华为营收有望超万亿，昇腾发货量突破百万"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "为圆特朗普制造回流梦，赴美六年的台积电经历了什么？",
       "summary": "对华盛顿而言，数百亿美元的补贴是以小撬大，买的是供应链安全，实是在为政治口号和战略焦虑埋单；对台积电乃至台湾，长远来看，更像一场抄家式“爱的供养”",
@@ -3941,6 +4215,73 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "对华盛顿而言，数百亿美元的补贴是以小撬大，买的是供应链安全，实是在为政治口号和战略焦虑埋单；对台积电乃至台湾，长远来看，更像一场抄家式“爱的供养”",
       "relatedTitles": [
         "为圆特朗普制造回流梦，赴美六年的台积电经历了什么？"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "对话“硅谷创投教父”：AI不是泡沫，无论多少算力都会被用完",
+      "summary": "ews/2026/12/11/c18e92a9a6a1480f8b5e5085d672975f.jpg\" alt=\"海外收入增长5倍，全球创作者为何争抢中国视频模型？\"> 冯亚玲 对话“硅谷创投教父”：AI不是泡沫，无论多少算力都会被用完 <img class=\"lazy height150\" data-origina",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/CaiJing/2026_12_13_912174.shtml",
+      "sourceUrls": [
+        "https://www.guancha.cn/CaiJing/2026_12_13_912174.shtml"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "AI",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 4,
+      "score": 136,
+      "reporterScore": 144,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "package",
+      "angle": "Turn the item into a reporting test of compute economics and infrastructure demand: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “对话“硅谷创投教父”：AI不是泡沫，无论多少算力都会被用完” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI动态",
+      "rawText": "ews/2026/12/11/c18e92a9a6a1480f8b5e5085d672975f.jpg\" alt=\"海外收入增长5倍，全球创作者为何争抢中国视频模型？\"> 冯亚玲 对话“硅谷创投教父”：AI不是泡沫，无论多少算力都会被用完 <img class=\"lazy height150\" data-original=\"https://i.guancha.cn/news/2026/12/12/e58e5055c1ad47dabffee6a56a4b8e2f.jpg\" alt=\"对话“硅谷创投教父”：AI不是泡沫，",
+      "relatedTitles": [
+        "对话“硅谷创投教父”：AI不是泡沫，无论多少算力都会被用完"
       ]
     },
     {
@@ -4079,21 +4420,21 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "aHR0cHM6Ly93d3cucWJp",
-      "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
-      "summary": "henry 前天 22:12 DeepMind 谷歌 <a href=\"https://w",
+      "title": "AI视频生成",
+      "summary": "AI视频生成 模型谁都买得到，拉开差距的是AI生产力系统 AI的下一程是生产力系统之争 十三 2026-11-03 AI生产力 AI视频生成 海马云 真香！做这个邪恶老奶版「GTA 6」，我只花了5元！ Vidu Q4预览版，了解一下~ 十三 2026-10-08 AI视频生成 Vidu Q4预览版 生数科技 刚刚，剪",
       "source": "量子位",
       "sources": [
         "量子位"
       ],
       "sourceTier": "industry",
-      "url": "https://www.qbitai.com/2026/12/516661.html",
+      "url": "https://www.qbitai.com/tag/ai%e8%a7%86%e9%a2%91%e7%94%9f%e6%88%90",
       "sourceUrls": [
-        "https://www.qbitai.com/2026/12/516661.html"
+        "https://www.qbitai.com/tag/ai%e8%a7%86%e9%a2%91%e7%94%9f%e6%88%90"
       ],
-      "publishedAt": "2026-12-51",
-      "date": "2026-12-51",
+      "publishedAt": "",
+      "date": "",
       "category": "AI",
-      "classificationConfidence": 0.97,
+      "classificationConfidence": 0.75,
       "classificationEvidence": [
         "title",
         "summary",
@@ -4103,8 +4444,8 @@ window.CHENCHEN_DAILY_DATA = {
       "hardTechPriority": 95,
       "keywords": "AI applications, foundation models, agents and governance",
       "priority": 4,
-      "score": 129,
-      "reporterScore": 137,
+      "score": 130,
+      "reporterScore": 138,
       "scoreBreakdown": {
         "hardTech": 95,
         "today": -10,
@@ -4112,11 +4453,11 @@ window.CHENCHEN_DAILY_DATA = {
         "multiSource": 22,
         "cgtFocus": 0,
         "visual": 0,
-        "international": 0,
+        "international": 9,
         "policy": 0,
         "sourceWeight": 6,
         "primarySource": 0,
-        "interviewValue": 8,
+        "interviewValue": 0,
         "marketingPenalty": 0,
         "softNewsPenalty": 0,
         "lowValuePenalty": 0
@@ -4124,24 +4465,24 @@ window.CHENCHEN_DAILY_DATA = {
       "reporterSignals": {
         "primary": false,
         "visual": false,
-        "international": false,
-        "interview": true,
+        "international": true,
+        "interview": false,
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 95,
         "reporterScore": 105
       },
       "isPrimarySource": false,
-      "hasInterviewValue": true,
+      "hasInterviewValue": false,
       "hasVisualValue": false,
-      "hasInternationalValue": false,
+      "hasInternationalValue": true,
       "format": "package",
-      "angle": "Turn the item into a reporting test of model capability, access and ecosystem effects: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的” against primary-source evidence.",
+      "angle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI视频生成” against primary-source evidence.",
       "status": "suspected_today",
       "matchedTopic": "AI动态",
-      "rawText": "两款语音模型，一并放送",
+      "rawText": "AI视频生成 模型谁都买得到，拉开差距的是AI生产力系统 AI的下一程是生产力系统之争 十三 2026-11-03 AI生产力 AI视频生成 海马云 真香！做这个邪恶老奶版「GTA 6」，我只花了5元！ Vidu Q4预览版，了解一下~ 十三 2026-10-08 AI视频生成 Vidu Q4预览版 生数科技 刚刚，剪映发了个大的：AI生视频和AI剪辑的壁，被打破了！ 剪映Hub+剪映助手，好用 十三 2026-09-20 AI视频生成 剪映 剪映Hub 刚刚，Top级的视频AI免费了！我反手做了个精致版《牛来》 Agnes Video 2.5 Flash 十三 2026-08-26 Agnes Video 2.5 Flash AI视频生成 免费 牛来 啥？做AI短剧可以免费，免费，免费了！ 我反手做了个修仙爽剧 十三 2026-06-29 Agnes AI AI短剧 AI视频生成 新Vidu Q3参考生，这是冲着「剧」来的！万物皆可参考：特效音效场景都备好了 参考生的纪录，Vidu自己超越自己 十三 2026-04-15 AI视频生成 Vidu Q3参考生 生数科技 中国第一，全球第",
       "relatedTitles": [
-        "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的"
+        "AI视频生成"
       ]
     },
     {
@@ -4209,6 +4550,140 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "新旧交替之间，行业洗牌就写在展馆的平面图上……",
       "relatedTitles": [
         "航展观察|不谈“打飞的”，低空经济今年只谈活下去"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "观网财经-科创",
+      "summary": "fd99c1f619.jpg\" alt=\"航展观察|不谈“打飞的”，低空经济今年只谈活下去\"> 张志峰 评论 7 观网财经-科创 新政府刚上台，以色列再袭加沙，巴勒斯坦前男篮国手身亡 <a href=\"/",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/special/GuanWangCaiJingKeChuang/?s=syztbq",
+      "sourceUrls": [
+        "https://www.guancha.cn/special/GuanWangCaiJingKeChuang/?s=syztbq"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "太空与低空",
+      "classificationConfidence": 0.71,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "priority": 4,
+      "score": 134,
+      "reporterScore": 134,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 90
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Pair launch or flight visuals with evidence on urban services, logistics, safety and regulation, customers, regulation and operational readiness. For this item, test the claim behind “观网财经-科创” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "低空经济与无人机",
+      "rawText": "fd99c1f619.jpg\" alt=\"航展观察|不谈“打飞的”，低空经济今年只谈活下去\"> 张志峰 评论 7 观网财经-科创 新政府刚上台，以色列再袭加沙，巴勒斯坦前男篮国手身亡 <a href=\"/",
+      "relatedTitles": [
+        "观网财经-科创"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "男孩偷偷骑走同学电动车，酒后还车途中车祸身亡，法院判车主担责1.3%",
+      "summary": "?uid=799920\" target=\"_blank\" class=\"fengwen-list-user\" data-sensor=\"用户昵称\">江瀚视野 评论 3 男孩偷偷骑走同学电动车，酒后还车途中车祸身亡，法院判车主担责1.3% <img class=\"lazy height150\" data-original",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/ZhengZhi/2026_12_13_912219.shtml",
+      "sourceUrls": [
+        "https://www.guancha.cn/ZhengZhi/2026_12_13_912219.shtml"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "新能源车",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "priority": 4,
+      "score": 125,
+      "reporterScore": 133,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 95
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Report the industrial consequence of EVs, smart mobility, batteries and autonomous driving: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “男孩偷偷骑走同学电动车，酒后还车途中车祸身亡，法院判车主担责1.3%” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "新能源车动态",
+      "rawText": "?uid=799920\" target=\"_blank\" class=\"fengwen-list-user\" data-sensor=\"用户昵称\">江瀚视野 评论 3 男孩偷偷骑走同学电动车，酒后还车途中车祸身亡，法院判车主担责1.3% <img class=\"lazy height150\" data-original=\"https://i.guancha.cn/news/2026/12/13/542dafbf3bc74638a1b1480072e232cb.png\" alt=\"男孩偷偷骑走同学电动车，酒后还车途",
+      "relatedTitles": [
+        "男孩偷偷骑走同学电动车，酒后还车途中车祸身亡，法院判车主担责1.3%"
       ]
     },
     {
@@ -4611,73 +5086,6 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "光明日报社“光明科学+”12月13日报道，据知社学术圈消息，截至2026年12月12日，中国科学院官网“全体",
       "relatedTitles": [
         "中国科学院官网撤下两名院士简历"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "男孩偷偷骑走同学电动车，酒后还车途中车祸身亡，法院判车主担责1.3%",
-      "summary": "据法治日报，近日，湖南省衡阳市南岳区人民法院审结一起未成年人擅自骑行他人电动车致死引发的生命权、身体权、健康权纠纷案件。 11月26日，南岳区法院微信公众号披露了这起案件的案情。据悉，目前一审判决已经生效。",
-      "source": "观察者网-产业科技",
-      "sources": [
-        "观察者网-产业科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.guancha.cn/ZhengZhi/2026_12_13_912219.shtml",
-      "sourceUrls": [
-        "https://www.guancha.cn/ZhengZhi/2026_12_13_912219.shtml"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "新能源车",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "priority": 4,
-      "score": 117,
-      "reporterScore": 117,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": -10,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 85
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Report the industrial consequence of EVs, smart mobility, batteries and autonomous driving: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “男孩偷偷骑走同学电动车，酒后还车途中车祸身亡，法院判车主担责1.3%” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "新能源车动态",
-      "rawText": "据法治日报，近日，湖南省衡阳市南岳区人民法院审结一起未成年人擅自骑行他人电动车致死引发的生命权、身体权、健康权纠纷案件。 11月26日，南岳区法院微信公众号披露了这起案件的案情。据悉，目前一审判决已经生效。",
-      "relatedTitles": [
-        "男孩偷偷骑走同学电动车，酒后还车途中车祸身亡，法院判车主担责1.3%"
       ]
     }
   ],
@@ -5323,8 +5731,8 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-13｜V3\n生成时间：2026/12/13 17:57:54\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2468｜确认今日 39｜国际背景 20\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 0 条\n延续跟踪线索：国内 35 条｜国际 20 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-13] 雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcypvh4586374.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载” against primary-source evidence.\n\n2. [2026-12-13] OpenAI，炸场！\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/internet/2026-12-13/doc-inkcycfi2294800.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI，炸场！” against primary-source evidence.\n\n3. [2026-12-13] LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuci3507393.shtml\n   报道角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造” against primary-source evidence.\n\n4. [2026-12-13] SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvc2202522.shtml\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲” against primary-source evidence.\n\n5. [03:54] 国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警\n   IT之家｜2026-12-13｜https://www.ithome.com/1/041/120.htm\n   报道角度：Explain the rule, the implementation mechanism and the consequences for technology policy, AI governance, safety and standards, rather than repeating official language. For this item, test the claim behind “国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警” against primary-source evidence.\n\n本次新增线索：\n- 国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警｜IT之家｜https://www.ithome.com/1/041/120.htm\n- 小赢科技旗下小程序因个人信息违规被通报 董事长唐越知道吗？｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuce4512778.shtml\n- 金山办公CEO章庆元：员工用AI写PPT 对企业价值并不大｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuci3528950.shtml\n- 魅族将于 2027 年起停止海外地区的 Flyme 云服务｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuce4515843.shtml\n\n今日热点方向：\n- AI 应用：AI动态（6 条，3 个来源）\n- 芯片/半导体：半导体供应链（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（6 条，3 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（2 条，2 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model｜WIRED Business｜https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-13｜V3\n生成时间：2026/12/13 17:57:54\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2468｜确认今日 39｜国际背景 20\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 0 条\n延续跟踪线索：国内 35 条｜国际 20 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-13] 雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcypvh4586374.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载” against primary-source evidence.\n\n2. [2026-12-13] OpenAI，炸场！\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/internet/2026-12-13/doc-inkcycfi2294800.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI，炸场！” against primary-source evidence.\n\n3. [2026-12-13] LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuci3507393.shtml\n   报道角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造” against primary-source evidence.\n\n4. [2026-12-13] SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvc2202522.shtml\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲” against primary-source evidence.\n\n5. [03:54] 国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警\n   IT之家｜2026-12-13｜https://www.ithome.com/1/041/120.htm\n   报道角度：Explain the rule, the implementation mechanism and the consequences for technology policy, AI governance, safety and standards, rather than repeating official language. For this item, test the claim behind “国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警” against primary-source evidence.\n\n本次新增线索：\n- 国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警｜IT之家｜https://www.ithome.com/1/041/120.htm\n- 小赢科技旗下小程序因个人信息违规被通报 董事长唐越知道吗？｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuce4512778.shtml\n- 金山办公CEO章庆元：员工用AI写PPT 对企业价值并不大｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuci3528950.shtml\n- 魅族将于 2027 年起停止海外地区的 Flyme 云服务｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuce4515843.shtml\n\n今日热点方向：\n- AI 应用：AI动态（6 条，3 个来源）\n- 芯片/半导体：半导体供应链（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（6 条，3 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（2 条，2 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model｜WIRED Business｜https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-13｜生成时间：2026/12/13 17:57:54｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2468｜确认今日 39｜国际背景 20</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 4 条｜国际 0 条<br>延续跟踪线索：国内 35 条｜国际 20 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-13] 雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载</strong>\n      <span>新浪科技｜2026-12-13｜<a href=\"https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcypvh4586374.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：214｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-13] OpenAI，炸场！</strong>\n      <span>新浪科技｜2026-12-13｜<a href=\"https://finance.sina.com.cn/tech/internet/2026-12-13/doc-inkcycfi2294800.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：214｜需核验来源</span>\n      <p>报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI，炸场！” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-13] LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造</strong>\n      <span>新浪科技｜2026-12-13｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuci3507393.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：209｜需核验来源</span>\n      <p>报道角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-13] SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲</strong>\n      <span>新浪科技｜2026-12-13｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvc2202522.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [03:54] 国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警</strong>\n      <span>IT之家｜2026-12-13｜<a href=\"https://www.ithome.com/1/041/120.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：186｜需核验来源</span>\n      <p>报道角度：Explain the rule, the implementation mechanism and the consequences for technology policy, AI governance, safety and standards, rather than repeating official language. For this item, test the claim behind “国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China</strong>\n      <span>时间：2026-12-11｜来源：France24 Technology｜<a href=\"https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Nvidia's Huang pledges new safeguards to prevent chip smuggling to China” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</strong>\n      <span>时间：Sat, 12 Dec 2026 18:00:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in for” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. OpenAI reportedly sees major revenue slowdown</strong>\n      <span>时间：Sat, 12 Dec 2026 17:27:55 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OpenAI reportedly sees major revenue slowdown” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. It’s Time for Nvidia to Grow Up—for Better or Worse</strong>\n      <span>时间：Fri, 11 Dec 2026 16:50:02 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “It’s Time for Nvidia to Grow Up—for Better or Worse” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model</strong>\n      <span>时间：Thu, 10 Dec 2026 20:31:32 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/13 17:57:54\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 0 条\n延续跟踪线索：国内 35 条｜国际 20 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-13] 雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcypvh4586374.shtml\n   角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载” against primary-source evidence.\n\n2. [2026-12-13] OpenAI，炸场！\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/internet/2026-12-13/doc-inkcycfi2294800.shtml\n   角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI，炸场！” against primary-source evidence.\n\n3. [2026-12-13] LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuci3507393.shtml\n   角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造” against primary-source evidence.\n\n4. [2026-12-13] SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvc2202522.shtml\n   角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲” against primary-source evidence.\n\n5. [03:54] 国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警\n   来源：IT之家\n   链接：https://www.ithome.com/1/041/120.htm\n   角度：Explain the rule, the implementation mechanism and the consequences for technology policy, AI governance, safety and standards, rather than repeating official language. For this item, test the claim behind “国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警” against primary-source evidence.\n\n本次新增线索：\n- 国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警｜IT之家｜https://www.ithome.com/1/041/120.htm\n- 小赢科技旗下小程序因个人信息违规被通报 董事长唐越知道吗？｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuce4512778.shtml\n- 金山办公CEO章庆元：员工用AI写PPT 对企业价值并不大｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuci3528950.shtml\n- 魅族将于 2027 年起停止海外地区的 Flyme 云服务｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuce4515843.shtml\n\n今日热点方向：\n- AI 应用：AI动态（6 条，3 个来源）\n- 芯片/半导体：半导体供应链（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（6 条，3 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（2 条，2 个来源）\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model｜WIRED Business｜https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-13｜V3\n生成时间：2026/12/13 18:03:13\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2395｜确认今日 40｜国际背景 20\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 0 条\n延续跟踪线索：国内 39 条｜国际 20 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-13] 雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcypvh4586374.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载” against primary-source evidence.\n\n2. [2026-12-13] OpenAI，炸场！\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/internet/2026-12-13/doc-inkcycfi2294800.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI，炸场！” against primary-source evidence.\n\n3. [2026-12-13] LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuci3507393.shtml\n   报道角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造” against primary-source evidence.\n\n4. [2026-12-13] SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvc2202522.shtml\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲” against primary-source evidence.\n\n5. [2026-12-13] 优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcypvm3631838.shtml\n   报道角度：Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架” against primary-source evidence.\n\n本次新增线索：\n- 不止代步 中国新能源汽车拓展多元生活场景｜科技日报｜https://www.stdaily.com/web/gdxw/2026-12/13/content_629153.html\n\n今日热点方向：\n- AI 应用：AI动态（6 条，3 个来源）\n- 芯片/半导体：半导体供应链（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（6 条，3 个来源）\n- 新能源车/智能驾驶：新能源车与智能驾驶（3 条，3 个来源）\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（2 条，2 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model｜WIRED Business｜https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-13｜V3\n生成时间：2026/12/13 18:03:13\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2395｜确认今日 40｜国际背景 20\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 0 条\n延续跟踪线索：国内 39 条｜国际 20 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-13] 雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcypvh4586374.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载” against primary-source evidence.\n\n2. [2026-12-13] OpenAI，炸场！\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/internet/2026-12-13/doc-inkcycfi2294800.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI，炸场！” against primary-source evidence.\n\n3. [2026-12-13] LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuci3507393.shtml\n   报道角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造” against primary-source evidence.\n\n4. [2026-12-13] SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvc2202522.shtml\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲” against primary-source evidence.\n\n5. [2026-12-13] 优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架\n   新浪科技｜2026-12-13｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcypvm3631838.shtml\n   报道角度：Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架” against primary-source evidence.\n\n本次新增线索：\n- 不止代步 中国新能源汽车拓展多元生活场景｜科技日报｜https://www.stdaily.com/web/gdxw/2026-12/13/content_629153.html\n\n今日热点方向：\n- AI 应用：AI动态（6 条，3 个来源）\n- 芯片/半导体：半导体供应链（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（6 条，3 个来源）\n- 新能源车/智能驾驶：新能源车与智能驾驶（3 条，3 个来源）\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（2 条，2 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model｜WIRED Business｜https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-13｜生成时间：2026/12/13 18:03:13｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2395｜确认今日 40｜国际背景 20</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 1 条｜国际 0 条<br>延续跟踪线索：国内 39 条｜国际 20 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-13] 雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载</strong>\n      <span>新浪科技｜2026-12-13｜<a href=\"https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcypvh4586374.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：214｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-13] OpenAI，炸场！</strong>\n      <span>新浪科技｜2026-12-13｜<a href=\"https://finance.sina.com.cn/tech/internet/2026-12-13/doc-inkcycfi2294800.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：214｜需核验来源</span>\n      <p>报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI，炸场！” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-13] LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造</strong>\n      <span>新浪科技｜2026-12-13｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuci3507393.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：209｜需核验来源</span>\n      <p>报道角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-13] SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲</strong>\n      <span>新浪科技｜2026-12-13｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvc2202522.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-13] 优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架</strong>\n      <span>新浪科技｜2026-12-13｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcypvm3631838.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：192｜需核验来源</span>\n      <p>报道角度：Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China</strong>\n      <span>时间：2026-12-11｜来源：France24 Technology｜<a href=\"https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Nvidia's Huang pledges new safeguards to prevent chip smuggling to China” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers</strong>\n      <span>时间：Sat, 12 Dec 2026 18:00:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in for” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. OpenAI reportedly sees major revenue slowdown</strong>\n      <span>时间：Sat, 12 Dec 2026 17:27:55 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “OpenAI reportedly sees major revenue slowdown” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. It’s Time for Nvidia to Grow Up—for Better or Worse</strong>\n      <span>时间：Fri, 11 Dec 2026 16:50:02 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “It’s Time for Nvidia to Grow Up—for Better or Worse” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model</strong>\n      <span>时间：Thu, 10 Dec 2026 20:31:32 +0000｜来源：WIRED Business｜<a href=\"https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/13 18:03:13\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 0 条\n延续跟踪线索：国内 39 条｜国际 20 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-13] 雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/jjxw/2026-12-13/doc-inkcypvh4586374.shtml\n   角度：Ask whether this changes China’s AI competitiveness through model capability, access and ecosystem effects, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “雷鸟创新发布第四代彩色光学系统，雷鸟iO+首发搭载” against primary-source evidence.\n\n2. [2026-12-13] OpenAI，炸场！\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/internet/2026-12-13/doc-inkcycfi2294800.shtml\n   角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI，炸场！” against primary-source evidence.\n\n3. [2026-12-13] LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuci3507393.shtml\n   角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造” against primary-source evidence.\n\n4. [2026-12-13] SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvc2202522.shtml\n   角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲” against primary-source evidence.\n\n5. [2026-12-13] 优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcypvm3631838.shtml\n   角度：Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架” against primary-source evidence.\n\n本次新增线索：\n- 不止代步 中国新能源汽车拓展多元生活场景｜科技日报｜https://www.stdaily.com/web/gdxw/2026-12/13/content_629153.html\n\n今日热点方向：\n- AI 应用：AI动态（6 条，3 个来源）\n- 芯片/半导体：半导体供应链（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（6 条，3 个来源）\n- 新能源车/智能驾驶：新能源车与智能驾驶（3 条，3 个来源）\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（2 条，2 个来源）\n\n国际科技背景：\n1. Nvidia's Huang pledges new safeguards to prevent chip smuggling to China｜France24 Technology｜https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china\n2. Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers｜TechCrunch｜https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/\n3. OpenAI reportedly sees major revenue slowdown｜TechCrunch｜https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/\n4. It’s Time for Nvidia to Grow Up—for Better or Worse｜WIRED Business｜https://www.wired.com/story/its-time-for-nvidia-to-grow-up-for-better-or-worse/\n5. The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model｜WIRED Business｜https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };

@@ -1,13 +1,13 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/13 17:57:54
+生成时间：2026/12/13 18:03:13
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 4 条｜国际 0 条
-延续跟踪线索：国内 35 条｜国际 20 条
+新增核心线索：国内 1 条｜国际 0 条
+延续跟踪线索：国内 39 条｜国际 20 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
@@ -31,22 +31,19 @@ ChenChen 今日 Briefing｜V3
    链接：https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcypvc2202522.shtml
    角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲” against primary-source evidence.
 
-5. [03:54] 国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警
-   来源：IT之家
-   链接：https://www.ithome.com/1/041/120.htm
-   角度：Explain the rule, the implementation mechanism and the consequences for technology policy, AI governance, safety and standards, rather than repeating official language. For this item, test the claim behind “国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警” against primary-source evidence.
+5. [2026-12-13] 优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架
+   来源：新浪科技
+   链接：https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcypvm3631838.shtml
+   角度：Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “优必选全新人形机器人挑战模拟救援：能单膝跪地搭人梯、抬担架” against primary-source evidence.
 
 本次新增线索：
-- 国家网络安全通报中心发布 TeamViewer 远程代码执行高危漏洞预警｜IT之家｜https://www.ithome.com/1/041/120.htm
-- 小赢科技旗下小程序因个人信息违规被通报 董事长唐越知道吗？｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuce4512778.shtml
-- 金山办公CEO章庆元：员工用AI写PPT 对企业价值并不大｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-13/doc-inkcyuci3528950.shtml
-- 魅族将于 2027 年起停止海外地区的 Flyme 云服务｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-13/doc-inkcyuce4515843.shtml
+- 不止代步 中国新能源汽车拓展多元生活场景｜科技日报｜https://www.stdaily.com/web/gdxw/2026-12/13/content_629153.html
 
 今日热点方向：
 - AI 应用：AI动态（6 条，3 个来源）
 - 芯片/半导体：半导体供应链（2 条，2 个来源）
 - 机器人/具身智能：人形机器人与具身智能（6 条，3 个来源）
-- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）
+- 新能源车/智能驾驶：新能源车与智能驾驶（3 条，3 个来源）
 - 太空与低空经济：低空经济与无人机（1 条，1 个来源）
 - 科学前沿：科学前沿与科研设施（2 条，2 个来源）
 
