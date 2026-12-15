@@ -1,49 +1,18 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-12-15T16:16:22.811Z",
+  "generatedAt": "2026-12-15T16:41:00.529Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-16",
   "changeSummary": {
-    "domesticNew": 2,
-    "globalNew": 7,
-    "domesticContinued": 0,
-    "globalContinued": 9,
-    "topNewDomestic": [
-      {
-        "title": "OpenAI：2027 年将成为智能体企业元年",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkefxfk1407732.shtml"
-      },
-      {
-        "title": "22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml"
-      }
-    ],
+    "domesticNew": 0,
+    "globalNew": 1,
+    "domesticContinued": 1,
+    "globalContinued": 16,
+    "topNewDomestic": [],
     "topNewGlobal": [
       {
-        "title": "Nvidia reportedly pauses AI chip shipments to China",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
-      },
-      {
-        "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-        "source": "CNBC Technology",
-        "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html"
-      },
-      {
-        "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-        "source": "CNBC Technology",
-        "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html"
-      },
-      {
-        "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-        "source": "CNBC Technology",
-        "url": "https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html"
-      },
-      {
-        "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
+        "title": "Anthropic Co-Founder: AI Will Be 10 Times in 2027",
         "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-133948550.html"
+        "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-co-founder-ai-10-151748474.html"
       }
     ],
     "hasPrevious": true
@@ -52,8 +21,8 @@ window.CHENCHEN_DAILY_DATA = {
     "classificationValidationRate": 100,
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
-    "domesticRejected": 898,
-    "globalRejected": 812,
+    "domesticRejected": 899,
+    "globalRejected": 811,
     "targets": {
       "classificationValidationRate": ">90%",
       "globalWhitelistRate": ">85%",
@@ -67,15 +36,10 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 29,
+  "successSources": 30,
   "failedSources": [
     {
-      "name": "快科技-综合",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "快科技-硬件",
+      "name": "快科技-科学",
       "error": "This operation was aborted",
       "optional": false
     },
@@ -102,12 +66,7 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "failures": [
     {
-      "name": "快科技-综合",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "快科技-硬件",
+      "name": "快科技-科学",
       "error": "This operation was aborted",
       "optional": false
     },
@@ -151,23 +110,22 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-综合",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
       "name": "快科技-硬件",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "This operation was aborted",
       "optional": false
     },
     {
@@ -387,11 +345,11 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "itemsSeen": 1517,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 235,
-  "itemsAfterDedupe": 157,
-  "todayItemsSeen": 2,
-  "suspectedItemsSeen": 13,
-  "skippedNonToday": 142,
+  "itemsAfterRelevantFilter": 234,
+  "itemsAfterDedupe": 156,
+  "todayItemsSeen": 1,
+  "suspectedItemsSeen": 12,
+  "skippedNonToday": 143,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
@@ -411,23 +369,22 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-综合",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
       "name": "快科技-硬件",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "This operation was aborted",
       "optional": false
     },
     {
@@ -801,12 +758,7 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "domesticFailedSources": [
     {
-      "name": "快科技-综合",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "快科技-硬件",
+      "name": "快科技-科学",
       "error": "This operation was aborted",
       "optional": false
     },
@@ -862,19 +814,8 @@ window.CHENCHEN_DAILY_DATA = {
   "globalSuccessSources": 16,
   "globalItemsSeen": 828,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 151,
+  "globalItemsAfterRelevantFilter": 157,
   "topics": [
-    {
-      "topic": "AI 应用与智能体",
-      "count": 1,
-      "sourceCount": 1,
-      "sources": [
-        "新浪科技"
-      ],
-      "items": [
-        "OpenAI：2027 年将成为智能体企业元年"
-      ]
-    },
     {
       "topic": "新能源车动态",
       "count": 1,
@@ -890,76 +831,8 @@ window.CHENCHEN_DAILY_DATA = {
   "leads": [
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "OpenAI：2027 年将成为智能体企业元年",
-      "summary": "OpenAI 回顾 AI 发展历程称，从 2022 年 ChatGPT 开启聊天机器人时代，到 2025 年智能体进入软件工程，2026 年成为主流，下一步将是智能体企业。届时人类定方向，AI 持久化追求目标，产品交付效率可从一个月缩短至一两天。#OpenAI# #AI智能体#",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkefxfk1407732.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkefxfk1407732.shtml"
-      ],
-      "publishedAt": "2026-12-16",
-      "date": "2026-12-16",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 163,
-      "reporterScore": 169,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 8,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 118
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": true,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI：2027 年将成为智能体企业元年” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "IT之家 12 月 15 日消息，OpenAI 今日发文称，2027 年将成为智能体企业元年，届时企业将围绕人类与 AI 智能体的工作模式，重新设计工作流程。IT之家注意到，OpenAI 认为 AI 的发展十分迅速，前进路线基本可以预测。2...",
-      "relatedTitles": [
-        "OpenAI：2027 年将成为智能体企业元年"
-      ],
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
       "title": "22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元",
-      "summary": "快科技12月15日消息，据央视财经报道，当地时间12月15日，欧盟成员国投票同意特斯拉在欧盟范围内推出FSD辅助驾驶系统。欧盟27个成员国中，共有22个国家投出赞成票，1个国家弃权，其余4个国家未出席，没有任何国家投出反对票。这意味着，特斯...",
+      "summary": "当地时间12月15日，欧盟成员国投票同意特斯拉在欧盟范围内推出更名后的“特斯拉辅助驾驶”（原FSD）系统。欧盟27国中22国赞成、1国弃权、4国未出席，无反对票。该系统可完成转向、制动等操作，不属于无人驾驶，仅搭载HW4及更新硬件的车型获批。欧盟委员会预计2027年1月通过实施决定，软件已就绪，部分市场月订阅费99欧元",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
@@ -972,7 +845,7 @@ window.CHENCHEN_DAILY_DATA = {
       "publishedAt": "2026-12-16",
       "date": "2026-12-16",
       "category": "新能源车",
-      "classificationConfidence": 0.75,
+      "classificationConfidence": 0.68,
       "classificationEvidence": [
         "title",
         "summary",
@@ -1018,11 +891,11 @@ window.CHENCHEN_DAILY_DATA = {
       "angle": "Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.",
       "status": "confirmed_today",
       "matchedTopic": "新能源车动态",
-      "rawText": "快科技12月15日消息，据央视财经报道，当地时间12月15日，欧盟成员国投票同意特斯拉在欧盟范围内推出FSD辅助驾驶系统。欧盟27个成员国中，共有22个国家投出赞成票，1个国家弃权，其余4个国家未出席，没有任何国家投出反对票。这意味着，特斯...",
+      "rawText": "当地时间12月15日，欧盟成员国投票同意特斯拉在欧盟范围内推出更名后的“特斯拉辅助驾驶”（原FSD）系统。欧盟27国中22国赞成、1国弃权、4国未出席，无反对票。该系统可完成转向、制动等操作，不属于无人驾驶，仅搭载HW4及更新硬件的车型获批。欧盟委员会预计2027年1月通过实施决定，软件已就绪，部分市场月订阅费99欧元。消息推动特斯拉美股截至当日22时40分涨幅超4.2%。(AI生成)",
       "relatedTitles": [
         "22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     }
   ],
   "suspectedLeads": [
@@ -1496,73 +1369,6 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
-      "id": "aHR0cHM6Ly93d3cucWJp",
-      "title": "RoboDojo 具身智能“高考”难疯了！人类100分",
-      "summary": "RoboDojo 具身智能“高考”难疯了！人类100分，最强模型12.8 具身测评界的珠峰来了：RoboDojo 邓思邈 2026-07-08 benchmark RoboDojo RoboTwin 具身智能 热门文章 MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness 刚刚，奥数金牌正式进入15",
-      "source": "量子位",
-      "sources": [
-        "量子位"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.qbitai.com/tag/robodojo",
-      "sourceUrls": [
-        "https://www.qbitai.com/tag/robodojo"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "机器人",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 90,
-      "keywords": "robotics, embodied intelligence and smart manufacturing",
-      "priority": 4,
-      "score": 136,
-      "reporterScore": 142,
-      "scoreBreakdown": {
-        "hardTech": 90,
-        "today": -10,
-        "sourceAuthority": 8,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 8,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 6,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 98
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": true,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “RoboDojo 具身智能“高考”难疯了！人类100分” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "RoboDojo 具身智能“高考”难疯了！人类100分，最强模型12.8 具身测评界的珠峰来了：RoboDojo 邓思邈 2026-07-08 benchmark RoboDojo RoboTwin 具身智能 热门文章 MSRA全新开源Agent框架，一个bash跑赢御三家官方Harness 刚刚，奥数金牌正式进入15B模型时代！国产开源，手机就能跑 DeepSeek爆改成循环Transformer！4张GPU就能循环8轮 豆包工作AI同事来了！进通讯录、走审批，团队共用的领先形态长这样 屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了",
-      "relatedTitles": [
-        "RoboDojo 具身智能“高考”难疯了！人类100分"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "盛夏里的冰河期：重读《人工智能简史》",
       "summary": "科学的寒冬，有时不是因为人类无知，而是因为人类忘记了自己曾经知道什么、怀疑过什么，以及为什么怀疑。",
@@ -1901,38 +1707,6 @@ window.CHENCHEN_DAILY_DATA = {
   "globalLeads": [
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Nvidia reportedly pauses AI chip shipments to China",
-      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "publishedAt": "Tue, 15 Dec 2026 15:11:14 +0000",
-      "date": "2026-12-15",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.58,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 100,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Nvidia reportedly pauses AI chip shipments to China” against primary-source evidence.",
-      "priority": 5,
-      "score": 163,
-      "reporterScore": 171,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 105
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "AI innovation package",
       "summary": "Today, the Commission has launched a package of measures to support European startups and SMEs in the development of trustworthy Artificial Intelligence (AI) that respects EU value",
       "source": "EU AI Office",
@@ -1965,67 +1739,35 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-      "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-      "publishedAt": "Tue, 15 Dec 2026 14:43:24 GMT",
+      "title": "Nvidia reportedly pauses AI chip shipments to China",
+      "summary": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export control laws.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "publishedAt": "Tue, 15 Dec 2026 15:11:14 +0000",
       "date": "2026-12-15",
       "region": "US",
       "category": "AI",
-      "classificationConfidence": 0.99,
+      "classificationConfidence": 0.58,
       "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
+      "globalWhitelistScore": 100,
       "keywords": "AI applications, foundation models, agents and governance",
       "relevanceToChina": "high",
-      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI's Altman, Brockman try to shape DC's AI regulation push” against primary-source evidence.",
+      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Nvidia reportedly pauses AI chip shipments to China” against primary-source evidence.",
       "priority": 5,
-      "score": 151,
-      "reporterScore": 159,
+      "score": 163,
+      "reporterScore": 171,
       "reporterSignals": {
         "primary": false,
         "visual": false,
-        "international": false,
-        "interview": true,
+        "international": true,
+        "interview": false,
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 95,
         "reporterScore": 105
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-      "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
-      "publishedAt": "Mon, 14 Dec 2026 22:27:41 GMT",
-      "date": "2026-12-14",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Apple delays AI listening features for Apple Watch to 'address feedback'” against primary-source evidence.",
-      "priority": 5,
-      "score": 151,
-      "reporterScore": 159,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 105
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -2093,6 +1835,102 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+      "summary": "OpenAI CEO Sam Altman and President Greg Brockman will share their vision for safety standards and float a potential new federal agency focused on AI.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+      "publishedAt": "Tue, 15 Dec 2026 14:43:24 GMT",
+      "date": "2026-12-15",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI's Altman, Brockman try to shape DC's AI regulation push” against primary-source evidence.",
+      "priority": 5,
+      "score": 151,
+      "reporterScore": 159,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
+      "summary": "The features were marketed at launch as a handy option to help people remember key details from conversations in their daily life",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html",
+      "publishedAt": "Mon, 14 Dec 2026 22:27:41 GMT",
+      "date": "2026-12-14",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Apple delays AI listening features for Apple Watch to 'address feedback'” against primary-source evidence.",
+      "priority": 5,
+      "score": 151,
+      "reporterScore": 159,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Anthropic Co-Founder: AI Will Be 10 Times in 2027",
+      "summary": "Anthropic Co-Founder: AI Will Be 10 Times in 2027",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-co-founder-ai-10-151748474.html",
+      "publishedAt": "2026-12-15",
+      "date": "2026-12-15",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic Co-Founder: AI Will Be 10 Times in 2027” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
       "summary": "The Trump administration’s fight with Anthropic escalated after Pete Hegseth blacklisted the AI company over restrictions on military use of its technology.",
       "source": "CNBC Technology",
@@ -2121,103 +1959,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 95
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
-      "summary": "There are only a few weeks left in the year and there have been more than 225,000 job losses across the tech industry. Here are the details.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-133948550.html",
-      "publishedAt": "2026-12-15",
-      "date": "2026-12-15",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, In” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
-      "summary": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.",
-      "source": "WIRED Science",
-      "url": "https://www.wired.com/story/science-corp-living-brain-implant/",
-      "publishedAt": "Tue, 15 Dec 2026 16:00:00 +0000",
-      "date": "2026-12-16",
-      "region": "US",
-      "category": "科学前沿",
-      "classificationConfidence": 0.8,
-      "hardTechPriority": 85,
-      "globalWhitelistScore": 60,
-      "keywords": "frontier science, research infrastructure and scientific discovery",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Ask what is genuinely new, how it was tested and whether frontier science, research infrastructure and scientific discovery creates a credible path toward application. For this item, test the claim behind “Science Corp. Is Making a ‘Living’ Brain Implant” against primary-source evidence.",
-      "priority": 4,
-      "score": 134,
-      "reporterScore": 134,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 100
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-      "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
-      "publishedAt": "Tue, 15 Dec 2026 15:24:59 GMT",
-      "date": "2026-12-15",
-      "region": "US",
-      "category": "新能源车",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 85,
-      "globalWhitelistScore": 60,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "relevanceToChina": "high",
-      "cgtAngle": "Report the industrial consequence of EVs, smart mobility, batteries and autonomous driving: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “Tesla shares rise as Musk's EV maker gets EU approval for assisted drivi” against primary-source evidence.",
-      "priority": 5,
-      "score": 133,
-      "reporterScore": 133,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 85
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -2246,7 +1988,7 @@ window.CHENCHEN_DAILY_DATA = {
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 95,
-        "reporterScore": 95
+        "reporterScore": 110
       },
       "status": "recent_48h",
       "isNewSinceLastRun": false
@@ -2302,6 +2044,38 @@ window.CHENCHEN_DAILY_DATA = {
       "priority": 5,
       "score": 144,
       "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
+      "summary": "There are only a few weeks left in the year and there have been more than 225,000 job losses across the tech industry. Here are the details.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-tracker-2026-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-133948550.html",
+      "publishedAt": "2026-12-15",
+      "date": "2026-12-15",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “Tech layoffs tracker 2026: All the job losses across Spotify, Amazon, In” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
       "reporterSignals": {
         "primary": false,
         "visual": false,
@@ -2410,10 +2184,74 @@ window.CHENCHEN_DAILY_DATA = {
       },
       "status": "recent_48h",
       "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
+      "summary": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.",
+      "source": "WIRED Science",
+      "url": "https://www.wired.com/story/science-corp-living-brain-implant/",
+      "publishedAt": "Tue, 15 Dec 2026 16:00:00 +0000",
+      "date": "2026-12-16",
+      "region": "US",
+      "category": "科学前沿",
+      "classificationConfidence": 0.8,
+      "hardTechPriority": 85,
+      "globalWhitelistScore": 60,
+      "keywords": "frontier science, research infrastructure and scientific discovery",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Ask what is genuinely new, how it was tested and whether frontier science, research infrastructure and scientific discovery creates a credible path toward application. For this item, test the claim behind “Science Corp. Is Making a ‘Living’ Brain Implant” against primary-source evidence.",
+      "priority": 4,
+      "score": 134,
+      "reporterScore": 134,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 100
+      },
+      "status": "confirmed_today",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+      "summary": "Tesla said European Union countries had voted in favor of its assisted driving.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/15/tesla-eu-assisted-driving.html",
+      "publishedAt": "Tue, 15 Dec 2026 16:37:59 GMT",
+      "date": "2026-12-15",
+      "region": "US",
+      "category": "新能源车",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 85,
+      "globalWhitelistScore": 60,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "relevanceToChina": "high",
+      "cgtAngle": "Report the industrial consequence of EVs, smart mobility, batteries and autonomous driving: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “Tesla shares rise as Musk's EV maker gets EU approval for assisted drivi” against primary-source evidence.",
+      "priority": 5,
+      "score": 133,
+      "reporterScore": 133,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 85
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-16｜V3\n生成时间：2026/12/16 00:16:22\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2345｜确认今日 2｜国际背景 16\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 7 条\n延续跟踪线索：国内 0 条｜国际 9 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-16] OpenAI：2027 年将成为智能体企业元年\n   新浪科技｜2026-12-16｜https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkefxfk1407732.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI：2027 年将成为智能体企业元年” against primary-source evidence.\n\n2. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元\n   新浪科技｜2026-12-16｜https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\n   报道角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.\n\n本次新增线索：\n- OpenAI：2027 年将成为智能体企业元年｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkefxfk1407732.shtml\n- 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\n- Nvidia reportedly pauses AI chip shipments to China｜TechCrunch｜https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\n- OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\n- Apple delays AI listening features for Apple Watch to 'address feedback'｜CNBC Technology｜https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html\n- Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant｜CNBC Technology｜https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（1 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia reportedly pauses AI chip shipments to China｜TechCrunch｜https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\n2. AI innovation package｜EU AI Office｜https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\n3. OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\n4. Apple delays AI listening features for Apple Watch to 'address feedback'｜CNBC Technology｜https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html\n5. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-16｜V3\n生成时间：2026/12/16 00:16:22\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2345｜确认今日 2｜国际背景 16\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 7 条\n延续跟踪线索：国内 0 条｜国际 9 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-16] OpenAI：2027 年将成为智能体企业元年\n   新浪科技｜2026-12-16｜https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkefxfk1407732.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI：2027 年将成为智能体企业元年” against primary-source evidence.\n\n2. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元\n   新浪科技｜2026-12-16｜https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\n   报道角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.\n\n本次新增线索：\n- OpenAI：2027 年将成为智能体企业元年｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkefxfk1407732.shtml\n- 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\n- Nvidia reportedly pauses AI chip shipments to China｜TechCrunch｜https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\n- OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\n- Apple delays AI listening features for Apple Watch to 'address feedback'｜CNBC Technology｜https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html\n- Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant｜CNBC Technology｜https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（1 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Nvidia reportedly pauses AI chip shipments to China｜TechCrunch｜https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\n2. AI innovation package｜EU AI Office｜https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\n3. OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\n4. Apple delays AI listening features for Apple Watch to 'address feedback'｜CNBC Technology｜https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html\n5. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-16｜生成时间：2026/12/16 00:16:22｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2345｜确认今日 2｜国际背景 16</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 2 条｜国际 7 条<br>延续跟踪线索：国内 0 条｜国际 9 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-16] OpenAI：2027 年将成为智能体企业元年</strong>\n      <span>新浪科技｜2026-12-16｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkefxfk1407732.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：169｜需核验来源</span>\n      <p>报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI：2027 年将成为智能体企业元年” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元</strong>\n      <span>新浪科技｜2026-12-16｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：145｜需核验来源</span>\n      <p>报道角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Nvidia reportedly pauses AI chip shipments to China</strong>\n      <span>时间：Tue, 15 Dec 2026 15:11:14 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Nvidia reportedly pauses AI chip shipments to China” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. AI innovation package</strong>\n      <span>时间：Mon, 14 Dec 2026 07:36:31 GMT｜来源：EU AI Office｜<a href=\"https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI innovation package” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. OpenAI's Altman, Brockman try to shape DC's AI regulation push</strong>\n      <span>时间：Tue, 15 Dec 2026 14:43:24 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI's Altman, Brockman try to shape DC's AI regulation push” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Apple delays AI listening features for Apple Watch to 'address feedback'</strong>\n      <span>时间：Mon, 14 Dec 2026 22:27:41 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Apple delays AI listening features for Apple Watch to 'address feedback'” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs</strong>\n      <span>时间：Mon, 14 Dec 2026 19:15:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the weal” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/16 00:16:22\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 7 条\n延续跟踪线索：国内 0 条｜国际 9 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-16] OpenAI：2027 年将成为智能体企业元年\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkefxfk1407732.shtml\n   角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI：2027 年将成为智能体企业元年” against primary-source evidence.\n\n2. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\n   角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.\n\n本次新增线索：\n- OpenAI：2027 年将成为智能体企业元年｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-16/doc-inkefxfk1407732.shtml\n- 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\n- Nvidia reportedly pauses AI chip shipments to China｜TechCrunch｜https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\n- OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\n- Apple delays AI listening features for Apple Watch to 'address feedback'｜CNBC Technology｜https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html\n- Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant｜CNBC Technology｜https://www.cnbc.com/2026/12/15/trump-kirsten-davies-anthropic-stock-pentagon-ban.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（1 条，1 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n国际科技背景：\n1. Nvidia reportedly pauses AI chip shipments to China｜TechCrunch｜https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\n2. AI innovation package｜EU AI Office｜https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\n3. OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\n4. Apple delays AI listening features for Apple Watch to 'address feedback'｜CNBC Technology｜https://www.cnbc.com/2026/12/14/apple-delays-siri-recap-live-rewind-apple-watch.html\n5. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-16｜V3\n生成时间：2026/12/16 00:41:00\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2345｜确认今日 1｜国际背景 17\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 1 条｜国际 16 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元\n   新浪科技｜2026-12-16｜https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\n   报道角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.\n\n本次新增线索：\n- Anthropic Co-Founder: AI Will Be 10 Times in 2027｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-co-founder-ai-10-151748474.html\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. AI innovation package｜EU AI Office｜https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\n2. Nvidia reportedly pauses AI chip shipments to China｜TechCrunch｜https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\n3. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510\n4. Custom AI chips could teach Broadcom's customers to cut it out｜The Register｜https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068\n5. OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-16｜V3\n生成时间：2026/12/16 00:41:00\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2345｜确认今日 1｜国际背景 17\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 1 条｜国际 16 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元\n   新浪科技｜2026-12-16｜https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\n   报道角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.\n\n本次新增线索：\n- Anthropic Co-Founder: AI Will Be 10 Times in 2027｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-co-founder-ai-10-151748474.html\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. AI innovation package｜EU AI Office｜https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\n2. Nvidia reportedly pauses AI chip shipments to China｜TechCrunch｜https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\n3. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510\n4. Custom AI chips could teach Broadcom's customers to cut it out｜The Register｜https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068\n5. OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-16｜生成时间：2026/12/16 00:41:00｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2345｜确认今日 1｜国际背景 17</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 1 条<br>延续跟踪线索：国内 1 条｜国际 16 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元</strong>\n      <span>新浪科技｜2026-12-16｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：145｜需核验来源</span>\n      <p>报道角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. AI innovation package</strong>\n      <span>时间：Mon, 14 Dec 2026 07:36:31 GMT｜来源：EU AI Office｜<a href=\"https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI innovation package” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Nvidia reportedly pauses AI chip shipments to China</strong>\n      <span>时间：Tue, 15 Dec 2026 15:11:14 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Nvidia reportedly pauses AI chip shipments to China” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs</strong>\n      <span>时间：Mon, 14 Dec 2026 19:15:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the weal” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Custom AI chips could teach Broadcom's customers to cut it out</strong>\n      <span>时间：Mon, 14 Dec 2026 09:31:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Custom AI chips could teach Broadcom's customers to cut it out” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. OpenAI's Altman, Brockman try to shape DC's AI regulation push</strong>\n      <span>时间：Tue, 15 Dec 2026 14:43:24 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI's Altman, Brockman try to shape DC's AI regulation push” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/16 00:41:00\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 1 条｜国际 16 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\n   角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.\n\n本次新增线索：\n- Anthropic Co-Founder: AI Will Be 10 Times in 2027｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-co-founder-ai-10-151748474.html\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n国际科技背景：\n1. AI innovation package｜EU AI Office｜https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\n2. Nvidia reportedly pauses AI chip shipments to China｜TechCrunch｜https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\n3. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510\n4. Custom AI chips could teach Broadcom's customers to cut it out｜The Register｜https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068\n5. OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
