@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-15T16:41:00.529Z",
+  "generatedAt": "2026-12-15T16:52:09.609Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-16",
   "changeSummary": {
     "domesticNew": 0,
     "globalNew": 1,
     "domesticContinued": 1,
-    "globalContinued": 16,
+    "globalContinued": 17,
     "topNewDomestic": [],
     "topNewGlobal": [
       {
-        "title": "Anthropic Co-Founder: AI Will Be 10 Times in 2027",
+        "title": "SpaceX Plans First Attempt to Catch Both Starship Stages",
         "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-co-founder-ai-10-151748474.html"
+        "url": "https://tech.yahoo.com/science/articles/spacex-plans-first-attempt-catch-163651332.html"
       }
     ],
     "hasPrevious": true
@@ -22,7 +22,7 @@
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
     "domesticRejected": 899,
-    "globalRejected": 811,
+    "globalRejected": 810,
     "targets": {
       "classificationValidationRate": ">90%",
       "globalWhitelistRate": ">85%",
@@ -36,13 +36,8 @@
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 30,
+  "successSources": 31,
   "failedSources": [
-    {
-      "name": "快科技-科学",
-      "error": "This operation was aborted",
-      "optional": false
-    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
@@ -65,11 +60,6 @@
     }
   ],
   "failures": [
-    {
-      "name": "快科技-科学",
-      "error": "This operation was aborted",
-      "optional": false
-    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
@@ -124,8 +114,7 @@
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
@@ -383,8 +372,7 @@
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
@@ -758,11 +746,6 @@
   ],
   "domesticFailedSources": [
     {
-      "name": "快科技-科学",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
@@ -814,7 +797,7 @@
   "globalSuccessSources": 16,
   "globalItemsSeen": 828,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 157,
+  "globalItemsAfterRelevantFilter": 158,
   "topics": [
     {
       "topic": "新能源车动态",
@@ -1771,6 +1754,38 @@
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "SpaceX Plans First Attempt to Catch Both Starship Stages",
+      "summary": "SpaceX targets Dec. 20 for Starship Flight 16, its first attempt to catch both the Super Heavy booster and upper stage at the same launch site.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/science/articles/spacex-plans-first-attempt-catch-163651332.html",
+      "publishedAt": "2026-12-16",
+      "date": "2026-12-16",
+      "region": "US",
+      "category": "太空与低空",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 90,
+      "globalWhitelistScore": 70,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Link the story to commercial space, low-altitude economy and satellite infrastructure, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “SpaceX Plans First Attempt to Catch Both Starship Stages” against primary-source evidence.",
+      "priority": 5,
+      "score": 149,
+      "reporterScore": 157,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 115
+      },
+      "status": "confirmed_today",
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
       "summary": "Chinese model house reveals DeepSeek V4.1-Flash trained on combination of Nvidia GPUs, Huawei NPUs",
       "source": "The Register",
@@ -1896,38 +1911,6 @@
       },
       "status": "recent_48h",
       "isNewSinceLastRun": false
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Anthropic Co-Founder: AI Will Be 10 Times in 2027",
-      "summary": "Anthropic Co-Founder: AI Will Be 10 Times in 2027",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-co-founder-ai-10-151748474.html",
-      "publishedAt": "2026-12-15",
-      "date": "2026-12-15",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic Co-Founder: AI Will Be 10 Times in 2027” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -2123,6 +2106,38 @@
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Anthropic Co-Founder: AI Will Be 10 Times in 2027",
+      "summary": "Anthropic Co-Founder: AI Will Be 10 Times in 2027",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-co-founder-ai-10-151748474.html",
+      "publishedAt": "2026-12-15",
+      "date": "2026-12-15",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic Co-Founder: AI Will Be 10 Times in 2027” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
       "summary": "Google's redesigned Gemini agent can make purchases, call businesses, and proactively manage users' schedules and inboxes.",
       "source": "CNBC Technology",
@@ -2250,8 +2265,8 @@
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-16｜V3\n生成时间：2026/12/16 00:41:00\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2345｜确认今日 1｜国际背景 17\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 1 条｜国际 16 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元\n   新浪科技｜2026-12-16｜https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\n   报道角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.\n\n本次新增线索：\n- Anthropic Co-Founder: AI Will Be 10 Times in 2027｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-co-founder-ai-10-151748474.html\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. AI innovation package｜EU AI Office｜https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\n2. Nvidia reportedly pauses AI chip shipments to China｜TechCrunch｜https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\n3. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510\n4. Custom AI chips could teach Broadcom's customers to cut it out｜The Register｜https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068\n5. OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-16｜V3\n生成时间：2026/12/16 00:41:00\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2345｜确认今日 1｜国际背景 17\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 1 条｜国际 16 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元\n   新浪科技｜2026-12-16｜https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\n   报道角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.\n\n本次新增线索：\n- Anthropic Co-Founder: AI Will Be 10 Times in 2027｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-co-founder-ai-10-151748474.html\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. AI innovation package｜EU AI Office｜https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\n2. Nvidia reportedly pauses AI chip shipments to China｜TechCrunch｜https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\n3. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510\n4. Custom AI chips could teach Broadcom's customers to cut it out｜The Register｜https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068\n5. OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-16｜生成时间：2026/12/16 00:41:00｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2345｜确认今日 1｜国际背景 17</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 1 条<br>延续跟踪线索：国内 1 条｜国际 16 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元</strong>\n      <span>新浪科技｜2026-12-16｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：145｜需核验来源</span>\n      <p>报道角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. AI innovation package</strong>\n      <span>时间：Mon, 14 Dec 2026 07:36:31 GMT｜来源：EU AI Office｜<a href=\"https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI innovation package” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Nvidia reportedly pauses AI chip shipments to China</strong>\n      <span>时间：Tue, 15 Dec 2026 15:11:14 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Nvidia reportedly pauses AI chip shipments to China” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs</strong>\n      <span>时间：Mon, 14 Dec 2026 19:15:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the weal” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Custom AI chips could teach Broadcom's customers to cut it out</strong>\n      <span>时间：Mon, 14 Dec 2026 09:31:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Custom AI chips could teach Broadcom's customers to cut it out” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. OpenAI's Altman, Brockman try to shape DC's AI regulation push</strong>\n      <span>时间：Tue, 15 Dec 2026 14:43:24 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI's Altman, Brockman try to shape DC's AI regulation push” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/16 00:41:00\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 1 条｜国际 16 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\n   角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.\n\n本次新增线索：\n- Anthropic Co-Founder: AI Will Be 10 Times in 2027｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-co-founder-ai-10-151748474.html\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n国际科技背景：\n1. AI innovation package｜EU AI Office｜https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\n2. Nvidia reportedly pauses AI chip shipments to China｜TechCrunch｜https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\n3. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510\n4. Custom AI chips could teach Broadcom's customers to cut it out｜The Register｜https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068\n5. OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-16｜V3\n生成时间：2026/12/16 00:52:09\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2345｜确认今日 1｜国际背景 18\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 1 条｜国际 17 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元\n   新浪科技｜2026-12-16｜https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\n   报道角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.\n\n本次新增线索：\n- SpaceX Plans First Attempt to Catch Both Starship Stages｜Yahoo News Technology｜https://tech.yahoo.com/science/articles/spacex-plans-first-attempt-catch-163651332.html\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. AI innovation package｜EU AI Office｜https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\n2. Nvidia reportedly pauses AI chip shipments to China｜TechCrunch｜https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\n3. SpaceX Plans First Attempt to Catch Both Starship Stages｜Yahoo News Technology｜https://tech.yahoo.com/science/articles/spacex-plans-first-attempt-catch-163651332.html\n4. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510\n5. Custom AI chips could teach Broadcom's customers to cut it out｜The Register｜https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-16｜V3\n生成时间：2026/12/16 00:52:09\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2345｜确认今日 1｜国际背景 18\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 1 条｜国际 17 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元\n   新浪科技｜2026-12-16｜https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\n   报道角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.\n\n本次新增线索：\n- SpaceX Plans First Attempt to Catch Both Starship Stages｜Yahoo News Technology｜https://tech.yahoo.com/science/articles/spacex-plans-first-attempt-catch-163651332.html\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. AI innovation package｜EU AI Office｜https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\n2. Nvidia reportedly pauses AI chip shipments to China｜TechCrunch｜https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\n3. SpaceX Plans First Attempt to Catch Both Starship Stages｜Yahoo News Technology｜https://tech.yahoo.com/science/articles/spacex-plans-first-attempt-catch-163651332.html\n4. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510\n5. Custom AI chips could teach Broadcom's customers to cut it out｜The Register｜https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-16｜生成时间：2026/12/16 00:52:09｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2345｜确认今日 1｜国际背景 18</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 1 条<br>延续跟踪线索：国内 1 条｜国际 17 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元</strong>\n      <span>新浪科技｜2026-12-16｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：145｜需核验来源</span>\n      <p>报道角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. AI innovation package</strong>\n      <span>时间：Mon, 14 Dec 2026 07:36:31 GMT｜来源：EU AI Office｜<a href=\"https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI innovation package” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Nvidia reportedly pauses AI chip shipments to China</strong>\n      <span>时间：Tue, 15 Dec 2026 15:11:14 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Nvidia reportedly pauses AI chip shipments to China” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. SpaceX Plans First Attempt to Catch Both Starship Stages</strong>\n      <span>时间：2026-12-16｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/science/articles/spacex-plans-first-attempt-catch-163651332.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Link the story to commercial space, low-altitude economy and satellite infrastructure, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “SpaceX Plans First Attempt to Catch Both Starship Stages” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs</strong>\n      <span>时间：Mon, 14 Dec 2026 19:15:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the weal” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Custom AI chips could teach Broadcom's customers to cut it out</strong>\n      <span>时间：Mon, 14 Dec 2026 09:31:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Custom AI chips could teach Broadcom's customers to cut it out” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/16 00:52:09\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 1 条\n延续跟踪线索：国内 1 条｜国际 17 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-16] 22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkefxff9478795.shtml\n   角度：Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “22国赞成、零反对票！特斯拉辅助驾驶获欧盟放行 每月收费约700元” against primary-source evidence.\n\n本次新增线索：\n- SpaceX Plans First Attempt to Catch Both Starship Stages｜Yahoo News Technology｜https://tech.yahoo.com/science/articles/spacex-plans-first-attempt-catch-163651332.html\n\n今日热点方向：\n- AI 应用：\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（1 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n国际科技背景：\n1. AI innovation package｜EU AI Office｜https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383\n2. Nvidia reportedly pauses AI chip shipments to China｜TechCrunch｜https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/\n3. SpaceX Plans First Attempt to Catch Both Starship Stages｜Yahoo News Technology｜https://tech.yahoo.com/science/articles/spacex-plans-first-attempt-catch-163651332.html\n4. DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs｜The Register｜https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510\n5. Custom AI chips could teach Broadcom's customers to cut it out｜The Register｜https://www.theregister.com/columnists/2026/12/14/custom-ai-chips-could-teach-broadcoms-customers-to-cut-it-out/5316068\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 }
