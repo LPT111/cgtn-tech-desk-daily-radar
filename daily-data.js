@@ -1,59 +1,39 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-12-16T16:19:19.127Z",
+  "generatedAt": "2026-12-16T16:47:57.421Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-17",
   "changeSummary": {
     "domesticNew": 4,
-    "globalNew": 11,
-    "domesticContinued": 0,
-    "globalContinued": 13,
+    "globalNew": 1,
+    "domesticContinued": 4,
+    "globalContinued": 24,
     "topNewDomestic": [
       {
-        "title": "GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次",
+        "title": "85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存",
         "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaeq1051224.shtml"
+        "url": "https://finance.sina.com.cn/tech/discovery/2026-12-17/doc-inkekaee6845533.shtml"
       },
       {
-        "title": "光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LEADVLQC05198CJN.html"
+        "title": "Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备",
+        "source": "新浪科技",
+        "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaec1819235.shtml"
       },
       {
-        "title": "谷歌推出Gemini Titanium",
+        "title": "英伟达，突发惊天大盗案",
         "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LEAE02BO05198CJN.html"
+        "url": "https://www.163.com/dy/article/LEAFQCNN0512B07B.html"
       },
       {
-        "title": "OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LEAE53HN05198CJN.html"
+        "title": "力箭一号海射再获成功",
+        "source": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaec1815199.shtml"
       }
     ],
     "topNewGlobal": [
       {
-        "title": "CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and many more",
-        "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-we-expect-to-launch-from-lg-motorola-waymo-samsung-and-many-more-130000633.html"
-      },
-      {
-        "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+        "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
         "source": "CNBC Technology",
-        "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html"
-      },
-      {
-        "title": "Making data security an advantage in the AI era",
-        "source": "MIT Technology Review",
-        "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/"
-      },
-      {
-        "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-        "source": "WIRED Business",
-        "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/"
-      },
-      {
-        "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
-        "source": "The Register",
-        "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845"
+        "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html"
       }
     ],
     "hasPrevious": true
@@ -62,8 +42,8 @@ window.CHENCHEN_DAILY_DATA = {
     "classificationValidationRate": 100,
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
-    "domesticRejected": 896,
-    "globalRejected": 803,
+    "domesticRejected": 892,
+    "globalRejected": 802,
     "targets": {
       "classificationValidationRate": ">90%",
       "globalWhitelistRate": ">85%",
@@ -77,23 +57,8 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 28,
+  "successSources": 31,
   "failedSources": [
-    {
-      "name": "快科技-综合",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "快科技-硬件",
-      "error": "504 Gateway Time-out",
-      "optional": false
-    },
-    {
-      "name": "快科技-科学",
-      "error": "This operation was aborted",
-      "optional": false
-    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
@@ -116,21 +81,6 @@ window.CHENCHEN_DAILY_DATA = {
     }
   ],
   "failures": [
-    {
-      "name": "快科技-综合",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "快科技-硬件",
-      "error": "504 Gateway Time-out",
-      "optional": false
-    },
-    {
-      "name": "快科技-科学",
-      "error": "This operation was aborted",
-      "optional": false
-    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
@@ -156,7 +106,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "新浪科技",
       "tier": "mainstream",
-      "parsed": 182,
+      "parsed": 181,
       "failed": false,
       "optional": false
     },
@@ -171,24 +121,21 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-综合",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
       "name": "快科技-硬件",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "504 Gateway Time-out",
+      "failed": false,
       "optional": false
     },
     {
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
@@ -406,18 +353,18 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": false
     }
   ],
-  "itemsSeen": 1515,
+  "itemsSeen": 1514,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 255,
-  "itemsAfterDedupe": 179,
-  "todayItemsSeen": 4,
+  "itemsAfterRelevantFilter": 253,
+  "itemsAfterDedupe": 175,
+  "todayItemsSeen": 8,
   "suspectedItemsSeen": 13,
-  "skippedNonToday": 162,
+  "skippedNonToday": 154,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
       "tier": "mainstream",
-      "parsed": 182,
+      "parsed": 181,
       "failed": false,
       "optional": false
     },
@@ -432,24 +379,21 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-综合",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
       "name": "快科技-硬件",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "504 Gateway Time-out",
+      "failed": false,
       "optional": false
     },
     {
       "name": "快科技-科学",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
@@ -823,21 +767,6 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "domesticFailedSources": [
     {
-      "name": "快科技-综合",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "快科技-硬件",
-      "error": "504 Gateway Time-out",
-      "optional": false
-    },
-    {
-      "name": "快科技-科学",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
@@ -889,19 +818,53 @@ window.CHENCHEN_DAILY_DATA = {
   "globalSuccessSources": 16,
   "globalItemsSeen": 827,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 160,
+  "globalItemsAfterRelevantFilter": 162,
   "topics": [
     {
       "topic": "AI 应用与智能体",
-      "count": 2,
+      "count": 3,
       "sourceCount": 2,
       "sources": [
         "新浪科技",
         "网易科技"
       ],
       "items": [
+        "Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备",
         "GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次",
         "OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半"
+      ]
+    },
+    {
+      "topic": "半导体供应链",
+      "count": 1,
+      "sourceCount": 1,
+      "sources": [
+        "新浪科技"
+      ],
+      "items": [
+        "85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存"
+      ]
+    },
+    {
+      "topic": "芯片动态",
+      "count": 1,
+      "sourceCount": 1,
+      "sources": [
+        "网易科技"
+      ],
+      "items": [
+        "英伟达，突发惊天大盗案"
+      ]
+    },
+    {
+      "topic": "商业航天与卫星互联网",
+      "count": 1,
+      "sourceCount": 1,
+      "sources": [
+        "新浪科技"
+      ],
+      "items": [
+        "力箭一号海射再获成功"
       ]
     },
     {
@@ -930,8 +893,144 @@ window.CHENCHEN_DAILY_DATA = {
   "leads": [
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存",
+      "summary": "12月17日快科技消息，苹果与美光达成战略合作，共同开发苹果自研5G基带芯片的内存解决方案。双方涉及约85亿美元（约合570亿元人民币）直接资金承诺，将采购美光美国弗吉尼亚州马纳萨斯工厂的1α制程LPDDR5X内存，这是美国首次生产该类内存，为本土最先进低功耗DRAM，产品预计2028年投产，持续生产至2030年后。美",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/discovery/2026-12-17/doc-inkekaee6845533.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/discovery/2026-12-17/doc-inkekaee6845533.shtml"
+      ],
+      "publishedAt": "2026-12-17",
+      "date": "2026-12-17",
+      "category": "芯片",
+      "classificationConfidence": 0.76,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "priority": 5,
+      "score": 192,
+      "reporterScore": 214,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 8,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": true,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 138
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": true,
+      "hasInternationalValue": true,
+      "format": "graphic",
+      "angle": "Use manufacturing capability and bottlenecks as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "半导体供应链",
+      "rawText": "12月17日快科技消息，苹果与美光达成战略合作，共同开发苹果自研5G基带芯片的内存解决方案。双方涉及约85亿美元（约合570亿元人民币）直接资金承诺，将采购美光美国弗吉尼亚州马纳萨斯工厂的1α制程LPDDR5X内存，这是美国首次生产该类内存，为本土最先进低功耗DRAM，产品预计2028年投产，持续生产至2030年后。美光将投入超10亿美元扩产，其在弗吉尼亚总投资将超35亿美元，支撑超3100个就业岗位。该合作属苹果6000亿美元美国投资计划的一部分，将助力苹果搭建美国本土半导体供应链。(AI生成)",
+      "relatedTitles": [
+        "85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备",
+      "summary": "Anthropic正与Arm Holdings Plc合作开发一项软件标准，让Claude等人工智能工具能够更好地与机器人、科研、制造业及其他领域的硬件设备协同工作，推动AI技术能够控制不同行业的实体设备。 两家公司周三宣布，双方一...",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaec1819235.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaec1819235.shtml"
+      ],
+      "publishedAt": "2026-12-17",
+      "date": "2026-12-17",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 183,
+      "reporterScore": 197,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 128
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": true,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "Anthropic正与Arm Holdings Plc合作开发一项软件标准，让Claude等人工智能工具能够更好地与机器人、科研、制造业及其他领域的硬件设备协同工作，推动AI技术能够控制不同行业的实体设备。 两家公司周三宣布，双方一...",
+      "relatedTitles": [
+        "Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
       "title": "GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次",
-      "summary": "快科技12月16日消息，初创公司Intelligence公布了一段演示视频，GPT功能越来越强了。测试人员遮住手机屏幕，只给OpenAI的GPT-6.3 Astra看录下的操作画面。5次测试中，有4次的正确解锁码出现在模型给出的前10个答案...",
+      "summary": "12月16日快科技消息，初创公司Intelligence公布演示视频：OpenAI的GPT-6.3 Astra仅通过拍摄用户输入4位手机解锁码的手部动作画面，5次测试中4次的正确解锁码位列模型给出的前10个答案中。该模型具备音视频理解能力，另有其复原碎纸文件的同类演示，均指向此前被认为无风险的模糊画面、残损信息，经AI",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
@@ -944,7 +1043,7 @@ window.CHENCHEN_DAILY_DATA = {
       "publishedAt": "2026-12-17",
       "date": "2026-12-17",
       "category": "AI",
-      "classificationConfidence": 0.71,
+      "classificationConfidence": 0.84,
       "classificationEvidence": [
         "title",
         "summary",
@@ -990,9 +1089,145 @@ window.CHENCHEN_DAILY_DATA = {
       "angle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次” against primary-source evidence.",
       "status": "confirmed_today",
       "matchedTopic": "AI 应用与智能体",
-      "rawText": "快科技12月16日消息，初创公司Intelligence公布了一段演示视频，GPT功能越来越强了。测试人员遮住手机屏幕，只给OpenAI的GPT-6.3 Astra看录下的操作画面。5次测试中，有4次的正确解锁码出现在模型给出的前10个答案...",
+      "rawText": "12月16日快科技消息，初创公司Intelligence公布演示视频：OpenAI的GPT-6.3 Astra仅通过拍摄用户输入4位手机解锁码的手部动作画面，5次测试中4次的正确解锁码位列模型给出的前10个答案中。该模型具备音视频理解能力，另有其复原碎纸文件的同类演示，均指向此前被认为无风险的模糊画面、残损信息，经AI处理可能泄露隐私。本次测试样本仅5段视频，未公布完整测试方法，结论无法推广至更长或混合密码场景，且猜中候选不等于直接解锁成功。普通用户可优先用生物识别解锁、更换更长密码，避免录入输密码过程。(AI生成)",
       "relatedTitles": [
         "GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "英伟达，突发惊天大盗案",
+      "summary": "英伟达，突发惊天大盗案,芯片,卡车,加州,英伟达,盗窃案",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LEAFQCNN0512B07B.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LEAFQCNN0512B07B.html"
+      ],
+      "publishedAt": "2026-12-17",
+      "date": "2026-12-17",
+      "category": "芯片",
+      "classificationConfidence": 0.88,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "priority": 5,
+      "score": 157,
+      "reporterScore": 157,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 12,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "graphic",
+      "angle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “英伟达，突发惊天大盗案” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "芯片动态",
+      "rawText": "英伟达，突发惊天大盗案,芯片,卡车,加州,英伟达,盗窃案",
+      "relatedTitles": [
+        "英伟达，突发惊天大盗案"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "力箭一号海射再获成功",
+      "summary": "新快报讯 12月16日11时21分，我国太原卫星发射中心在山东日照附近海域使用力箭一号遥十六运载火箭，成功将中国移动03星、泰景六号卫星发射升空，卫星顺利进入预定轨道。此次任务是力箭一号运载火箭的第18次飞行。 继本月1日在广...",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaec1815199.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaec1815199.shtml"
+      ],
+      "publishedAt": "2026-12-17",
+      "date": "2026-12-17",
+      "category": "太空与低空",
+      "classificationConfidence": 0.97,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "priority": 5,
+      "score": 148,
+      "reporterScore": 154,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 12,
+        "cgtFocus": 0,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 113
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": true,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Frame the item through mission capability and commercial sustainability, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “力箭一号海射再获成功” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "商业航天与卫星互联网",
+      "rawText": "新快报讯 12月16日11时21分，我国太原卫星发射中心在山东日照附近海域使用力箭一号遥十六运载火箭，成功将中国移动03星、泰景六号卫星发射升空，卫星顺利进入预定轨道。此次任务是力箭一号运载火箭的第18次飞行。 继本月1日在广...",
+      "relatedTitles": [
+        "力箭一号海射再获成功"
       ],
       "isNewSinceLastRun": true
     },
@@ -1062,7 +1297,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1130,7 +1365,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "谷歌推出Gemini Titanium"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1198,7 +1433,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     }
   ],
   "suspectedLeads": [
@@ -1337,73 +1572,6 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
-      "id": "aHR0cHM6Ly93d3cucWJp",
-      "title": "GPT-6 Astra 刚刚",
-      "summary": "GPT-6 Astra 刚刚，GPT-6 Astra联手非职业数学家，证明57年「摆圆」 难题 GPT-6 Astra扫荡数学证明ing 鱼羊 2026-10-12 AI for math GPT-6 Astra OpenAI因新模型太强叫停发布 AGI计划暂停。 程浅 2026-09-29 GPT-6 Astra O",
-      "source": "量子位",
-      "sources": [
-        "量子位"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.qbitai.com/tag/gpt-6-astra",
-      "sourceUrls": [
-        "https://www.qbitai.com/tag/gpt-6-astra"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 150,
-      "reporterScore": 166,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": -10,
-        "sourceAuthority": 8,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 0,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 6,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 115
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "package",
-      "angle": "Turn the item into a reporting test of model capability, access and ecosystem effects: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “GPT-6 Astra 刚刚” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "GPT-6 Astra 刚刚，GPT-6 Astra联手非职业数学家，证明57年「摆圆」 难题 GPT-6 Astra扫荡数学证明ing 鱼羊 2026-10-12 AI for math GPT-6 Astra OpenAI因新模型太强叫停发布 AGI计划暂停。 程浅 2026-09-29 GPT-6 Astra OpenAI AI数学的最后一道高墙，塌了！GPT-6 Astra刷穿FrontierMath Tier 4 FrontierMath Tier 4，饱和了 henry 2026-09-12 GPT-6 Astra 热门文章 信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内 刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜 GPT-6.3 Astra发布！打通原生音视频，24小时持续思考，成本碾压Fable 5.2 Qwen-SVG离大谱，连声音都能Coding了 刚刚，Claude Duet全量上线！Opus 5.5原生，自带云电脑还能指挥Claude Code",
-      "relatedTitles": [
-        "GPT-6 Astra 刚刚"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "雷军的“投资帝国”，不想只围着小米转",
       "summary": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 雷军的“投资帝国”，不想只围着小米转 陈桐垚 （文/陈桐垚 编辑/吕栋） 今年，雷军联合创办的顺为资本迎来一轮被投企业上市潮。 不完全统计显示，截至今年11月底，顺为资本已有11家被投企业登陆资本市场。其中包括人工智能公司智谱、Mini",
@@ -1468,6 +1636,73 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 雷军的“投资帝国”，不想只围着小米转 陈桐垚 （文/陈桐垚 编辑/吕栋） 今年，雷军联合创办的顺为资本迎来一轮被投企业上市潮。 不完全统计显示，截至今年11月底，顺为资本已有11家被投企业登陆资本市场。其中包括人工智能公司智谱、MiniMax，具身智能机器人企业宇树科技，自动驾驶公司Momenta，工业机器人企业珞石机器人，以及跨境电商平台希音等。 顺为官网披露，目前其管理美元及人民币双币基金，总规模近500亿元，累计投资企业超过600家。从此前公开的基金资料来看，其出资人包括主权基金、家族基金、母基金及大学基金会等机构投资者。 从早期围绕小米手机、IoT和消费电子产业链布局，到如今覆盖AI大模型、机器人、自动驾驶和消费出海，顺为的投资边界正在不断扩大。这家成立15年的VC，正逐渐摆脱外界对其投资“小米生态链”的单一印象。 投资版图持续扩张 2011年，雷军与许达来共同创办顺为资本。截至2018年6月，顺为便已投资了300多家企业，其中20%来自小米生态链企业。 与一般VC主要提供资金支持不同，顺为早期",
       "relatedTitles": [
         "雷军的“投资帝国”，不想只围着小米转"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cucWJp",
+      "title": "RoboDojo 具身智能“高考”难疯了！人类100分",
+      "summary": "RoboDojo 具身智能“高考”难疯了！人类100分，最强模型12.8 具身测评界的珠峰来了：RoboDojo 邓思邈 2026-07-08 benchmark RoboDojo RoboTwin 具身智能 热门文章 99.4%登顶全球第一！这个中国AI师承世界冠军 抢跑DeepSeek！硅谷华人把下一代Agent ",
+      "source": "量子位",
+      "sources": [
+        "量子位"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.qbitai.com/tag/robodojo",
+      "sourceUrls": [
+        "https://www.qbitai.com/tag/robodojo"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "AI",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 150,
+      "reporterScore": 164,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 8,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 6,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 113
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": true,
+      "hasInternationalValue": true,
+      "format": "package",
+      "angle": "Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “RoboDojo 具身智能“高考”难疯了！人类100分” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "RoboDojo 具身智能“高考”难疯了！人类100分，最强模型12.8 具身测评界的珠峰来了：RoboDojo 邓思邈 2026-07-08 benchmark RoboDojo RoboTwin 具身智能 热门文章 99.4%登顶全球第一！这个中国AI师承世界冠军 抢跑DeepSeek！硅谷华人把下一代Agent Harness造出来了！？ 资本正在撤离“世界模型” GitHub不堪重负！OpenAI收购替代品，A社原地自研，马斯克也要搞 AGENTS.MD，危险危险危险！！！",
+      "relatedTitles": [
+        "RoboDojo 具身智能“高考”难疯了！人类100分"
       ]
     },
     {
@@ -1672,22 +1907,22 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观",
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "浙大博士生称“彻底解决JEPA”，杨立昆围观，真突破还是半场开香槟？",
       "summary": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 浙大博士生称“彻底解决JEPA”，杨立昆围观，真突破还是半场开香槟？ 冯亚玲 （文/冯亚玲 编辑/吕栋） 12月13日，浙江大学博士一年级学生孙俊涵在社交平台X上发文，称自己已经“彻底解决”了JEPA，并表示多模态新时代即将到来，相关成",
-      "source": "新浪科技",
+      "source": "观察者网-产业科技",
       "sources": [
-        "新浪科技"
+        "观察者网-产业科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-15/doc-inkeezzp2167347.shtml",
+      "url": "https://www.guancha.cn/CaiJing/2026_12_16_912673.shtml",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-12-15/doc-inkeezzp2167347.shtml"
+        "https://www.guancha.cn/CaiJing/2026_12_16_912673.shtml"
       ],
-      "publishedAt": "2026-12-15",
-      "date": "2026-12-15",
+      "publishedAt": "",
+      "date": "",
       "category": "AI",
-      "classificationConfidence": 0.82,
+      "classificationConfidence": 0.69,
       "classificationEvidence": [
         "title",
         "summary",
@@ -1730,12 +1965,12 @@ window.CHENCHEN_DAILY_DATA = {
       "hasVisualValue": false,
       "hasInternationalValue": true,
       "format": "package",
-      "angle": "Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观” against primary-source evidence.",
+      "angle": "Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “浙大博士生称“彻底解决JEPA”，杨立昆围观，真突破还是半场开香槟？” against primary-source evidence.",
       "status": "suspected_today",
       "matchedTopic": "AI动态",
-      "rawText": "12月13日晚，浙江大学计算机学院一年级博士生孙俊涵在X平台发帖称已彻底解决由图灵奖得主杨立昆提出的JEPA（联合嵌入预测架构），认为多模态新时代正在到来，该消息迅速引发行业热议，孙俊涵表示将开源相关研究成果，截至发稿尚未公布后续消息。杨立昆现身评论区发围观表情，JEPA核心是在抽象表征空间预测信息，类人脑思考方式，杨立昆此前曾主导推出可分别预测图片、视频下一步的I-JEPA、V-JEPA架构，目前尚不清楚孙俊涵相关研究的具体进展。(AI生成)",
+      "rawText": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 浙大博士生称“彻底解决JEPA”，杨立昆围观，真突破还是半场开香槟？ 冯亚玲 （文/冯亚玲 编辑/吕栋） 12月13日，浙江大学博士一年级学生孙俊涵在社交平台X上发文，称自己已经“彻底解决”了JEPA，并表示多模态新时代即将到来，相关成果将会开源。 约40分钟后，他又补充称，“真正的AI革命要来了，大语言模型确实走错了路。”这番表态迅速引发关注。图灵奖得主、JEPA提出者杨立昆也在帖子下作出回应，先发了一个眼睛表情，随后表示“我们拭目以待”。他还提到，JEPA提出四年来，相关论文已有约4400篇。 一位年轻博士生为何作出如此大胆的判断？他所说的“彻底解决JEPA”究竟意味着什么？ 截至12月16日，这场讨论已经从社交平台热议转向对论文、实验数据和代码的核查。目前可以确认的是，孙俊涵团队此前在世界模型研究方面取得了一些可量化的进展，但这些成果尚不足以证明其最新宣称的“彻底解决JEPA”已经实现。 杨立昆为何关注这位浙大博士生？ 这并不是孙俊涵第一次与杨立昆产生互动。 今年7月，孙俊涵作为第一作者，与清华大",
       "relatedTitles": [
-        "浙大博士生孙俊涵号称已“彻底解决 JEPA”引爆 AI 圈：豪言多模态时代正在到来，杨立昆也来围观"
+        "浙大博士生称“彻底解决JEPA”，杨立昆围观，真突破还是半场开香槟？"
       ]
     },
     {
@@ -2031,14 +2266,14 @@ window.CHENCHEN_DAILY_DATA = {
       ],
       "hardTechPriority": 90,
       "keywords": "commercial space, low-altitude economy and satellite infrastructure",
-      "priority": 3,
-      "score": 108,
-      "reporterScore": 114,
+      "priority": 4,
+      "score": 120,
+      "reporterScore": 126,
       "scoreBreakdown": {
         "hardTech": 90,
         "today": -10,
         "sourceAuthority": 12,
-        "multiSource": 0,
+        "multiSource": 12,
         "cgtFocus": 0,
         "visual": 8,
         "international": 0,
@@ -2077,20 +2312,20 @@ window.CHENCHEN_DAILY_DATA = {
   "globalLeads": [
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and many more",
-      "summary": "CES 2027 kicks off right away in January. Here's what you can expect, whether you're a tech enthusiast or checking out the show for the first time.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-we-expect-to-launch-from-lg-motorola-waymo-samsung-and-many-more-130000633.html",
-      "publishedAt": "2026-12-16",
+      "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+      "summary": "Google will limit access to Titanium to a small group of partners and will offer its capabilities to customers through the cybersecurity firm it acquired.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html",
+      "publishedAt": "Wed, 16 Dec 2026 16:39:42 GMT",
       "date": "2026-12-16",
       "region": "US",
-      "category": "芯片",
+      "category": "AI",
       "classificationConfidence": 0.62,
       "hardTechPriority": 95,
       "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "low",
-      "cgtAngle": "Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and” against primary-source evidence.",
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Google launches its most powerful cyber AI model as rival labs weigh hac” against primary-source evidence.",
       "priority": 5,
       "score": 151,
       "reporterScore": 159,
@@ -2103,38 +2338,6 @@ window.CHENCHEN_DAILY_DATA = {
         "softNews": false,
         "hardTechWeight": 95,
         "reporterScore": 105
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
-      "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
-      "publishedAt": "Wed, 16 Dec 2026 14:45:46 GMT",
-      "date": "2026-12-16",
-      "region": "US",
-      "category": "太空与低空",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 90,
-      "globalWhitelistScore": 60,
-      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Use commercial space, low-altitude economy and satellite infrastructure to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “House Democrats seek to pause SpaceX federal funds until Ukraine Starlin” against primary-source evidence.",
-      "priority": 5,
-      "score": 146,
-      "reporterScore": 154,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 100
       },
       "status": "recent_48h",
       "isNewSinceLastRun": true
@@ -2205,291 +2408,67 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Making data security an advantage in the AI era",
-      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to ex",
-      "source": "MIT Technology Review",
-      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "publishedAt": "Wed, 16 Dec 2026 13:00:00 +0000",
+      "title": "CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and many more",
+      "summary": "CES 2027 kicks off right away in January. Here's what you can expect, whether you're a tech enthusiast or checking out the show for the first time.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-we-expect-to-launch-from-lg-motorola-waymo-samsung-and-many-more-130000633.html",
+      "publishedAt": "2026-12-16",
       "date": "2026-12-16",
       "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 70,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Making data security an advantage in the AI era” against primary-source evidence.",
-      "priority": 5,
-      "score": 147,
-      "reporterScore": 147,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
-      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
-      "source": "WIRED Business",
-      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
-      "publishedAt": "Wed, 16 Dec 2026 11:00:00 +0000",
-      "date": "2026-12-16",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.93,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor a” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
-      "summary": "Offering promises to squeeze more than 1,600 tok/s from Meta",
-      "source": "The Register",
-      "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
-      "publishedAt": "Wed, 16 Dec 2026 16:00:00 +0000",
-      "date": "2026-12-16",
-      "region": "Europe",
       "category": "芯片",
       "classificationConfidence": 0.62,
       "hardTechPriority": 95,
       "globalWhitelistScore": 60,
       "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Use AI-compute demand and domestic alternatives as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips ” against primary-source evidence.",
+      "relevanceToChina": "low",
+      "cgtAngle": "Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and” against primary-source evidence.",
       "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
+      "score": 151,
+      "reporterScore": 159,
       "reporterSignals": {
         "primary": false,
         "visual": false,
         "international": false,
-        "interview": false,
+        "interview": true,
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 95,
-        "reporterScore": 95
+        "reporterScore": 105
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-      "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
-      "publishedAt": "Wed, 16 Dec 2026 15:43:42 +0000",
-      "date": "2026-12-16",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family org” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "More than $200 million in stolen Nvidia chips recovered in California",
-      "summary": "Police recovered more than $200 million worth of Nvidia chips in California after pulling over a tractor-trailer that had been reported stolen.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/ai/breaking-news/article/more-than-200-million-in-stolen-nvidia-chips-recovered-in-california-160434429.html",
-      "publishedAt": "2026-12-17",
-      "date": "2026-12-17",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “More than $200 million in stolen Nvidia chips recovered in California” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "7 Things To Know About OpenAI Skydive",
-      "summary": "OpenAI’s Skydive transforms desktop computing through real-time voice commands, rapid execution, and intuitive visual interaction.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/ai/chatgpt/articles/7-things-know-openai-skydive-153410166.html",
-      "publishedAt": "2026-12-16",
-      "date": "2026-12-16",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “7 Things To Know About OpenAI Skydive” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
-      "summary": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
+      "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+      "summary": "Democrats are introducing a House bill that would freeze new government funding and launch licenses for SpaceX until an investigation is completed on Starlink.",
       "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
-      "publishedAt": "Wed, 16 Dec 2026 14:58:27 GMT",
+      "url": "https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+      "publishedAt": "Wed, 16 Dec 2026 14:45:46 GMT",
       "date": "2026-12-16",
       "region": "US",
-      "category": "AI",
+      "category": "太空与低空",
       "classificationConfidence": 0.75,
-      "hardTechPriority": 95,
+      "hardTechPriority": 90,
       "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Apple is capping Siri AI just as it gives users more reasons to try it” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Dario Amodei says none of Anthropic's AI models are 'too dangerous or too unpredictable' to release",
-      "summary": "The Anthropic CEO said in an interview that other companies developing AI don't understand its complexities.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/ai/breaking-news/article/dario-amodei-says-none-of-anthropics-ai-models-are-too-dangerous-or-too-unpredictable-to-release-162019186.html",
-      "publishedAt": "2026-12-15",
-      "date": "2026-12-15",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
       "relevanceToChina": "medium",
-      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Dario Amodei says none of Anthropic's AI models are 'too dangerous or to” against primary-source evidence.",
+      "cgtAngle": "Use commercial space, low-altitude economy and satellite infrastructure to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “House Democrats seek to pause SpaceX federal funds until Ukraine Starlin” against primary-source evidence.",
       "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
+      "score": 146,
+      "reporterScore": 154,
       "reporterSignals": {
         "primary": false,
         "visual": false,
         "international": false,
-        "interview": false,
+        "interview": true,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
+        "hardTechWeight": 90,
+        "reporterScore": 100
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-      "summary": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
-      "publishedAt": "Wed, 16 Dec 2026 15:57:09 GMT",
-      "date": "2026-12-16",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Samsung ups Texas investment to $133 billion, will build three more chip” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -2507,6 +2486,38 @@ window.CHENCHEN_DAILY_DATA = {
       "keywords": "AI applications, foundation models, agents and governance",
       "relevanceToChina": "high",
       "cgtAngle": "Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Trump's cyber chief pick invested in Anthropic after helping Pentagon bl” against primary-source evidence.",
+      "priority": 5,
+      "score": 147,
+      "reporterScore": 147,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Making data security an advantage in the AI era",
+      "summary": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to ex",
+      "source": "MIT Technology Review",
+      "url": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "publishedAt": "Wed, 16 Dec 2026 13:00:00 +0000",
+      "date": "2026-12-16",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 70,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Making data security an advantage in the AI era” against primary-source evidence.",
       "priority": 5,
       "score": 147,
       "reporterScore": 147,
@@ -2557,6 +2568,70 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+      "summary": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
+      "source": "WIRED Business",
+      "url": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+      "publishedAt": "Wed, 16 Dec 2026 11:00:00 +0000",
+      "date": "2026-12-16",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.93,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor a” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference",
+      "summary": "Offering promises to squeeze more than 1,600 tok/s from Meta",
+      "source": "The Register",
+      "url": "https://www.theregister.com/systems/2026/12/16/gimlet-labs-serves-up-nvidia-gpus-on-cerebras-dinner-plate-sized-chips-for-super-fast-inference/5316845",
+      "publishedAt": "Wed, 16 Dec 2026 16:00:00 +0000",
+      "date": "2026-12-16",
+      "region": "Europe",
+      "category": "芯片",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Use AI-compute demand and domestic alternatives as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips ” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "OpenAI floats a technique that makes exploits become more effective as they run",
       "summary": "Meet",
       "source": "The Register",
@@ -2571,6 +2646,38 @@ window.CHENCHEN_DAILY_DATA = {
       "keywords": "AI applications, foundation models, agents and governance",
       "relevanceToChina": "high",
       "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “OpenAI floats a technique that makes exploits become more effective as t” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
+      "summary": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
+      "publishedAt": "Wed, 16 Dec 2026 15:43:42 +0000",
+      "date": "2026-12-16",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family org” against primary-source evidence.",
       "priority": 5,
       "score": 144,
       "reporterScore": 144,
@@ -2617,6 +2724,38 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 95
       },
       "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "More than $200 million in stolen Nvidia chips recovered in California",
+      "summary": "Police recovered more than $200 million worth of Nvidia chips in California after pulling over a tractor-trailer that had been reported stolen.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/ai/breaking-news/article/more-than-200-million-in-stolen-nvidia-chips-recovered-in-california-160434429.html",
+      "publishedAt": "2026-12-17",
+      "date": "2026-12-17",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “More than $200 million in stolen Nvidia chips recovered in California” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "status": "confirmed_today",
       "isNewSinceLastRun": false
     },
     {
@@ -2685,6 +2824,70 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "7 Things To Know About OpenAI Skydive",
+      "summary": "OpenAI’s Skydive transforms desktop computing through real-time voice commands, rapid execution, and intuitive visual interaction.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/ai/chatgpt/articles/7-things-know-openai-skydive-153410166.html",
+      "publishedAt": "2026-12-16",
+      "date": "2026-12-16",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “7 Things To Know About OpenAI Skydive” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+      "summary": "Apple is tying access to its most advanced AI features to paid iCloud+ subscriptions, creating a new way to monetize AI through its existing services business.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/16/apple-siri-ai-usage-limits-icloud-plus.html",
+      "publishedAt": "Wed, 16 Dec 2026 14:58:27 GMT",
+      "date": "2026-12-16",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Apple is capping Siri AI just as it gives users more reasons to try it” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
       "summary": "Nvidia CEO Jensen Huang disclosed sexual relationships with at least two more women, one from Slovenia and at least one from Taiwan, sources said.",
       "source": "CNBC Technology",
@@ -2731,6 +2934,70 @@ window.CHENCHEN_DAILY_DATA = {
       "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
       "relevanceToChina": "high",
       "cgtAngle": "Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Nvidia shares fall below $120 mark to lowest close since May 2025” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Dario Amodei says none of Anthropic's AI models are 'too dangerous or too unpredictable' to release",
+      "summary": "The Anthropic CEO said in an interview that other companies developing AI don't understand its complexities.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/ai/breaking-news/article/dario-amodei-says-none-of-anthropics-ai-models-are-too-dangerous-or-too-unpredictable-to-release-162019186.html",
+      "publishedAt": "2026-12-15",
+      "date": "2026-12-15",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Dario Amodei says none of Anthropic's AI models are 'too dangerous or to” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+      "summary": "Samsung ups Texas spend to $133 billion for three new U.S. chip plants as Texas fab race heats up.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/16/samsung-texas-chip-fab-expansion.html",
+      "publishedAt": "Wed, 16 Dec 2026 15:57:09 GMT",
+      "date": "2026-12-16",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Samsung ups Texas investment to $133 billion, will build three more chip” against primary-source evidence.",
       "priority": 5,
       "score": 143,
       "reporterScore": 143,
@@ -2844,8 +3111,8 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-17｜V3\n生成时间：2026/12/17 00:19:19\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2342｜确认今日 4｜国际背景 24\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 11 条\n延续跟踪线索：国内 0 条｜国际 13 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-17] GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次\n   新浪科技｜2026-12-17｜https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaeq1051224.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次” against primary-source evidence.\n\n2. [2026-12-17] 光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律\n   网易科技｜2026-12-17｜https://www.163.com/dy/article/LEADVLQC05198CJN.html\n   报道角度：Ask what is genuinely new, how it was tested and whether frontier science, research infrastructure and scientific discovery creates a credible path toward application. For this item, test the claim behind “光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律” against primary-source evidence.\n\n3. [2026-12-17] 谷歌推出Gemini Titanium\n   网易科技｜2026-12-17｜https://www.163.com/dy/article/LEAE02BO05198CJN.html\n   报道角度：Frame the policy through technology policy, AI governance, safety and standards, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “谷歌推出Gemini Titanium” against primary-source evidence.\n\n4. [2026-12-17] OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半\n   网易科技｜2026-12-17｜https://www.163.com/dy/article/LEAE53HN05198CJN.html\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半” against primary-source evidence.\n\n本次新增线索：\n- GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaeq1051224.shtml\n- 光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律｜网易科技｜https://www.163.com/dy/article/LEADVLQC05198CJN.html\n- 谷歌推出Gemini Titanium｜网易科技｜https://www.163.com/dy/article/LEAE02BO05198CJN.html\n- OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半｜网易科技｜https://www.163.com/dy/article/LEAE53HN05198CJN.html\n- CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and many more｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-we-expect-to-launch-from-lg-motorola-waymo-samsung-and-many-more-130000633.html\n- House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete｜CNBC Technology｜https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，2 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and many more｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-we-expect-to-launch-from-lg-motorola-waymo-samsung-and-many-more-130000633.html\n2. House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete｜CNBC Technology｜https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html\n3. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.｜OECD AI Policy｜https://oecd.ai/en/about-oecd-ai\n4. OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\n5. Making data security an advantage in the AI era｜MIT Technology Review｜https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-17｜V3\n生成时间：2026/12/17 00:19:19\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2342｜确认今日 4｜国际背景 24\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 11 条\n延续跟踪线索：国内 0 条｜国际 13 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-17] GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次\n   新浪科技｜2026-12-17｜https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaeq1051224.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次” against primary-source evidence.\n\n2. [2026-12-17] 光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律\n   网易科技｜2026-12-17｜https://www.163.com/dy/article/LEADVLQC05198CJN.html\n   报道角度：Ask what is genuinely new, how it was tested and whether frontier science, research infrastructure and scientific discovery creates a credible path toward application. For this item, test the claim behind “光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律” against primary-source evidence.\n\n3. [2026-12-17] 谷歌推出Gemini Titanium\n   网易科技｜2026-12-17｜https://www.163.com/dy/article/LEAE02BO05198CJN.html\n   报道角度：Frame the policy through technology policy, AI governance, safety and standards, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “谷歌推出Gemini Titanium” against primary-source evidence.\n\n4. [2026-12-17] OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半\n   网易科技｜2026-12-17｜https://www.163.com/dy/article/LEAE53HN05198CJN.html\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半” against primary-source evidence.\n\n本次新增线索：\n- GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaeq1051224.shtml\n- 光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律｜网易科技｜https://www.163.com/dy/article/LEADVLQC05198CJN.html\n- 谷歌推出Gemini Titanium｜网易科技｜https://www.163.com/dy/article/LEAE02BO05198CJN.html\n- OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半｜网易科技｜https://www.163.com/dy/article/LEAE53HN05198CJN.html\n- CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and many more｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-we-expect-to-launch-from-lg-motorola-waymo-samsung-and-many-more-130000633.html\n- House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete｜CNBC Technology｜https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，2 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and many more｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-we-expect-to-launch-from-lg-motorola-waymo-samsung-and-many-more-130000633.html\n2. House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete｜CNBC Technology｜https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html\n3. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.｜OECD AI Policy｜https://oecd.ai/en/about-oecd-ai\n4. OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\n5. Making data security an advantage in the AI era｜MIT Technology Review｜https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-17｜生成时间：2026/12/17 00:19:19｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2342｜确认今日 4｜国际背景 24</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 4 条｜国际 11 条<br>延续跟踪线索：国内 0 条｜国际 13 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-17] GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次</strong>\n      <span>新浪科技｜2026-12-17｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaeq1051224.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：171｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-17] 光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律</strong>\n      <span>网易科技｜2026-12-17｜<a href=\"https://www.163.com/dy/article/LEADVLQC05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：161｜需核验来源</span>\n      <p>报道角度：Ask what is genuinely new, how it was tested and whether frontier science, research infrastructure and scientific discovery creates a credible path toward application. For this item, test the claim behind “光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-17] 谷歌推出Gemini Titanium</strong>\n      <span>网易科技｜2026-12-17｜<a href=\"https://www.163.com/dy/article/LEAE02BO05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：157｜需核验来源</span>\n      <p>报道角度：Frame the policy through technology policy, AI governance, safety and standards, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “谷歌推出Gemini Titanium” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-17] OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半</strong>\n      <span>网易科技｜2026-12-17｜<a href=\"https://www.163.com/dy/article/LEAE53HN05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：155｜需核验来源</span>\n      <p>报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and many more</strong>\n      <span>时间：2026-12-16｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-we-expect-to-launch-from-lg-motorola-waymo-samsung-and-many-more-130000633.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete</strong>\n      <span>时间：Wed, 16 Dec 2026 14:45:46 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use commercial space, low-altitude economy and satellite infrastructure to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “House Democrats seek to pause SpaceX federal funds until Ukraine Starlin” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.</strong>\n      <span>时间：2026-12-16｜来源：OECD AI Policy｜<a href=\"https://oecd.ai/en/about-oecd-ai\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “About OECD.AI OECD.AI is an online interactive platform dedicated to pro” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. OpenAI's Altman, Brockman try to shape DC's AI regulation push</strong>\n      <span>时间：Tue, 15 Dec 2026 23:41:39 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI's Altman, Brockman try to shape DC's AI regulation push” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Making data security an advantage in the AI era</strong>\n      <span>时间：Wed, 16 Dec 2026 13:00:00 +0000｜来源：MIT Technology Review｜<a href=\"https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Making data security an advantage in the AI era” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/17 00:19:19\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 11 条\n延续跟踪线索：国内 0 条｜国际 13 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-17] GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaeq1051224.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次” against primary-source evidence.\n\n2. [2026-12-17] 光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LEADVLQC05198CJN.html\n   角度：Ask what is genuinely new, how it was tested and whether frontier science, research infrastructure and scientific discovery creates a credible path toward application. For this item, test the claim behind “光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律” against primary-source evidence.\n\n3. [2026-12-17] 谷歌推出Gemini Titanium\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LEAE02BO05198CJN.html\n   角度：Frame the policy through technology policy, AI governance, safety and standards, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “谷歌推出Gemini Titanium” against primary-source evidence.\n\n4. [2026-12-17] OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LEAE53HN05198CJN.html\n   角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半” against primary-source evidence.\n\n本次新增线索：\n- GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaeq1051224.shtml\n- 光合生物如何调节光能平衡？科学家揭示光系统跨物种组装规律｜网易科技｜https://www.163.com/dy/article/LEADVLQC05198CJN.html\n- 谷歌推出Gemini Titanium｜网易科技｜https://www.163.com/dy/article/LEAE02BO05198CJN.html\n- OpenAI称更多网站放行ChatGPT智能体 头部网站屏蔽率约两周降逾一半｜网易科技｜https://www.163.com/dy/article/LEAE53HN05198CJN.html\n- CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and many more｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-we-expect-to-launch-from-lg-motorola-waymo-samsung-and-many-more-130000633.html\n- House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete｜CNBC Technology｜https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（2 条，2 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n国际科技背景：\n1. CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and many more｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-we-expect-to-launch-from-lg-motorola-waymo-samsung-and-many-more-130000633.html\n2. House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete｜CNBC Technology｜https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html\n3. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.｜OECD AI Policy｜https://oecd.ai/en/about-oecd-ai\n4. OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\n5. Making data security an advantage in the AI era｜MIT Technology Review｜https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-17｜V3\n生成时间：2026/12/17 00:47:57\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2341｜确认今日 8｜国际背景 25\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 1 条\n延续跟踪线索：国内 4 条｜国际 24 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-17] 85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存\n   新浪科技｜2026-12-17｜https://finance.sina.com.cn/tech/discovery/2026-12-17/doc-inkekaee6845533.shtml\n   报道角度：Use manufacturing capability and bottlenecks as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存” against primary-source evidence.\n\n2. [2026-12-17] Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备\n   新浪科技｜2026-12-17｜https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaec1819235.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备” against primary-source evidence.\n\n3. [2026-12-17] GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次\n   新浪科技｜2026-12-17｜https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaeq1051224.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次” against primary-source evidence.\n\n4. [2026-12-17] 英伟达，突发惊天大盗案\n   网易科技｜2026-12-17｜https://www.163.com/dy/article/LEAFQCNN0512B07B.html\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “英伟达，突发惊天大盗案” against primary-source evidence.\n\n5. [2026-12-17] 力箭一号海射再获成功\n   新浪科技｜2026-12-17｜https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaec1815199.shtml\n   报道角度：Frame the item through mission capability and commercial sustainability, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “力箭一号海射再获成功” against primary-source evidence.\n\n本次新增线索：\n- 85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-17/doc-inkekaee6845533.shtml\n- Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaec1819235.shtml\n- 英伟达，突发惊天大盗案｜网易科技｜https://www.163.com/dy/article/LEAFQCNN0512B07B.html\n- 力箭一号海射再获成功｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaec1815199.shtml\n- Google launches its most powerful cyber AI model as rival labs weigh hacking risks｜CNBC Technology｜https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（3 条，2 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：商业航天与卫星互联网（1 条，1 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Google launches its most powerful cyber AI model as rival labs weigh hacking risks｜CNBC Technology｜https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html\n2. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.｜OECD AI Policy｜https://oecd.ai/en/about-oecd-ai\n3. OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\n4. CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and many more｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-we-expect-to-launch-from-lg-motorola-waymo-samsung-and-many-more-130000633.html\n5. House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete｜CNBC Technology｜https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-17｜V3\n生成时间：2026/12/17 00:47:57\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2341｜确认今日 8｜国际背景 25\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 1 条\n延续跟踪线索：国内 4 条｜国际 24 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-17] 85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存\n   新浪科技｜2026-12-17｜https://finance.sina.com.cn/tech/discovery/2026-12-17/doc-inkekaee6845533.shtml\n   报道角度：Use manufacturing capability and bottlenecks as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存” against primary-source evidence.\n\n2. [2026-12-17] Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备\n   新浪科技｜2026-12-17｜https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaec1819235.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备” against primary-source evidence.\n\n3. [2026-12-17] GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次\n   新浪科技｜2026-12-17｜https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaeq1051224.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次” against primary-source evidence.\n\n4. [2026-12-17] 英伟达，突发惊天大盗案\n   网易科技｜2026-12-17｜https://www.163.com/dy/article/LEAFQCNN0512B07B.html\n   报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “英伟达，突发惊天大盗案” against primary-source evidence.\n\n5. [2026-12-17] 力箭一号海射再获成功\n   新浪科技｜2026-12-17｜https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaec1815199.shtml\n   报道角度：Frame the item through mission capability and commercial sustainability, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “力箭一号海射再获成功” against primary-source evidence.\n\n本次新增线索：\n- 85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-17/doc-inkekaee6845533.shtml\n- Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaec1819235.shtml\n- 英伟达，突发惊天大盗案｜网易科技｜https://www.163.com/dy/article/LEAFQCNN0512B07B.html\n- 力箭一号海射再获成功｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaec1815199.shtml\n- Google launches its most powerful cyber AI model as rival labs weigh hacking risks｜CNBC Technology｜https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（3 条，2 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：商业航天与卫星互联网（1 条，1 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Google launches its most powerful cyber AI model as rival labs weigh hacking risks｜CNBC Technology｜https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html\n2. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.｜OECD AI Policy｜https://oecd.ai/en/about-oecd-ai\n3. OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\n4. CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and many more｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-we-expect-to-launch-from-lg-motorola-waymo-samsung-and-many-more-130000633.html\n5. House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete｜CNBC Technology｜https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-17｜生成时间：2026/12/17 00:47:57｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2341｜确认今日 8｜国际背景 25</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 4 条｜国际 1 条<br>延续跟踪线索：国内 4 条｜国际 24 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-17] 85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存</strong>\n      <span>新浪科技｜2026-12-17｜<a href=\"https://finance.sina.com.cn/tech/discovery/2026-12-17/doc-inkekaee6845533.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：214｜需核验来源</span>\n      <p>报道角度：Use manufacturing capability and bottlenecks as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-17] Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备</strong>\n      <span>新浪科技｜2026-12-17｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaec1819235.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：197｜需核验来源</span>\n      <p>报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-17] GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次</strong>\n      <span>新浪科技｜2026-12-17｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaeq1051224.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：171｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-17] 英伟达，突发惊天大盗案</strong>\n      <span>网易科技｜2026-12-17｜<a href=\"https://www.163.com/dy/article/LEAFQCNN0512B07B.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：157｜需核验来源</span>\n      <p>报道角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “英伟达，突发惊天大盗案” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-17] 力箭一号海射再获成功</strong>\n      <span>新浪科技｜2026-12-17｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaec1815199.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：154｜需核验来源</span>\n      <p>报道角度：Frame the item through mission capability and commercial sustainability, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “力箭一号海射再获成功” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Google launches its most powerful cyber AI model as rival labs weigh hacking risks</strong>\n      <span>时间：Wed, 16 Dec 2026 16:39:42 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Google launches its most powerful cyber AI model as rival labs weigh hac” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.</strong>\n      <span>时间：2026-12-16｜来源：OECD AI Policy｜<a href=\"https://oecd.ai/en/about-oecd-ai\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “About OECD.AI OECD.AI is an online interactive platform dedicated to pro” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. OpenAI's Altman, Brockman try to shape DC's AI regulation push</strong>\n      <span>时间：Tue, 15 Dec 2026 23:41:39 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “OpenAI's Altman, Brockman try to shape DC's AI regulation push” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and many more</strong>\n      <span>时间：2026-12-16｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-we-expect-to-launch-from-lg-motorola-waymo-samsung-and-many-more-130000633.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete</strong>\n      <span>时间：Wed, 16 Dec 2026 14:45:46 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use commercial space, low-altitude economy and satellite infrastructure to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “House Democrats seek to pause SpaceX federal funds until Ukraine Starlin” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/17 00:47:57\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 1 条\n延续跟踪线索：国内 4 条｜国际 24 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-17] 85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/discovery/2026-12-17/doc-inkekaee6845533.shtml\n   角度：Use manufacturing capability and bottlenecks as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存” against primary-source evidence.\n\n2. [2026-12-17] Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaec1819235.shtml\n   角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备” against primary-source evidence.\n\n3. [2026-12-17] GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaeq1051224.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “GPT-6.3 Astra看视频猜手机解锁密码：5次中了4次” against primary-source evidence.\n\n4. [2026-12-17] 英伟达，突发惊天大盗案\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LEAFQCNN0512B07B.html\n   角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “英伟达，突发惊天大盗案” against primary-source evidence.\n\n5. [2026-12-17] 力箭一号海射再获成功\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaec1815199.shtml\n   角度：Frame the item through mission capability and commercial sustainability, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “力箭一号海射再获成功” against primary-source evidence.\n\n本次新增线索：\n- 85亿美元大手笔！苹果联手美光：美国将首次生产LPDDR5X内存｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-17/doc-inkekaee6845533.shtml\n- Anthropic联手Arm开发软件标准 助力AI智能体远程操控实体设备｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekaec1819235.shtml\n- 英伟达，突发惊天大盗案｜网易科技｜https://www.163.com/dy/article/LEAFQCNN0512B07B.html\n- 力箭一号海射再获成功｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-17/doc-inkekaec1815199.shtml\n- Google launches its most powerful cyber AI model as rival labs weigh hacking risks｜CNBC Technology｜https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（3 条，2 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：\n- 太空与低空经济：商业航天与卫星互联网（1 条，1 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n国际科技背景：\n1. Google launches its most powerful cyber AI model as rival labs weigh hacking risks｜CNBC Technology｜https://www.cnbc.com/2026/12/16/google-gemini-titanium-cybersecurity-ai-wiz.html\n2. About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.｜OECD AI Policy｜https://oecd.ai/en/about-oecd-ai\n3. OpenAI's Altman, Brockman try to shape DC's AI regulation push｜CNBC Technology｜https://www.cnbc.com/2026/12/15/open-ai-altman-brockman-ai-regulation.html\n4. CES 2027: What we expect to launch from LG, Motorola, Waymo, Samsung and many more｜Yahoo News Technology｜https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-we-expect-to-launch-from-lg-motorola-waymo-samsung-and-many-more-130000633.html\n5. House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete｜CNBC Technology｜https://www.cnbc.com/2026/12/16/dems-bill-would-pause-spacex-federal-funds-until-starlink-probes-done.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
