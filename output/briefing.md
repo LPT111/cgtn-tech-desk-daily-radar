@@ -3,13 +3,13 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/16 09:58:57
+生成时间：2026/12/16 10:25:24
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 6 条｜国际 2 条
-延续跟踪线索：国内 36 条｜国际 20 条
+新增核心线索：国内 8 条｜国际 0 条
+延续跟踪线索：国内 33 条｜国际 22 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
@@ -23,15 +23,15 @@ ChenChen 今日 Briefing｜V3
    链接：https://www.163.com/dy/article/LE8N5EK30512B07B.html
    角度：Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “苹果首次在美国组装Mac mini；AI设计生发药早期” against primary-source evidence.
 
-3. [2026-12-16] 马斯克：未来买车没必要了 出门叫辆Robotaxi还便宜
+3. [2026-12-16] 芯展速HAIC 2026圆满收官：AI 90与Gen6双星闪耀海光信创生态
    来源：新浪科技
-   链接：https://finance.sina.com.cn/tech/discovery/2026-12-16/doc-inkehukt1853304.shtml
-   角度：Use deployment safety, regulation and user adoption to connect the product news with China’s mobility supply chain, competition and international expansion. For this item, test the claim behind “马斯克：未来买车没必要了 出门叫辆Robotaxi还便宜” against primary-source evidence.
+   链接：https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkehuky1284510.shtml
+   角度：Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “芯展速HAIC 2026圆满收官：AI 90与Gen6双星闪耀海光信创生态” against primary-source evidence.
 
-4. [2026-12-16] 看！2026那些科学图片
+4. [2026-12-16] 特斯拉撞皮卡致12岁男孩死亡：官方确认事发前已启用辅助驾驶
    来源：新浪科技
-   链接：https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkehuku6991093.shtml
-   角度：Pair launch or flight visuals with evidence on mission capability and commercial sustainability, customers, regulation and operational readiness. For this item, test the claim behind “看！2026那些科学图片” against primary-source evidence.
+   链接：https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkehukt1861959.shtml
+   角度：Report the industrial consequence of EVs, smart mobility, batteries and autonomous driving: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “特斯拉撞皮卡致12岁男孩死亡：官方确认事发前已启用辅助驾驶” against primary-source evidence.
 
 5. [2026-12-16] 影响市场重大事件：北京推动词元经济、智能体经济、具身智能成链成群
    来源：网易科技
@@ -39,20 +39,19 @@ ChenChen 今日 Briefing｜V3
    角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “影响市场重大事件：北京推动词元经济、智能体经济、具身智能成链成群” against primary-source evidence.
 
 本次新增线索：
-- 马斯克：未来买车没必要了 出门叫辆Robotaxi还便宜｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-16/doc-inkehukt1853304.shtml
-- 英特尔Nova Lake新增入门级H910芯片组：HM970、WM980两款移动型号曝光｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-16/doc-inkehukt1853440.shtml
-- 科技行业几无“还手之力”？安联首席：若AI引爆危机｜网易科技｜https://www.163.com/dy/article/LE8S4QLI05198CJN.html
-- iOS 版微信“小微”AI 助手已支持手动开启，一句话让微信首页出现小眼睛｜IT之家｜https://www.ithome.com/1/042/558.htm
-- Waymo跟随特斯拉瞄准48V电气架构：将彻底淘汰铅酸电池｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-16/doc-inkehukt1828325.shtml
-- About OECD.AI OECD.AI is an online interactive platform dedicated to promoting trustworthy, human-centric AI.｜OECD AI Policy｜https://oecd.ai/en/about-oecd-ai
+- 芯展速HAIC 2026圆满收官：AI 90与Gen6双星闪耀海光信创生态｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkehuky1284510.shtml
+- 特斯拉撞皮卡致12岁男孩死亡：官方确认事发前已启用辅助驾驶｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-16/doc-inkehukt1861959.shtml
+- 微软AI助手Copilot周活跃商业用户突破8000万｜网易科技｜https://www.163.com/dy/article/LE8PF9B70534A4SC.html
+- 字节跳动大模型业务ARR超过500亿元｜网易科技｜https://www.163.com/dy/article/LE8UQVCD0534A4SC.html
+- 新型自复制病毒盯上 AI 编程助手，改个配置文件就能到处传染｜IT之家｜https://www.ithome.com/1/042/538.htm
 
 今日热点方向：
-- AI 应用：AI 应用与智能体（14 条，3 个来源）
-- 芯片/半导体：半导体供应链（4 条，3 个来源）
+- AI 应用：AI 应用与智能体（16 条，3 个来源）
+- 芯片/半导体：半导体供应链（3 条，2 个来源）
 - 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）
-- 新能源车/智能驾驶：新能源车动态（4 条，2 个来源）
-- 太空与低空经济：商业航天与卫星互联网（1 条，1 个来源）
-- 科学前沿：科学前沿动态（5 条，2 个来源）
+- 新能源车/智能驾驶：新能源车动态（5 条，2 个来源）
+- 太空与低空经济：
+- 科学前沿：科学前沿动态（3 条，2 个来源）
 
 国际科技背景：
 1. AI innovation package｜EU AI Office｜https://ec.europa.eu/commission/presscorner/detail/en/ip_24_383
