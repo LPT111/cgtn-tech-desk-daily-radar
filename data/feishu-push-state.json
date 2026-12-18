@@ -2513,6 +2513,12 @@
       "displayTime": "2026-12-18 09:53",
       "scheduleSlot": "07:00",
       "runId": "50204294975"
+    },
+    "v3-2026-12-18-afternoon": {
+      "sentAt": "2026-12-18T11:42:29.825Z",
+      "displayTime": "2026-12-18 19:42",
+      "scheduleSlot": "14:00",
+      "runId": "50287313084"
     }
   }
 }
