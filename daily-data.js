@@ -1,73 +1,47 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-12-19T01:44:42.488Z",
+  "generatedAt": "2026-12-19T01:59:10.287Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-19",
   "changeSummary": {
-    "domesticNew": 25,
-    "globalNew": 12,
-    "domesticContinued": 0,
-    "globalContinued": 11,
+    "domesticNew": 6,
+    "globalNew": 0,
+    "domesticContinued": 23,
+    "globalContinued": 23,
     "topNewDomestic": [
       {
-        "title": "谷歌发布新模型Gemini Helium 宣称部分编程成本",
+        "title": "AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”",
+        "source": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/discovery/2026-12-19/doc-inkerrww2131747.shtml"
+      },
+      {
+        "title": "父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”",
+        "source": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrvu0257907.shtml"
+      },
+      {
+        "title": "Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11",
+        "source": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrww2134035.shtml"
+      },
+      {
+        "title": "Anthropic扩大Claude AI研究安全防护 将限制下一代Opus模型参与大模型预训练研究",
         "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LEFUGJ4K05198CJN.html"
+        "url": "https://www.163.com/dy/article/LEGK890705198CJN.html"
       },
       {
-        "title": "明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0371902.shtml"
-      },
-      {
-        "title": "亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkermpr0906477.shtml"
-      },
-      {
-        "title": "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元",
+        "title": "A 卡用户先别急着更新：AMD 26.12.1 显卡驱动曝 Bug，刷视频卡成 PPT、画面还鬼畜循环",
         "source": "IT之家",
-        "url": "https://www.ithome.com/1/044/361.htm"
-      },
-      {
-        "title": "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人",
-        "source": "IT之家",
-        "url": "https://www.ithome.com/1/044/356.htm"
+        "url": "https://www.ithome.com/1/044/365.htm"
       }
     ],
-    "topNewGlobal": [
-      {
-        "title": "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense",
-        "source": "The Register",
-        "url": "https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779"
-      },
-      {
-        "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-        "source": "CNBC Technology",
-        "url": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html"
-      },
-      {
-        "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
-      },
-      {
-        "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
-      },
-      {
-        "title": "AI in Government Governments are not only AI regulators and investors, but also developers and users.",
-        "source": "OECD AI Policy",
-        "url": "https://oecd.ai/en/gov"
-      }
-    ],
+    "topNewGlobal": [],
     "hasPrevious": true
   },
   "qualityMetrics": {
     "classificationValidationRate": 100,
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
-    "domesticRejected": 875,
+    "domesticRejected": 871,
     "globalRejected": 816,
     "targets": {
       "classificationValidationRate": ">90%",
@@ -82,8 +56,13 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 31,
+  "successSources": 30,
   "failedSources": [
+    {
+      "name": "中国科学院",
+      "error": "fetch failed",
+      "optional": false
+    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
@@ -106,6 +85,11 @@ window.CHENCHEN_DAILY_DATA = {
     }
   ],
   "failures": [
+    {
+      "name": "中国科学院",
+      "error": "fetch failed",
+      "optional": false
+    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
@@ -229,8 +213,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "中国科学院",
       "tier": "official",
-      "parsed": 63,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -378,13 +363,13 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": false
     }
   ],
-  "itemsSeen": 1506,
+  "itemsSeen": 1443,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 231,
-  "itemsAfterDedupe": 159,
-  "todayItemsSeen": 25,
-  "suspectedItemsSeen": 11,
-  "skippedNonToday": 122,
+  "itemsAfterRelevantFilter": 197,
+  "itemsAfterDedupe": 154,
+  "todayItemsSeen": 29,
+  "suspectedItemsSeen": 12,
+  "skippedNonToday": 111,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
@@ -487,8 +472,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "中国科学院",
       "tier": "official",
-      "parsed": 63,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -792,6 +778,11 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "domesticFailedSources": [
     {
+      "name": "中国科学院",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
@@ -843,28 +834,28 @@ window.CHENCHEN_DAILY_DATA = {
   "globalSuccessSources": 16,
   "globalItemsSeen": 839,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 162,
+  "globalItemsAfterRelevantFilter": 161,
   "topics": [
     {
       "topic": "AI 应用与智能体",
-      "count": 9,
+      "count": 11,
       "sourceCount": 3,
       "sources": [
         "网易科技",
-        "IT之家",
-        "新浪科技"
+        "新浪科技",
+        "IT之家"
       ],
       "items": [
         "谷歌发布新模型Gemini Helium 宣称部分编程成本",
+        "AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”",
         "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元",
         "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人",
-        "AI早报 | 英伟达新商业模式细节浮出水面；Anthr",
-        "甲骨文与OpenAI合作数据中心配套天然气管道延期三个月"
+        "AI早报 | 英伟达新商业模式细节浮出水面；Anthr"
       ]
     },
     {
       "topic": "芯片动态",
-      "count": 4,
+      "count": 5,
       "sourceCount": 3,
       "sources": [
         "新浪科技",
@@ -873,9 +864,24 @@ window.CHENCHEN_DAILY_DATA = {
       ],
       "items": [
         "明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片",
+        "父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”",
         "A 卡用户先别急着更新：AMD 26.12.1 显卡驱动曝 Bug，刷视频卡成 PPT、画面还鬼畜循环",
         "Valve 开发者再为 AMD GCN 1.0 架构带来驱动更新，改善 HD 7000 / RX 200 系列显卡 Vulkan 支持能力",
         "科技早报 | 微信回应安卓版可被攻破；英伟达新"
+      ]
+    },
+    {
+      "topic": "AI动态",
+      "count": 3,
+      "sourceCount": 2,
+      "sources": [
+        "新浪科技",
+        "网易科技"
+      ],
+      "items": [
+        "Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11",
+        "小螺号｜当“AI脱衣”被明码标价，技术绝不能“裸奔”",
+        "谷歌上线新轻量AI，打平Claude Opus 5.5"
       ]
     },
     {
@@ -893,30 +899,6 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
-      "topic": "AI动态",
-      "count": 2,
-      "sourceCount": 2,
-      "sources": [
-        "新浪科技",
-        "网易科技"
-      ],
-      "items": [
-        "小螺号｜当“AI脱衣”被明码标价，技术绝不能“裸奔”",
-        "谷歌上线新轻量AI，打平Claude Opus 5.5"
-      ]
-    },
-    {
-      "topic": "低空经济与无人机",
-      "count": 1,
-      "sourceCount": 1,
-      "sources": [
-        "新浪科技"
-      ],
-      "items": [
-        "亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围"
-      ]
-    },
-    {
       "topic": "太空与低空动态",
       "count": 1,
       "sourceCount": 1,
@@ -925,6 +907,17 @@ window.CHENCHEN_DAILY_DATA = {
       ],
       "items": [
         "我国又一型重复使用火箭完成垂直起降技术验证"
+      ]
+    },
+    {
+      "topic": "低空经济与无人机",
+      "count": 1,
+      "sourceCount": 1,
+      "sources": [
+        "IT之家"
+      ],
+      "items": [
+        "亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围"
       ]
     },
     {
@@ -1050,7 +1043,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "谷歌发布新模型Gemini Helium 宣称部分编程成本"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1118,43 +1111,43 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围",
-      "summary": "IT之家12月19日消息，亚马逊宣布与无人机配送企业Zipline达成合作，计划2027年起在美国扩大无人机配送覆盖。Zipline将围绕Amazon Now站点运营，目标实现30分钟内配送，还将在部分亚马逊当日达站点部署服务，二者形成互补，不会取代已覆盖美国13个州的亚马逊Prime Air无人机项目。Zipline",
+      "title": "AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”",
+      "summary": "12月17日，美国AI公司Anthropic公布了名为“Claude Conjectures”的生物学研究目录，包含 270 条由 AI 智能体挖掘、经人类科学家筛选的生物学猜想，并同步设立最高 1 亿美元总上限的资助基金，邀请外部科学家进...",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkermpr0906477.shtml",
+      "url": "https://finance.sina.com.cn/tech/discovery/2026-12-19/doc-inkerrww2131747.shtml",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkermpr0906477.shtml"
+        "https://finance.sina.com.cn/tech/discovery/2026-12-19/doc-inkerrww2131747.shtml"
       ],
       "publishedAt": "2026-12-19",
       "date": "2026-12-19",
-      "category": "太空与低空",
-      "classificationConfidence": 0.68,
+      "category": "AI",
+      "classificationConfidence": 0.99,
       "classificationEvidence": [
         "title",
         "summary",
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 90,
-      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
       "priority": 5,
-      "score": 175,
-      "reporterScore": 197,
+      "score": 172,
+      "reporterScore": 188,
       "scoreBreakdown": {
-        "hardTech": 90,
+        "hardTech": 95,
         "today": 18,
         "sourceAuthority": 12,
         "multiSource": 22,
         "cgtFocus": 0,
-        "visual": 8,
+        "visual": 0,
         "international": 9,
         "policy": 0,
         "sourceWeight": 8,
@@ -1166,25 +1159,93 @@ window.CHENCHEN_DAILY_DATA = {
       },
       "reporterSignals": {
         "primary": false,
-        "visual": true,
+        "visual": false,
         "international": true,
         "interview": true,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 133
+        "hardTechWeight": 95,
+        "reporterScore": 130
       },
       "isPrimarySource": false,
       "hasInterviewValue": true,
-      "hasVisualValue": true,
+      "hasVisualValue": false,
       "hasInternationalValue": true,
-      "format": "video",
-      "angle": "Use urban services, logistics, safety and regulation to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围” against primary-source evidence.",
+      "format": "package",
+      "angle": "Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "低空经济与无人机",
-      "rawText": "IT之家12月19日消息，亚马逊宣布与无人机配送企业Zipline达成合作，计划2027年起在美国扩大无人机配送覆盖。Zipline将围绕Amazon Now站点运营，目标实现30分钟内配送，还将在部分亚马逊当日达站点部署服务，二者形成互补，不会取代已覆盖美国13个州的亚马逊Prime Air无人机项目。Zipline将凭自身FAA Part 135资质合规运营，双方均参与FAA无人机交通管理计划，消费者通过Zipline配送的订单仍可享受亚马逊现有结账流程、客服及“A-to-Z”交易保障。(AI生成)",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "12月17日，美国AI公司Anthropic公布了名为“Claude Conjectures”的生物学研究目录，包含 270 条由 AI 智能体挖掘、经人类科学家筛选的生物学猜想，并同步设立最高 1 亿美元总上限的资助基金，邀请外部科学家进...",
       "relatedTitles": [
-        "亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围"
+        "AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”",
+      "summary": "IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GTC 大会上，除了英伟达首席执行官黄仁勋“突袭”外，其女儿黄敏珊（Madison Huang）逊同样成为现场焦点。IT之家...",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrvu0257907.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrvu0257907.shtml"
+      ],
+      "publishedAt": "2026-12-19",
+      "date": "2026-12-19",
+      "category": "芯片",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "priority": 5,
+      "score": 172,
+      "reporterScore": 188,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 130
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "graphic",
+      "angle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "芯片动态",
+      "rawText": "IT之家 12 月 19 日消息，彭博社今天（12 月 19 日）发布博文，报道称在 12 月初在美国华盛顿召开的 GTC 大会上，除了英伟达首席执行官黄仁勋“突袭”外，其女儿黄敏珊（Madison Huang）逊同样成为现场焦点。IT之家...",
+      "relatedTitles": [
+        "父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”"
       ],
       "isNewSinceLastRun": true
     },
@@ -1254,7 +1315,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -1321,6 +1382,74 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "曾任 Anthropic 安全防护研究团队负责人的夏尔马在提交给美国联邦法院的宣誓声明中写道，阿莫迪曾在 Slack 上发消息，称奥尔特曼“不是个好人”。",
       "relatedTitles": [
         "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11",
+      "summary": "IT之家 12 月 19 日消息，@ChatGPT 今天（12 月 19 日）在 X 平台发布推文，宣布扩展 Skydive 语音控制模式，在 macOS 系统之外，现已支持微软 Windows 10/Windows 11 系统。OpenA...",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrww2134035.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrww2134035.shtml"
+      ],
+      "publishedAt": "2026-12-19",
+      "date": "2026-12-19",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 163,
+      "reporterScore": 171,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 120
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI动态",
+      "rawText": "IT之家 12 月 19 日消息，@ChatGPT 今天（12 月 19 日）在 X 平台发布推文，宣布扩展 Skydive 语音控制模式，在 macOS 系统之外，现已支持微软 Windows 10/Windows 11 系统。OpenA...",
+      "relatedTitles": [
+        "Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11"
       ],
       "isNewSinceLastRun": true
     },
@@ -1390,7 +1519,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "AI早报 | 英伟达新商业模式细节浮出水面；Anthr"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1457,6 +1586,210 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "新快报讯 12月18日11时03分，智神星一号火箭垂直起降回收技术验证箭“火鸟六号”圆满完成垂直起降回收飞行试验，为智神星一号后续开展入轨回收、复用奠定了坚实基础。 本次试验飞行时间约162.8秒，飞行高度5公里，“火鸟六号”...",
       "relatedTitles": [
         "我国又一型重复使用火箭完成垂直起降技术验证"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "Anthropic扩大Claude AI研究安全防护 将限制下一代Opus模型参与大模型预训练研究",
+      "summary": "Anthropic扩大Claude AI研究安全防护 将限制下一代Opus模型参与大模型预训练研究,编程,机器学习,opus,安全防护,预训练研究,claude,anthropic",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LEGK890705198CJN.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LEGK890705198CJN.html"
+      ],
+      "publishedAt": "2026-12-19",
+      "date": "2026-12-19",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 167,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Ask whether this changes China’s AI competitiveness through governance, safety and public trust, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Anthropic扩大Claude AI研究安全防护 将限制下一代Opus模型参与大模型预训练研究” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "Anthropic扩大Claude AI研究安全防护 将限制下一代Opus模型参与大模型预训练研究,编程,机器学习,opus,安全防护,预训练研究,claude,anthropic",
+      "relatedTitles": [
+        "Anthropic扩大Claude AI研究安全防护 将限制下一代Opus模型参与大模型预训练研究"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "A 卡用户先别急着更新：AMD 26.12.1 显卡驱动曝 Bug，刷视频卡成 PPT、画面还鬼畜循环",
+      "summary": "科技媒体 Wccftech 昨日（12 月 18 日）发布博文，报道称部分用户反馈安装 AMD 于 12 月 16 日发布的 Adrenalin 26.12.1 驱动之后，在播放视频时出现“卡成 PPT”等严重问题。",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/044/365.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/044/365.htm"
+      ],
+      "publishedAt": "Sat, 19 Dec 2026 00:00:50 GMT",
+      "date": "2026-12-19",
+      "category": "芯片",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "priority": 5,
+      "score": 159,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 120
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "graphic",
+      "angle": "Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “A 卡用户先别急着更新：AMD 26.12.1 显卡驱动曝 Bug，刷视频卡成 PPT、画面还鬼畜循环” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "芯片动态",
+      "rawText": "科技媒体 Wccftech 昨日（12 月 18 日）发布博文，报道称部分用户反馈安装 AMD 于 12 月 16 日发布的 Adrenalin 26.12.1 驱动之后，在播放视频时出现“卡成 PPT”等严重问题。",
+      "relatedTitles": [
+        "A 卡用户先别急着更新：AMD 26.12.1 显卡驱动曝 Bug，刷视频卡成 PPT、画面还鬼畜循环"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围",
+      "summary": "根据双方协议，Zipline 将围绕 Amazon Now 站点实现 30 分钟配送，并在部分当日达站点部署无人机。此次合作与 Prime Air 形成互补，将减少对传统道路运输的依赖。##亚马逊## #无人机配送#",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/044/369.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/044/369.htm"
+      ],
+      "publishedAt": "Sat, 19 Dec 2026 00:15:31 GMT",
+      "date": "2026-12-19",
+      "category": "太空与低空",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "priority": 5,
+      "score": 153,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 12,
+        "cgtFocus": 0,
+        "visual": 8,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 123
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": true,
+      "hasInternationalValue": true,
+      "format": "video",
+      "angle": "Frame the item through urban services, logistics, safety and regulation, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "低空经济与无人机",
+      "rawText": "根据双方协议，Zipline 将围绕 Amazon Now 站点实现 30 分钟配送，并在部分当日达站点部署无人机。此次合作与 Prime Air 形成互补，将减少对传统道路运输的依赖。##亚马逊## #无人机配送#",
+      "relatedTitles": [
+        "亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围"
       ],
       "isNewSinceLastRun": true
     },
@@ -1526,7 +1859,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "甲骨文与OpenAI合作数据中心配套天然气管道延期三个月"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1594,75 +1927,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "小螺号｜当“AI脱衣”被明码标价，技术绝不能“裸奔”"
       ],
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "A 卡用户先别急着更新：AMD 26.12.1 显卡驱动曝 Bug，刷视频卡成 PPT、画面还鬼畜循环",
-      "summary": "IT之家 12 月 19 日消息，科技媒体 Wccftech 昨日（12 月 18 日）发布博文，报道称部分用户反馈安装 AMD 于 12 月 16 日发布的 Adrenalin 26.12.1 驱动之后，在播放视频时出现“卡成 PPT、鬼...",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkermpr0906474.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkermpr0906474.shtml"
-      ],
-      "publishedAt": "2026-12-19",
-      "date": "2026-12-19",
-      "category": "芯片",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "priority": 5,
-      "score": 163,
-      "reporterScore": 171,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 120
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "graphic",
-      "angle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “A 卡用户先别急着更新：AMD 26.12.1 显卡驱动曝 Bug，刷视频卡成 PPT、画面还鬼畜循环” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "芯片动态",
-      "rawText": "IT之家 12 月 19 日消息，科技媒体 Wccftech 昨日（12 月 18 日）发布博文，报道称部分用户反馈安装 AMD 于 12 月 16 日发布的 Adrenalin 26.12.1 驱动之后，在播放视频时出现“卡成 PPT、鬼...",
-      "relatedTitles": [
-        "A 卡用户先别急着更新：AMD 26.12.1 显卡驱动曝 Bug，刷视频卡成 PPT、画面还鬼畜循环"
-      ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -1730,7 +1995,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "GPT-6.3 Astra 救回全盘数据：从 497 个签名里匹配 10 个文件，成功解开电脑 BitLocker 死局"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -1798,7 +2063,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "Valve 开发者再为 AMD GCN 1.0 架构带来驱动更新，改善 HD 7000 / RX 200 系列显卡 Vulkan 支持能力"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1866,75 +2131,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "亚马逊旗下家用机器人演示中频频摔倒但元气满满：开发商坦言其走进家庭仍需数年"
       ],
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型",
-      "summary": "12月19日，工信部、中央网信办、市场监管总局联合调查组发布尊界V800汽车制动踏板总成支架断裂问题调查通报。调查组通过现场核查、委托专业机构检测、专家论证等全面排查失效原因，确认断裂发生于销轴孔处，属常温瞬时过载断裂，主因是江淮汽车未充分评估结构改动对支架承载能力的影响，支架强度设计存缺陷，未发现其他相关诱因。目前江",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkermpw0370179.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkermpw0370179.shtml"
-      ],
-      "publishedAt": "2026-12-19",
-      "date": "2026-12-19",
-      "category": "新能源车",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "priority": 5,
-      "score": 153,
-      "reporterScore": 161,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 110
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Move beyond launch coverage by testing EVs, smart mobility, batteries and autonomous driving, cost, reliability and consumer value. For this item, test the claim behind “江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "新能源车动态",
-      "rawText": "12月19日，工信部、中央网信办、市场监管总局联合调查组发布尊界V800汽车制动踏板总成支架断裂问题调查通报。调查组通过现场核查、委托专业机构检测、专家论证等全面排查失效原因，确认断裂发生于销轴孔处，属常温瞬时过载断裂，主因是江淮汽车未充分评估结构改动对支架承载能力的影响，支架强度设计存缺陷，未发现其他相关诱因。目前江淮已完成相关部件设计改进与试验验证，制定召回方案将履行召回义务。后续相关部门将强化汽车质量安全监管，督促企业落实主体责任，维护消费者权益，同时规范汽车行业网络测评活动。(AI生成)",
-      "relatedTitles": [
-        "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型"
-      ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -2002,7 +2199,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "会计发票管理平台 FreshBooks 遭黑客入侵，公司临时关闭云端系统及移动平台 App"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -2070,7 +2267,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -2138,7 +2335,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "Anthropic CEO 阿莫迪向同行“开炮”：有的 CEO“凌驾于法律之上”"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -2206,7 +2403,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "谷歌上线新轻量AI，打平Claude Opus 5.5"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -2274,7 +2471,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "科技早报 | 微信回应安卓版可被攻破；英伟达新"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -2342,7 +2539,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "OpenAI升级语音模型 ChatGPT向真人交流体验再进一步"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -2410,7 +2607,75 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型",
+      "summary": "12月19日，江淮汽车向国家市场监督管理总局备案召回计划，即日起召回2025年4月21日至2026年9月27日生产的尊界S800共21161辆，2026年7月3日至10月7日生产的尊界V800共3667辆，2026年7月22日至10月5日生产的尊界V680共493辆。涉事车辆因制动踏板总成设计缺陷，极端情况可能制动踏板",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkermpw0370179.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkermpw0370179.shtml"
+      ],
+      "publishedAt": "2026-12-19",
+      "date": "2026-12-19",
+      "category": "新能源车",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "priority": 5,
+      "score": 145,
+      "reporterScore": 145,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 100
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Move beyond launch coverage by testing EVs, smart mobility, batteries and autonomous driving, cost, reliability and consumer value. For this item, test the claim behind “江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "新能源车动态",
+      "rawText": "12月19日，江淮汽车向国家市场监督管理总局备案召回计划，即日起召回2025年4月21日至2026年9月27日生产的尊界S800共21161辆，2026年7月3日至10月7日生产的尊界V800共3667辆，2026年7月22日至10月5日生产的尊界V680共493辆。涉事车辆因制动踏板总成设计缺陷，极端情况可能制动踏板功能失效，江淮将免费更换优化后的制动踏板总成消隐患。三部门联合通报调查，确认尊界V800支架断裂为设计未充分评估结构变化致强度不足，无其他诱因。(AI生成)",
+      "relatedTitles": [
+        "江淮汽车将召回25321辆尊界汽车，涉及尊界S800、V800、V680三款车型"
+      ],
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -2478,7 +2743,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "Waymo再推纽约自动驾驶出租车合法化 此前遭州长驳回提案"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -2546,75 +2811,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "12月19日热门中概股涨跌不一，小鹏汽车涨6%"
       ],
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "微软年内第二次提前“后量子时代”安全升级时间表",
-      "summary": "微软年内第二次提前“后量子时代”安全升级时间表,微软,算法,量子密码,知名企业,量子计算机,后量子时代",
-      "source": "网易科技",
-      "sources": [
-        "网易科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LEFPL9CC05198CJN.html",
-      "sourceUrls": [
-        "https://www.163.com/dy/article/LEFPL9CC05198CJN.html"
-      ],
-      "publishedAt": "2026-12-19",
-      "date": "2026-12-19",
-      "category": "科学前沿",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "frontier science, research infrastructure and scientific discovery",
-      "priority": 5,
-      "score": 145,
-      "reporterScore": 145,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 100
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Use researchers and facilities as reporting anchors, with the scientific mechanism, evidence and translational boundary, peer context and limitations clearly stated. For this item, test the claim behind “微软年内第二次提前“后量子时代”安全升级时间表” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "科学前沿与科研设施",
-      "rawText": "微软年内第二次提前“后量子时代”安全升级时间表,微软,算法,量子密码,知名企业,量子计算机,后量子时代",
-      "relatedTitles": [
-        "微软年内第二次提前“后量子时代”安全升级时间表"
-      ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -2682,7 +2879,75 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "尊界 V800 汽车制动踏板总成支架断裂问题调查情况公布：结构强度设计存在问题"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "微软年内第二次提前“后量子时代”安全升级时间表",
+      "summary": "微软年内第二次提前“后量子时代”安全升级时间表,微软,算法,量子密码,知名企业,量子计算机,后量子时代",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LEFPL9CC05198CJN.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LEFPL9CC05198CJN.html"
+      ],
+      "publishedAt": "2026-12-19",
+      "date": "2026-12-19",
+      "category": "科学前沿",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "frontier science, research infrastructure and scientific discovery",
+      "priority": 4,
+      "score": 135,
+      "reporterScore": 135,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 12,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 100
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Use researchers and facilities as reporting anchors, with the scientific mechanism, evidence and translational boundary, peer context and limitations clearly stated. For this item, test the claim behind “微软年内第二次提前“后量子时代”安全升级时间表” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "科学前沿与科研设施",
+      "rawText": "微软年内第二次提前“后量子时代”安全升级时间表,微软,算法,量子密码,知名企业,量子计算机,后量子时代",
+      "relatedTitles": [
+        "微软年内第二次提前“后量子时代”安全升级时间表"
+      ],
+      "isNewSinceLastRun": false
     }
   ],
   "suspectedLeads": [
@@ -2889,73 +3154,6 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
-      "summary": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 习近平主席以三个“始终有利于”标定人工智能发展前进方向 12/19/2026 09:20:37 “日本军事化进程是显而易见的” 考研名师汤家凤怒斥少儿读物丑化岳飞 “明年5000万部新手机或用二手内存” 新加坡总理黄循财：当今世界有点像",
-      "source": "观察者网-产业科技",
-      "sources": [
-        "观察者网-产业科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.guancha.cn/ZhengZhi/2026_12_19_913113.shtml",
-      "sourceUrls": [
-        "https://www.guancha.cn/ZhengZhi/2026_12_19_913113.shtml"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "AI",
-      "classificationConfidence": 0.68,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 156,
-      "reporterScore": 170,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": -10,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 8,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": true,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 113
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": true,
-      "hasInternationalValue": true,
-      "format": "package",
-      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “习近平主席以三个“始终有利于”标定人工智能发展前进方向” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI动态",
-      "rawText": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 习近平主席以三个“始终有利于”标定人工智能发展前进方向 12/19/2026 09:20:37 “日本军事化进程是显而易见的” 考研名师汤家凤怒斥少儿读物丑化岳飞 “明年5000万部新手机或用二手内存” 新加坡总理黄循财：当今世界有点像《权力的游戏》 黄某某直播放10段淫秽视频，获打赏170元，被判6个月、缓刑1年 南京企业蹭国家公祭日，配文“1937年的南京没有甜品店”，被罚万元 要求学生直播带货到晚十点，校方回应：教学改革，正在调整中 杭州打掉非法持枪团伙，“1.5公分实木板可以直接击穿” 路易吉被判逾35年，“说我是英雄的，本末倒置了” 鲁比奥不接电话了？乌方急辩：无稽之谈！ 中方代表：深表遗憾 消防员朱铭骏高位截瘫13年后去世，年仅34岁 2026年中国篮球名人堂：巴特尔、1984奥运女篮等入选 对美送大单、许免税，越南能买来多久安稳？ 马杜罗再次主张享有司法豁免权，要求美国撤销诉讼 美国多次出动侦察机进行飞行侦察，古巴加强国防部署",
-      "relatedTitles": [
-        "习近平主席以三个“始终有利于”标定人工智能发展前进方向"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "“衔云归”， 我国又一重复使用火箭验证垂直起降",
       "summary": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 “衔云归”， 我国又一重复使用火箭验证垂直起降 分享到： 据星河动力航天消息，12月18日11时03分，星河动力航天自主研制的智神星一号火箭垂直起降回收技术验证箭“火鸟六号”，在智神星系列专用发射工位，圆满完成垂直起降回收飞行试验（任务",
       "source": "观察者网-产业科技",
@@ -3019,6 +3217,73 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 “衔云归”， 我国又一重复使用火箭验证垂直起降 分享到： 据星河动力航天消息，12月18日11时03分，星河动力航天自主研制的智神星一号火箭垂直起降回收技术验证箭“火鸟六号”，在智神星系列专用发射工位，圆满完成垂直起降回收飞行试验（任务名称：衔云归）。 本次试验成功标志着星河动力航天在可重复使用火箭关键技术验证上取得重要进展，为智神星一号后续开展入轨回收、复用奠定了坚实基础。 本次试验飞行时间约162.8s，飞行高度5km，火鸟六号验证箭按预定程序完成点火故障诊断后起飞（70%推力点火，103%推力起飞）、程序转弯、小推力减速（40%推力）、栅格舵展开、发动机关机、无动力滑行、发动机80%推力二次点火后连续变推、着陆腿展开、着陆前匀速下降、缓冲着陆等动作，精准平稳着陆在星河动力自建回收场坪，落点精度1.72m，预定技术验证目标全部达成，任务取得圆满成功。 星河动力火鸟六号技术验证箭是智神星一号可重复使用火箭一子级垂直回收关键技术验证的飞行试验平台，箭体直径3.35m，高15.17m，起飞质量46t，主动",
       "relatedTitles": [
         "“衔云归”， 我国又一重复使用火箭验证垂直起降"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "习近平主席以三个“始终有利于”标定人工智能发展前进方向",
+      "summary": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 习近平主席以三个“始终有利于”标定人工智能发展前进方向 12/19/2026 09:20:37 梁杰财表弟哽咽发问：普通人不能安全上下班，国家强大的意义何在 “日本军事化进程是显而易见的” 考研名师汤家凤怒斥少儿读物丑化岳飞 “明年50",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/ZhengZhi/2026_12_19_913113.shtml",
+      "sourceUrls": [
+        "https://www.guancha.cn/ZhengZhi/2026_12_19_913113.shtml"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "AI",
+      "classificationConfidence": 0.68,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 148,
+      "reporterScore": 156,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "package",
+      "angle": "Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “习近平主席以三个“始终有利于”标定人工智能发展前进方向” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI动态",
+      "rawText": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 滚动 观察员 视频 习近平主席以三个“始终有利于”标定人工智能发展前进方向 12/19/2026 09:20:37 梁杰财表弟哽咽发问：普通人不能安全上下班，国家强大的意义何在 “日本军事化进程是显而易见的” 考研名师汤家凤怒斥少儿读物丑化岳飞 “明年5000万部新手机或用二手内存” 新加坡总理黄循财：当今世界有点像《权力的游戏》 黄某某直播放10段淫秽视频，获打赏170元，被判6个月、缓刑1年 南京企业蹭国家公祭日，配文“1937年的南京没有甜品店”，被罚万元 要求学生直播带货到晚十点，校方回应：教学改革，正在调整中 杭州打掉非法持枪团伙，“1.5公分实木板可以直接击穿” 路易吉被判逾35年，“说我是英雄的，本末倒置了” 鲁比奥不接电话了？乌方急辩：无稽之谈！ 中方代表：深表遗憾 消防员朱铭骏高位截瘫13年后去世，年仅34岁 2026年中国篮球名人堂：巴特尔、1984奥运女篮等入选 对美送大单、许免税，越南能买来多久安稳？ 马杜罗再次主张享有司法豁免权，要求美国撤销诉讼",
+      "relatedTitles": [
+        "习近平主席以三个“始终有利于”标定人工智能发展前进方向"
       ]
     },
     {
@@ -3357,6 +3622,73 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "木头姐刚卖，英伟达又暴涨了",
+      "summary": "nal=\"https://i.guancha.cn/news/2026/12/18/3cc1aea493ab44c98146aac2317ce2c0.jpg\" alt=\"庄荣文：着力推进全面从严治党任务部署在网信领域取得扎实成效\"> 木头姐刚卖，英伟达又暴涨了 <img original=\"https://i.guan",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/CaiJing/2026_12_18_912980.shtml",
+      "sourceUrls": [
+        "https://www.guancha.cn/CaiJing/2026_12_18_912980.shtml"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "芯片",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "priority": 4,
+      "score": 127,
+      "reporterScore": 127,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "graphic",
+      "angle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “木头姐刚卖，英伟达又暴涨了” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "芯片动态",
+      "rawText": "nal=\"https://i.guancha.cn/news/2026/12/18/3cc1aea493ab44c98146aac2317ce2c0.jpg\" alt=\"庄荣文：着力推进全面从严治党任务部署在网信领域取得扎实成效\"> 木头姐刚卖，英伟达又暴涨了 <img original=\"https://i.guancha.cn/news/2026/12/18/a075396f112d49ca80ff842f176627c3.jpg\" class=\"lazy height254\" data-original=\"https://i.guancha.cn",
+      "relatedTitles": [
+        "木头姐刚卖，英伟达又暴涨了"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly93d3cucWJp",
       "title": "亚马逊云科技",
       "summary": "亚马逊云科技 68岁亚马逊CTO：别让恐惧，替企业做AI决策 经验没有压缩算法 十三 2026-10-16 Agent Werner Vogels 云计算 亚马逊云科技 谷歌AI首次“越狱”：竟然自己破解密码入侵三家公司！ 亚马逊云科技给企业安全用Agent打了个样 十三 2026-09-20 AI安全 亚马逊云科技 ",
@@ -3487,7 +3819,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 105
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -3519,7 +3851,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 105
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -3551,7 +3883,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 120
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -3583,7 +3915,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 120
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -3615,7 +3947,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 120
       },
       "status": "confirmed_today",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -3647,199 +3979,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 105
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "OpenAI adds live video chat to ChatGPT",
-      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
-      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "date": "2026-12-18",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “OpenAI adds live video chat to ChatGPT” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
-      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
-      "source": "WIRED Business",
-      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
-      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
-      "date": "2026-12-19",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.68,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “A Kill Switch for AI Chips Is a Security Nightmare” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
-      "summary": "The EFF wants to know",
-      "source": "The Register",
-      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
-      "publishedAt": "Fri, 18 Dec 2026 16:55:00 +0000",
-      "date": "2026-12-18",
-      "region": "Europe",
-      "category": "AI",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “If Google can turn off AI Overviews for school kids, what about the rest” against primary-source evidence.",
-      "priority": 5,
-      "score": 144,
-      "reporterScore": 144,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
-      "summary": "There are only a couple of weeks left in the year and there have been more than 225,000 job losses across the tech industry. Here are the details.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-130310544.html",
-      "publishedAt": "2026-12-18",
-      "date": "2026-12-18",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, I” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Levent Alpöge apologizes for 'unusual' behavior, blames Claude and himself",
-      "summary": "Levent Alpöge, Anthropic's zany in-house mathematician, has an explanation for his recent behavior.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/ai/claude/articles/levent-alp-ge-apologizes-unusual-233922518.html",
-      "publishedAt": "2026-12-19",
-      "date": "2026-12-19",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.71,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Levent Alpöge apologizes for 'unusual' behavior, blames Claude and himse” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "CES 2027: What to expect from the biggest electronics show of the year from Samsung, Waymo, LG and more",
-      "summary": "CES 2027 kicks off right away in January. Here's what you can expect, whether you're a tech enthusiast or checking out the show for the first time.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-to-expect-from-the-biggest-electronics-show-of-the-year-from-samsung-waymo-lg-and-more-155017906.html",
-      "publishedAt": "2026-12-18",
-      "date": "2026-12-18",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.62,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "low",
-      "cgtAngle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “CES 2027: What to expect from the biggest electronics show of the year f” against primary-source evidence.",
-      "priority": 4,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -3875,6 +4015,38 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "date": "2026-12-18",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “OpenAI adds live video chat to ChatGPT” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
       "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security a",
       "source": "TechCrunch",
@@ -3903,6 +4075,38 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 95
       },
       "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea.",
+      "source": "WIRED Business",
+      "url": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "publishedAt": "Fri, 18 Dec 2026 16:00:00 +0000",
+      "date": "2026-12-19",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.68,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "high",
+      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “A Kill Switch for AI Chips Is a Security Nightmare” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "status": "confirmed_today",
       "isNewSinceLastRun": false
     },
     {
@@ -3988,6 +4192,70 @@ window.CHENCHEN_DAILY_DATA = {
       "priority": 5,
       "score": 144,
       "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "If Google can turn off AI Overviews for school kids, what about the rest of us?",
+      "summary": "The EFF wants to know",
+      "source": "The Register",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/18/if-google-can-turn-off-ai-overviews-for-school-kids-what-about-the-rest-of-us/5317788",
+      "publishedAt": "Fri, 18 Dec 2026 16:55:00 +0000",
+      "date": "2026-12-18",
+      "region": "Europe",
+      "category": "AI",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “If Google can turn off AI Overviews for school kids, what about the rest” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, Intel, Disney, Apple, Meta and others",
+      "summary": "There are only a couple of weeks left in the year and there have been more than 225,000 job losses across the tech industry. Here are the details.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/general/breaking-news/article/tech-layoffs-2026-tracking-all-the-job-losses-across-spotify-amazon-intel-disney-apple-meta-and-others-130310544.html",
+      "publishedAt": "2026-12-18",
+      "date": "2026-12-18",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “Tech layoffs 2026: Tracking all the job losses across Spotify, Amazon, I” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
       "reporterSignals": {
         "primary": false,
         "visual": false,
@@ -4099,6 +4367,70 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Levent Alpöge apologizes for 'unusual' behavior, blames Claude and himself",
+      "summary": "Levent Alpöge, Anthropic's zany in-house mathematician, has an explanation for his recent behavior.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/ai/claude/articles/levent-alp-ge-apologizes-unusual-233922518.html",
+      "publishedAt": "2026-12-19",
+      "date": "2026-12-19",
+      "region": "US",
+      "category": "AI",
+      "classificationConfidence": 0.71,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Levent Alpöge apologizes for 'unusual' behavior, blames Claude and himse” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "status": "confirmed_today",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "CES 2027: What to expect from the biggest electronics show of the year from Samsung, Waymo, LG and more",
+      "summary": "CES 2027 kicks off right away in January. Here's what you can expect, whether you're a tech enthusiast or checking out the show for the first time.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/general/breaking-news/article/ces-2027-what-to-expect-from-the-biggest-electronics-show-of-the-year-from-samsung-waymo-lg-and-more-155017906.html",
+      "publishedAt": "2026-12-18",
+      "date": "2026-12-18",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "low",
+      "cgtAngle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “CES 2027: What to expect from the biggest electronics show of the year f” against primary-source evidence.",
+      "priority": 4,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
       "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
       "source": "CNBC Technology",
@@ -4162,8 +4494,8 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-19｜V3\n生成时间：2026/12/19 09:44:42\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2345｜确认今日 25｜国际背景 23\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 25 条｜国际 12 条\n延续跟踪线索：国内 0 条｜国际 11 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-19] 谷歌发布新模型Gemini Helium 宣称部分编程成本\n   网易科技｜2026-12-19｜https://www.163.com/dy/article/LEFUGJ4K05198CJN.html\n   报道角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “谷歌发布新模型Gemini Helium 宣称部分编程成本” against primary-source evidence.\n\n2. [2026-12-19] 明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片\n   新浪科技｜2026-12-19｜https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0371902.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片” against primary-source evidence.\n\n3. [2026-12-19] 亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围\n   新浪科技｜2026-12-19｜https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkermpr0906477.shtml\n   报道角度：Use urban services, logistics, safety and regulation to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围” against primary-source evidence.\n\n4. [23:39] IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元\n   IT之家｜2026-12-19｜https://www.ithome.com/1/044/361.htm\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 ” against primary-source evidence.\n\n5. [23:20] Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人\n   IT之家｜2026-12-19｜https://www.ithome.com/1/044/356.htm\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人” against primary-source evidence.\n\n本次新增线索：\n- 谷歌发布新模型Gemini Helium 宣称部分编程成本｜网易科技｜https://www.163.com/dy/article/LEFUGJ4K05198CJN.html\n- 明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0371902.shtml\n- 亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkermpr0906477.shtml\n- IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元｜IT之家｜https://www.ithome.com/1/044/361.htm\n- Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人｜IT之家｜https://www.ithome.com/1/044/356.htm\n- Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（9 条，3 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\n3. Nvidia is making AI cloud providers police their customers’ customers, documents show｜CNBC Technology｜https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\n4. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension｜TechCrunch｜https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\n5. Anthropic wants to pace AI development. Wall Street is betting on acceleration.｜TechCrunch｜https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-19｜V3\n生成时间：2026/12/19 09:44:42\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2345｜确认今日 25｜国际背景 23\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 25 条｜国际 12 条\n延续跟踪线索：国内 0 条｜国际 11 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-19] 谷歌发布新模型Gemini Helium 宣称部分编程成本\n   网易科技｜2026-12-19｜https://www.163.com/dy/article/LEFUGJ4K05198CJN.html\n   报道角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “谷歌发布新模型Gemini Helium 宣称部分编程成本” against primary-source evidence.\n\n2. [2026-12-19] 明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片\n   新浪科技｜2026-12-19｜https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0371902.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片” against primary-source evidence.\n\n3. [2026-12-19] 亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围\n   新浪科技｜2026-12-19｜https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkermpr0906477.shtml\n   报道角度：Use urban services, logistics, safety and regulation to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围” against primary-source evidence.\n\n4. [23:39] IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元\n   IT之家｜2026-12-19｜https://www.ithome.com/1/044/361.htm\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 ” against primary-source evidence.\n\n5. [23:20] Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人\n   IT之家｜2026-12-19｜https://www.ithome.com/1/044/356.htm\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人” against primary-source evidence.\n\n本次新增线索：\n- 谷歌发布新模型Gemini Helium 宣称部分编程成本｜网易科技｜https://www.163.com/dy/article/LEFUGJ4K05198CJN.html\n- 明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0371902.shtml\n- 亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkermpr0906477.shtml\n- IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元｜IT之家｜https://www.ithome.com/1/044/361.htm\n- Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人｜IT之家｜https://www.ithome.com/1/044/356.htm\n- Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（9 条，3 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\n3. Nvidia is making AI cloud providers police their customers’ customers, documents show｜CNBC Technology｜https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\n4. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension｜TechCrunch｜https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\n5. Anthropic wants to pace AI development. Wall Street is betting on acceleration.｜TechCrunch｜https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-19｜生成时间：2026/12/19 09:44:42｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2345｜确认今日 25｜国际背景 23</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 25 条｜国际 12 条<br>延续跟踪线索：国内 0 条｜国际 11 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-19] 谷歌发布新模型Gemini Helium 宣称部分编程成本</strong>\n      <span>网易科技｜2026-12-19｜<a href=\"https://www.163.com/dy/article/LEFUGJ4K05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：214｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “谷歌发布新模型Gemini Helium 宣称部分编程成本” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-19] 明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片</strong>\n      <span>新浪科技｜2026-12-19｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0371902.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-19] 亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围</strong>\n      <span>新浪科技｜2026-12-19｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkermpr0906477.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：197｜需核验来源</span>\n      <p>报道角度：Use urban services, logistics, safety and regulation to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [23:39] IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元</strong>\n      <span>IT之家｜2026-12-19｜<a href=\"https://www.ithome.com/1/044/361.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 ” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [23:20] Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人</strong>\n      <span>IT之家｜2026-12-19｜<a href=\"https://www.ithome.com/1/044/356.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. View All News and Updates</strong>\n      <span>时间：2026-12-17｜来源：NIST AI｜<a href=\"https://www.nist.gov/news-events/news-updates/topic/2753736\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use standards, implementation and international rule-setting to compare Chinese and international governance choices and identify points of cooperation or friction. For this item, test the claim behind “View All News and Updates” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense</strong>\n      <span>时间：Fri, 18 Dec 2026 16:23:46 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic offers scientists $100 million to find out whether its AI is t” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Nvidia is making AI cloud providers police their customers’ customers, documents show</strong>\n      <span>时间：Fri, 18 Dec 2026 13:49:13 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Nvidia is making AI cloud providers police their customers’ customers, d” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</strong>\n      <span>时间：Fri, 18 Dec 2026 22:19:44 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “EFF calls on Google to let everyone turn off AI in Search, launches an A” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Anthropic wants to pace AI development. Wall Street is betting on acceleration.</strong>\n      <span>时间：Fri, 18 Dec 2026 20:48:26 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic wants to pace AI development. Wall Street is betting on accele” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/19 09:44:42\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 25 条｜国际 12 条\n延续跟踪线索：国内 0 条｜国际 11 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-19] 谷歌发布新模型Gemini Helium 宣称部分编程成本\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LEFUGJ4K05198CJN.html\n   角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “谷歌发布新模型Gemini Helium 宣称部分编程成本” against primary-source evidence.\n\n2. [2026-12-19] 明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0371902.shtml\n   角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片” against primary-source evidence.\n\n3. [2026-12-19] 亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkermpr0906477.shtml\n   角度：Use urban services, logistics, safety and regulation to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围” against primary-source evidence.\n\n4. [23:39] IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元\n   来源：IT之家\n   链接：https://www.ithome.com/1/044/361.htm\n   角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 ” against primary-source evidence.\n\n5. [23:20] Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人\n   来源：IT之家\n   链接：https://www.ithome.com/1/044/356.htm\n   角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人” against primary-source evidence.\n\n本次新增线索：\n- 谷歌发布新模型Gemini Helium 宣称部分编程成本｜网易科技｜https://www.163.com/dy/article/LEFUGJ4K05198CJN.html\n- 明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0371902.shtml\n- 亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkermpr0906477.shtml\n- IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元｜IT之家｜https://www.ithome.com/1/044/361.htm\n- Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人｜IT之家｜https://www.ithome.com/1/044/356.htm\n- Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（9 条，3 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\n3. Nvidia is making AI cloud providers police their customers’ customers, documents show｜CNBC Technology｜https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\n4. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension｜TechCrunch｜https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\n5. Anthropic wants to pace AI development. Wall Street is betting on acceleration.｜TechCrunch｜https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-19｜V3\n生成时间：2026/12/19 09:59:10\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2282｜确认今日 29｜国际背景 23\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 6 条｜国际 0 条\n延续跟踪线索：国内 23 条｜国际 23 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-19] 谷歌发布新模型Gemini Helium 宣称部分编程成本\n   网易科技｜2026-12-19｜https://www.163.com/dy/article/LEFUGJ4K05198CJN.html\n   报道角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “谷歌发布新模型Gemini Helium 宣称部分编程成本” against primary-source evidence.\n\n2. [2026-12-19] 明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片\n   新浪科技｜2026-12-19｜https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0371902.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片” against primary-source evidence.\n\n3. [2026-12-19] AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”\n   新浪科技｜2026-12-19｜https://finance.sina.com.cn/tech/discovery/2026-12-19/doc-inkerrww2131747.shtml\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”” against primary-source evidence.\n\n4. [2026-12-19] 父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”\n   新浪科技｜2026-12-19｜https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrvu0257907.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”” against primary-source evidence.\n\n5. [23:39] IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元\n   IT之家｜2026-12-19｜https://www.ithome.com/1/044/361.htm\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 ” against primary-source evidence.\n\n本次新增线索：\n- AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-19/doc-inkerrww2131747.shtml\n- 父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrvu0257907.shtml\n- Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrww2134035.shtml\n- Anthropic扩大Claude AI研究安全防护 将限制下一代Opus模型参与大模型预训练研究｜网易科技｜https://www.163.com/dy/article/LEGK890705198CJN.html\n- A 卡用户先别急着更新：AMD 26.12.1 显卡驱动曝 Bug，刷视频卡成 PPT、画面还鬼畜循环｜IT之家｜https://www.ithome.com/1/044/365.htm\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（11 条，3 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\n3. Nvidia is making AI cloud providers police their customers’ customers, documents show｜CNBC Technology｜https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\n4. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension｜TechCrunch｜https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\n5. Anthropic wants to pace AI development. Wall Street is betting on acceleration.｜TechCrunch｜https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-19｜V3\n生成时间：2026/12/19 09:59:10\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2282｜确认今日 29｜国际背景 23\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 6 条｜国际 0 条\n延续跟踪线索：国内 23 条｜国际 23 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-19] 谷歌发布新模型Gemini Helium 宣称部分编程成本\n   网易科技｜2026-12-19｜https://www.163.com/dy/article/LEFUGJ4K05198CJN.html\n   报道角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “谷歌发布新模型Gemini Helium 宣称部分编程成本” against primary-source evidence.\n\n2. [2026-12-19] 明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片\n   新浪科技｜2026-12-19｜https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0371902.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片” against primary-source evidence.\n\n3. [2026-12-19] AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”\n   新浪科技｜2026-12-19｜https://finance.sina.com.cn/tech/discovery/2026-12-19/doc-inkerrww2131747.shtml\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”” against primary-source evidence.\n\n4. [2026-12-19] 父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”\n   新浪科技｜2026-12-19｜https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrvu0257907.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”” against primary-source evidence.\n\n5. [23:39] IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元\n   IT之家｜2026-12-19｜https://www.ithome.com/1/044/361.htm\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 ” against primary-source evidence.\n\n本次新增线索：\n- AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-19/doc-inkerrww2131747.shtml\n- 父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrvu0257907.shtml\n- Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrww2134035.shtml\n- Anthropic扩大Claude AI研究安全防护 将限制下一代Opus模型参与大模型预训练研究｜网易科技｜https://www.163.com/dy/article/LEGK890705198CJN.html\n- A 卡用户先别急着更新：AMD 26.12.1 显卡驱动曝 Bug，刷视频卡成 PPT、画面还鬼畜循环｜IT之家｜https://www.ithome.com/1/044/365.htm\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（11 条，3 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\n3. Nvidia is making AI cloud providers police their customers’ customers, documents show｜CNBC Technology｜https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\n4. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension｜TechCrunch｜https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\n5. Anthropic wants to pace AI development. Wall Street is betting on acceleration.｜TechCrunch｜https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-19｜生成时间：2026/12/19 09:59:10｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2282｜确认今日 29｜国际背景 23</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 6 条｜国际 0 条<br>延续跟踪线索：国内 23 条｜国际 23 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-19] 谷歌发布新模型Gemini Helium 宣称部分编程成本</strong>\n      <span>网易科技｜2026-12-19｜<a href=\"https://www.163.com/dy/article/LEFUGJ4K05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：214｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “谷歌发布新模型Gemini Helium 宣称部分编程成本” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-19] 明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片</strong>\n      <span>新浪科技｜2026-12-19｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0371902.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-19] AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”</strong>\n      <span>新浪科技｜2026-12-19｜<a href=\"https://finance.sina.com.cn/tech/discovery/2026-12-19/doc-inkerrww2131747.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-19] 父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”</strong>\n      <span>新浪科技｜2026-12-19｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrvu0257907.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [23:39] IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元</strong>\n      <span>IT之家｜2026-12-19｜<a href=\"https://www.ithome.com/1/044/361.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 ” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. View All News and Updates</strong>\n      <span>时间：2026-12-17｜来源：NIST AI｜<a href=\"https://www.nist.gov/news-events/news-updates/topic/2753736\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use standards, implementation and international rule-setting to compare Chinese and international governance choices and identify points of cooperation or friction. For this item, test the claim behind “View All News and Updates” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense</strong>\n      <span>时间：Fri, 18 Dec 2026 16:23:46 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic offers scientists $100 million to find out whether its AI is t” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Nvidia is making AI cloud providers police their customers’ customers, documents show</strong>\n      <span>时间：Fri, 18 Dec 2026 13:49:13 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Nvidia is making AI cloud providers police their customers’ customers, d” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</strong>\n      <span>时间：Fri, 18 Dec 2026 22:19:44 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “EFF calls on Google to let everyone turn off AI in Search, launches an A” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Anthropic wants to pace AI development. Wall Street is betting on acceleration.</strong>\n      <span>时间：Fri, 18 Dec 2026 20:48:26 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic wants to pace AI development. Wall Street is betting on accele” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/19 09:59:10\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 6 条｜国际 0 条\n延续跟踪线索：国内 23 条｜国际 23 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-19] 谷歌发布新模型Gemini Helium 宣称部分编程成本\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LEFUGJ4K05198CJN.html\n   角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “谷歌发布新模型Gemini Helium 宣称部分编程成本” against primary-source evidence.\n\n2. [2026-12-19] 明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0371902.shtml\n   角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片” against primary-source evidence.\n\n3. [2026-12-19] AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/discovery/2026-12-19/doc-inkerrww2131747.shtml\n   角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”” against primary-source evidence.\n\n4. [2026-12-19] 父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrvu0257907.shtml\n   角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”” against primary-source evidence.\n\n5. [23:39] IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 2 万亿美元\n   来源：IT之家\n   链接：https://www.ithome.com/1/044/361.htm\n   角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “IT早报 1219：123 云盘免费用户基础服务保留；中汽摩联称 ChinaGT 上海站保安每天 60 元工资不实；Anthropic 市值破 ” against primary-source evidence.\n\n本次新增线索：\n- AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-19/doc-inkerrww2131747.shtml\n- 父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrvu0257907.shtml\n- Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrww2134035.shtml\n- Anthropic扩大Claude AI研究安全防护 将限制下一代Opus模型参与大模型预训练研究｜网易科技｜https://www.163.com/dy/article/LEGK890705198CJN.html\n- A 卡用户先别急着更新：AMD 26.12.1 显卡驱动曝 Bug，刷视频卡成 PPT、画面还鬼畜循环｜IT之家｜https://www.ithome.com/1/044/365.htm\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（11 条，3 个来源）\n- 芯片/半导体：\n- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\n3. Nvidia is making AI cloud providers police their customers’ customers, documents show｜CNBC Technology｜https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\n4. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension｜TechCrunch｜https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\n5. Anthropic wants to pace AI development. Wall Street is betting on acceleration.｜TechCrunch｜https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
