@@ -3,52 +3,52 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/19 10:19:22
+生成时间：2026/12/19 19:00:35
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 6 条｜国际 0 条
-延续跟踪线索：国内 26 条｜国际 23 条
+新增核心线索：国内 40 条｜国际 0 条
+延续跟踪线索：国内 11 条｜国际 21 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
-1. [2026-12-19] 谷歌发布新模型Gemini Helium 宣称部分编程成本
-   来源：网易科技
-   链接：https://www.163.com/dy/article/LEFUGJ4K05198CJN.html
-   角度：Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “谷歌发布新模型Gemini Helium 宣称部分编程成本” against primary-source evidence.
-
-2. [2026-12-19] Anthropic将暂停下一代Opus大模型预训练工作
+1. [2026-12-19] 尊界V800刹车踏板支架断裂调查结果发布后，懂车帝测试负责人发声
    来源：新浪科技
-   链接：https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerrvq5498430.shtml
-   角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic将暂停下一代Opus大模型预训练工作” against primary-source evidence.
+   链接：https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0794976.shtml
+   角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “尊界V800刹车踏板支架断裂调查结果发布后，懂车帝测试负责人发声” against primary-source evidence.
 
-3. [2026-12-19] 明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片
+2. [2026-12-19] 大润发Super三城新店同步开业
    来源：新浪科技
-   链接：https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkermpw0371902.shtml
-   角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “明年5000万部新手机要用上二手内存！为压住涨价 厂商盯上拆机旧芯片” against primary-source evidence.
+   链接：https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerwcn5480128.shtml
+   角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “大润发Super三城新店同步开业” against primary-source evidence.
 
-4. [2026-12-19] AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”
+3. [2026-12-19] 台积电罗镇球：全力支持先进车规级芯片先进工艺及产能，助力地平线产品顺利量产交付
    来源：新浪科技
-   链接：https://finance.sina.com.cn/tech/discovery/2026-12-19/doc-inkerrww2131747.shtml
-   角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI抛出270条生物学猜想，但生命科学还未迎来“数学时刻”” against primary-source evidence.
+   链接：https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0282882.shtml
+   角度：Assess the robotics value chain through production scale and real industrial adoption, including components, cost, reliability and export potential. For this item, test the claim behind “台积电罗镇球：全力支持先进车规级芯片先进工艺及产能，助力地平线产品顺利量产交付” against primary-source evidence.
 
-5. [2026-12-19] 父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”
+4. [2026-12-19] 北京人形熊友军谈大模型冲击：不用焦虑被通吃，具身公司要做差异化
    来源：新浪科技
-   链接：https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkerrvu0257907.shtml
-   角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “父女联手打响声誉保卫战：黄仁勋女儿现身英伟达 GTC 大会，宣告“黄氏家族回来了”” against primary-source evidence.
+   链接：https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0794638.shtml
+   角度：Turn the item into a reporting test of model capability, access and ecosystem effects: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “北京人形熊友军谈大模型冲击：不用焦虑被通吃，具身公司要做差异化” against primary-source evidence.
+
+5. [2026-12-19] 熊友军回应具身寒冬论：不是寒冬，是投资人变理性了
+   来源：新浪科技
+   链接：https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0791579.shtml
+   角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “熊友军回应具身寒冬论：不是寒冬，是投资人变理性了” against primary-source evidence.
 
 本次新增线索：
-- Anthropic将暂停下一代Opus大模型预训练工作｜新浪科技｜https://finance.sina.com.cn/stock/usstock/c/2026-12-19/doc-inkerrvq5498430.shtml
-- 小马智行：与Verne扩大全无人Robotaxi载客范围，明年计划扩展超400公里道路｜新浪科技｜https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvp0862184.shtml
-- Anthropic扩大Claude AI研究安全防护，将限制下｜网易科技｜https://www.163.com/dy/article/LEGKR1EE0534A4SC.html
-- Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11｜IT之家｜https://www.ithome.com/1/044/391.htm
-- 江淮召回超2.5万辆尊界汽车：含尊界S800、尊界V800、尊界V680｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-19/doc-inkerrvq5505202.shtml
+- 尊界V800刹车踏板支架断裂调查结果发布后，懂车帝测试负责人发声｜新浪科技｜https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0794976.shtml
+- 大润发Super三城新店同步开业｜新浪科技｜https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerwcn5480128.shtml
+- 台积电罗镇球：全力支持先进车规级芯片先进工艺及产能，助力地平线产品顺利量产交付｜新浪科技｜https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0282882.shtml
+- 北京人形熊友军谈大模型冲击：不用焦虑被通吃，具身公司要做差异化｜新浪科技｜https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0794638.shtml
+- 熊友军回应具身寒冬论：不是寒冬，是投资人变理性了｜新浪科技｜https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0791579.shtml
 
 今日热点方向：
-- AI 应用：AI 应用与智能体（12 条，3 个来源）
-- 芯片/半导体：
-- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）
+- AI 应用：AI 应用与智能体（16 条，3 个来源）
+- 芯片/半导体：半导体供应链（2 条，2 个来源）
+- 机器人/具身智能：人形机器人与具身智能（8 条，3 个来源）
 - 新能源车/智能驾驶：新能源车动态（4 条，2 个来源）
 - 太空与低空经济：太空与低空动态（1 条，1 个来源）
 - 科学前沿：科学前沿动态（1 条，1 个来源）
