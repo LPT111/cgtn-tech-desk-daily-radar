@@ -1,50 +1,50 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/19 19:00:35
+生成时间：2026/12/19 19:36:58
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 40 条｜国际 0 条
-延续跟踪线索：国内 11 条｜国际 21 条
+新增核心线索：国内 3 条｜国际 2 条
+延续跟踪线索：国内 48 条｜国际 18 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
-1. [2026-12-19] 尊界V800刹车踏板支架断裂调查结果发布后，懂车帝测试负责人发声
+1. [05:21] OpenAI AI 安全部门大洗牌：高管与研究员闹翻，首席研究官亲自接管
+   来源：IT之家
+   链接：https://www.ithome.com/1/044/483.htm
+   角度：Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “OpenAI AI 安全部门大洗牌：高管与研究员闹翻，首席研究官亲自接管” against primary-source evidence.
+
+2. [2026-12-19] 尊界V800刹车踏板支架断裂调查结果发布后，懂车帝测试负责人发声
    来源：新浪科技
    链接：https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0794976.shtml
    角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “尊界V800刹车踏板支架断裂调查结果发布后，懂车帝测试负责人发声” against primary-source evidence.
 
-2. [2026-12-19] 大润发Super三城新店同步开业
+3. [2026-12-19] 大润发Super三城新店同步开业
    来源：新浪科技
    链接：https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerwcn5480128.shtml
    角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “大润发Super三城新店同步开业” against primary-source evidence.
 
-3. [2026-12-19] 台积电罗镇球：全力支持先进车规级芯片先进工艺及产能，助力地平线产品顺利量产交付
+4. [2026-12-19] 台积电罗镇球：全力支持先进车规级芯片先进工艺及产能，助力地平线产品顺利量产交付
    来源：新浪科技
    链接：https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0282882.shtml
    角度：Assess the robotics value chain through production scale and real industrial adoption, including components, cost, reliability and export potential. For this item, test the claim behind “台积电罗镇球：全力支持先进车规级芯片先进工艺及产能，助力地平线产品顺利量产交付” against primary-source evidence.
 
-4. [2026-12-19] 北京人形熊友军谈大模型冲击：不用焦虑被通吃，具身公司要做差异化
+5. [2026-12-19] 北京人形熊友军谈大模型冲击：不用焦虑被通吃，具身公司要做差异化
    来源：新浪科技
    链接：https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0794638.shtml
    角度：Turn the item into a reporting test of model capability, access and ecosystem effects: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “北京人形熊友军谈大模型冲击：不用焦虑被通吃，具身公司要做差异化” against primary-source evidence.
 
-5. [2026-12-19] 熊友军回应具身寒冬论：不是寒冬，是投资人变理性了
-   来源：新浪科技
-   链接：https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0791579.shtml
-   角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “熊友军回应具身寒冬论：不是寒冬，是投资人变理性了” against primary-source evidence.
-
 本次新增线索：
-- 尊界V800刹车踏板支架断裂调查结果发布后，懂车帝测试负责人发声｜新浪科技｜https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0794976.shtml
-- 大润发Super三城新店同步开业｜新浪科技｜https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerwcn5480128.shtml
-- 台积电罗镇球：全力支持先进车规级芯片先进工艺及产能，助力地平线产品顺利量产交付｜新浪科技｜https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkerrvu0282882.shtml
-- 北京人形熊友军谈大模型冲击：不用焦虑被通吃，具身公司要做差异化｜新浪科技｜https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0794638.shtml
-- 熊友军回应具身寒冬论：不是寒冬，是投资人变理性了｜新浪科技｜https://finance.sina.com.cn/tech/shenji/2026-12-19/doc-inkesami0791579.shtml
+- OpenAI AI 安全部门大洗牌：高管与研究员闹翻，首席研究官亲自接管｜IT之家｜https://www.ithome.com/1/044/483.htm
+- 摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-19/doc-inkespas9510540.shtml
+- 对外收紧、对内放行？Anthropic大幅更新模型安全限制｜网易科技｜https://www.163.com/dy/article/LEHKOBAQ05198CJN.html
+- More than $200 million in stolen Nvidia chips recovered in California｜Yahoo News Technology｜https://tech.yahoo.com/ai/breaking-news/article/more-than-200-million-in-stolen-nvidia-chips-recovered-in-california-160434429.html
+- Google Flow is bringing the director’s chair to AI filmmaking｜Yahoo News Technology｜https://tech.yahoo.com/ai/gemini/articles/google-flow-bringing-director-chair-105329724.html
 
 今日热点方向：
-- AI 应用：AI 应用与智能体（16 条，3 个来源）
+- AI 应用：AI 应用与智能体（17 条，3 个来源）
 - 芯片/半导体：半导体供应链（2 条，2 个来源）
 - 机器人/具身智能：人形机器人与具身智能（8 条，3 个来源）
 - 新能源车/智能驾驶：新能源车动态（4 条，2 个来源）
@@ -53,10 +53,10 @@ ChenChen 今日 Briefing｜V3
 
 国际科技背景：
 1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736
-2. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779
-3. Nvidia is making AI cloud providers police their customers’ customers, documents show｜CNBC Technology｜https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html
-4. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension｜TechCrunch｜https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
-5. Anthropic wants to pace AI development. Wall Street is betting on acceleration.｜TechCrunch｜https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+2. Nvidia is making AI cloud providers police their customers’ customers, documents show｜CNBC Technology｜https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html
+3. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension｜TechCrunch｜https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/
+4. Anthropic wants to pace AI development. Wall Street is betting on acceleration.｜TechCrunch｜https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/
+5. Google launches Gemini Helium AI model that can cut coding costs｜CNBC Technology｜https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html
 
 发稿前核验提示：
 官方来源、企业回应、数据口径、国际背景、可视化素材。
