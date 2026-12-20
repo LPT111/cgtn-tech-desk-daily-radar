@@ -1,32 +1,17 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-12-20T01:49:05.766Z",
+  "generatedAt": "2026-12-20T01:59:48.235Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-20",
   "changeSummary": {
-    "domesticNew": 4,
+    "domesticNew": 1,
     "globalNew": 0,
-    "domesticContinued": 19,
+    "domesticContinued": 23,
     "globalContinued": 18,
     "topNewDomestic": [
       {
-        "title": "岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型",
-        "source": "IT之家",
-        "url": "https://www.ithome.com/1/044/668.htm"
-      },
-      {
-        "title": "美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LEJ5TH6S05198CJN.html"
-      },
-      {
-        "title": "机构：中国AI核心产业规模将达2.1万亿元",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LEJ5V3VL05198CJN.html"
-      },
-      {
-        "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
-        "source": "IT之家",
-        "url": "https://www.ithome.com/1/044/664.htm"
+        "title": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
+        "source": "新浪科技",
+        "url": "https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuwe3733536.shtml"
       }
     ],
     "topNewGlobal": [],
@@ -36,7 +21,7 @@ window.CHENCHEN_DAILY_DATA = {
     "classificationValidationRate": 100,
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
-    "domesticRejected": 877,
+    "domesticRejected": 876,
     "globalRejected": 821,
     "targets": {
       "classificationValidationRate": ">90%",
@@ -51,12 +36,22 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 31,
+  "successSources": 28,
   "failedSources": [
     {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
+    },
+    {
+      "name": "工信部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "工信部-政策文件",
+      "error": "fetch failed",
+      "optional": false
     },
     {
       "name": "科技部-国际合作",
@@ -67,6 +62,11 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "国家网信办-政策",
       "error": "404 Not Found",
       "optional": true
+    },
+    {
+      "name": "市场监管总局",
+      "error": "fetch failed",
+      "optional": false
     },
     {
       "name": "国务院政策文件",
@@ -81,6 +81,16 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
+      "name": "工信部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "工信部-政策文件",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
       "name": "科技部-国际合作",
       "error": "404 ",
       "optional": true
@@ -89,6 +99,11 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "国家网信办-政策",
       "error": "404 Not Found",
       "optional": true
+    },
+    {
+      "name": "市场监管总局",
+      "error": "fetch failed",
+      "optional": false
     },
     {
       "name": "国务院政策文件",
@@ -263,14 +278,16 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -313,8 +330,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "市场监管总局",
       "tier": "official",
-      "parsed": 61,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -347,13 +365,13 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": false
     }
   ],
-  "itemsSeen": 1510,
+  "itemsSeen": 1449,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 239,
-  "itemsAfterDedupe": 168,
-  "todayItemsSeen": 23,
+  "itemsAfterRelevantFilter": 231,
+  "itemsAfterDedupe": 166,
+  "todayItemsSeen": 24,
   "suspectedItemsSeen": 12,
-  "skippedNonToday": 132,
+  "skippedNonToday": 128,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
@@ -521,14 +539,16 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": false,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -571,8 +591,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "市场监管总局",
       "tier": "official",
-      "parsed": 61,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -766,6 +787,16 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
+      "name": "工信部",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "工信部-政策文件",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
       "name": "科技部-国际合作",
       "error": "404 ",
       "optional": true
@@ -774,6 +805,11 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "国家网信办-政策",
       "error": "404 Not Found",
       "optional": true
+    },
+    {
+      "name": "市场监管总局",
+      "error": "fetch failed",
+      "optional": false
     },
     {
       "name": "国务院政策文件",
@@ -816,19 +852,19 @@ window.CHENCHEN_DAILY_DATA = {
   "topics": [
     {
       "topic": "AI 应用与智能体",
-      "count": 8,
+      "count": 9,
       "sourceCount": 3,
       "sources": [
+        "新浪科技",
         "IT之家",
-        "网易科技",
-        "新浪科技"
+        "网易科技"
       ],
       "items": [
+        "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
         "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
-        "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
         "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
         "美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元",
-        "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整"
+        "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置"
       ]
     },
     {
@@ -837,15 +873,15 @@ window.CHENCHEN_DAILY_DATA = {
       "sourceCount": 3,
       "sources": [
         "新浪科技",
-        "网易科技",
-        "IT之家"
+        "IT之家",
+        "网易科技"
       ],
       "items": [
         "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
-        "美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二",
         "AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾",
-        "机构：中国AI核心产业规模将达2.1万亿元",
-        "“反AI”在美国高校中渐成时髦 领英联合创始人直言大错特错"
+        "美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二",
+        "“反AI”在美国高校中渐成时髦 领英联合创始人直言大错特错",
+        "机构：中国AI核心产业规模将达2.1万亿元"
       ]
     },
     {
@@ -853,13 +889,13 @@ window.CHENCHEN_DAILY_DATA = {
       "count": 4,
       "sourceCount": 3,
       "sources": [
-        "IT之家",
         "新浪科技",
+        "IT之家",
         "网易科技"
       ],
       "items": [
-        "岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型",
         "不只是超级工厂：特斯拉在得州的250亿美元版图",
+        "岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型",
         "特斯拉美国警告超充站插队车主，多次违规或被限制使用繁忙站点",
         "比亚迪李云飞：Ti7将于明年2月中旬在澳洲上市"
       ]
@@ -991,41 +1027,41 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型",
-      "summary": "岚图汽车昨日正式发布了全球发展战略，宣布其已进入全球 60 多个国家和地区，并建成 300 多个海外销售及服务网点。根据规划，到 2030 年，岚图汽车将布局六大洲，进入 100 多个国家和地区，建立 500 个海外销售及服务网点，面向全球推出 10 余款新车型。同时，面向 2030 年，岚图将推出 6 款原生右舵车型",
-      "source": "IT之家",
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI",
+      "summary": "当地时间12月19日，马斯克在社交平台X发文解释旗下AI智能体Grok Bot设使用额度限制的原因，称运营需遵循收入至少覆盖成本，或用户允许Grok使用相关数据训练的原则，此前11月他就曾表示该服务成本远高于收入难以为继。Grok Bot可自主执行复杂任务，目前X的Premium、Super、Ultra三档订阅均包含该",
+      "source": "新浪科技",
       "sources": [
-        "IT之家"
+        "新浪科技"
       ],
-      "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/044/668.htm",
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuwe3733536.shtml",
       "sourceUrls": [
-        "https://www.ithome.com/1/044/668.htm"
+        "https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuwe3733536.shtml"
       ],
-      "publishedAt": "Sun, 20 Dec 2026 01:24:19 GMT",
+      "publishedAt": "2026-12-20",
       "date": "2026-12-20",
-      "category": "新能源车",
-      "classificationConfidence": 0.99,
+      "category": "AI",
+      "classificationConfidence": 0.86,
       "classificationEvidence": [
         "title",
         "summary",
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
       "priority": 5,
-      "score": 158,
-      "reporterScore": 174,
+      "score": 163,
+      "reporterScore": 171,
       "scoreBreakdown": {
-        "hardTech": 85,
+        "hardTech": 95,
         "today": 18,
-        "sourceAuthority": 8,
+        "sourceAuthority": 12,
         "multiSource": 22,
         "cgtFocus": 0,
         "visual": 0,
-        "international": 9,
+        "international": 0,
         "policy": 0,
         "sourceWeight": 8,
         "primarySource": 0,
@@ -1037,92 +1073,24 @@ window.CHENCHEN_DAILY_DATA = {
       "reporterSignals": {
         "primary": false,
         "visual": false,
-        "international": true,
+        "international": false,
         "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 120
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "video",
-      "angle": "Use overseas markets and global competition to connect the product news with China’s mobility supply chain, competition and international expansion. For this item, test the claim behind “岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "新能源车动态",
-      "rawText": "岚图汽车昨日正式发布了全球发展战略，宣布其已进入全球 60 多个国家和地区，并建成 300 多个海外销售及服务网点。根据规划，到 2030 年，岚图汽车将布局六大洲，进入 100 多个国家和地区，建立 500 个海外销售及服务网点，面向全球推出 10 余款新车型。同时，面向 2030 年，岚图将推出 6 款原生右舵车型。",
-      "relatedTitles": [
-        "岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型"
-      ],
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二",
-      "summary": "美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二,渗透率,总支出,chatgpt",
-      "source": "网易科技",
-      "sources": [
-        "网易科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LEJ5TH6S05198CJN.html",
-      "sourceUrls": [
-        "https://www.163.com/dy/article/LEJ5TH6S05198CJN.html"
-      ],
-      "publishedAt": "2026-12-20",
-      "date": "2026-12-20",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 164,
-      "reporterScore": 172,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": false,
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 95,
         "reporterScore": 120
       },
       "isPrimarySource": false,
-      "hasInterviewValue": false,
+      "hasInterviewValue": true,
       "hasVisualValue": false,
-      "hasInternationalValue": true,
+      "hasInternationalValue": false,
       "format": "package",
-      "angle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二” against primary-source evidence.",
+      "angle": "Ask whether this changes China’s AI competitiveness through deployment evidence and productivity gains, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "AI动态",
-      "rawText": "美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二,渗透率,总支出,chatgpt",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "当地时间12月19日，马斯克在社交平台X发文解释旗下AI智能体Grok Bot设使用额度限制的原因，称运营需遵循收入至少覆盖成本，或用户允许Grok使用相关数据训练的原则，此前11月他就曾表示该服务成本远高于收入难以为继。Grok Bot可自主执行复杂任务，目前X的Premium、Super、Ultra三档订阅均包含该服务，月费分别为30美元、100美元、200美元，它与Grok、Grok Build共享周度额度，耗尽后可额外付费购买。此次马斯克未透露具体额度调整方案等细节。(AI生成)",
       "relatedTitles": [
-        "美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二"
+        "马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI"
       ],
       "isNewSinceLastRun": true
     },
@@ -1331,142 +1299,6 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "机构：中国AI核心产业规模将达2.1万亿元",
-      "summary": "机构：中国AI核心产业规模将达2.1万亿元,人工智能,赛迪顾问,先进制造业,中国ai核心产业规模",
-      "source": "网易科技",
-      "sources": [
-        "网易科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LEJ5V3VL05198CJN.html",
-      "sourceUrls": [
-        "https://www.163.com/dy/article/LEJ5V3VL05198CJN.html"
-      ],
-      "publishedAt": "2026-12-20",
-      "date": "2026-12-20",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 167,
-      "reporterScore": 167,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “机构：中国AI核心产业规模将达2.1万亿元” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "AI动态",
-      "rawText": "机构：中国AI核心产业规模将达2.1万亿元,人工智能,赛迪顾问,先进制造业,中国ai核心产业规模",
-      "relatedTitles": [
-        "机构：中国AI核心产业规模将达2.1万亿元"
-      ],
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
-      "summary": "Perplexity 推出面向 Mac 的 AI 编程智能体，支持从 OpenAI Codex 等迁移配置，还新增内置浏览器、文件夹权限控制等功能，需订阅含 Computer 权限的套餐。#Perplexity Mac 新功能#",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/044/664.htm",
-      "sourceUrls": [
-        "https://www.ithome.com/1/044/664.htm"
-      ],
-      "publishedAt": "Sun, 20 Dec 2026 01:06:51 GMT",
-      "date": "2026-12-20",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 159,
-      "reporterScore": 167,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 8,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 120
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "Perplexity 推出面向 Mac 的 AI 编程智能体，支持从 OpenAI Codex 等迁移配置，还新增内置浏览器、文件夹权限控制等功能，需订阅含 Computer 权限的套餐。#Perplexity Mac 新功能#",
-      "relatedTitles": [
-        "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置"
-      ],
-      "isNewSinceLastRun": true
-    },
-    {
       "id": "aHR0cHM6Ly9maW5hbmNl",
       "title": "不只是超级工厂：特斯拉在得州的250亿美元版图",
       "summary": "得克萨斯是特斯拉美国大本营，2020年7月宣布建设得州超级工厂后，特斯拉将全球总部迁至奥斯汀、迁册至得州，累计在该州投资约250亿美元，已向3056家得州供应商支付240亿美元，缴纳各类税款13亿美元。目前特斯拉在得州雇超2.5万名员工，2026年工资总额24亿美元，带动大量承包商就业，每1个特斯拉制造岗位额外催生1至",
@@ -1531,6 +1363,142 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "得克萨斯是特斯拉美国大本营，2020年7月宣布建设得州超级工厂后，特斯拉将全球总部迁至奥斯汀、迁册至得州，累计在该州投资约250亿美元，已向3056家得州供应商支付240亿美元，缴纳各类税款13亿美元。目前特斯拉在得州雇超2.5万名员工，2026年工资总额24亿美元，带动大量承包商就业，每1个特斯拉制造岗位额外催生1至3个非特斯拉岗位。其在得州布局多类生产、服务设施，捐出超5500万美元慈善款，2026年还推进多个总投资超百亿美元的扩张项目。(AI生成)",
       "relatedTitles": [
         "不只是超级工厂：特斯拉在得州的250亿美元版图"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型",
+      "summary": "岚图汽车昨日正式发布了全球发展战略，宣布其已进入全球 60 多个国家和地区，并建成 300 多个海外销售及服务网点。根据规划，到 2030 年，岚图汽车将布局六大洲，进入 100 多个国家和地区，建立 500 个海外销售及服务网点，面向全球推出 10 余款新车型。同时，面向 2030 年，岚图将推出 6 款原生右舵车型",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/044/668.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/044/668.htm"
+      ],
+      "publishedAt": "Sun, 20 Dec 2026 01:24:19 GMT",
+      "date": "2026-12-20",
+      "category": "新能源车",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "priority": 5,
+      "score": 158,
+      "reporterScore": 174,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 120
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "video",
+      "angle": "Use overseas markets and global competition to connect the product news with China’s mobility supply chain, competition and international expansion. For this item, test the claim behind “岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "新能源车动态",
+      "rawText": "岚图汽车昨日正式发布了全球发展战略，宣布其已进入全球 60 多个国家和地区，并建成 300 多个海外销售及服务网点。根据规划，到 2030 年，岚图汽车将布局六大洲，进入 100 多个国家和地区，建立 500 个海外销售及服务网点，面向全球推出 10 余款新车型。同时，面向 2030 年，岚图将推出 6 款原生右舵车型。",
+      "relatedTitles": [
+        "岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二",
+      "summary": "美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二,渗透率,总支出,chatgpt",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LEJ5TH6S05198CJN.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LEJ5TH6S05198CJN.html"
+      ],
+      "publishedAt": "2026-12-20",
+      "date": "2026-12-20",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 164,
+      "reporterScore": 172,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 120
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "package",
+      "angle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI动态",
+      "rawText": "美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二,渗透率,总支出,chatgpt",
+      "relatedTitles": [
+        "美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二"
       ],
       "isNewSinceLastRun": false
     },
@@ -1807,6 +1775,142 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "机构：中国AI核心产业规模将达2.1万亿元",
+      "summary": "机构：中国AI核心产业规模将达2.1万亿元,人工智能,赛迪顾问,先进制造业,中国ai核心产业规模",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LEJ5V3VL05198CJN.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LEJ5V3VL05198CJN.html"
+      ],
+      "publishedAt": "2026-12-20",
+      "date": "2026-12-20",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 167,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “机构：中国AI核心产业规模将达2.1万亿元” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI动态",
+      "rawText": "机构：中国AI核心产业规模将达2.1万亿元,人工智能,赛迪顾问,先进制造业,中国ai核心产业规模",
+      "relatedTitles": [
+        "机构：中国AI核心产业规模将达2.1万亿元"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
+      "summary": "Perplexity 推出面向 Mac 的 AI 编程智能体，支持从 OpenAI Codex 等迁移配置，还新增内置浏览器、文件夹权限控制等功能，需订阅含 Computer 权限的套餐。#Perplexity Mac 新功能#",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/044/664.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/044/664.htm"
+      ],
+      "publishedAt": "Sun, 20 Dec 2026 01:06:51 GMT",
+      "date": "2026-12-20",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 159,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 120
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "Perplexity 推出面向 Mac 的 AI 编程智能体，支持从 OpenAI Codex 等迁移配置，还新增内置浏览器、文件夹权限控制等功能，需订阅含 Computer 权限的套餐。#Perplexity Mac 新功能#",
+      "relatedTitles": [
+        "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
       "id": "aHR0cHM6Ly9maW5hbmNl",
       "title": "特斯拉美国警告超充站插队车主，多次违规或被限制使用繁忙站点",
       "summary": "特斯拉近期开始对繁忙超级充电站的插队车主发警告，屡次违规者或被限制使用该类站点，目前暂未公布具体处罚细则，且系统暂无法从技术层面阻止抢占充电桩行为。该品牌今年5月于美国推出超级充电站虚拟排队功能，最初在5座高使用率站点上线，4座位于加州、1座位于纽约州，感恩节前夕已将覆盖范围扩至全美300座站点。该功能仅在站点满负荷或",
@@ -1871,6 +1975,74 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "特斯拉近期开始对繁忙超级充电站的插队车主发警告，屡次违规者或被限制使用该类站点，目前暂未公布具体处罚细则，且系统暂无法从技术层面阻止抢占充电桩行为。该品牌今年5月于美国推出超级充电站虚拟排队功能，最初在5座高使用率站点上线，4座位于加州、1座位于纽约州，感恩节前夕已将覆盖范围扩至全美300座站点。该功能仅在站点满负荷或接近满负荷时启用，特斯拉车主抵达满桩站点可自动入队，其他品牌车主可通过APP或网页手动入队，车主需在轮到充电后3分钟内插枪，最多可额外延长30秒。(AI生成)",
       "relatedTitles": [
         "特斯拉美国警告超充站插队车主，多次违规或被限制使用繁忙站点"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "比亚迪李云飞：Ti7将于明年2月中旬在澳洲上市",
+      "summary": "比亚迪集团-品牌及公关处总经理李云飞今日发文宣布，比亚迪 Ti7 （方程豹钛 7）将于明年 2 月中旬在澳洲上市。据李云飞披露，方程豹钛 7 全球销量接近 40 万台。",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LEJ3U2LP0534A4SC.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LEJ3U2LP0534A4SC.html"
+      ],
+      "publishedAt": "2026-12-20",
+      "date": "2026-12-20",
+      "category": "新能源车",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "priority": 5,
+      "score": 154,
+      "reporterScore": 162,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "video",
+      "angle": "Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “比亚迪李云飞：Ti7将于明年2月中旬在澳洲上市” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "新能源车动态",
+      "rawText": "比亚迪李云飞：Ti7将于明年2月中旬在澳洲上市,上市,澳洲,李云飞,比亚迪集团",
+      "relatedTitles": [
+        "比亚迪李云飞：Ti7将于明年2月中旬在澳洲上市"
       ],
       "isNewSinceLastRun": false
     },
@@ -2351,74 +2523,6 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "比亚迪李云飞：Ti7将于明年2月中旬在澳洲上市",
-      "summary": "比亚迪李云飞：Ti7将于明年2月中旬在澳洲上市,上市,澳洲,李云飞,比亚迪集团",
-      "source": "网易科技",
-      "sources": [
-        "网易科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LEJ3U2LP0534A4SC.html",
-      "sourceUrls": [
-        "https://www.163.com/dy/article/LEJ3U2LP0534A4SC.html"
-      ],
-      "publishedAt": "2026-12-20",
-      "date": "2026-12-20",
-      "category": "新能源车",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "priority": 5,
-      "score": 145,
-      "reporterScore": 145,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 100
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “比亚迪李云飞：Ti7将于明年2月中旬在澳洲上市” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "新能源车动态",
-      "rawText": "比亚迪李云飞：Ti7将于明年2月中旬在澳洲上市,上市,澳洲,李云飞,比亚迪集团",
-      "relatedTitles": [
-        "比亚迪李云飞：Ti7将于明年2月中旬在澳洲上市"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuaXRo",
       "title": "澳大利亚遭遇空前网络攻击潮，内政部也未能幸免",
       "summary": "澳大利亚内政部证实遭到网络攻击，已紧急关闭部分在线表单和门户网站。本轮攻击潮波及多家大型企业及政府机构，沃尔沃斯线上业务瘫痪数周，奥乐齐部分系统也受影响。#网络安全# #澳大利亚#",
@@ -2489,73 +2593,6 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "suspectedLeads": [
     {
-      "id": "aHR0cHM6Ly93d3cucWJp",
-      "title": "MEET大会",
-      "summary": "量子位MEET2026智能未来大会丨共生无界 智启未来 12月10日，MEET2026智能未来大会在北京举办！ 本届大会以「共生无界，智启未来」为主题，关注以AI为代表的智能科技如何穿透产业、学科与场景的边界，成为驱动社会演进的核心动能。 大会汇聚近三十位行业顶级大咖，共同探讨AI技术革新与产业应用的最新进展与未来趋势",
-      "source": "量子位",
-      "sources": [
-        "量子位"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.qbitai.com/meet/meet2026/",
-      "sourceUrls": [
-        "https://www.qbitai.com/meet/meet2026/"
-      ],
-      "publishedAt": "2026-12-51",
-      "date": "2026-12-51",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 158,
-      "reporterScore": 180,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": -10,
-        "sourceAuthority": 8,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 8,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 6,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": true,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 123
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": true,
-      "hasInternationalValue": true,
-      "format": "package",
-      "angle": "Ask whether this changes China’s AI competitiveness through deployment evidence and productivity gains, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “MEET大会” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "量子位MEET2026智能未来大会丨共生无界 智启未来 12月10日，MEET2026智能未来大会在北京举办！ 本届大会以「共生无界，智启未来」为主题，关注以AI为代表的智能科技如何穿透产业、学科与场景的边界，成为驱动社会演进的核心动能。 大会汇聚近三十位行业顶级大咖，共同探讨AI技术革新与产业应用的最新进展与未来趋势。量子位在会上发布了「2025人工智能年度榜单」与「2025年度AI十大趋势报告」。 大会直播回顾 MEET2025 回顾 MEET2024 回顾 MEET2023 回顾 特邀嘉宾 &times; 重磅发布 2025人工智能年度榜单 我们希望为关注前沿科技创新的人提供一个独立的第三方参照系 为在技术与产业一线摸索前行的团队加一份笃定 为仍在押注长期主义的建设者刻下年度坐标 2025年度AI十大趋势报告 报告由量子位智库打造 基于对全球AI技术发展、产业应用和社会影响的深度调研与分析 全面呈现了人工智能领域的最新现状与未来发展趋势 独家观点 张亚勤院士：基础大模型最终不超过10个，十年后机器人比人多 清华孙茂松：对工业界而言，大厂可以Scaling，其他玩家重在垂直应用 百",
-      "relatedTitles": [
-        "MEET大会"
-      ]
-    },
-    {
       "id": "aHR0cHM6Ly90ZWNoLjE2",
       "title": "2026新一代人工智能(深圳)创业创新大赛",
       "summary": "人工智能正在从模型能力竞赛，走向产业现场深处。2026年，AI智能体开始进入真实工作流，具身智能加速迈向物理世界，AI基础设施支撑大规模应用落地，AI内容与文化生态也在重塑新的生产方式与消费体验。AI不再只是技术变量，而正在成为产业升级、城市进化和创业创新的核心引擎。 在这一时代节点下，\"2026新一代人工智能（深圳）",
@@ -2620,73 +2657,6 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "人工智能正在从模型能力竞赛，走向产业现场深处。2026年，AI智能体开始进入真实工作流，具身智能加速迈向物理世界，AI基础设施支撑大规模应用落地，AI内容与文化生态也在重塑新的生产方式与消费体验。AI不再只是技术变量，而正在成为产业升级、城市进化和创业创新的核心引擎。 在这一时代节点下，\"2026新一代人工智能（深圳）创业创新大赛\"正式启动。作为最近三年广受关注的AI创业创新赛事，本届大赛立足深圳，面向全国AI创业企业、创新团队及高校科研成果转化项目开放征集，聚焦 “AI大模型和智能体、AI硬件和具身智能、AI基础设施、AI+文化” 四大赛道，链接政策、产业、资本与场景资源，寻找最具潜力的AI创新力量。 从2023年启航至今，大赛持续见证AI创业浪潮的演进。多支参赛项目已在赛后获得融资进展、客户增长与产业合作，成长为细分领域的重要创新力量。2026年，大赛将继续集结一线投资机构、高校科研机构、产业平台与科技企业的重量级评审资源，为创业者提供展示、对接与成长通道。我们期待更多AI弄潮儿，把技术推向场景，把想象变成产业，把未来真正落到现实之中。 您的浏览器不支持视频播放。 您的浏览器不支持",
       "relatedTitles": [
         "2026新一代人工智能(深圳)创业创新大赛"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "舒默：等民主党重掌国会，加强AI监管将是“最高优先事项”",
-      "summary": "美国国会参议院民主党领袖查克·舒默当地时间12月18日表示，加强人工智能（AI）监管将是民主党在新一届国会的“最高优先事项”。",
-      "source": "观察者网-产业科技",
-      "sources": [
-        "观察者网-产业科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_19_913176.shtml",
-      "sourceUrls": [
-        "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_19_913176.shtml"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "AI",
-      "classificationConfidence": 0.84,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 156,
-      "reporterScore": 172,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": -10,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 0,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 115
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "package",
-      "angle": "Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “舒默：等民主党重掌国会，加强AI监管将是“最高优先事项”” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI动态",
-      "rawText": "美国国会参议院民主党领袖查克·舒默当地时间12月18日表示，加强人工智能（AI）监管将是民主党在新一届国会的“最高优先事项”。",
-      "relatedTitles": [
-        "舒默：等民主党重掌国会，加强AI监管将是“最高优先事项”"
       ]
     },
     {
@@ -2959,6 +2929,73 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "腾讯WorkBuddy，接入阿里最强模型",
+      "summary": "12月19日，腾讯旗下办公智能体WorkBuddy宣布，已将阿里巴巴最新一代旗舰大模型Qwen4-Max列为内置模型。据腾讯方面介绍，因资源紧张，现阶段订阅用户优先调用，后续将视资源情况逐步向所有用户开放。",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/CaiJing/2026_12_19_913183.shtml",
+      "sourceUrls": [
+        "https://www.guancha.cn/CaiJing/2026_12_19_913183.shtml"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "AI",
+      "classificationConfidence": 0.97,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 147,
+      "reporterScore": 155,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “腾讯WorkBuddy，接入阿里最强模型” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "12月19日，腾讯旗下办公智能体WorkBuddy宣布，已将阿里巴巴最新一代旗舰大模型Qwen4-Max列为内置模型。据腾讯方面介绍，因资源紧张，现阶段订阅用户优先调用，后续将视资源情况逐步向所有用户开放。",
+      "relatedTitles": [
+        "腾讯WorkBuddy，接入阿里最强模型"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "特朗普：我们不生产，芯片是在中国台湾生产的",
       "summary": "据中国新闻社报道，当地时间12月18日，美国总统特朗普在被问及美国先进半导体出口管制问题时，多次强调芯片是在",
       "source": "观察者网-产业科技",
@@ -3094,7 +3131,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "盛夏里的冰河期：重读《人工智能简史》",
-      "summary": "科学的寒冬，有时不是因为人类无知，而是因为人类忘记了自己曾经知道什么、怀疑过什么，以及为什么怀疑。",
+      "summary": "阅读 22549 评论 42 盛夏里的冰河期：重读《人工智能简史》 <img original=\"https://i.guancha.cn/author/2026/9/11/dbc062e2d30841f39314a5e5703e7922.jpg\" class=\"lazy height45\" data-original",
       "source": "观察者网-产业科技",
       "sources": [
         "观察者网-产业科技"
@@ -3107,7 +3144,7 @@ window.CHENCHEN_DAILY_DATA = {
       "publishedAt": "",
       "date": "",
       "category": "AI",
-      "classificationConfidence": 0.8,
+      "classificationConfidence": 0.99,
       "classificationEvidence": [
         "title",
         "summary",
@@ -3153,9 +3190,76 @@ window.CHENCHEN_DAILY_DATA = {
       "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “盛夏里的冰河期：重读《人工智能简史》” against primary-source evidence.",
       "status": "suspected_today",
       "matchedTopic": "AI动态",
-      "rawText": "科学的寒冬，有时不是因为人类无知，而是因为人类忘记了自己曾经知道什么、怀疑过什么，以及为什么怀疑。",
+      "rawText": "阅读 22549 评论 42 盛夏里的冰河期：重读《人工智能简史》 <img original=\"https://i.guancha.cn/author/2026/9/11/dbc062e2d30841f39314a5e5703e7922.jpg\" class=\"lazy height45\" data-original=\"https://i.guanch",
       "relatedTitles": [
         "盛夏里的冰河期：重读《人工智能简史》"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "硬科技早报｜DeepSeek日均处理百万亿Token；国产芯片上市公司净利增6倍",
+      "summary": "【12月20日观网硬科技早报】",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/CaiJing/2026_12_20_913212.shtml",
+      "sourceUrls": [
+        "https://www.guancha.cn/CaiJing/2026_12_20_913212.shtml"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "芯片",
+      "classificationConfidence": 0.77,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "priority": 4,
+      "score": 139,
+      "reporterScore": 139,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "graphic",
+      "angle": "Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “硬科技早报｜DeepSeek日均处理百万亿Token；国产芯片上市公司净利增6倍” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "【12月20日观网硬科技早报】",
+      "relatedTitles": [
+        "硬科技早报｜DeepSeek日均处理百万亿Token；国产芯片上市公司净利增6倍"
       ]
     },
     {
@@ -3871,8 +3975,8 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-20｜V3\n生成时间：2026/12/20 09:49:05\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2349｜确认今日 23｜国际背景 18\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 0 条\n延续跟踪线索：国内 19 条｜国际 18 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-20] 谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”\n   新浪科技｜2026-12-20｜https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketqpz8399411.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”” against primary-source evidence.\n\n2. [01:24] 岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型\n   IT之家｜2026-12-20｜https://www.ithome.com/1/044/668.htm\n   报道角度：Use overseas markets and global competition to connect the product news with China’s mobility supply chain, competition and international expansion. For this item, test the claim behind “岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型” against primary-source evidence.\n\n3. [2026-12-20] 美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二\n   网易科技｜2026-12-20｜https://www.163.com/dy/article/LEJ5TH6S05198CJN.html\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二” against primary-source evidence.\n\n4. [2026-12-20] 特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%\n   新浪科技｜2026-12-20｜https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuvx8298543.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%” against primary-source evidence.\n\n5. [23:11] AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾\n   IT之家｜2026-12-20｜https://www.ithome.com/1/044/639.htm\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾” against primary-source evidence.\n\n本次新增线索：\n- 岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型｜IT之家｜https://www.ithome.com/1/044/668.htm\n- 美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二｜网易科技｜https://www.163.com/dy/article/LEJ5TH6S05198CJN.html\n- 机构：中国AI核心产业规模将达2.1万亿元｜网易科技｜https://www.163.com/dy/article/LEJ5V3VL05198CJN.html\n- Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置｜IT之家｜https://www.ithome.com/1/044/664.htm\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（8 条，3 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（4 条，3 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\n2. Nvidia is making AI cloud providers police their customers’ customers, documents show｜CNBC Technology｜https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\n3. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension｜TechCrunch｜https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\n4. Anthropic wants to pace AI development. Wall Street is betting on acceleration.｜TechCrunch｜https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/\n5. Google launches Gemini Helium AI model that can cut coding costs｜CNBC Technology｜https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-20｜V3\n生成时间：2026/12/20 09:49:05\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2349｜确认今日 23｜国际背景 18\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 0 条\n延续跟踪线索：国内 19 条｜国际 18 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-20] 谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”\n   新浪科技｜2026-12-20｜https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketqpz8399411.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”” against primary-source evidence.\n\n2. [01:24] 岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型\n   IT之家｜2026-12-20｜https://www.ithome.com/1/044/668.htm\n   报道角度：Use overseas markets and global competition to connect the product news with China’s mobility supply chain, competition and international expansion. For this item, test the claim behind “岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型” against primary-source evidence.\n\n3. [2026-12-20] 美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二\n   网易科技｜2026-12-20｜https://www.163.com/dy/article/LEJ5TH6S05198CJN.html\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二” against primary-source evidence.\n\n4. [2026-12-20] 特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%\n   新浪科技｜2026-12-20｜https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuvx8298543.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%” against primary-source evidence.\n\n5. [23:11] AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾\n   IT之家｜2026-12-20｜https://www.ithome.com/1/044/639.htm\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾” against primary-source evidence.\n\n本次新增线索：\n- 岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型｜IT之家｜https://www.ithome.com/1/044/668.htm\n- 美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二｜网易科技｜https://www.163.com/dy/article/LEJ5TH6S05198CJN.html\n- 机构：中国AI核心产业规模将达2.1万亿元｜网易科技｜https://www.163.com/dy/article/LEJ5V3VL05198CJN.html\n- Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置｜IT之家｜https://www.ithome.com/1/044/664.htm\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（8 条，3 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（4 条，3 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\n2. Nvidia is making AI cloud providers police their customers’ customers, documents show｜CNBC Technology｜https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\n3. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension｜TechCrunch｜https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\n4. Anthropic wants to pace AI development. Wall Street is betting on acceleration.｜TechCrunch｜https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/\n5. Google launches Gemini Helium AI model that can cut coding costs｜CNBC Technology｜https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-20｜生成时间：2026/12/20 09:49:05｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2349｜确认今日 23｜国际背景 18</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 4 条｜国际 0 条<br>延续跟踪线索：国内 19 条｜国际 18 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-20] 谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”</strong>\n      <span>新浪科技｜2026-12-20｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketqpz8399411.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [01:24] 岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型</strong>\n      <span>IT之家｜2026-12-20｜<a href=\"https://www.ithome.com/1/044/668.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：174｜需核验来源</span>\n      <p>报道角度：Use overseas markets and global competition to connect the product news with China’s mobility supply chain, competition and international expansion. For this item, test the claim behind “岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-20] 美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二</strong>\n      <span>网易科技｜2026-12-20｜<a href=\"https://www.163.com/dy/article/LEJ5TH6S05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：172｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-20] 特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%</strong>\n      <span>新浪科技｜2026-12-20｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuvx8298543.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：181｜需核验来源</span>\n      <p>报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [23:11] AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾</strong>\n      <span>IT之家｜2026-12-20｜<a href=\"https://www.ithome.com/1/044/639.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：180｜需核验来源</span>\n      <p>报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense</strong>\n      <span>时间：Fri, 18 Dec 2026 16:23:46 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic offers scientists $100 million to find out whether its AI is t” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Nvidia is making AI cloud providers police their customers’ customers, documents show</strong>\n      <span>时间：Fri, 18 Dec 2026 13:49:13 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Nvidia is making AI cloud providers police their customers’ customers, d” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</strong>\n      <span>时间：Fri, 18 Dec 2026 22:19:44 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “EFF calls on Google to let everyone turn off AI in Search, launches an A” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Anthropic wants to pace AI development. Wall Street is betting on acceleration.</strong>\n      <span>时间：Fri, 18 Dec 2026 20:48:26 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic wants to pace AI development. Wall Street is betting on accele” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Google launches Gemini Helium AI model that can cut coding costs</strong>\n      <span>时间：Fri, 18 Dec 2026 19:20:57 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Google launches Gemini Helium AI model that can cut coding costs” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/20 09:49:05\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 4 条｜国际 0 条\n延续跟踪线索：国内 19 条｜国际 18 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-20] 谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketqpz8399411.shtml\n   角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”” against primary-source evidence.\n\n2. [01:24] 岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型\n   来源：IT之家\n   链接：https://www.ithome.com/1/044/668.htm\n   角度：Use overseas markets and global competition to connect the product news with China’s mobility supply chain, competition and international expansion. For this item, test the claim behind “岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型” against primary-source evidence.\n\n3. [2026-12-20] 美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LEJ5TH6S05198CJN.html\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二” against primary-source evidence.\n\n4. [2026-12-20] 特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuvx8298543.shtml\n   角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%” against primary-source evidence.\n\n5. [23:11] AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾\n   来源：IT之家\n   链接：https://www.ithome.com/1/044/639.htm\n   角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾” against primary-source evidence.\n\n本次新增线索：\n- 岚图汽车全球发展战略发布，2030 年将推出 6 款原生右舵车型｜IT之家｜https://www.ithome.com/1/044/668.htm\n- 美国家庭为AI付费占比年内翻倍！ChatGPT覆盖率超三分之二｜网易科技｜https://www.163.com/dy/article/LEJ5TH6S05198CJN.html\n- 机构：中国AI核心产业规模将达2.1万亿元｜网易科技｜https://www.163.com/dy/article/LEJ5V3VL05198CJN.html\n- Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置｜IT之家｜https://www.ithome.com/1/044/664.htm\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（8 条，3 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（4 条，3 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：\n\n国际科技背景：\n1. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\n2. Nvidia is making AI cloud providers police their customers’ customers, documents show｜CNBC Technology｜https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\n3. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension｜TechCrunch｜https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\n4. Anthropic wants to pace AI development. Wall Street is betting on acceleration.｜TechCrunch｜https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/\n5. Google launches Gemini Helium AI model that can cut coding costs｜CNBC Technology｜https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-20｜V3\n生成时间：2026/12/20 09:59:48\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2288｜确认今日 24｜国际背景 18\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 0 条\n延续跟踪线索：国内 23 条｜国际 18 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-20] 谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”\n   新浪科技｜2026-12-20｜https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketqpz8399411.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”” against primary-source evidence.\n\n2. [2026-12-20] 马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI\n   新浪科技｜2026-12-20｜https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuwe3733536.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through deployment evidence and productivity gains, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI” against primary-source evidence.\n\n3. [2026-12-20] 特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%\n   新浪科技｜2026-12-20｜https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuvx8298543.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%” against primary-source evidence.\n\n4. [23:11] AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾\n   IT之家｜2026-12-20｜https://www.ithome.com/1/044/639.htm\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾” against primary-source evidence.\n\n5. [23:28] Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”\n   IT之家｜2026-12-20｜https://www.ithome.com/1/044/645.htm\n   报道角度：Ask whether this changes China’s AI competitiveness through governance, safety and public trust, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”” against primary-source evidence.\n\n本次新增线索：\n- 马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuwe3733536.shtml\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（9 条，3 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（4 条，3 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\n2. Nvidia is making AI cloud providers police their customers’ customers, documents show｜CNBC Technology｜https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\n3. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension｜TechCrunch｜https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\n4. Anthropic wants to pace AI development. Wall Street is betting on acceleration.｜TechCrunch｜https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/\n5. Google launches Gemini Helium AI model that can cut coding costs｜CNBC Technology｜https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-20｜V3\n生成时间：2026/12/20 09:59:48\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2288｜确认今日 24｜国际背景 18\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 0 条\n延续跟踪线索：国内 23 条｜国际 18 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-20] 谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”\n   新浪科技｜2026-12-20｜https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketqpz8399411.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”” against primary-source evidence.\n\n2. [2026-12-20] 马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI\n   新浪科技｜2026-12-20｜https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuwe3733536.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through deployment evidence and productivity gains, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI” against primary-source evidence.\n\n3. [2026-12-20] 特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%\n   新浪科技｜2026-12-20｜https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuvx8298543.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%” against primary-source evidence.\n\n4. [23:11] AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾\n   IT之家｜2026-12-20｜https://www.ithome.com/1/044/639.htm\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾” against primary-source evidence.\n\n5. [23:28] Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”\n   IT之家｜2026-12-20｜https://www.ithome.com/1/044/645.htm\n   报道角度：Ask whether this changes China’s AI competitiveness through governance, safety and public trust, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”” against primary-source evidence.\n\n本次新增线索：\n- 马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuwe3733536.shtml\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（9 条，3 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（4 条，3 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\n2. Nvidia is making AI cloud providers police their customers’ customers, documents show｜CNBC Technology｜https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\n3. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension｜TechCrunch｜https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\n4. Anthropic wants to pace AI development. Wall Street is betting on acceleration.｜TechCrunch｜https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/\n5. Google launches Gemini Helium AI model that can cut coding costs｜CNBC Technology｜https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-20｜生成时间：2026/12/20 09:59:48｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2288｜确认今日 24｜国际背景 18</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 1 条｜国际 0 条<br>延续跟踪线索：国内 23 条｜国际 18 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-20] 谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”</strong>\n      <span>新浪科技｜2026-12-20｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketqpz8399411.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-20] 马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI</strong>\n      <span>新浪科技｜2026-12-20｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuwe3733536.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：171｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through deployment evidence and productivity gains, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-20] 特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%</strong>\n      <span>新浪科技｜2026-12-20｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuvx8298543.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：181｜需核验来源</span>\n      <p>报道角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [23:11] AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾</strong>\n      <span>IT之家｜2026-12-20｜<a href=\"https://www.ithome.com/1/044/639.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：180｜需核验来源</span>\n      <p>报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [23:28] Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”</strong>\n      <span>IT之家｜2026-12-20｜<a href=\"https://www.ithome.com/1/044/645.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：179｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through governance, safety and public trust, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense</strong>\n      <span>时间：Fri, 18 Dec 2026 16:23:46 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic offers scientists $100 million to find out whether its AI is t” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. Nvidia is making AI cloud providers police their customers’ customers, documents show</strong>\n      <span>时间：Fri, 18 Dec 2026 13:49:13 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “Nvidia is making AI cloud providers police their customers’ customers, d” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension</strong>\n      <span>时间：Fri, 18 Dec 2026 22:19:44 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “EFF calls on Google to let everyone turn off AI in Search, launches an A” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Anthropic wants to pace AI development. Wall Street is betting on acceleration.</strong>\n      <span>时间：Fri, 18 Dec 2026 20:48:26 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Anthropic wants to pace AI development. Wall Street is betting on accele” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Google launches Gemini Helium AI model that can cut coding costs</strong>\n      <span>时间：Fri, 18 Dec 2026 19:20:57 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Google launches Gemini Helium AI model that can cut coding costs” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/20 09:59:48\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 0 条\n延续跟踪线索：国内 23 条｜国际 18 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-20] 谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketqpz8399411.shtml\n   角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”” against primary-source evidence.\n\n2. [2026-12-20] 马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuwe3733536.shtml\n   角度：Ask whether this changes China’s AI competitiveness through deployment evidence and productivity gains, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI” against primary-source evidence.\n\n3. [2026-12-20] 特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuvx8298543.shtml\n   角度：Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “特斯拉芯片研发工厂预计投资从 30 亿增至 80 亿美元，不到 8 个月暴涨 167%” against primary-source evidence.\n\n4. [23:11] AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾\n   来源：IT之家\n   链接：https://www.ithome.com/1/044/639.htm\n   角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “AI 管飞机差点帮倒忙：美空管员向国会实名举报联邦航空管理局 SMART 人工智能系统效能不佳，称与人工判断频繁矛盾” against primary-source evidence.\n\n5. [23:28] Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”\n   来源：IT之家\n   链接：https://www.ithome.com/1/044/645.htm\n   角度：Ask whether this changes China’s AI competitiveness through governance, safety and public trust, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”” against primary-source evidence.\n\n本次新增线索：\n- 马斯克回应 Grok Bot 额度限制：要么收支平衡，要么允许使用用户数据训练 AI｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-20/doc-inketuwe3733536.shtml\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（9 条，3 个来源）\n- 芯片/半导体：半导体供应链（1 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车动态（4 条，3 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：\n\n国际科技背景：\n1. Anthropic offers scientists $100 million to find out whether its AI is talking nonsense｜The Register｜https://www.theregister.com/science/2026/12/18/anthropic-offers-scientists-100-million-to-find-out-whether-its-ai-is-talking-nonsense/5317779\n2. Nvidia is making AI cloud providers police their customers’ customers, documents show｜CNBC Technology｜https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html\n3. EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension｜TechCrunch｜https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/\n4. Anthropic wants to pace AI development. Wall Street is betting on acceleration.｜TechCrunch｜https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/\n5. Google launches Gemini Helium AI model that can cut coding costs｜CNBC Technology｜https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
