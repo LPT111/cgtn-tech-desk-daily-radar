@@ -1,13 +1,13 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/22 11:34:35
+生成时间：2026/12/22 11:50:20
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 54 条｜国际 11 条
-延续跟踪线索：国内 0 条｜国际 8 条
+新增核心线索：国内 4 条｜国际 0 条
+延续跟踪线索：国内 50 条｜国际 19 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
@@ -37,27 +37,25 @@ ChenChen 今日 Briefing｜V3
    角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI智能体难做“股神” 四个测试小队中三只亏损超过25%！” against primary-source evidence.
 
 本次新增线索：
-- OpenAI 刚发布的最强模型｜网易科技｜https://www.163.com/dy/article/LEOCJ5LK051196HN.html
-- 美国众议院通过芯片出口管制法案｜网易科技｜https://www.163.com/dy/article/LEO2S35305198CJN.html
-- 6年读博，被GPT-Ada周末超车｜新浪科技｜https://finance.sina.com.cn/wm/2026-12-22/doc-inkeyatx7292615.shtml
-- 昆仑万维音乐大模型Mureka V9.6发布，登顶AA榜全球第一｜新浪科技｜https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypiy2643190.shtml
-- AI智能体难做“股神” 四个测试小队中三只亏损超过25%！｜网易科技｜https://www.163.com/dy/article/LEODCLBB05198CJN.html
-- Congress Just Took the AI Chip War Against China Into Its Own Hands｜WIRED Business｜https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/
+- Meta被指控用2000台服务器做种82TiB盗版书！持续21个月 原告拿OpenAI对比｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeypka1913701.shtml
+- 美国充电网络调查：特斯拉跌落第一、最差的问题率达41%｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeypit7265413.shtml
+- 极限压缩！AI模型塞到2.8KB的二维码：20元芯片搞定离线合成语音｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeypit7265501.shtml
+- 创维投资年内第二次投资 AI 眼镜，数千万元入局莫界科技 B 轮｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeypka1918415.shtml
 
 今日热点方向：
-- AI 应用：AI 应用与智能体（12 条，3 个来源）
-- 芯片/半导体：半导体供应链（5 条，2 个来源）
+- AI 应用：AI 应用与智能体（13 条，3 个来源）
+- 芯片/半导体：半导体供应链（3 条，2 个来源）
 - 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）
 - 新能源车/智能驾驶：新能源车与智能驾驶（2 条，2 个来源）
 - 太空与低空经济：太空与低空动态（4 条，3 个来源）
-- 科学前沿：科学前沿与科研设施（2 条，2 个来源）
+- 科学前沿：科学前沿与科研设施（1 条，1 个来源）
 
 国际科技背景：
-1. Congress Just Took the AI Chip War Against China Into Its Own Hands｜WIRED Business｜https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/
-2. Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain｜The Register｜https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945
-3. Another AI employee leaves Google over frontier pacing concerns｜TechCrunch｜https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/
-4. SpaceX aborts Starship test flight due to fuel leak｜CNBC Technology｜https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html
-5. I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work｜WIRED Business｜https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/
+1. SpaceX aborts Starship test flight due to fuel leak｜CNBC Technology｜https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html
+2. Congress Just Took the AI Chip War Against China Into Its Own Hands｜WIRED Business｜https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/
+3. I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work｜WIRED Business｜https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/
+4. Hey, AI labs. We have something you need and this time you can't steal it｜The Register｜https://www.theregister.com/columnists/2026/12/21/hey-ai-labs-we-have-something-you-need-and-this-time-you-cant-steal-it/5317615
+5. Chip industry raking in cash ... for now, thanks to AI. But the future looks uncertain｜The Register｜https://www.theregister.com/systems/2026/12/21/chip-industry-raking-in-cash-for-now-thanks-to-ai-but-the-future-looks-uncertain/5317945
 
 发稿前核验提示：
 官方来源、企业回应、数据口径、国际背景、可视化素材。
