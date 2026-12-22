@@ -3,13 +3,13 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/22 11:50:20
+生成时间：2026/12/22 11:58:20
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 4 条｜国际 0 条
-延续跟踪线索：国内 50 条｜国际 19 条
+新增核心线索：国内 2 条｜国际 0 条
+延续跟踪线索：国内 51 条｜国际 19 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
@@ -18,38 +18,36 @@ ChenChen 今日 Briefing｜V3
    链接：https://www.163.com/dy/article/LEOCJ5LK051196HN.html
    角度：Frame this as an AI deployment story about deployment evidence and productivity gains, separating product claims from evidence of real-world adoption. For this item, test the claim behind “OpenAI 刚发布的最强模型” against primary-source evidence.
 
-2. [2026-12-22] 美国众议院通过芯片出口管制法案
-   来源：网易科技
-   链接：https://www.163.com/dy/article/LEO2S35305198CJN.html
-   角度：Build an accountability-focused policy story around technology competition, dialogue and supply-chain consequences, timelines, enforcement and affected stakeholders. For this item, test the claim behind “美国众议院通过芯片出口管制法案” against primary-source evidence.
-
-3. [2026-12-22] 6年读博，被GPT-Ada周末超车
+2. [2026-12-22] 6年读博，被GPT-Ada周末超车
    来源：新浪科技
    链接：https://finance.sina.com.cn/wm/2026-12-22/doc-inkeyatx7292615.shtml
    角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “6年读博，被GPT-Ada周末超车” against primary-source evidence.
 
-4. [2026-12-22] 昆仑万维音乐大模型Mureka V9.6发布，登顶AA榜全球第一
+3. [2026-12-22] 昆仑万维音乐大模型Mureka V9.6发布，登顶AA榜全球第一
    来源：新浪科技
    链接：https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypiy2643190.shtml
    角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “昆仑万维音乐大模型Mureka V9.6发布，登顶AA榜全球第一” against primary-source evidence.
 
-5. [2026-12-22] AI智能体难做“股神” 四个测试小队中三只亏损超过25%！
+4. [2026-12-22] AI智能体难做“股神” 四个测试小队中三只亏损超过25%！
    来源：网易科技
    链接：https://www.163.com/dy/article/LEODCLBB05198CJN.html
    角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI智能体难做“股神” 四个测试小队中三只亏损超过25%！” against primary-source evidence.
 
+5. [2026-12-22] 人形机器人九部门标准落地叠加英伟达全栈开源 海清智元大涨近26%
+   来源：网易科技
+   链接：https://www.163.com/dy/article/LEOE7JMH05198CJN.html
+   角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “人形机器人九部门标准落地叠加英伟达全栈开源 海清智元大涨近26%” against primary-source evidence.
+
 本次新增线索：
-- Meta被指控用2000台服务器做种82TiB盗版书！持续21个月 原告拿OpenAI对比｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeypka1913701.shtml
-- 美国充电网络调查：特斯拉跌落第一、最差的问题率达41%｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeypit7265413.shtml
-- 极限压缩！AI模型塞到2.8KB的二维码：20元芯片搞定离线合成语音｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeypit7265501.shtml
-- 创维投资年内第二次投资 AI 眼镜，数千万元入局莫界科技 B 轮｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-22/doc-inkeypka1918415.shtml
+- OpenAI攻破英伟达“软件护城河”，GPU竞争逻辑｜网易科技｜https://www.163.com/dy/article/LEOI4NGO05198CJN.html
+- 优必选与西门子携手做联合仿真：让腿部变形回到控制回路｜新浪科技｜https://finance.sina.com.cn/tech/shenji/2026-12-22/doc-inkeypit7275008.shtml
 
 今日热点方向：
-- AI 应用：AI 应用与智能体（13 条，3 个来源）
-- 芯片/半导体：半导体供应链（3 条，2 个来源）
-- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）
+- AI 应用：AI 应用与智能体（15 条，3 个来源）
+- 芯片/半导体：半导体供应链（2 条，2 个来源）
+- 机器人/具身智能：人形机器人与具身智能（4 条，2 个来源）
 - 新能源车/智能驾驶：新能源车与智能驾驶（2 条，2 个来源）
-- 太空与低空经济：太空与低空动态（4 条，3 个来源）
+- 太空与低空经济：太空与低空动态（3 条，2 个来源）
 - 科学前沿：科学前沿与科研设施（1 条，1 个来源）
 
 国际科技背景：
