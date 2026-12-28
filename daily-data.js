@@ -1,48 +1,54 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2026-12-27T13:28:58.371Z",
+  "generatedAt": "2026-12-28T02:26:43.842Z",
   "radarVersion": "v3",
-  "targetDate": "2026-12-27",
+  "targetDate": "2026-12-28",
   "changeSummary": {
-    "domesticNew": 13,
-    "globalNew": 0,
-    "domesticContinued": 27,
-    "globalContinued": 4,
+    "domesticNew": 39,
+    "globalNew": 1,
+    "domesticContinued": 0,
+    "globalContinued": 1,
     "topNewDomestic": [
       {
-        "title": "机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfques5821996.shtml"
+        "title": "特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系",
+        "source": "IT之家",
+        "url": "https://www.ithome.com/1/048/283.htm"
       },
       {
-        "title": "从看懂空间到迈开双腿：地平线连发三项具身基座模型",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqufc0617907.shtml"
+        "title": "多家支付机构银企直连端口遭入侵；SK海力士宣布",
+        "source": "网易科技",
+        "url": "https://www.163.com/dy/article/LF7JU71V0512B07B.html"
       },
       {
-        "title": "余凯获王传福加持：比亚迪拟斥资7.8亿港元增持地平线",
+        "title": "2026年我国人形机器人出货量占全球九成以上",
         "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfquex5043343.shtml"
+        "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyq6055126.shtml"
       },
       {
-        "title": "一周热闻回顾（2026年12月27日）",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfquex5078240.shtml"
+        "title": "打造港口AI“全场景试验场”",
+        "source": "科技日报",
+        "url": "https://www.stdaily.com/web/gdxw/2026-12/28/content_636989.html"
       },
       {
-        "title": "一张RTX显卡当四张用！免费驱动想让系统原生支持：NVIDIA工程师直接否决",
+        "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
         "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfques5822036.shtml"
+        "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5229638.shtml"
       }
     ],
-    "topNewGlobal": [],
+    "topNewGlobal": [
+      {
+        "title": "Microsoft CEO Satya Nadella isn't so sure AI will leave people better off",
+        "source": "Yahoo News Technology",
+        "url": "https://tech.yahoo.com/ai/articles/microsoft-ceo-satya-nadella-isnt-214431552.html"
+      }
+    ],
     "hasPrevious": true
   },
   "qualityMetrics": {
     "classificationValidationRate": 100,
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
-    "domesticRejected": 860,
-    "globalRejected": 896,
+    "domesticRejected": 861,
+    "globalRejected": 898,
     "targets": {
       "classificationValidationRate": ">90%",
       "globalWhitelistRate": ">85%",
@@ -56,32 +62,12 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 25,
+  "successSources": 31,
   "failedSources": [
-    {
-      "name": "快科技-综合",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "中国日报-科技",
-      "error": "429 Too Many Requests",
-      "optional": false
-    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
-    },
-    {
-      "name": "工信部",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
-      "name": "工信部-政策文件",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "科技部-国际合作",
@@ -89,19 +75,9 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
-      "name": "国家网信办",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "国家网信办-政策",
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
-    },
-    {
-      "name": "市场监管总局",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "国务院政策文件",
@@ -111,29 +87,9 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "failures": [
     {
-      "name": "快科技-综合",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "中国日报-科技",
-      "error": "429 Too Many Requests",
-      "optional": false
-    },
-    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
-    },
-    {
-      "name": "工信部",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
-      "name": "工信部-政策文件",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "科技部-国际合作",
@@ -141,19 +97,9 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
-      "name": "国家网信办",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "国家网信办-政策",
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
-    },
-    {
-      "name": "市场监管总局",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "国务院政策文件",
@@ -165,7 +111,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "新浪科技",
       "tier": "mainstream",
-      "parsed": 122,
+      "parsed": 129,
       "failed": false,
       "optional": false
     },
@@ -180,8 +126,7 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-综合",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
@@ -243,7 +188,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "量子位",
       "tier": "industry",
-      "parsed": 40,
+      "parsed": 41,
       "failed": false,
       "optional": false
     },
@@ -306,9 +251,8 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "中国日报-科技",
       "tier": "mainstream",
-      "parsed": 0,
-      "failed": true,
-      "error": "429 Too Many Requests",
+      "parsed": 50,
+      "failed": false,
       "optional": false
     },
     {
@@ -330,16 +274,14 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
@@ -360,9 +302,8 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "国家网信办",
       "tier": "official",
-      "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "parsed": 10,
+      "failed": false,
       "optional": false
     },
     {
@@ -370,7 +311,7 @@ window.CHENCHEN_DAILY_DATA = {
       "tier": "official",
       "parsed": 0,
       "failed": true,
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
     },
     {
@@ -383,9 +324,8 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "市场监管总局",
       "tier": "official",
-      "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "parsed": 61,
+      "failed": false,
       "optional": false
     },
     {
@@ -418,18 +358,18 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": false
     }
   ],
-  "itemsSeen": 1334,
+  "itemsSeen": 1463,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 307,
-  "itemsAfterDedupe": 189,
-  "todayItemsSeen": 40,
-  "suspectedItemsSeen": 16,
-  "skippedNonToday": 130,
+  "itemsAfterRelevantFilter": 273,
+  "itemsAfterDedupe": 194,
+  "todayItemsSeen": 39,
+  "suspectedItemsSeen": 17,
+  "skippedNonToday": 136,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
       "tier": "mainstream",
-      "parsed": 122,
+      "parsed": 129,
       "failed": false,
       "optional": false
     },
@@ -444,8 +384,7 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "快科技-综合",
       "tier": "industry",
       "parsed": 0,
-      "failed": true,
-      "error": "This operation was aborted",
+      "failed": false,
       "optional": false
     },
     {
@@ -507,7 +446,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "量子位",
       "tier": "industry",
-      "parsed": 40,
+      "parsed": 41,
       "failed": false,
       "optional": false
     },
@@ -570,9 +509,8 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "中国日报-科技",
       "tier": "mainstream",
-      "parsed": 0,
-      "failed": true,
-      "error": "429 Too Many Requests",
+      "parsed": 50,
+      "failed": false,
       "optional": false
     },
     {
@@ -594,16 +532,14 @@ window.CHENCHEN_DAILY_DATA = {
       "name": "工信部",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
       "name": "工信部-政策文件",
       "tier": "official",
       "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "failed": false,
       "optional": false
     },
     {
@@ -624,9 +560,8 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "国家网信办",
       "tier": "official",
-      "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "parsed": 10,
+      "failed": false,
       "optional": false
     },
     {
@@ -634,7 +569,7 @@ window.CHENCHEN_DAILY_DATA = {
       "tier": "official",
       "parsed": 0,
       "failed": true,
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
     },
     {
@@ -647,9 +582,8 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "市场监管总局",
       "tier": "official",
-      "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "parsed": 61,
+      "failed": false,
       "optional": false
     },
     {
@@ -694,7 +628,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "France24 Technology",
       "tier": "international",
-      "parsed": 155,
+      "parsed": 154,
       "failed": false,
       "optional": false
     },
@@ -751,7 +685,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "The Register",
       "tier": "international",
-      "parsed": 48,
+      "parsed": 0,
       "failed": false,
       "optional": false
     },
@@ -837,29 +771,9 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "domesticFailedSources": [
     {
-      "name": "快科技-综合",
-      "error": "This operation was aborted",
-      "optional": false
-    },
-    {
-      "name": "中国日报-科技",
-      "error": "429 Too Many Requests",
-      "optional": false
-    },
-    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
-    },
-    {
-      "name": "工信部",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
-      "name": "工信部-政策文件",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "科技部-国际合作",
@@ -867,19 +781,9 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
-      "name": "国家网信办",
-      "error": "fetch failed",
-      "optional": false
-    },
-    {
       "name": "国家网信办-政策",
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
-    },
-    {
-      "name": "市场监管总局",
-      "error": "fetch failed",
-      "optional": false
     },
     {
       "name": "国务院政策文件",
@@ -911,31 +815,31 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "globalSourcesChecked": 21,
   "globalSuccessSources": 17,
-  "globalItemsSeen": 991,
+  "globalItemsSeen": 942,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 193,
+  "globalItemsAfterRelevantFilter": 185,
   "topics": [
     {
-      "topic": "AI 应用与智能体",
-      "count": 6,
+      "topic": "AI动态",
+      "count": 14,
       "sourceCount": 4,
       "sources": [
-        "新浪科技",
-        "观察者网-产业科技",
         "科技日报",
+        "新浪科技",
+        "网易科技",
         "IT之家"
       ],
       "items": [
-        "DeepSeek Harness 0.4.0首个候选版上线：新增会话全文搜索 多模型协作更省算力",
-        "首尔大学一教授成果疑似被Anthropic偷了：“内容明显重合”",
-        "一周热闻回顾（2026年12月27日）",
-        "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控",
-        "正听丨千夫所指，Anthropic何以惹怒全球科技界？"
+        "打造港口AI“全场景试验场”",
+        "魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日",
+        "微软CEO反思：AI究竟能否让人们的生活变得更好？",
+        "工业和信息化部：明年全力保持工业经济平稳增长",
+        "出海日报｜深演智能联合BytePlus推出海外AI营销解决方案"
       ]
     },
     {
-      "topic": "AI动态",
-      "count": 9,
+      "topic": "AI 应用与智能体",
+      "count": 4,
       "sourceCount": 3,
       "sources": [
         "新浪科技",
@@ -943,41 +847,10 @@ window.CHENCHEN_DAILY_DATA = {
         "网易科技"
       ],
       "items": [
-        "我国L3级人工智能终端累计超200款",
-        "AI 时代面试怎么出彩？Bose CEO 莉拉：热情最重要",
-        "9.11 比 9.9 大、洗车建议走过去，韩国“全民 AI”上线 12 天频出常识错误",
-        "马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型",
-        "中信建投：AI攻击让防护需求骤升"
-      ]
-    },
-    {
-      "topic": "人形机器人与具身智能",
-      "count": 4,
-      "sourceCount": 2,
-      "sources": [
-        "新浪科技",
-        "IT之家"
-      ],
-      "items": [
-        "机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像",
-        "川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力",
-        "优必选工业人形机器人累计下线突破5000台",
-        "从看懂空间到迈开双腿：地平线连发三项具身基座模型"
-      ]
-    },
-    {
-      "topic": "新能源车动态",
-      "count": 4,
-      "sourceCount": 2,
-      "sources": [
-        "新浪科技",
-        "IT之家"
-      ],
-      "items": [
-        "余凯获王传福加持：比亚迪拟斥资7.8亿港元增持地平线",
-        "后方有追尾风险 车会自己踩油门！蔚来新功能即将上车",
-        "特斯拉 FSD v15.2 北美推送，支持点选停车位及通过 Grok 语音启动辅助驾驶",
-        "九号创始人王野称不参与低水平价格竞争，智能电动车国内累计出货量超 1400 万台"
+        "AI可能接管人类社会！AI教父告警：2027年或发生重大灾难",
+        "第三届亚洲（北京）机器人产业链展聚焦产业链与资本双向奔赴",
+        "首月实现满载：北京移动千卡级“京芯”智算中心投运，摩尔线程 MTT S5000 提供算力底座",
+        "美AI巨头正变成“人类公敌”"
       ]
     },
     {
@@ -989,10 +862,62 @@ window.CHENCHEN_DAILY_DATA = {
         "新浪科技"
       ],
       "items": [
-        "SK海力士宣布启动HBM4E量产！内存霸主之争日渐白热化",
-        "地平线与比亚迪订立战略合作框架协议，覆盖先进技术研发、新兴领域探索等",
-        "Omdia：明年HBM供应价格预计将比今年高出50%-至90% 英伟达市场份额预计降至43%",
-        "英伟达在HBM市场份额连续下跌 占需求总额明年预计降至43%"
+        "多家支付机构银企直连端口遭入侵；SK海力士宣布",
+        "人形机器人、半导体国产替代将成为2027年的主线？下周关注这三个重要消息",
+        "我国日均词元调用量超1200万亿；机构：明年HBM",
+        "开盘：三大指数集体低开 光刻机板块领跌"
+      ]
+    },
+    {
+      "topic": "国家科技战略与监管",
+      "count": 2,
+      "sourceCount": 2,
+      "sources": [
+        "IT之家",
+        "新浪科技"
+      ],
+      "items": [
+        "特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系",
+        "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案"
+      ]
+    },
+    {
+      "topic": "人形机器人与具身智能",
+      "count": 2,
+      "sourceCount": 2,
+      "sources": [
+        "新浪科技",
+        "网易科技"
+      ],
+      "items": [
+        "2026年我国人形机器人出货量占全球九成以上",
+        "科技早报 | 三星电子被曝发生数据泄露事件；高"
+      ]
+    },
+    {
+      "topic": "新能源车与智能驾驶",
+      "count": 2,
+      "sourceCount": 2,
+      "sources": [
+        "新浪科技",
+        "网易科技"
+      ],
+      "items": [
+        "何小鹏：2027年小鹏会从原来以2C硬件为主，进入2C硬件+2C软件+2B面向全球合作的新商业模式",
+        "2026年前11个月汽车业利润率为3.1%；比亚迪2027"
+      ]
+    },
+    {
+      "topic": "科学前沿动态",
+      "count": 2,
+      "sourceCount": 2,
+      "sources": [
+        "新浪科技",
+        "科技日报"
+      ],
+      "items": [
+        "全链贯通协同！中央企业量子科技创新联合体启动升级",
+        "新思想指引科技强国建设新征程丨大力推进空天信息领域体系化基础研究"
       ]
     },
     {
@@ -1000,83 +925,89 @@ window.CHENCHEN_DAILY_DATA = {
       "count": 2,
       "sourceCount": 2,
       "sources": [
-        "新浪科技",
+        "网易科技",
         "IT之家"
       ],
       "items": [
-        "一张RTX显卡当四张用！免费驱动想让系统原生支持：NVIDIA工程师直接否决",
-        "消息称三星电子发生数据泄露：1625 条员工联系方式外泄，涉事合作商被黑客入侵"
+        "马斯克：Grok 1.8T在芯片设计方面已达到或超越所有公开前沿模型",
+        "华硕 ROG 修改 CES 2027 预热新闻稿，放弃“新一代的显卡与电源”表述"
+      ]
+    },
+    {
+      "topic": "监管与安全动态",
+      "count": 2,
+      "sourceCount": 1,
+      "sources": [
+        "IT之家"
+      ],
+      "items": [
+        "全球最大 NOR 闪存制造商华邦遭遇网络安全事故，部分信息系统被未经授权访问",
+        "英国运营商沃达丰遭网络攻击，部分客户信息遭未授权访问"
       ]
     },
     {
       "topic": "太空与低空动态",
       "count": 2,
-      "sourceCount": 2,
+      "sourceCount": 1,
       "sources": [
-        "科技日报",
-        "新浪科技"
+        "网易科技"
       ],
       "items": [
-        "我国成功发射吉利星座07组卫星",
-        "48小时激增230万新账户！马斯克确认：迟到的美国娃也能领约2080元SpaceX股票"
+        "捷龙三号一箭12星发射成功，低轨星座协同运行可",
+        "时空道宇星座一期收官，72颗卫星在轨"
       ]
     },
     {
-      "topic": "数字经济动态",
-      "count": 4,
+      "topic": "机器人动态",
+      "count": 1,
       "sourceCount": 1,
       "sources": [
         "IT之家"
       ],
       "items": [
-        "华为何刚透露鸿蒙 HarmonyOS 出海已在布局，“过关”大约需要 3000 万用户",
-        "华为何刚称鸿蒙生态发展至今在自己心目中“比及格略高一点”，终端设备数破亿离成功还远得很",
-        "韩国 Naver Cloud 公共机构云服务遭黑客攻击，200 余家客户信息泄露",
-        "【视频】终端数量突破一亿台，如何看鸿蒙生态变化？"
+        "贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产"
       ]
     },
     {
-      "topic": "新能源车与智能驾驶",
-      "count": 2,
+      "topic": "新能源车动态",
+      "count": 1,
       "sourceCount": 1,
       "sources": [
-        "新浪科技"
+        "网易科技"
       ],
       "items": [
-        "比亚迪：面向消费者的 L3 有望 2028 年公告上牌",
-        "马斯克发文回忆与任宇翔做室友 任宇翔：当时一路自驾横穿美国 无话不谈"
+        "汽车早报｜比亚迪追加投资地平线 雷诺因起火风险要求逾千辆电动汽车停驶"
       ]
     },
     {
-      "topic": "国产 GPU / 算力基础设施",
-      "count": 2,
+      "topic": "数字经济动态",
+      "count": 1,
       "sourceCount": 1,
       "sources": [
-        "新浪科技"
+        "IT之家"
       ],
       "items": [
-        "国家数据局：我国智算规模达 308 万 PFLOPS",
-        "AMD旗舰Radeon VII用了七年：拆开发现散热保护膜都没撕！怪不得会坏"
+        "消息称鸿蒙智行尊界 X800 旗舰 SUV 分长轴和标轴，V800 也有典藏大观版本"
       ]
     }
   ],
   "leads": [
     {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像",
-      "summary": "12月27日智元机器人官宣，将于12月29日14:30首发超拟人高阶智能机器人NORA，称其为“全球首个具身偶像”，主打超拟人形态，探索机器人在文娱、人机互动领域的新可能。智元此前已有丰富机器人文娱落地经验：今年2月8日举办的《机器人奇妙夜》有200余台机器人参演12个节目，旗下灵犀X2青春焕新版支持多模态交互，拥有3",
-      "source": "新浪科技",
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系",
+      "summary": "特朗普在 X 平台发文明确表示不会签署该法案，理由是法案“没有必要”且会严重损害中美关系。他还强调几乎所有的芯片都是在中国台湾制造的。##特朗普拒签出口管制法案##",
+      "source": "IT之家",
       "sources": [
-        "新浪科技"
+        "IT之家"
       ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfques5821996.shtml",
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/048/283.htm",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfques5821996.shtml"
+        "https://www.ithome.com/1/048/283.htm"
       ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "机器人",
+      "publishedAt": "Mon, 28 Dec 2026 00:17:04 GMT",
+      "date": "2026-12-28",
+      "category": "监管与安全",
       "classificationConfidence": 0.98,
       "classificationEvidence": [
         "title",
@@ -1084,20 +1015,20 @@ window.CHENCHEN_DAILY_DATA = {
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 90,
-      "keywords": "robotics, embodied intelligence and smart manufacturing",
+      "hardTechPriority": 100,
+      "keywords": "technology policy, AI governance, safety and standards",
       "priority": 5,
-      "score": 175,
-      "reporterScore": 197,
+      "score": 197,
+      "reporterScore": 213,
       "scoreBreakdown": {
-        "hardTech": 90,
+        "hardTech": 100,
         "today": 18,
-        "sourceAuthority": 12,
+        "sourceAuthority": 8,
         "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 8,
+        "cgtFocus": 12,
+        "visual": 0,
         "international": 9,
-        "policy": 0,
+        "policy": 12,
         "sourceWeight": 8,
         "primarySource": 0,
         "interviewValue": 8,
@@ -1107,44 +1038,44 @@ window.CHENCHEN_DAILY_DATA = {
       },
       "reporterSignals": {
         "primary": false,
-        "visual": true,
+        "visual": false,
         "international": true,
         "interview": true,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 133
+        "hardTechWeight": 100,
+        "reporterScore": 135
       },
       "isPrimarySource": false,
       "hasInterviewValue": true,
-      "hasVisualValue": true,
+      "hasVisualValue": false,
       "hasInternationalValue": true,
-      "format": "video",
-      "angle": "Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像” against primary-source evidence.",
+      "format": "live",
+      "angle": "Build an accountability-focused policy story around technology competition, dialogue and supply-chain consequences, timelines, enforcement and affected stakeholders. For this item, test the claim behind “特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "人形机器人与具身智能",
-      "rawText": "12月27日智元机器人官宣，将于12月29日14:30首发超拟人高阶智能机器人NORA，称其为“全球首个具身偶像”，主打超拟人形态，探索机器人在文娱、人机互动领域的新可能。智元此前已有丰富机器人文娱落地经验：今年2月8日举办的《机器人奇妙夜》有200余台机器人参演12个节目，旗下灵犀X2青春焕新版支持多模态交互，拥有30多种表情动效、20多种语言能力，已覆盖文娱商演场景。本次发布会将重点揭晓NORA的拟人度、交互智能等核心表现。(AI生成)",
+      "matchedTopic": "国家科技战略与监管",
+      "rawText": "特朗普在 X 平台发文明确表示不会签署该法案，理由是法案“没有必要”且会严重损害中美关系。他还强调几乎所有的芯片都是在中国台湾制造的。##特朗普拒签出口管制法案##",
       "relatedTitles": [
-        "机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像"
+        "特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系"
       ],
       "isNewSinceLastRun": true
     },
     {
-      "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力",
-      "summary": "桥本康彦认为，中美企业竞相开发用于工厂大规模生产的人形机器人，这种竞争“几乎毫无意义”；他还对这一人工智能投资热门领域背后的商业逻辑提出了质疑。",
-      "source": "IT之家",
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "多家支付机构银企直连端口遭入侵；SK海力士宣布",
+      "summary": "多家支付机构银企直连端口遭入侵；SK海力士宣布完成HBM4E的研发并提前启动量产｜全球科技早参,三星,银企,sk,海力士,hbm,国产芯片,知名企业,埃隆_马斯克",
+      "source": "网易科技",
       "sources": [
-        "IT之家"
+        "网易科技"
       ],
-      "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/048/206.htm",
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LF7JU71V0512B07B.html",
       "sourceUrls": [
-        "https://www.ithome.com/1/048/206.htm"
+        "https://www.163.com/dy/article/LF7JU71V0512B07B.html"
       ],
-      "publishedAt": "Sun, 27 Dec 2026 09:23:33 GMT",
-      "date": "2026-12-27",
-      "category": "机器人",
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "芯片",
       "classificationConfidence": 0.99,
       "classificationEvidence": [
         "title",
@@ -1152,18 +1083,18 @@ window.CHENCHEN_DAILY_DATA = {
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 90,
-      "keywords": "robotics, embodied intelligence and smart manufacturing",
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
       "priority": 5,
-      "score": 183,
-      "reporterScore": 205,
+      "score": 184,
+      "reporterScore": 200,
       "scoreBreakdown": {
-        "hardTech": 90,
+        "hardTech": 95,
         "today": 18,
-        "sourceAuthority": 8,
+        "sourceAuthority": 12,
         "multiSource": 22,
         "cgtFocus": 12,
-        "visual": 8,
+        "visual": 0,
         "international": 9,
         "policy": 0,
         "sourceWeight": 8,
@@ -1175,43 +1106,43 @@ window.CHENCHEN_DAILY_DATA = {
       },
       "reporterSignals": {
         "primary": false,
-        "visual": true,
+        "visual": false,
         "international": true,
         "interview": true,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 133
+        "hardTechWeight": 95,
+        "reporterScore": 130
       },
       "isPrimarySource": false,
       "hasInterviewValue": true,
-      "hasVisualValue": true,
+      "hasVisualValue": false,
       "hasInternationalValue": true,
-      "format": "video",
-      "angle": "Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力” against primary-source evidence.",
+      "format": "graphic",
+      "angle": "Place the development in the semiconductor value chain, focusing on manufacturing capability and bottlenecks, production evidence and implications for global supply. For this item, test the claim behind “多家支付机构银企直连端口遭入侵；SK海力士宣布” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "人形机器人与具身智能",
-      "rawText": "桥本康彦认为，中美企业竞相开发用于工厂大规模生产的人形机器人，这种竞争“几乎毫无意义”；他还对这一人工智能投资热门领域背后的商业逻辑提出了质疑。",
+      "matchedTopic": "半导体供应链",
+      "rawText": "多家支付机构银企直连端口遭入侵；SK海力士宣布完成HBM4E的研发并提前启动量产｜全球科技早参,三星,银企,sk,海力士,hbm,国产芯片,知名企业,埃隆_马斯克",
       "relatedTitles": [
-        "川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力"
+        "多家支付机构银企直连端口遭入侵；SK海力士宣布"
       ],
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "优必选工业人形机器人累计下线突破5000台",
-      "summary": "12月27日优必选官宣，截至12月26日其工业人形机器人累计下线量突破5000台，距第1000台下线仅过去1年。2023年12月优必选登陆港交所并亮相首款工业人形机器人Walker S，2025年12月第1000台Walker S2下线，2026年9月其万台级柳州超级智慧工厂投产，今年11月发布第4代Walker S3",
+      "title": "2026年我国人形机器人出货量占全球九成以上",
+      "summary": "据中国电子信息产业发展研究院消息，2026年我国人形机器人产量再创新高，出货量占全球九成以上。2026年上半年人形机器人整机产品突破400款，产量超4万台，全年预计突破10万台，关键零部件加速国产化。当年前9个月，智能仿生机器人出口近1.7万台，货值14.17亿元。报告预测2027年具身智能产业进入“算经济账”新阶段，",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-27/doc-inkfpstm5413653.shtml",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyq6055126.shtml",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/shenji/2026-12-27/doc-inkfpstm5413653.shtml"
+        "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyq6055126.shtml"
       ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
       "category": "机器人",
       "classificationConfidence": 0.99,
       "classificationEvidence": [
@@ -1223,8 +1154,8 @@ window.CHENCHEN_DAILY_DATA = {
       "hardTechPriority": 90,
       "keywords": "robotics, embodied intelligence and smart manufacturing",
       "priority": 5,
-      "score": 178,
-      "reporterScore": 192,
+      "score": 179,
+      "reporterScore": 193,
       "scoreBreakdown": {
         "hardTech": 90,
         "today": 18,
@@ -1232,6 +1163,74 @@ window.CHENCHEN_DAILY_DATA = {
         "multiSource": 22,
         "cgtFocus": 12,
         "visual": 8,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 123
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": true,
+      "hasInternationalValue": true,
+      "format": "video",
+      "angle": "Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “2026年我国人形机器人出货量占全球九成以上” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "人形机器人与具身智能",
+      "rawText": "据中国电子信息产业发展研究院消息，2026年我国人形机器人产量再创新高，出货量占全球九成以上。2026年上半年人形机器人整机产品突破400款，产量超4万台，全年预计突破10万台，关键零部件加速国产化。当年前9个月，智能仿生机器人出口近1.7万台，货值14.17亿元。报告预测2027年具身智能产业进入“算经济账”新阶段，2030年后人形机器人将迎来商业化爆发期。(AI生成)",
+      "relatedTitles": [
+        "2026年我国人形机器人出货量占全球九成以上"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuc3Rk",
+      "title": "打造港口AI“全场景试验场”",
+      "summary": "所在位置： 中国科技网首页 > 滚动 > 正文 打造港口AI“全场景试验场”——“国家人工智能应用中试基地观察”系列报道之四 2026-12-28 07:56:50 来源: 科技日报 点击数： 热点",
+      "source": "科技日报",
+      "sources": [
+        "科技日报"
+      ],
+      "sourceTier": "official",
+      "url": "https://www.stdaily.com/web/gdxw/2026-12/28/content_636989.html",
+      "sourceUrls": [
+        "https://www.stdaily.com/web/gdxw/2026-12/28/content_636989.html"
+      ],
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 181,
+      "reporterScore": 189,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 18,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
         "international": 0,
         "policy": 0,
         "sourceWeight": 8,
@@ -1243,47 +1242,181 @@ window.CHENCHEN_DAILY_DATA = {
       },
       "reporterSignals": {
         "primary": false,
-        "visual": true,
+        "visual": false,
         "international": false,
         "interview": true,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 123
+        "hardTechWeight": 95,
+        "reporterScore": 120
       },
       "isPrimarySource": false,
       "hasInterviewValue": true,
-      "hasVisualValue": true,
+      "hasVisualValue": false,
       "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Show whether the robot is moving from demo to deployment, using production scale and real industrial adoption, orders, operating scenarios and safety as evidence. For this item, test the claim behind “优必选工业人形机器人累计下线突破5000台” against primary-source evidence.",
+      "format": "package",
+      "angle": "Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “打造港口AI“全场景试验场”” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "人形机器人与具身智能",
-      "rawText": "新浪科技讯 12月26日上午消息，优必选工业人形机器人累计下线突破5000台，下线仪式在优必选柳州超级智慧工厂举行。 据优必选介绍，这5000台覆盖Walker S系列、Cruzr S2、Cruzr Y1等多款产品，对应不同工业任务...",
+      "matchedTopic": "AI动态",
+      "rawText": "所在位置： 中国科技网首页 > 滚动 > 正文 打造港口AI“全场景试验场”——“国家人工智能应用中试基地观察”系列报道之四 2026-12-28 07:56:50 来源: 科技日报 点击数： 热点",
       "relatedTitles": [
-        "优必选工业人形机器人累计下线突破5000台"
+        "打造港口AI“全场景试验场”"
       ],
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "DeepSeek Harness 0.4.0首个候选版上线：新增会话全文搜索 多模型协作更省算力",
-      "summary": "Deepseek DeepSeek APP突然更新账单，网友：要收费了？ 网页App双端亮出聊天账单 文婷 2026-11-27 API Deepseek 刚刚，DeepSeek V1作者创业项目曝光：开源Agent 专为本地部署而生 Jay 2026-11-21 Deepseek 突发！DeepSeek开放全家桶AP",
+      "title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "summary": "近日，50余家第三方支付机构的银企直连系统遭遇黑客借助AI工具发起的攻击，个别企业账户被盗划数百万元。针对这一事件，360依托“仪天阵”、“破阵子”等AI安全能力，完成攻击识别和自动化追踪，追踪到攻击者后台平台，首次系统还原AI“打金”攻击...",
       "source": "新浪科技",
       "sources": [
-        "新浪科技",
-        "量子位"
+        "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfqcif5286833.shtml",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5229638.shtml",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfqcif5286833.shtml",
-        "https://www.qbitai.com/2026/12/519626.html"
+        "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5229638.shtml"
       ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "监管与安全",
+      "classificationConfidence": 0.88,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 100,
+      "keywords": "technology policy, AI governance, safety and standards",
+      "priority": 5,
+      "score": 180,
+      "reporterScore": 188,
+      "scoreBreakdown": {
+        "hardTech": 100,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 12,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 100,
+        "reporterScore": 125
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "live",
+      "angle": "Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “360首次起底“打金”攻击，发布金融行业专项AI安全防护方案” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "国家科技战略与监管",
+      "rawText": "近日，50余家第三方支付机构的银企直连系统遭遇黑客借助AI工具发起的攻击，个别企业账户被盗划数百万元。针对这一事件，360依托“仪天阵”、“破阵子”等AI安全能力，完成攻击识别和自动化追踪，追踪到攻击者后台平台，首次系统还原AI“打金”攻击...",
+      "relatedTitles": [
+        "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "何小鹏：2027年小鹏会从原来以2C硬件为主，进入2C硬件+2C软件+2B面向全球合作的新商业模式",
+      "summary": "新浪科技讯 12月28日上午消息，小鹏集团董事长、CEO何小鹏今日发文表示，2027年开始，小鹏会从原来以2C硬件为主的商业模式，积极进入到2C硬件+2C软件+2B面向全球合作的新商业模式中。无论是芯片、自驾、Robotaxi，还是整车...",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/shenji/2026-12-28/doc-inkfrzyq6067525.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/shenji/2026-12-28/doc-inkfrzyq6067525.shtml"
+      ],
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "新能源车",
+      "classificationConfidence": 0.94,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "priority": 5,
+      "score": 174,
+      "reporterScore": 188,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 8,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 118
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": true,
+      "hasInternationalValue": true,
+      "format": "video",
+      "angle": "Move beyond launch coverage by testing deployment safety, regulation and user adoption, cost, reliability and consumer value. For this item, test the claim behind “何小鹏：2027年小鹏会从原来以2C硬件为主，进入2C硬件+2C软件+2B面向全球合作的新商业模式” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "新能源车与智能驾驶",
+      "rawText": "新浪科技讯 12月28日上午消息，小鹏集团董事长、CEO何小鹏今日发文表示，2027年开始，小鹏会从原来以2C硬件为主的商业模式，积极进入到2C硬件+2C软件+2B面向全球合作的新商业模式中。无论是芯片、自驾、Robotaxi，还是整车...",
+      "relatedTitles": [
+        "何小鹏：2027年小鹏会从原来以2C硬件为主，进入2C硬件+2C软件+2B面向全球合作的新商业模式"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "AI可能接管人类社会！AI教父告警：2027年或发生重大灾难",
+      "summary": "当地时间2024年12月27日，2024年诺贝尔物理学奖得主、“AI教父”杰弗里·辛顿在受访时再度警告AI失控风险。他指出AI发展速度远超多数专家预期，预测2027年或发生堪比切尔诺贝利事故的AI重大灾难，以今年7月Hugging Face遭AI智能体协作突破安全限制发起攻击的事件为例，称其相当于三里岛核事故级别的早期",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/discovery/2026-12-28/doc-inkfrzym5205842.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/discovery/2026-12-28/doc-inkfrzym5205842.shtml"
+      ],
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
       "category": "AI",
-      "classificationConfidence": 0.99,
+      "classificationConfidence": 0.94,
       "classificationEvidence": [
         "title",
         "summary",
@@ -1326,100 +1459,31 @@ window.CHENCHEN_DAILY_DATA = {
       "hasVisualValue": false,
       "hasInternationalValue": true,
       "format": "package",
-      "angle": "Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “DeepSeek Harness 0.4.0首个候选版上线：新增会话全文搜索 多模型协作更省算力” against primary-source evidence.",
+      "angle": "Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI可能接管人类社会！AI教父告警：2027年或发生重大灾难” against primary-source evidence.",
       "status": "confirmed_today",
       "matchedTopic": "AI 应用与智能体",
-      "rawText": "12月27日消息，DeepSeek面向开发者推出的Agent运行框架DeepSeek Harness，其0.4.0首个候选版本0.4.0-rc.1正式上线GitHub。该框架8月13日以MIT协议开源，秉持“一切皆插件”理念，核心组件支持自由替换组合，开源12小时内GitHub星标破5万，截至11月初日活用户达154万，日均Token消耗约92万亿，第三方插件约3.5万个。本次更新新增会话全文搜索、辅助模型配置等功能，优化长会话体验，高低搭配省算力，也为延期至2027年初的V4.1 Pro铺路。(AI生成)",
+      "rawText": "当地时间2024年12月27日，2024年诺贝尔物理学奖得主、“AI教父”杰弗里·辛顿在受访时再度警告AI失控风险。他指出AI发展速度远超多数专家预期，预测2027年或发生堪比切尔诺贝利事故的AI重大灾难，以今年7月Hugging Face遭AI智能体协作突破安全限制发起攻击的事件为例，称其相当于三里岛核事故级别的早期预警。他担忧AI智力超人类后人类将失去控制权，建议参照美国FDA药品监管模式，要求科技公司推出新AI模型前需证明其收益大于潜在危害，同时坦言2027年发生灾难仅为预测，恐需重大事故发生才能推动政界重视AI监管。(AI生成)",
       "relatedTitles": [
-        "DeepSeek Harness 0.4.0首个候选版上线：新增会话全文搜索 多模型协作更省算力",
-        "千次才5元！DeepSeek开放图片搜索API"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "从看懂空间到迈开双腿：地平线连发三项具身基座模型",
-      "summary": "短短三周内，地平线机器人实验室接连公布三项基础模型成果：原生视频几何基础模型LoFT、具身操作基座模型HoloBrain-0.5，以及全身控制模型HoloMotion-2。三项成果分别面向空间几何感知、跨本体操作与人形机器人全身控制。其中，...",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqufc0617907.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqufc0617907.shtml"
-      ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "机器人",
-      "classificationConfidence": 0.69,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 90,
-      "keywords": "robotics, embodied intelligence and smart manufacturing",
-      "priority": 5,
-      "score": 170,
-      "reporterScore": 176,
-      "scoreBreakdown": {
-        "hardTech": 90,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 8,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 113
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": true,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “从看懂空间到迈开双腿：地平线连发三项具身基座模型” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "人形机器人与具身智能",
-      "rawText": "短短三周内，地平线机器人实验室接连公布三项基础模型成果：原生视频几何基础模型LoFT、具身操作基座模型HoloBrain-0.5，以及全身控制模型HoloMotion-2。三项成果分别面向空间几何感知、跨本体操作与人形机器人全身控制。其中，...",
-      "relatedTitles": [
-        "从看懂空间到迈开双腿：地平线连发三项具身基座模型"
+        "AI可能接管人类社会！AI教父告警：2027年或发生重大灾难"
       ],
       "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "余凯获王传福加持：比亚迪拟斥资7.8亿港元增持地平线",
-      "summary": "来源：雷递 2024年4月，比亚迪董事长王传福出席地平线发布会，宣布征程6系列合作 雷递网 乐天 12月27日 地平线（09660.HK）今日宣布与比亚迪签署为期五年的全方位战略合作协议。同时，比亚迪将进一步增持地平线股份...",
+      "title": "魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日",
+      "summary": "IT之家 12 月 28 日消息，魅族科技今日官宣，魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日 14:30 全网直播。从官方预热海报来看，预计将推出魅族 AI 小方块新品。魅族有一款新机于今年 11 月入网...",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfquex5043343.shtml",
+      "url": "https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkfrzym5231567.shtml",
       "sourceUrls": [
-        "https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfquex5043343.shtml"
+        "https://finance.sina.com.cn/tech/digi/2026-12-28/doc-inkfrzym5231567.shtml"
       ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "新能源车",
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "AI",
       "classificationConfidence": 0.75,
       "classificationEvidence": [
         "title",
@@ -1427,13 +1491,13 @@ window.CHENCHEN_DAILY_DATA = {
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
       "priority": 5,
-      "score": 161,
-      "reporterScore": 175,
+      "score": 171,
+      "reporterScore": 185,
       "scoreBreakdown": {
-        "hardTech": 85,
+        "hardTech": 95,
         "today": 18,
         "sourceAuthority": 12,
         "multiSource": 22,
@@ -1455,40 +1519,40 @@ window.CHENCHEN_DAILY_DATA = {
         "interview": true,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 118
+        "hardTechWeight": 95,
+        "reporterScore": 128
       },
       "isPrimarySource": false,
       "hasInterviewValue": true,
       "hasVisualValue": true,
       "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “余凯获王传福加持：比亚迪拟斥资7.8亿港元增持地平线” against primary-source evidence.",
+      "format": "package",
+      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "新能源车动态",
-      "rawText": "来源：雷递 2024年4月，比亚迪董事长王传福出席地平线发布会，宣布征程6系列合作 雷递网 乐天 12月27日 地平线（09660.HK）今日宣布与比亚迪签署为期五年的全方位战略合作协议。同时，比亚迪将进一步增持地平线股份...",
+      "matchedTopic": "AI动态",
+      "rawText": "IT之家 12 月 28 日消息，魅族科技今日官宣，魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日 14:30 全网直播。从官方预热海报来看，预计将推出魅族 AI 小方块新品。魅族有一款新机于今年 11 月入网...",
       "relatedTitles": [
-        "余凯获王传福加持：比亚迪拟斥资7.8亿港元增持地平线"
+        "魅族科技 x DreamGoGo 春季 AI 新品发布会定档 1 月 6 日"
       ],
       "isNewSinceLastRun": true
     },
     {
-      "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "首尔大学一教授成果疑似被Anthropic偷了：“内容明显重合”",
-      "summary": "韩国首尔大学生命科学部副教授、计算生物学家马丁·施泰因内格近日宣布停止使用美国人工智能企业Anthropic旗下的Claude模型。 施泰因内格表示，此前他曾将尚未公开的科研构想输入Claude，随后收到Anthropic员工发来的相关邮件，邮件内容与自己讨论过的研究构想存在明显重合。 不过，施泰因内格强调，目前无法证",
-      "source": "观察者网-产业科技",
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "微软CEO反思：AI究竟能否让人们的生活变得更好？",
+      "summary": "【TechWeb】微软CEO萨提亚·纳德拉近日在社交平台X发表长文，对当前人工智能的发展热潮进行了反思。作为全球AI竞赛的重要参与者，纳德拉坦言，尽管AI技术的快速发展让科技企业感觉自己获得了超能力，但他有时也会怀疑，这一切究竟能否让人们的...",
+      "source": "新浪科技",
       "sources": [
-        "观察者网-产业科技"
+        "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://www.guancha.cn/ZhengZhi/2026_12_27_914169.shtml",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5216983.shtml",
       "sourceUrls": [
-        "https://www.guancha.cn/ZhengZhi/2026_12_27_914169.shtml"
+        "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5216983.shtml"
       ],
-      "publishedAt": "Sun, 27 Dec 2026 07:12:09 GMT",
-      "date": "2026-12-27",
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
       "category": "AI",
-      "classificationConfidence": 0.99,
+      "classificationConfidence": 0.86,
       "classificationEvidence": [
         "title",
         "summary",
@@ -1531,100 +1595,32 @@ window.CHENCHEN_DAILY_DATA = {
       "hasVisualValue": false,
       "hasInternationalValue": true,
       "format": "package",
-      "angle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “首尔大学一教授成果疑似被Anthropic偷了：“内容明显重合”” against primary-source evidence.",
+      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “微软CEO反思：AI究竟能否让人们的生活变得更好？” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "韩国首尔大学生命科学部副教授、计算生物学家马丁·施泰因内格近日宣布停止使用美国人工智能企业Anthropic旗下的Claude模型。 施泰因内格表示，此前他曾将尚未公开的科研构想输入Claude，随后收到Anthropic员工发来的相关邮件，邮件内容与自己讨论过的研究构想存在明显重合。 不过，施泰因内格强调，目前无法证明两者之间存在因果关系。",
+      "matchedTopic": "AI动态",
+      "rawText": "【TechWeb】微软CEO萨提亚·纳德拉近日在社交平台X发表长文，对当前人工智能的发展热潮进行了反思。作为全球AI竞赛的重要参与者，纳德拉坦言，尽管AI技术的快速发展让科技企业感觉自己获得了超能力，但他有时也会怀疑，这一切究竟能否让人们的...",
       "relatedTitles": [
-        "首尔大学一教授成果疑似被Anthropic偷了：“内容明显重合”"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "一周热闻回顾（2026年12月27日）",
-      "summary": "12月21日消息，国际权威医学期刊《新英格兰医学杂志》(NEJM)近日公布2026年度精选研究，中国医学科学院血液病医院(中国医学科学院血液学研究所)施均、熊海清团队关于CAR-T细胞治疗自身免疫性溶血性贫血的研究成果入选。OpenAI利用...",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfquex5078240.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfquex5078240.shtml"
-      ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "AI",
-      "classificationConfidence": 0.71,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 164,
-      "reporterScore": 172,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 120
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "package",
-      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “一周热闻回顾（2026年12月27日）” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "12月21日消息，国际权威医学期刊《新英格兰医学杂志》(NEJM)近日公布2026年度精选研究，中国医学科学院血液病医院(中国医学科学院血液学研究所)施均、熊海清团队关于CAR-T细胞治疗自身免疫性溶血性贫血的研究成果入选。OpenAI利用...",
-      "relatedTitles": [
-        "一周热闻回顾（2026年12月27日）"
+        "微软CEO反思：AI究竟能否让人们的生活变得更好？"
       ],
       "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "我国L3级人工智能终端累计超200款",
-      "summary": "12月25日至27日，2026中国（南昌）智能穿戴产业对接活动在南昌举行。活动期间，第三批《人工智能终端智能化分级》标准符合性测试结果正式发布，来自11家企业的81款产品通过第三批L3辅助级测试。至此，自今年5月工业和信息化部、商务部、市场...",
+      "title": "工业和信息化部：明年全力保持工业经济平稳增长",
+      "summary": "全国工业和信息化工作会议12月25日至26日在京举行。工业和信息化部有关负责人在会上说，2027年，要全力保持工业经济平稳增长，发挥重点地区重点行业带动作用，推动人工智能终端消费应用，培育银发产品、超高清、虚拟现实等消费增长点，建立保持制造...",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqpxf0682417.shtml",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5198937.shtml",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqpxf0682417.shtml"
+        "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5198937.shtml"
       ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
       "category": "AI",
-      "classificationConfidence": 0.98,
+      "classificationConfidence": 0.71,
       "classificationEvidence": [
         "title",
         "summary",
@@ -1667,441 +1663,31 @@ window.CHENCHEN_DAILY_DATA = {
       "hasVisualValue": false,
       "hasInternationalValue": false,
       "format": "package",
-      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “我国L3级人工智能终端累计超200款” against primary-source evidence.",
+      "angle": "Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “工业和信息化部：明年全力保持工业经济平稳增长” against primary-source evidence.",
       "status": "confirmed_today",
       "matchedTopic": "AI动态",
-      "rawText": "12月25日至27日，2026中国（南昌）智能穿戴产业对接活动在南昌举行。活动期间，第三批《人工智能终端智能化分级》标准符合性测试结果正式发布，来自11家企业的81款产品通过第三批L3辅助级测试。至此，自今年5月工业和信息化部、商务部、市场...",
+      "rawText": "全国工业和信息化工作会议12月25日至26日在京举行。工业和信息化部有关负责人在会上说，2027年，要全力保持工业经济平稳增长，发挥重点地区重点行业带动作用，推动人工智能终端消费应用，培育银发产品、超高清、虚拟现实等消费增长点，建立保持制造...",
       "relatedTitles": [
-        "我国L3级人工智能终端累计超200款"
+        "工业和信息化部：明年全力保持工业经济平稳增长"
       ],
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "一张RTX显卡当四张用！免费驱动想让系统原生支持：NVIDIA工程师直接否决",
-      "summary": "快科技12月27日消息，能让多台虚拟机免费共享GeForce显卡的开源项目Open-IOV，在申请进入Linux内核的过程中遭到NVIDIA工程师明确拒绝，开发者随后质疑审核存在利益冲突。对于想在同一台电脑上分别运行Windows和Linu...",
+      "title": "全链贯通协同！中央企业量子科技创新联合体启动升级",
+      "summary": "国务院国资委近日启动“十五五”中央企业创新联合体升级行动，在多领域新建9个创新联合体，其中量子科技创新联合体由中国电信牵头。该联合体汇聚59家创新主体，覆盖四大量子相关领域，将围绕54项重点任务攻关。此前中国电信2024年已联合33家单位自建量子通信创新联合体，2026年整合约150家优势单位完成升级申报。目前已取得多",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfques5822036.shtml",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5231363.shtml",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfques5822036.shtml"
+        "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5231363.shtml"
       ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "芯片",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "priority": 5,
-      "score": 163,
-      "reporterScore": 171,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 120
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "graphic",
-      "angle": "Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “一张RTX显卡当四张用！免费驱动想让系统原生支持：NVIDIA工程师直接否决” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "芯片动态",
-      "rawText": "快科技12月27日消息，能让多台虚拟机免费共享GeForce显卡的开源项目Open-IOV，在申请进入Linux内核的过程中遭到NVIDIA工程师明确拒绝，开发者随后质疑审核存在利益冲突。对于想在同一台电脑上分别运行Windows和Linu...",
-      "relatedTitles": [
-        "一张RTX显卡当四张用！免费驱动想让系统原生支持：NVIDIA工程师直接否决"
-      ],
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控",
-      "summary": "IT之家 12 月 27 日消息，据 Windows Latest 于当地时间 12 月 27 日报道，微软 Windows 负责人帕万 · 达武卢里（Pavan Davuluri）接受采访时表示，操作系统中现有的许多安全措施，是基于传统的...",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqufc0623354.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqufc0623354.shtml"
-      ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "AI",
-      "classificationConfidence": 0.97,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 163,
-      "reporterScore": 171,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 120
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "IT之家 12 月 27 日消息，据 Windows Latest 于当地时间 12 月 27 日报道，微软 Windows 负责人帕万 · 达武卢里（Pavan Davuluri）接受采访时表示，操作系统中现有的许多安全措施，是基于传统的...",
-      "relatedTitles": [
-        "Windows 负责人称 AI 智能体成为新用户，微软正推进安全管控"
-      ],
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "SK海力士宣布启动HBM4E量产！内存霸主之争日渐白热化",
-      "summary": "SK海力士宣布启动HBM4E量产！内存霸主之争日渐白热化,美光,三星,sk,海力士,英伟达,hbm,高带宽内存",
-      "source": "网易科技",
-      "sources": [
-        "网易科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LF5OLAV005198CJN.html",
-      "sourceUrls": [
-        "https://www.163.com/dy/article/LF5OLAV005198CJN.html"
-      ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "芯片",
-      "classificationConfidence": 0.84,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "priority": 5,
-      "score": 163,
-      "reporterScore": 171,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 120
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "graphic",
-      "angle": "Explain which chip bottleneck this addresses and assess manufacturing capability and bottlenecks, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “SK海力士宣布启动HBM4E量产！内存霸主之争日渐白热化” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "半导体供应链",
-      "rawText": "SK海力士宣布启动HBM4E量产！内存霸主之争日渐白热化,美光,三星,sk,海力士,英伟达,hbm,高带宽内存",
-      "relatedTitles": [
-        "SK海力士宣布启动HBM4E量产！内存霸主之争日渐白热化"
-      ],
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "消息称三星电子发生数据泄露：1625 条员工联系方式外泄，涉事合作商被黑客入侵",
-      "summary": "三星 DS 部门外部合作商遭黑客入侵，黑客窃取数字证书后侵入三星内部文档共享平台，外泄员工联系方式 1625 条。个人信息保护委员会已于 12 月 23 日启动调查。#三星电子数据泄露#",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/048/183.htm",
-      "sourceUrls": [
-        "https://www.ithome.com/1/048/183.htm"
-      ],
-      "publishedAt": "Sun, 27 Dec 2026 08:19:59 GMT",
-      "date": "2026-12-27",
-      "category": "芯片",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "priority": 5,
-      "score": 159,
-      "reporterScore": 167,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 8,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 120
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "graphic",
-      "angle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “消息称三星电子发生数据泄露：1625 条员工联系方式外泄，涉事合作商被黑客入侵” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "芯片动态",
-      "rawText": "三星 DS 部门外部合作商遭黑客入侵，黑客窃取数字证书后侵入三星内部文档共享平台，外泄员工联系方式 1625 条。个人信息保护委员会已于 12 月 23 日启动调查。#三星电子数据泄露#",
-      "relatedTitles": [
-        "消息称三星电子发生数据泄露：1625 条员工联系方式外泄，涉事合作商被黑客入侵"
-      ],
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuc3Rk",
-      "title": "正听丨千夫所指，Anthropic何以惹怒全球科技界？",
-      "summary": "所在位置： 中国科技网首页 > 正文 正听丨千夫所指，Anthropic何以惹怒全球科技界？ 2026-12-27 11:49:39 来源: 科技日报 点击数： 热点",
-      "source": "科技日报",
-      "sources": [
-        "科技日报"
-      ],
-      "sourceTier": "official",
-      "url": "https://www.stdaily.com/web/2026-12/27/content_636748.html",
-      "sourceUrls": [
-        "https://www.stdaily.com/web/2026-12/27/content_636748.html"
-      ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 170,
-      "reporterScore": 178,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 18,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 120
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "package",
-      "angle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “正听丨千夫所指，Anthropic何以惹怒全球科技界？” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "所在位置： 中国科技网首页 > 正文 正听丨千夫所指，Anthropic何以惹怒全球科技界？ 2026-12-27 11:49:39 来源: 科技日报 点击数： 热点",
-      "relatedTitles": [
-        "正听丨千夫所指，Anthropic何以惹怒全球科技界？"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "比亚迪：超300万天神之眼C用户OTA城市领航，软件及功能终身免费",
-      "summary": "12月27日晚间，比亚迪举办智能化发布会，集团高级副总裁、汽车新技术研究院院长杨冬生宣布，为搭载天神之眼C的全系车型升级城市领航（视觉版），惠及超300万用户，推动智能化体验平权，相关功能即日起分批陆续推送，同时承诺天神之眼C软件及功能终身免费。发布会上比亚迪还推出MoE-B6基座模型，实现辅助驾驶性能的全面提升。(A",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqpwu5907477.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/roll/2026-12-27/doc-inkfqpwu5907477.shtml"
-      ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "新能源车",
-      "classificationConfidence": 0.68,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "priority": 5,
-      "score": 161,
-      "reporterScore": 175,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 8,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 118
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": true,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Report the industrial consequence of EVs, smart mobility, batteries and autonomous driving: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “比亚迪：超300万天神之眼C用户OTA城市领航，软件及功能终身免费” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "新能源车动态",
-      "rawText": "12月27日晚间，比亚迪举办智能化发布会，集团高级副总裁、汽车新技术研究院院长杨冬生宣布，为搭载天神之眼C的全系车型升级城市领航（视觉版），惠及超300万用户，推动智能化体验平权，相关功能即日起分批陆续推送，同时承诺天神之眼C软件及功能终身免费。发布会上比亚迪还推出MoE-B6基座模型，实现辅助驾驶性能的全面提升。(AI生成)",
-      "relatedTitles": [
-        "比亚迪：超300万天神之眼C用户OTA城市领航，软件及功能终身免费"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "比亚迪：面向消费者的 L3 有望 2028 年公告上牌",
-      "summary": "IT之家12月27日消息，比亚迪智能化发布会于当晚举行，官方预告面向消费者的L3级自动驾驶有望2028年实现公告上牌。相关信息此前在2026地平线技术生态大会上已有相关讨论，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生与地平线创始人兼CEO余凯对话时谈及L3级自动驾驶，杨冬生表示L3落地不只是技术问题，还涉及诸多法",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技",
-        "网易科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqpxc5744456.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqpxc5744456.shtml",
-        "https://www.163.com/dy/article/LF6AID160512B07B.html"
-      ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "新能源车",
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "科学前沿",
       "classificationConfidence": 0.94,
       "classificationEvidence": [
         "title",
@@ -2110,18 +1696,18 @@ window.CHENCHEN_DAILY_DATA = {
         "source"
       ],
       "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "keywords": "frontier science, research infrastructure and scientific discovery",
       "priority": 5,
-      "score": 161,
-      "reporterScore": 175,
+      "score": 162,
+      "reporterScore": 178,
       "scoreBreakdown": {
         "hardTech": 85,
         "today": 18,
         "sourceAuthority": 12,
         "multiSource": 22,
         "cgtFocus": 0,
-        "visual": 8,
-        "international": 0,
+        "visual": 0,
+        "international": 9,
         "policy": 0,
         "sourceWeight": 8,
         "primarySource": 0,
@@ -2132,180 +1718,179 @@ window.CHENCHEN_DAILY_DATA = {
       },
       "reporterSignals": {
         "primary": false,
-        "visual": true,
-        "international": false,
+        "visual": false,
+        "international": true,
         "interview": true,
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 85,
-        "reporterScore": 118
+        "reporterScore": 120
       },
       "isPrimarySource": false,
       "hasInterviewValue": true,
-      "hasVisualValue": true,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Move beyond launch coverage by testing deployment safety, regulation and user adoption, cost, reliability and consumer value. For this item, test the claim behind “比亚迪：面向消费者的 L3 有望 2028 年公告上牌” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "新能源车与智能驾驶",
-      "rawText": "IT之家12月27日消息，比亚迪智能化发布会于当晚举行，官方预告面向消费者的L3级自动驾驶有望2028年实现公告上牌。相关信息此前在2026地平线技术生态大会上已有相关讨论，比亚迪集团高级副总裁、汽车新技术研究院院长杨冬生与地平线创始人兼CEO余凯对话时谈及L3级自动驾驶，杨冬生表示L3落地不只是技术问题，还涉及诸多法规相关事项。(AI生成)",
-      "relatedTitles": [
-        "比亚迪：面向消费者的 L3 有望 2028 年公告上牌",
-        "比亚迪杨冬生：面向消费者的L3级自动驾驶有望于2028年公告上牌"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "地平线与比亚迪订立战略合作框架协议，覆盖先进技术研发、新兴领域探索等",
-      "summary": "12月27日地平线于港交所公告，2026年12月25日已与比亚迪订立战略合作框架协议，双方将在原有汽车智能化领域合作基础上升级为全方位战略合作，覆盖先进技术研发、新兴领域探索、供应链安全合规、全球供应链协同及共建品牌影响力等范畴，将深化智能驾驶、智能座舱及前沿车规级半导体技术合作，拓展优势至具身智能等新兴领域，遵循市场",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqpwu5866655.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqpwu5866655.shtml"
-      ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "新能源车",
-      "classificationConfidence": 0.86,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "priority": 5,
-      "score": 166,
-      "reporterScore": 174,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 0,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 110
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
       "hasVisualValue": false,
       "hasInternationalValue": true,
-      "format": "video",
-      "angle": "Report the industrial consequence of EVs, smart mobility, batteries and autonomous driving: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “地平线与比亚迪订立战略合作框架协议，覆盖先进技术研发、新兴领域探索等” against primary-source evidence.",
+      "format": "package",
+      "angle": "Turn the research into a human-readable science story about the scientific mechanism, evidence and translational boundary, avoiding claims beyond the published evidence. For this item, test the claim behind “全链贯通协同！中央企业量子科技创新联合体启动升级” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "半导体供应链",
-      "rawText": "12月27日地平线于港交所公告，2026年12月25日已与比亚迪订立战略合作框架协议，双方将在原有汽车智能化领域合作基础上升级为全方位战略合作，覆盖先进技术研发、新兴领域探索、供应链安全合规、全球供应链协同及共建品牌影响力等范畴，将深化智能驾驶、智能座舱及前沿车规级半导体技术合作，拓展优势至具身智能等新兴领域，遵循市场化原则探索建立长期产能保障与供应链协同机制，协议有效期为五年，自2026年12月25日起计算。(AI生成)",
+      "matchedTopic": "科学前沿动态",
+      "rawText": "国务院国资委近日启动“十五五”中央企业创新联合体升级行动，在多领域新建9个创新联合体，其中量子科技创新联合体由中国电信牵头。该联合体汇聚59家创新主体，覆盖四大量子相关领域，将围绕54项重点任务攻关。此前中国电信2024年已联合33家单位自建量子通信创新联合体，2026年整合约150家优势单位完成升级申报。目前已取得多项全球领先技术成果，量子安全相关业务用户超900万，近期召开年度工作会通过相关章程与管理办法，后续将推动量子技术多场景落地。(AI生成)",
       "relatedTitles": [
-        "地平线与比亚迪订立战略合作框架协议，覆盖先进技术研发、新兴领域探索等"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "马斯克发文回忆与任宇翔做室友 任宇翔：当时一路自驾横穿美国 无话不谈",
-      "summary": "25日，埃隆·马斯克转发涉及中国好友任宇翔的采访推文，二人曾是宾夕法尼亚大学物理课同班同学，1995年一同自驾赴斯坦福读研，任宇翔继续求学，马斯克次日退学创办互联网公司。26日刚落地旧金山的任宇翔在X平台回应，回忆当年二人无自动驾驶横穿美国，畅谈电动汽车、太空航行等诸多领域的愉快经历，提及沿途到访圣路易斯拱门、行李系统",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpssv9860543.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/stock/usstock/c/2026-12-27/doc-inkfpssv9860543.shtml"
-      ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "新能源车",
-      "classificationConfidence": 0.76,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "priority": 5,
-      "score": 154,
-      "reporterScore": 162,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 110
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "video",
-      "angle": "Focus on deployment safety, regulation and user adoption, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “马斯克发文回忆与任宇翔做室友 任宇翔：当时一路自驾横穿美国 无话不谈” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "新能源车与智能驾驶",
-      "rawText": "25日，埃隆·马斯克转发涉及中国好友任宇翔的采访推文，二人曾是宾夕法尼亚大学物理课同班同学，1995年一同自驾赴斯坦福读研，任宇翔继续求学，马斯克次日退学创办互联网公司。26日刚落地旧金山的任宇翔在X平台回应，回忆当年二人无自动驾驶横穿美国，畅谈电动汽车、太空航行等诸多领域的愉快经历，提及沿途到访圣路易斯拱门、行李系统尚未正常运行的丹佛国际机场。据百度百科，任宇翔1995年入读斯坦福电气工程硕士，1998年获学位，曾任特斯拉全球业务发展副总裁。(AI生成)",
-      "relatedTitles": [
-        "马斯克发文回忆与任宇翔做室友 任宇翔：当时一路自驾横穿美国 无话不谈"
+        "全链贯通协同！中央企业量子科技创新联合体启动升级"
       ],
       "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "AI 时代面试怎么出彩？Bose CEO 莉拉：热情最重要",
-      "summary": "12月27日IT之家消息，据Business Insider报道，美国音响厂商Bose首席执行官莉拉·斯奈德称，AI普及改变了她对初次见面者看重的特质：此前她认为充分准备是留下好第一印象的关键，如今AI让做准备变得极易，她更看重对方的热情，能满怀热忱分享经深思熟虑、旨在优化Bose的想法的人更易脱颖而出，想法本身对错无",
+      "title": "第三届亚洲（北京）机器人产业链展聚焦产业链与资本双向奔赴",
+      "summary": "最近的创投圈，机器人依然是备受关注的关键词。 从人形机器人整机到灵巧手，从精密减速器到六维力传感器，从具身大模型到机器人数据采集，越来越多的细分领域进入资本视野。一台机器人的诞生，背后连接着数以百计的零部件、众多技术环节，以及一批正在...",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqpxf0701273.shtml",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyi4631673.shtml",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqpxf0701273.shtml"
+        "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyi4631673.shtml"
       ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "机器人",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "robotics, embodied intelligence and smart manufacturing",
+      "priority": 5,
+      "score": 170,
+      "reporterScore": 176,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 113
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": true,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “第三届亚洲（北京）机器人产业链展聚焦产业链与资本双向奔赴” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "最近的创投圈，机器人依然是备受关注的关键词。 从人形机器人整机到灵巧手，从精密减速器到六维力传感器，从具身大模型到机器人数据采集，越来越多的细分领域进入资本视野。一台机器人的诞生，背后连接着数以百计的零部件、众多技术环节，以及一批正在...",
+      "relatedTitles": [
+        "第三届亚洲（北京）机器人产业链展聚焦产业链与资本双向奔赴"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "人形机器人、半导体国产替代将成为2027年的主线？下周关注这三个重要消息",
+      "summary": "人形机器人、半导体国产替代将成为2027年的主线？下周关注这三个重要消息,主线,半导体,人形机器人",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LF6T1OEU0512B07B.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LF6T1OEU0512B07B.html"
+      ],
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "机器人",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "robotics, embodied intelligence and smart manufacturing",
+      "priority": 5,
+      "score": 170,
+      "reporterScore": 176,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 113
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": true,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “人形机器人、半导体国产替代将成为2027年的主线？下周关注这三个重要消息” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "半导体供应链",
+      "rawText": "人形机器人、半导体国产替代将成为2027年的主线？下周关注这三个重要消息,主线,半导体,人形机器人",
+      "relatedTitles": [
+        "人形机器人、半导体国产替代将成为2027年的主线？下周关注这三个重要消息"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "出海日报｜深演智能联合BytePlus推出海外AI营销解决方案",
+      "summary": "出海日报｜深演智能联合BytePlus推出海外AI营销解决方案，韶能股份拟投资1.67亿元在印尼建厂,储能,光伏,锂电池,韶能股份,中国能建,深演智能,byteplus",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LF7ONRLB0534A4SC.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LF7ONRLB0534A4SC.html"
+      ],
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
       "category": "AI",
       "classificationConfidence": 0.75,
       "classificationEvidence": [
@@ -2350,30 +1935,98 @@ window.CHENCHEN_DAILY_DATA = {
       "hasVisualValue": false,
       "hasInternationalValue": true,
       "format": "package",
-      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI 时代面试怎么出彩？Bose CEO 莉拉：热情最重要” against primary-source evidence.",
+      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “出海日报｜深演智能联合BytePlus推出海外AI营销解决方案” against primary-source evidence.",
       "status": "confirmed_today",
       "matchedTopic": "AI动态",
-      "rawText": "12月27日IT之家消息，据Business Insider报道，美国音响厂商Bose首席执行官莉拉·斯奈德称，AI普及改变了她对初次见面者看重的特质：此前她认为充分准备是留下好第一印象的关键，如今AI让做准备变得极易，她更看重对方的热情，能满怀热忱分享经深思熟虑、旨在优化Bose的想法的人更易脱颖而出，想法本身对错无关紧要。她同时明确要求Bose员工不得在发挥创造力、作出判断这两件事上依赖AI，认为这两项人类独有优势比以往更重要，是AI难以企及的核心能力。(AI生成)",
+      "rawText": "出海日报｜深演智能联合BytePlus推出海外AI营销解决方案，韶能股份拟投资1.67亿元在印尼建厂,储能,光伏,锂电池,韶能股份,中国能建,深演智能,byteplus",
       "relatedTitles": [
-        "AI 时代面试怎么出彩？Bose CEO 莉拉：热情最重要"
+        "出海日报｜深演智能联合BytePlus推出海外AI营销解决方案"
       ],
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "9.11 比 9.9 大、洗车建议走过去，韩国“全民 AI”上线 12 天频出常识错误",
-      "summary": "12月27日韩联社消息，韩国科学技术信息通信部称，12月15日上线的公共AI服务“全民AI”接连暴露推理错误，SK电讯、KT、Kakao三大参与企业已启动全面整改。该服务曾出现建议用户步行去50米外洗车场、误判9.11大于9.9等问题，团队已追加102组同类问答训练、调整数字比较逻辑，还补充1000条韩国历史文化常识训",
+      "title": "谷歌宣布收紧Gemini密码分析权限",
+      "summary": "12月28日，Alphabet旗下的谷歌当地时间周日宣布，已开始为最新的Gemini Carbon和Neon模型部署专门的密码分析防护措施，防止用户利用其破解广泛使用的加密方案，或削弱密码学所依赖的数学难度假设。谷歌DeepMind同时表示...",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqpwu5890592.shtml",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyi4638923.shtml",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqpwu5890592.shtml"
+        "https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyi4638923.shtml"
       ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "AI",
+      "classificationConfidence": 0.71,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 163,
+      "reporterScore": 171,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 120
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “谷歌宣布收紧Gemini密码分析权限” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI动态",
+      "rawText": "12月28日，Alphabet旗下的谷歌当地时间周日宣布，已开始为最新的Gemini Carbon和Neon模型部署专门的密码分析防护措施，防止用户利用其破解广泛使用的加密方案，或削弱密码学所依赖的数学难度假设。谷歌DeepMind同时表示...",
+      "relatedTitles": [
+        "谷歌宣布收紧Gemini密码分析权限"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "被AI推着跑，程序员连慢下来都成了奢望",
+      "summary": "一两周的活催着一天交！被AI推着跑，程序员连慢下来都成了奢望,程序员,商业内幕,代码,编程,拉德,工程师",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/tech/article/LF7M6U4N00097U7T.html",
+      "sourceUrls": [
+        "https://www.163.com/tech/article/LF7M6U4N00097U7T.html"
+      ],
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
       "category": "AI",
       "classificationConfidence": 0.75,
       "classificationEvidence": [
@@ -2418,98 +2071,98 @@ window.CHENCHEN_DAILY_DATA = {
       "hasVisualValue": false,
       "hasInternationalValue": false,
       "format": "package",
-      "angle": "Turn the item into a reporting test of compute economics and infrastructure demand: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “9.11 比 9.9 大、洗车建议走过去，韩国“全民 AI”上线 12 天频出常识错误” against primary-source evidence.",
+      "angle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “被AI推着跑，程序员连慢下来都成了奢望” against primary-source evidence.",
       "status": "confirmed_today",
       "matchedTopic": "AI动态",
-      "rawText": "12月27日韩联社消息，韩国科学技术信息通信部称，12月15日上线的公共AI服务“全民AI”接连暴露推理错误，SK电讯、KT、Kakao三大参与企业已启动全面整改。该服务曾出现建议用户步行去50米外洗车场、误判9.11大于9.9等问题，团队已追加102组同类问答训练、调整数字比较逻辑，还补充1000条韩国历史文化常识训练数据，优先调用本土权威资料。三家分别运营不同场景定制入口，后续韩方将拓宽用户意见收集渠道，推出奖品激励鼓励用户反馈。(AI生成)",
+      "rawText": "一两周的活催着一天交！被AI推着跑，程序员连慢下来都成了奢望,程序员,商业内幕,代码,编程,拉德,工程师",
       "relatedTitles": [
-        "9.11 比 9.9 大、洗车建议走过去，韩国“全民 AI”上线 12 天频出常识错误"
+        "被AI推着跑，程序员连慢下来都成了奢望"
       ],
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     },
     {
-      "id": "aHR0cHM6Ly93d3cuc3Rk",
-      "title": "我国成功发射吉利星座07组卫星",
-      "summary": "所在位置： 中国科技网首页 > 滚动 > 正文 我国成功发射吉利星座07组卫星 2026-12-27 11:47:05 来源: 科技日报 点击数： 热点",
-      "source": "科技日报",
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "谷歌将更新生成式AI禁止使用政策，防范模型被用",
+      "summary": "谷歌将更新生成式AI禁止使用政策，防范模型被用于破解广泛使用的加密方案,算法,量子,谷歌,密码学,前沿模型,知名企业,生成式ai禁止使用政策",
+      "source": "网易科技",
       "sources": [
-        "科技日报"
+        "网易科技"
       ],
-      "sourceTier": "official",
-      "url": "https://www.stdaily.com/web/gdxw/2026-12/27/content_636757.html",
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LF7OC4IV0534A4SC.html",
       "sourceUrls": [
-        "https://www.stdaily.com/web/gdxw/2026-12/27/content_636757.html"
+        "https://www.163.com/dy/article/LF7OC4IV0534A4SC.html"
       ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "太空与低空",
-      "classificationConfidence": 0.75,
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "AI",
+      "classificationConfidence": 0.99,
       "classificationEvidence": [
         "title",
         "summary",
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 90,
-      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
       "priority": 5,
-      "score": 164,
-      "reporterScore": 170,
+      "score": 163,
+      "reporterScore": 171,
       "scoreBreakdown": {
-        "hardTech": 90,
+        "hardTech": 95,
         "today": 18,
-        "sourceAuthority": 18,
+        "sourceAuthority": 12,
         "multiSource": 22,
         "cgtFocus": 0,
-        "visual": 8,
+        "visual": 0,
         "international": 0,
         "policy": 0,
         "sourceWeight": 8,
         "primarySource": 0,
-        "interviewValue": 0,
+        "interviewValue": 8,
         "marketingPenalty": 0,
         "softNewsPenalty": 0,
         "lowValuePenalty": 0
       },
       "reporterSignals": {
         "primary": false,
-        "visual": true,
+        "visual": false,
         "international": false,
-        "interview": false,
+        "interview": true,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 113
+        "hardTechWeight": 95,
+        "reporterScore": 120
       },
       "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": true,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
       "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Link the story to mission capability and commercial sustainability, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “我国成功发射吉利星座07组卫星” against primary-source evidence.",
+      "format": "package",
+      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “谷歌将更新生成式AI禁止使用政策，防范模型被用” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "太空与低空动态",
-      "rawText": "所在位置： 中国科技网首页 > 滚动 > 正文 我国成功发射吉利星座07组卫星 2026-12-27 11:47:05 来源: 科技日报 点击数： 热点",
+      "matchedTopic": "AI动态",
+      "rawText": "谷歌将更新生成式AI禁止使用政策，防范模型被用于破解广泛使用的加密方案,算法,量子,谷歌,密码学,前沿模型,知名企业,生成式ai禁止使用政策",
       "relatedTitles": [
-        "我国成功发射吉利星座07组卫星"
+        "谷歌将更新生成式AI禁止使用政策，防范模型被用"
       ],
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     },
     {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "国家数据局：我国智算规模达 308 万 PFLOPS",
-      "summary": "12月26日中青报从国家数据局获悉，截至目前我国智算规模已达308万PFLOPS，智算为面向AI训练与推理、由GPU等加速芯片主导的算力，区别于CPU主导的基础通算。2027年我国将深化全国一体化数据市场建设。《中国数据产业发展报告（2026）》显示，截至2025年底我国数据产业规模达6.78万亿元，同比增长15.7%",
-      "source": "新浪科技",
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "我国日均词元调用量超1200万亿；机构：明年HBM",
+      "summary": "我国日均词元调用量超1200万亿；机构：明年HBM供应价格预计将比今年高出50%至90%｜数智早参,韩国,三星,调用量,英伟达,源代码,数智早参,普通用户,知名企业",
+      "source": "网易科技",
       "sources": [
-        "新浪科技"
+        "网易科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqufc0632335.shtml",
+      "url": "https://www.163.com/dy/article/LF7G92HJ0512B07B.html",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqufc0632335.shtml"
+        "https://www.163.com/dy/article/LF7G92HJ0512B07B.html"
       ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
       "category": "芯片",
       "classificationConfidence": 0.99,
       "classificationEvidence": [
@@ -2521,13 +2174,421 @@ window.CHENCHEN_DAILY_DATA = {
       "hardTechPriority": 95,
       "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
       "priority": 5,
-      "score": 157,
-      "reporterScore": 157,
+      "score": 163,
+      "reporterScore": 171,
       "scoreBreakdown": {
         "hardTech": 95,
         "today": 18,
         "sourceAuthority": 12,
-        "multiSource": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 120
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "graphic",
+      "angle": "Explain which chip bottleneck this addresses and assess manufacturing capability and bottlenecks, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “我国日均词元调用量超1200万亿；机构：明年HBM” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "半导体供应链",
+      "rawText": "我国日均词元调用量超1200万亿；机构：明年HBM供应价格预计将比今年高出50%至90%｜数智早参,韩国,三星,调用量,英伟达,源代码,数智早参,普通用户,知名企业",
+      "relatedTitles": [
+        "我国日均词元调用量超1200万亿；机构：明年HBM"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "全球最大 NOR 闪存制造商华邦遭遇网络安全事故，部分信息系统被未经授权访问",
+      "summary": "本次事件尚未对华邦的运营和财务构成重大影响。至于是否涉及数据泄露、如有泄露相关数据内容及实际影响程度，还在进一步调查和评估之中。",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/048/317.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/048/317.htm"
+      ],
+      "publishedAt": "Mon, 28 Dec 2026 02:02:34 GMT",
+      "date": "2026-12-28",
+      "category": "监管与安全",
+      "classificationConfidence": 0.8,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "technology policy, AI governance, safety and standards",
+      "priority": 5,
+      "score": 162,
+      "reporterScore": 170,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 9,
+        "policy": 12,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "live",
+      "angle": "Explain the rule, the implementation mechanism and the consequences for technology policy, AI governance, safety and standards, rather than repeating official language. For this item, test the claim behind “全球最大 NOR 闪存制造商华邦遭遇网络安全事故，部分信息系统被未经授权访问” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "监管与安全动态",
+      "rawText": "本次事件尚未对华邦的运营和财务构成重大影响。至于是否涉及数据泄露、如有泄露相关数据内容及实际影响程度，还在进一步调查和评估之中。",
+      "relatedTitles": [
+        "全球最大 NOR 闪存制造商华邦遭遇网络安全事故，部分信息系统被未经授权访问"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "英国运营商沃达丰遭网络攻击，部分客户信息遭未授权访问",
+      "summary": "英国运营商沃达丰确认遭网络攻击，12 月 22 日事发，不足 2.5 万客户少量信息被未授权访问，已通报执法与监管部门并通知受影响用户，近期英亚太网络攻击呈高发态势。#沃达丰网络安全事件#",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/048/277.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/048/277.htm"
+      ],
+      "publishedAt": "Sun, 27 Dec 2026 23:44:31 GMT",
+      "date": "2026-12-28",
+      "category": "监管与安全",
+      "classificationConfidence": 0.84,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "technology policy, AI governance, safety and standards",
+      "priority": 5,
+      "score": 161,
+      "reporterScore": 169,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 12,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "live",
+      "angle": "Use technology policy, AI governance, safety and standards to compare Chinese and international governance choices and identify points of cooperation or friction. For this item, test the claim behind “英国运营商沃达丰遭网络攻击，部分客户信息遭未授权访问” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "监管与安全动态",
+      "rawText": "英国运营商沃达丰确认遭网络攻击，12 月 22 日事发，不足 2.5 万客户少量信息被未授权访问，已通报执法与监管部门并通知受影响用户，近期英亚太网络攻击呈高发态势。#沃达丰网络安全事件#",
+      "relatedTitles": [
+        "英国运营商沃达丰遭网络攻击，部分客户信息遭未授权访问"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "市区协同激活AI动能，徐汇探索人工智能产业跨区对接新模式",
+      "summary": "近日，由区经委主办的“市区协同·AI赋能”人工智能产业系列首场活动在徐汇滨江模速空间举行。市、区产业主管部门，奉贤、徐汇两地企业，以及多个产业载体代表齐聚一堂，跳出单一园区的局限，打通技术供给与城市产业场景的连接通道，探索AI跨区域落地的新...",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/wm/2026-12-28/doc-inkfrvsm4715140.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/wm/2026-12-28/doc-inkfrvsm4715140.shtml"
+      ],
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 167,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “市区协同激活AI动能，徐汇探索人工智能产业跨区对接新模式” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI动态",
+      "rawText": "近日，由区经委主办的“市区协同·AI赋能”人工智能产业系列首场活动在徐汇滨江模速空间举行。市、区产业主管部门，奉贤、徐汇两地企业，以及多个产业载体代表齐聚一堂，跳出单一园区的局限，打通技术供给与城市产业场景的连接通道，探索AI跨区域落地的新...",
+      "relatedTitles": [
+        "市区协同激活AI动能，徐汇探索人工智能产业跨区对接新模式"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "担心AI破解密码？谷歌DeepMind为Gemini新模型增设防护｜人工智能周报",
+      "summary": "担心AI破解密码？谷歌DeepMind为Gemini新模型增设防护｜人工智能周报,谷歌,华安,知名企业,gemini,人工智能周报,人工智能模型,deepmind",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LF7RDF8I0512B07B.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LF7RDF8I0512B07B.html"
+      ],
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 167,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “担心AI破解密码？谷歌DeepMind为Gemini新模型增设防护｜人工智能周报” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI动态",
+      "rawText": "担心AI破解密码？谷歌DeepMind为Gemini新模型增设防护｜人工智能周报,谷歌,华安,知名企业,gemini,人工智能周报,人工智能模型,deepmind",
+      "relatedTitles": [
+        "担心AI破解密码？谷歌DeepMind为Gemini新模型增设防护｜人工智能周报"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "人工智能法草案提请全国人大常委会会议初次审议",
+      "summary": "人工智能法草案提请全国人大常委会会议初次审议,科学,立法,人工智能法,全国人大常委会,人大常委会法制",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LF7R1IAI05198CJN.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LF7R1IAI05198CJN.html"
+      ],
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 167,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “人工智能法草案提请全国人大常委会会议初次审议” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI动态",
+      "rawText": "人工智能法草案提请全国人大常委会会议初次审议,立法,人工智能法,全国人大常委会,人大常委会法制",
+      "relatedTitles": [
+        "人工智能法草案提请全国人大常委会会议初次审议"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "马斯克：Grok 1.8T在芯片设计方面已达到或超越所有公开前沿模型",
+      "summary": "马斯克：Grok 1.8T在芯片设计方面已达到或超越所有公开前沿模型,1.8t,grok,服务器芯片,埃隆_马斯克",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LF7O06360512B07B.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LF7O06360512B07B.html"
+      ],
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "芯片",
+      "classificationConfidence": 0.68,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "priority": 5,
+      "score": 167,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
         "cgtFocus": 12,
         "visual": 0,
         "international": 0,
@@ -2554,51 +2615,51 @@ window.CHENCHEN_DAILY_DATA = {
       "hasVisualValue": false,
       "hasInternationalValue": false,
       "format": "graphic",
-      "angle": "Use AI-compute demand and domestic alternatives as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “国家数据局：我国智算规模达 308 万 PFLOPS” against primary-source evidence.",
+      "angle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “马斯克：Grok 1.8T在芯片设计方面已达到或超越所有公开前沿模型” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "国产 GPU / 算力基础设施",
-      "rawText": "12月26日中青报从国家数据局获悉，截至目前我国智算规模已达308万PFLOPS，智算为面向AI训练与推理、由GPU等加速芯片主导的算力，区别于CPU主导的基础通算。2027年我国将深化全国一体化数据市场建设。《中国数据产业发展报告（2026）》显示，截至2025年底我国数据产业规模达6.78万亿元，同比增长15.7%，数据企业数量达48.2万家。(AI生成)",
+      "matchedTopic": "芯片动态",
+      "rawText": "马斯克：Grok 1.8T在芯片设计方面已达到或超越所有公开前沿模型,1.8t,grok,服务器芯片,埃隆_马斯克",
       "relatedTitles": [
-        "国家数据局：我国智算规模达 308 万 PFLOPS"
+        "马斯克：Grok 1.8T在芯片设计方面已达到或超越所有公开前沿模型"
       ],
       "isNewSinceLastRun": true
     },
     {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "48小时激增230万新账户！马斯克确认：迟到的美国娃也能领约2080元SpaceX股票",
-      "summary": "12月27日快科技消息，马斯克相关送股票举措引发美国家长认领儿童投资账户热潮。此前12月21日SpaceX向920万个12月17日前完成认领的“特朗普账户”各赠1股A类普通股，马斯克个人额外各赠1股，首批总价值约28亿美元。消息公布后48小时内新增230万个认领账户，创历史纪录。马斯克确认后续将给首轮后认领的符合条件美",
-      "source": "新浪科技",
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "科技早报 | 三星电子被曝发生数据泄露事件；高",
+      "summary": "科技早报 | 三星电子被曝发生数据泄露事件；高盛：今年存储芯片价格已暴涨300%,高盛,韩国,海力士,优必选,科技早报,三星电子,数据泄露,存储芯片,芯片价格,知名企业",
+      "source": "网易科技",
       "sources": [
-        "新浪科技"
+        "网易科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfpwzi5331370.shtml",
+      "url": "https://www.163.com/dy/article/LF7JS6NK0534A4SC.html",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfpwzi5331370.shtml"
+        "https://www.163.com/dy/article/LF7JS6NK0534A4SC.html"
       ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "太空与低空",
-      "classificationConfidence": 0.68,
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "芯片",
+      "classificationConfidence": 0.94,
       "classificationEvidence": [
         "title",
         "summary",
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 90,
-      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
       "priority": 5,
-      "score": 159,
+      "score": 167,
       "reporterScore": 167,
       "scoreBreakdown": {
-        "hardTech": 90,
+        "hardTech": 95,
         "today": 18,
         "sourceAuthority": 12,
         "multiSource": 22,
-        "cgtFocus": 0,
+        "cgtFocus": 12,
         "visual": 0,
-        "international": 9,
+        "international": 0,
         "policy": 0,
         "sourceWeight": 8,
         "primarySource": 0,
@@ -2610,44 +2671,44 @@ window.CHENCHEN_DAILY_DATA = {
       "reporterSignals": {
         "primary": false,
         "visual": false,
-        "international": true,
+        "international": false,
         "interview": false,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 115
+        "hardTechWeight": 95,
+        "reporterScore": 110
       },
       "isPrimarySource": false,
       "hasInterviewValue": false,
       "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "video",
-      "angle": "Pair launch or flight visuals with evidence on commercial space, low-altitude economy and satellite infrastructure, customers, regulation and operational readiness. For this item, test the claim behind “48小时激增230万新账户！马斯克确认：迟到的美国娃也能领约2080元SpaceX股票” against primary-source evidence.",
+      "hasInternationalValue": false,
+      "format": "graphic",
+      "angle": "Explain which chip bottleneck this addresses and assess semiconductors, advanced manufacturing and compute infrastructure, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “科技早报 | 三星电子被曝发生数据泄露事件；高” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "太空与低空动态",
-      "rawText": "12月27日快科技消息，马斯克相关送股票举措引发美国家长认领儿童投资账户热潮。此前12月21日SpaceX向920万个12月17日前完成认领的“特朗普账户”各赠1股A类普通股，马斯克个人额外各赠1股，首批总价值约28亿美元。消息公布后48小时内新增230万个认领账户，创历史纪录。马斯克确认后续将给首轮后认领的符合条件美国儿童各转2股SpaceX股票，按其最新收盘价155.15美元计算，单份价值约310美元。符合条件、2026年12月31日前出生的美国儿童可在2028年12月前认领账户获赠股。(AI生成)",
+      "matchedTopic": "人形机器人与具身智能",
+      "rawText": "科技早报 | 三星电子被曝发生数据泄露事件；高盛：今年存储芯片价格已暴涨300%,高盛,韩国,海力士,优必选,科技早报,三星电子,数据泄露,存储芯片,芯片价格,知名企业",
       "relatedTitles": [
-        "48小时激增230万新账户！马斯克确认：迟到的美国娃也能领约2080元SpaceX股票"
+        "科技早报 | 三星电子被曝发生数据泄露事件；高"
       ],
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型",
-      "summary": "马斯克密集发文披露 Grok 4.8 最新进展：放弃 1.7T 非循环方案，改用 1.8T 循环模型并已进入强化学习阶段。AA 指数跑分 56.8 分，位列第 6。3.6T 循环模型训练已启动，预计约 20 天完成。#Grok4.8# #马斯克#",
+      "title": "韩国测试在学校附近十字路口部署 AI“右转提醒器”：可实时监测斑马线行人，提醒驾驶员减速停车",
+      "summary": "韩国南杨州市在两所小学路口部署 AI 右转提醒器，可实时识别行人并动态推送提示，助力降事故，未来将扩大覆盖范围。#AI交通安全应用#",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
       "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/048/139.htm",
+      "url": "https://www.ithome.com/1/048/287.htm",
       "sourceUrls": [
-        "https://www.ithome.com/1/048/139.htm"
+        "https://www.ithome.com/1/048/287.htm"
       ],
-      "publishedAt": "Sun, 27 Dec 2026 06:47:24 GMT",
-      "date": "2026-12-27",
+      "publishedAt": "Mon, 28 Dec 2026 00:32:00 GMT",
+      "date": "2026-12-28",
       "category": "AI",
-      "classificationConfidence": 0.71,
+      "classificationConfidence": 0.75,
       "classificationEvidence": [
         "title",
         "summary",
@@ -2690,32 +2751,32 @@ window.CHENCHEN_DAILY_DATA = {
       "hasVisualValue": false,
       "hasInternationalValue": false,
       "format": "package",
-      "angle": "Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型” against primary-source evidence.",
+      "angle": "Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “韩国测试在学校附近十字路口部署 AI“右转提醒器”：可实时监测斑马线行人，提醒驾驶员减速停车” against primary-source evidence.",
       "status": "confirmed_today",
       "matchedTopic": "AI动态",
-      "rawText": "马斯克密集发文披露 Grok 4.8 最新进展：放弃 1.7T 非循环方案，改用 1.8T 循环模型并已进入强化学习阶段。AA 指数跑分 56.8 分，位列第 6。3.6T 循环模型训练已启动，预计约 20 天完成。#Grok4.8# #马斯克#",
+      "rawText": "韩国南杨州市在两所小学路口部署 AI 右转提醒器，可实时识别行人并动态推送提示，助力降事故，未来将扩大覆盖范围。#AI交通安全应用#",
       "relatedTitles": [
-        "马斯克再剧透 Grok 4.8：称多项基准超越 Gemini Neon，匹配 Neon 2 或需 3.6T 模型"
+        "韩国测试在学校附近十字路口部署 AI“右转提醒器”：可实时监测斑马线行人，提醒驾驶员减速停车"
       ],
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     },
     {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "中信建投：AI攻击让防护需求骤升",
-      "summary": "中信建投：AI攻击让防护需求骤升,筑底,量子,密钥,中信建投,货币市场,香港金管局",
-      "source": "网易科技",
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
+      "summary": "Mistral AI 证实旗下 Vibe 助手多款工具环境遭未授权访问，攻击集中于 11 月 3 日、4 日创建的沙盒。GitHub 源码、文档、聊天记录及 API 密钥等敏感凭据或已泄露，官方建议用户尽快更换凭据。#MistralAI遭网络攻击#",
+      "source": "IT之家",
       "sources": [
-        "网易科技"
+        "IT之家"
       ],
-      "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LF6F0L6P0534A4SC.html",
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/048/271.htm",
       "sourceUrls": [
-        "https://www.163.com/dy/article/LF6F0L6P0534A4SC.html"
+        "https://www.ithome.com/1/048/271.htm"
       ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
+      "publishedAt": "Sun, 27 Dec 2026 23:04:19 GMT",
+      "date": "2026-12-28",
       "category": "AI",
-      "classificationConfidence": 0.68,
+      "classificationConfidence": 0.75,
       "classificationEvidence": [
         "title",
         "summary",
@@ -2725,12 +2786,12 @@ window.CHENCHEN_DAILY_DATA = {
       "hardTechPriority": 95,
       "keywords": "AI applications, foundation models, agents and governance",
       "priority": 5,
-      "score": 155,
-      "reporterScore": 155,
+      "score": 159,
+      "reporterScore": 167,
       "scoreBreakdown": {
         "hardTech": 95,
         "today": 18,
-        "sourceAuthority": 12,
+        "sourceAuthority": 8,
         "multiSource": 22,
         "cgtFocus": 0,
         "visual": 0,
@@ -2738,7 +2799,7 @@ window.CHENCHEN_DAILY_DATA = {
         "policy": 0,
         "sourceWeight": 8,
         "primarySource": 0,
-        "interviewValue": 0,
+        "interviewValue": 8,
         "marketingPenalty": 0,
         "softNewsPenalty": 0,
         "lowValuePenalty": 0
@@ -2747,43 +2808,111 @@ window.CHENCHEN_DAILY_DATA = {
         "primary": false,
         "visual": false,
         "international": false,
-        "interview": false,
+        "interview": true,
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 95,
-        "reporterScore": 110
+        "reporterScore": 120
       },
       "isPrimarySource": false,
-      "hasInterviewValue": false,
+      "hasInterviewValue": true,
       "hasVisualValue": false,
       "hasInternationalValue": false,
       "format": "package",
-      "angle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “中信建投：AI攻击让防护需求骤升” against primary-source evidence.",
+      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵” against primary-source evidence.",
       "status": "confirmed_today",
       "matchedTopic": "AI动态",
-      "rawText": "中信建投：AI攻击让防护需求骤升,筑底,量子,密钥,中信建投,货币市场,香港金管局",
+      "rawText": "Mistral AI 证实旗下 Vibe 助手多款工具环境遭未授权访问，攻击集中于 11 月 3 日、4 日创建的沙盒。GitHub 源码、文档、聊天记录及 API 密钥等敏感凭据或已泄露，官方建议用户尽快更换凭据。#MistralAI遭网络攻击#",
       "relatedTitles": [
-        "中信建投：AI攻击让防护需求骤升"
+        "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵"
       ],
       "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "马斯克称 SpaceX 和特斯拉所有高性能软件均采用 C/C++ 编写，仅少量场景使用 Rust",
-      "summary": "马斯克在 X 平台与网友互动时透露，SpaceX 与特斯拉的高性能软件全用 C/C++ 编写，仅少量场景用 Rust。他还表示自研 C/C++ 技术栈让 SpaceX 的大模型训练效率比旧 JAX 栈提升数倍。#马斯克谈高性能软件开发语言选型#",
+      "title": "贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产",
+      "summary": "FF Robotics 将于美西时间 2027 年 1 月 4 日下午 2 点举办 CES 2027“四核全智”机器人生态发布会，首秀 BIU 版“杀手级”四足机器人新品，并推出 FF OmniMind 教育大脑及安防巡检方案。圣贝纳迪诺机器人新工厂已启动试生产，设计产能 1 万台。#CES 2027#",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
       "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/048/163.htm",
+      "url": "https://www.ithome.com/1/048/292.htm",
       "sourceUrls": [
-        "https://www.ithome.com/1/048/163.htm"
+        "https://www.ithome.com/1/048/292.htm"
       ],
-      "publishedAt": "Sun, 27 Dec 2026 07:20:10 GMT",
-      "date": "2026-12-27",
+      "publishedAt": "Mon, 28 Dec 2026 00:47:48 GMT",
+      "date": "2026-12-28",
+      "category": "机器人",
+      "classificationConfidence": 0.93,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "robotics, embodied intelligence and smart manufacturing",
+      "priority": 5,
+      "score": 152,
+      "reporterScore": 166,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 12,
+        "cgtFocus": 0,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 123
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": true,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Assess the robotics value chain through production scale and real industrial adoption, including components, cost, reliability and export potential. For this item, test the claim behind “贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "机器人动态",
+      "rawText": "FF Robotics 将于美西时间 2027 年 1 月 4 日下午 2 点举办 CES 2027“四核全智”机器人生态发布会，首秀 BIU 版“杀手级”四足机器人新品，并推出 FF OmniMind 教育大脑及安防巡检方案。圣贝纳迪诺机器人新工厂已启动试生产，设计产能 1 万台。#CES 2027#",
+      "relatedTitles": [
+        "贾跃亭：法拉第未来 CES 2027 将首秀“杀手级”机器狗新品，FF Robotics 机器人新工厂启动试生产"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "首月实现满载：北京移动千卡级“京芯”智算中心投运，摩尔线程 MTT S5000 提供算力底座",
+      "summary": "摩尔线程官方宣布，2026 年 11 月，北京移动千卡级“京芯”智算中心一期正式点亮。该中心以摩尔线程 MTT S5000 训推一体全功能 GPU 为算力底座，一期部署 1500P AI 算力，最高可形成一万亿个 GLM 类大模型词元的日产能。",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/048/285.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/048/285.htm"
+      ],
+      "publishedAt": "Mon, 28 Dec 2026 00:23:23 GMT",
+      "date": "2026-12-28",
       "category": "AI",
-      "classificationConfidence": 0.79,
+      "classificationConfidence": 0.69,
       "classificationEvidence": [
         "title",
         "summary",
@@ -2826,45 +2955,45 @@ window.CHENCHEN_DAILY_DATA = {
       "hasVisualValue": false,
       "hasInternationalValue": false,
       "format": "package",
-      "angle": "Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “马斯克称 SpaceX 和特斯拉所有高性能软件均采用 C/C++ 编写，仅少量场景使用 Rust” against primary-source evidence.",
+      "angle": "Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “首月实现满载：北京移动千卡级“京芯”智算中心投运，摩尔线程 MTT S5000 提供算力底座” against primary-source evidence.",
       "status": "confirmed_today",
       "matchedTopic": "AI 应用与智能体",
-      "rawText": "马斯克在 X 平台与网友互动时透露，SpaceX 与特斯拉的高性能软件全用 C/C++ 编写，仅少量场景用 Rust。他还表示自研 C/C++ 技术栈让 SpaceX 的大模型训练效率比旧 JAX 栈提升数倍。#马斯克谈高性能软件开发语言选型#",
+      "rawText": "摩尔线程官方宣布，2026 年 11 月，北京移动千卡级“京芯”智算中心一期正式点亮。该中心以摩尔线程 MTT S5000 训推一体全功能 GPU 为算力底座，一期部署 1500P AI 算力，最高可形成一万亿个 GLM 类大模型词元的日产能。",
       "relatedTitles": [
-        "马斯克称 SpaceX 和特斯拉所有高性能软件均采用 C/C++ 编写，仅少量场景使用 Rust"
+        "首月实现满载：北京移动千卡级“京芯”智算中心投运，摩尔线程 MTT S5000 提供算力底座"
       ],
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "后方有追尾风险 车会自己踩油门！蔚来新功能即将上车",
-      "summary": "12月27日蔚来官方宣布，即将推送的Banyan榕4.0.0、Cedar雪松2.0.0和Cedar S雪松2.0.0系统，新增“追尾碰撞预警及避让辅助”功能，适用车速0至100km/h。该功能在识别后方追尾风险且前方有足够安全空间时主动向前加速避险，是原有追尾预警保护功能的升级，二者协同工作，功能推送前已通过群体智能技",
+      "title": "开盘：三大指数集体低开 光刻机板块领跌",
+      "summary": "12月28日消息，三大指数集体低开，光刻机板块跌幅居前。截至今日开盘，沪指跌0.26%，报3548.47点；深成指跌0.46%，报10262.56点；创指跌0.56%，报2177.17点。",
       "source": "新浪科技",
       "sources": [
         "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqpxf0693225.shtml",
+      "url": "https://finance.sina.cn/stock/dpps/2026-12-28/detail-inkfrvsp5303948.d.html",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqpxf0693225.shtml"
+        "https://finance.sina.cn/stock/dpps/2026-12-28/detail-inkfrvsp5303948.d.html"
       ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "新能源车",
-      "classificationConfidence": 0.68,
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "芯片",
+      "classificationConfidence": 0.99,
       "classificationEvidence": [
         "title",
         "summary",
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
       "priority": 5,
-      "score": 153,
-      "reporterScore": 161,
+      "score": 155,
+      "reporterScore": 155,
       "scoreBreakdown": {
-        "hardTech": 85,
+        "hardTech": 95,
         "today": 18,
         "sourceAuthority": 12,
         "multiSource": 22,
@@ -2874,7 +3003,7 @@ window.CHENCHEN_DAILY_DATA = {
         "policy": 0,
         "sourceWeight": 8,
         "primarySource": 0,
-        "interviewValue": 8,
+        "interviewValue": 0,
         "marketingPenalty": 0,
         "softNewsPenalty": 0,
         "lowValuePenalty": 0
@@ -2883,42 +3012,178 @@ window.CHENCHEN_DAILY_DATA = {
         "primary": false,
         "visual": false,
         "international": false,
-        "interview": true,
+        "interview": false,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 85,
+        "hardTechWeight": 95,
         "reporterScore": 110
       },
       "isPrimarySource": false,
-      "hasInterviewValue": true,
+      "hasInterviewValue": false,
       "hasVisualValue": false,
       "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Use EVs, smart mobility, batteries and autonomous driving to connect the product news with China’s mobility supply chain, competition and international expansion. For this item, test the claim behind “后方有追尾风险 车会自己踩油门！蔚来新功能即将上车” against primary-source evidence.",
+      "format": "graphic",
+      "angle": "Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “开盘：三大指数集体低开 光刻机板块领跌” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "新能源车动态",
-      "rawText": "12月27日蔚来官方宣布，即将推送的Banyan榕4.0.0、Cedar雪松2.0.0和Cedar S雪松2.0.0系统，新增“追尾碰撞预警及避让辅助”功能，适用车速0至100km/h。该功能在识别后方追尾风险且前方有足够安全空间时主动向前加速避险，是原有追尾预警保护功能的升级，二者协同工作，功能推送前已通过群体智能技术完成超千万公里测试验证。后续版本将OTA拓展主动变道躲追尾能力，该功能暂未纳入本次更新，推送时间及适用车型尚未公布。(AI生成)",
+      "matchedTopic": "半导体供应链",
+      "rawText": "12月28日消息，三大指数集体低开，光刻机板块跌幅居前。截至今日开盘，沪指跌0.26%，报3548.47点；深成指跌0.46%，报10262.56点；创指跌0.56%，报2177.17点。",
       "relatedTitles": [
-        "后方有追尾风险 车会自己踩油门！蔚来新功能即将上车"
+        "开盘：三大指数集体低开 光刻机板块领跌"
       ],
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     },
     {
-      "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "特斯拉 FSD v15.2 北美推送，支持点选停车位及通过 Grok 语音启动辅助驾驶",
-      "summary": "FSD v15.2 更新 2026.44.25.15 版本，新增 Tap to Go 点选停车功能，可在实景视图点击目标位置让车辆自动驶往，以及通过 Grok 语音直接启动辅助驾驶、修改导航路线。目前仅向北美 AI4 硬件早期体验车主推送。#特斯拉FSD#",
-      "source": "IT之家",
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "美AI巨头正变成“人类公敌”",
+      "summary": "媒体：Anthropic正变成“人类公敌”",
+      "source": "网易科技",
       "sources": [
-        "IT之家"
+        "网易科技"
       ],
-      "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/048/161.htm",
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LF7G7M9F0514R9OJ.html",
       "sourceUrls": [
-        "https://www.ithome.com/1/048/161.htm"
+        "https://www.163.com/dy/article/LF7G7M9F0514R9OJ.html"
       ],
-      "publishedAt": "Sun, 27 Dec 2026 07:12:36 GMT",
-      "date": "2026-12-27",
-      "category": "新能源车",
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "AI",
+      "classificationConfidence": 0.88,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 155,
+      "reporterScore": 155,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “美AI巨头正变成“人类公敌”” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "媒体：Anthropic正变成“人类公敌”",
+      "relatedTitles": [
+        "美AI巨头正变成“人类公敌”"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "捷龙三号一箭12星发射成功，低轨星座协同运行可",
+      "summary": "捷龙三号一箭12星发射成功，低轨星座协同运行可期｜航天早参,卫星,通信,航空航天,低轨星座,航天早参,低倾角轨道,捷龙三号一箭",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LF7RDEB60512B07B.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LF7RDEB60512B07B.html"
+      ],
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "太空与低空",
+      "classificationConfidence": 0.71,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "priority": 5,
+      "score": 148,
+      "reporterScore": 154,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 12,
+        "cgtFocus": 0,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 113
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": true,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Frame the item through mission capability and commercial sustainability, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “捷龙三号一箭12星发射成功，低轨星座协同运行可” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "太空与低空动态",
+      "rawText": "捷龙三号一箭12星发射成功，低轨星座协同运行可期｜航天早参,卫星,通信,航空航天,低轨星座,航天早参,低倾角轨道,捷龙三号一箭",
+      "relatedTitles": [
+        "捷龙三号一箭12星发射成功，低轨星座协同运行可"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "时空道宇星座一期收官，72颗卫星在轨",
+      "summary": "时空道宇星座一期收官，72颗卫星在轨,卫星,山东,一箭,低倾角轨道,时空道宇星座",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LF7F8QKA0534A4SC.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LF7F8QKA0534A4SC.html"
+      ],
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "太空与低空",
       "classificationConfidence": 0.75,
       "classificationEvidence": [
         "title",
@@ -2926,13 +3191,81 @@ window.CHENCHEN_DAILY_DATA = {
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "hardTechPriority": 90,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
       "priority": 5,
-      "score": 149,
-      "reporterScore": 157,
+      "score": 148,
+      "reporterScore": 154,
       "scoreBreakdown": {
-        "hardTech": 85,
+        "hardTech": 90,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 12,
+        "cgtFocus": 0,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 113
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": true,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Link the story to mission capability and commercial sustainability, then verify payload, mission economics, regulation, safety and practical service scenarios. For this item, test the claim behind “时空道宇星座一期收官，72颗卫星在轨” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "太空与低空动态",
+      "rawText": "时空道宇星座一期收官，72颗卫星在轨,卫星,山东,一箭,低倾角轨道,时空道宇星座",
+      "relatedTitles": [
+        "时空道宇星座一期收官，72颗卫星在轨"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "华硕 ROG 修改 CES 2027 预热新闻稿，放弃“新一代的显卡与电源”表述",
+      "summary": "从目前的情况来看，英伟达、AMD、英特尔三家都不会在 2027 年初推出新一代消费级图形显卡架构。",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/048/299.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/048/299.htm"
+      ],
+      "publishedAt": "Mon, 28 Dec 2026 01:18:59 GMT",
+      "date": "2026-12-28",
+      "category": "芯片",
+      "classificationConfidence": 0.71,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "priority": 5,
+      "score": 151,
+      "reporterScore": 151,
+      "scoreBreakdown": {
+        "hardTech": 95,
         "today": 18,
         "sourceAuthority": 8,
         "multiSource": 22,
@@ -2942,74 +3275,6 @@ window.CHENCHEN_DAILY_DATA = {
         "policy": 0,
         "sourceWeight": 8,
         "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 110
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “特斯拉 FSD v15.2 北美推送，支持点选停车位及通过 Grok 语音启动辅助驾驶” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "新能源车动态",
-      "rawText": "FSD v15.2 更新 2026.44.25.15 版本，新增 Tap to Go 点选停车功能，可在实景视图点击目标位置让车辆自动驶往，以及通过 Grok 语音直接启动辅助驾驶、修改导航路线。目前仅向北美 AI4 硬件早期体验车主推送。#特斯拉FSD#",
-      "relatedTitles": [
-        "特斯拉 FSD v15.2 北美推送，支持点选停车位及通过 Grok 语音启动辅助驾驶"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "九号创始人王野称不参与低水平价格竞争，智能电动车国内累计出货量超 1400 万台",
-      "summary": "IT之家 12 月 27 日消息，据界面新闻今日报道，九号公司在 2027 经销商大会上披露，其智能电动车国内累计出货量已超 1400 万台。九号公司联合创始人兼 CEO 王野表示，下一阶段将不参与低水平价格竞争，加大电芯、电池包及扁线电机...",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfquex5074395.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfquex5074395.shtml"
-      ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "新能源车",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "priority": 5,
-      "score": 145,
-      "reporterScore": 145,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
         "interviewValue": 0,
         "marketingPenalty": 0,
         "softNewsPenalty": 0,
@@ -3022,378 +3287,38 @@ window.CHENCHEN_DAILY_DATA = {
         "interview": false,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 100
+        "hardTechWeight": 95,
+        "reporterScore": 110
       },
       "isPrimarySource": false,
       "hasInterviewValue": false,
       "hasVisualValue": false,
       "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Move beyond launch coverage by testing battery innovation and infrastructure, cost, reliability and consumer value. For this item, test the claim behind “九号创始人王野称不参与低水平价格竞争，智能电动车国内累计出货量超 1400 万台” against primary-source evidence.",
+      "format": "graphic",
+      "angle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “华硕 ROG 修改 CES 2027 预热新闻稿，放弃“新一代的显卡与电源”表述” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "新能源车动态",
-      "rawText": "IT之家 12 月 27 日消息，据界面新闻今日报道，九号公司在 2027 经销商大会上披露，其智能电动车国内累计出货量已超 1400 万台。九号公司联合创始人兼 CEO 王野表示，下一阶段将不参与低水平价格竞争，加大电芯、电池包及扁线电机...",
+      "matchedTopic": "芯片动态",
+      "rawText": "从目前的情况来看，英伟达、AMD、英特尔三家都不会在 2027 年初推出新一代消费级图形显卡架构。",
       "relatedTitles": [
-        "九号创始人王野称不参与低水平价格竞争，智能电动车国内累计出货量超 1400 万台"
+        "华硕 ROG 修改 CES 2027 预热新闻稿，放弃“新一代的显卡与电源”表述"
       ],
       "isNewSinceLastRun": true
     },
     {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "AI详述高管“3.2亿犯罪细节”，博主的路走歪了|新京报快评",
-      "summary": "▲资料图：博主用1700字让AI写成1万字长文后发表，内文只有一个事实，其他是假的，博主被判赔1万。图/IC photo《某集团公司某高管的3.2亿犯罪细节曝光》，看到这样的文章标题，你是不是也想知道个究竟？据央视新闻报道，在广州互联网法院...",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqpwz5158964.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqpwz5158964.shtml"
-      ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "AI",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 155,
-      "reporterScore": 155,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI详述高管“3.2亿犯罪细节”，博主的路走歪了|新京报快评” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "AI动态",
-      "rawText": "▲资料图：博主用1700字让AI写成1万字长文后发表，内文只有一个事实，其他是假的，博主被判赔1万。图/IC photo《某集团公司某高管的3.2亿犯罪细节曝光》，看到这样的文章标题，你是不是也想知道个究竟？据央视新闻报道，在广州互联网法院...",
-      "relatedTitles": [
-        "AI详述高管“3.2亿犯罪细节”，博主的路走歪了|新京报快评"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "Omdia：明年HBM供应价格预计将比今年高出50%-至90% 英伟达市场份额预计降至43%",
-      "summary": "Omdia：明年HBM供应价格预计将比今年高出50%-至90% 英伟达市场份额预计降至43%,英伟达,hbm,成本压力,omdia",
-      "source": "网易科技",
-      "sources": [
-        "网易科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LF5NVEU305198CJN.html",
-      "sourceUrls": [
-        "https://www.163.com/dy/article/LF5NVEU305198CJN.html"
-      ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "芯片",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "priority": 5,
-      "score": 155,
-      "reporterScore": 155,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "graphic",
-      "angle": "Use manufacturing capability and bottlenecks as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Omdia：明年HBM供应价格预计将比今年高出50%-至90% 英伟达市场份额预计降至43%” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "半导体供应链",
-      "rawText": "Omdia：明年HBM供应价格预计将比今年高出50%至90% 英伟达市场份额预计降至43%,英伟达,hbm,成本压力,omdia",
-      "relatedTitles": [
-        "Omdia：明年HBM供应价格预计将比今年高出50%-至90% 英伟达市场份额预计降至43%"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "吴晓波：TCL正成为中国AI新基建的重要参与者",
-      "summary": "吴晓波：TCL正成为中国AI新基建的重要参与者,空调,吴晓波,tcl,李东生,新基建,鹰的重生",
-      "source": "网易科技",
-      "sources": [
-        "网易科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LF5NVB5F0512B07B.html",
-      "sourceUrls": [
-        "https://www.163.com/dy/article/LF5NVB5F0512B07B.html"
-      ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "AI",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 155,
-      "reporterScore": 155,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “吴晓波：TCL正成为中国AI新基建的重要参与者” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "AI动态",
-      "rawText": "吴晓波：TCL正成为中国AI新基建的重要参与者,空调,吴晓波,tcl,李东生,新基建,鹰的重生",
-      "relatedTitles": [
-        "吴晓波：TCL正成为中国AI新基建的重要参与者"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "让技术回到人身边，央视财经《AI创造力之夜》播",
-      "summary": "让技术回到人身边，央视财经《AI创造力之夜》播出,张旭,祥云,宇宙,王贻芳,阿云嘎,央视财经,ai创造力之夜,AI创造力之夜",
-      "source": "网易科技",
-      "sources": [
-        "网易科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LF5LHS220534A4SC.html",
-      "sourceUrls": [
-        "https://www.163.com/dy/article/LF5LHS220534A4SC.html"
-      ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "AI",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 155,
-      "reporterScore": 155,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “让技术回到人身边，央视财经《AI创造力之夜》播” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "AI动态",
-      "rawText": "让技术回到人身边，央视财经《AI创造力之夜》播出,张旭,祥云,宇宙,王贻芳,阿云嘎,央视财经,ai创造力之夜,AI创造力之夜",
-      "relatedTitles": [
-        "让技术回到人身边，央视财经《AI创造力之夜》播"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "英伟达在HBM市场份额连续下跌 占需求总额明年预计降至43%",
-      "summary": "英伟达在HBM市场份额连续下跌 占需求总额明年预计降至43%,三星,英伟达,海力士,amd,知名企业,高带宽内存",
-      "source": "网易科技",
-      "sources": [
-        "网易科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LF5DJP8S05198CJN.html",
-      "sourceUrls": [
-        "https://www.163.com/dy/article/LF5DJP8S05198CJN.html"
-      ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "芯片",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "priority": 5,
-      "score": 155,
-      "reporterScore": 155,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "graphic",
-      "angle": "Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “英伟达在HBM市场份额连续下跌 占需求总额明年预计降至43%” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "半导体供应链",
-      "rawText": "英伟达在HBM市场份额连续下跌 占需求总额明年预计降至43%,三星,英伟达,海力士,amd,知名企业,高带宽内存",
-      "relatedTitles": [
-        "英伟达在HBM市场份额连续下跌 占需求总额明年预计降至43%"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数量已超去年两倍",
-      "summary": "据 WIRED 报道，AI 工具让漏洞挖掘速度大增，苹果 iOS 今年修复漏洞达 798 个，近乎去年的两倍，更新频次也从 20 次升至 27 次。谷歌 Chrome 更是从四周一更加快到两周一更。#AI漏洞挖掘# #iOS安全更新#",
+      "title": "IT 打工人破防：日本 2026 年度词汇揭晓，意为“被 AI 淘汰抢饭碗”的「ギュられる」登顶",
+      "summary": "三省堂公布 2026 年日本年度词汇，意为被 AI 取代的网络热词「ギュられる」当选，同时公布的还有实体 AI 等相关候选词。#日本2026年度词汇公布#",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
       "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/048/200.htm",
+      "url": "https://www.ithome.com/1/048/296.htm",
       "sourceUrls": [
-        "https://www.ithome.com/1/048/200.htm"
+        "https://www.ithome.com/1/048/296.htm"
       ],
-      "publishedAt": "Sun, 27 Dec 2026 08:58:16 GMT",
-      "date": "2026-12-27",
+      "publishedAt": "Mon, 28 Dec 2026 01:05:51 GMT",
+      "date": "2026-12-28",
       "category": "AI",
       "classificationConfidence": 0.75,
       "classificationEvidence": [
@@ -3438,31 +3363,31 @@ window.CHENCHEN_DAILY_DATA = {
       "hasVisualValue": false,
       "hasInternationalValue": false,
       "format": "package",
-      "angle": "Frame this as an AI deployment story about governance, safety and public trust, separating product claims from evidence of real-world adoption. For this item, test the claim behind “AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数量已超去年两倍” against primary-source evidence.",
+      "angle": "Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “IT 打工人破防：日本 2026 年度词汇揭晓，意为“被 AI 淘汰抢饭碗”的「ギュられる」登顶” against primary-source evidence.",
       "status": "confirmed_today",
       "matchedTopic": "AI动态",
-      "rawText": "据 WIRED 报道，AI 工具让漏洞挖掘速度大增，苹果 iOS 今年修复漏洞达 798 个，近乎去年的两倍，更新频次也从 20 次升至 27 次。谷歌 Chrome 更是从四周一更加快到两周一更。#AI漏洞挖掘# #iOS安全更新#",
+      "rawText": "三省堂公布 2026 年日本年度词汇，意为被 AI 取代的网络热词「ギュられる」当选，同时公布的还有实体 AI 等相关候选词。#日本2026年度词汇公布#",
       "relatedTitles": [
-        "AI 加速发现手机系统漏洞，苹果 iOS 年内披露漏洞数量已超去年两倍"
+        "IT 打工人破防：日本 2026 年度词汇揭晓，意为“被 AI 淘汰抢饭碗”的「ギュられる」登顶"
       ],
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     },
     {
-      "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "华为何刚透露鸿蒙 HarmonyOS 出海已在布局，“过关”大约需要 3000 万用户",
-      "summary": "华为董事、终端 BG CEO 何刚近日作为嘉宾出席了脱不花主持的最新一期《长谈》。何刚表示，鸿蒙下一个里程碑之一就是走向海外，希望 HarmonyOS 系统在海外也要有一定量的用户。他认为，在海外能“过关”就是要达到大概 3000 万用户。面对鸿蒙系统在海外“过关”大概需要多长时间这一提问。何刚预测，可能需要五年左右的",
-      "source": "IT之家",
+      "id": "aHR0cHM6Ly93d3cuc3Rk",
+      "title": "新思想指引科技强国建设新征程丨大力推进空天信息领域体系化基础研究",
+      "summary": "所在位置： 中国科技网首页 > 正文 新思想指引科技强国建设新征程丨大力推进空天信息领域体系化基础研究 2026-12-28 07:56:08 来源: 科技日报 点击数： 热点",
+      "source": "科技日报",
       "sources": [
-        "IT之家"
+        "科技日报"
       ],
-      "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/048/176.htm",
+      "sourceTier": "official",
+      "url": "https://www.stdaily.com/web/2026-12/28/content_636983.html",
       "sourceUrls": [
-        "https://www.ithome.com/1/048/176.htm"
+        "https://www.stdaily.com/web/2026-12/28/content_636983.html"
       ],
-      "publishedAt": "Sun, 27 Dec 2026 08:00:37 GMT",
-      "date": "2026-12-27",
-      "category": "数字经济",
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "科学前沿",
       "classificationConfidence": 0.99,
       "classificationEvidence": [
         "title",
@@ -3470,84 +3395,16 @@ window.CHENCHEN_DAILY_DATA = {
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 70,
-      "keywords": "digital infrastructure, data flows and the platform economy",
-      "priority": 4,
-      "score": 133,
-      "reporterScore": 149,
+      "hardTechPriority": 85,
+      "keywords": "frontier science, research infrastructure and scientific discovery",
+      "priority": 5,
+      "score": 151,
+      "reporterScore": 151,
       "scoreBreakdown": {
-        "hardTech": 70,
+        "hardTech": 85,
         "today": 18,
-        "sourceAuthority": 8,
-        "multiSource": 12,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 70,
-        "reporterScore": 105
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "graphic",
-      "angle": "Connect the item to digital infrastructure, data flows and the platform economy, showing how digital infrastructure supports the real economy and where governance questions remain. For this item, test the claim behind “华为何刚透露鸿蒙 HarmonyOS 出海已在布局，“过关”大约需要 3000 万用户” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "数字经济动态",
-      "rawText": "华为董事、终端 BG CEO 何刚近日作为嘉宾出席了脱不花主持的最新一期《长谈》。何刚表示，鸿蒙下一个里程碑之一就是走向海外，希望 HarmonyOS 系统在海外也要有一定量的用户。他认为，在海外能“过关”就是要达到大概 3000 万用户。面对鸿蒙系统在海外“过关”大概需要多长时间这一提问。何刚预测，可能需要五年左右的时间。",
-      "relatedTitles": [
-        "华为何刚透露鸿蒙 HarmonyOS 出海已在布局，“过关”大约需要 3000 万用户"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "华为何刚称鸿蒙生态发展至今在自己心目中“比及格略高一点”，终端设备数破亿离成功还远得很",
-      "summary": "华为董事、终端 BG CEO 何刚近日作为嘉宾出席了脱不花主持的最新一期《长谈》。在谈到鸿蒙生态发展至今，在自己心目中可以打多少分这一问题时。何刚表示：“我认为呢，现在应该是比及格略高一点吧，应该是七分到八分。”他认为，鸿蒙终端设备数突破一亿还离成功还远得很。#鸿蒙生态#",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/048/240.htm",
-      "sourceUrls": [
-        "https://www.ithome.com/1/048/240.htm"
-      ],
-      "publishedAt": "Sun, 27 Dec 2026 12:42:10 GMT",
-      "date": "2026-12-27",
-      "category": "数字经济",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 70,
-      "keywords": "digital infrastructure, data flows and the platform economy",
-      "priority": 4,
-      "score": 116,
-      "reporterScore": 116,
-      "scoreBreakdown": {
-        "hardTech": 70,
-        "today": 18,
-        "sourceAuthority": 8,
-        "multiSource": 12,
+        "sourceAuthority": 18,
+        "multiSource": 22,
         "cgtFocus": 0,
         "visual": 0,
         "international": 0,
@@ -3566,53 +3423,121 @@ window.CHENCHEN_DAILY_DATA = {
         "interview": false,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 70,
-        "reporterScore": 85
+        "hardTechWeight": 85,
+        "reporterScore": 100
       },
       "isPrimarySource": false,
       "hasInterviewValue": false,
       "hasVisualValue": false,
       "hasInternationalValue": false,
-      "format": "graphic",
-      "angle": "Connect the item to digital infrastructure, data flows and the platform economy, showing how digital infrastructure supports the real economy and where governance questions remain. For this item, test the claim behind “华为何刚称鸿蒙生态发展至今在自己心目中“比及格略高一点”，终端设备数破亿离成功还远得很” against primary-source evidence.",
+      "format": "package",
+      "angle": "Ask what is genuinely new, how it was tested and whether frontier science, research infrastructure and scientific discovery creates a credible path toward application. For this item, test the claim behind “新思想指引科技强国建设新征程丨大力推进空天信息领域体系化基础研究” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "数字经济动态",
-      "rawText": "华为董事、终端 BG CEO 何刚近日作为嘉宾出席了脱不花主持的最新一期《长谈》。在谈到鸿蒙生态发展至今，在自己心目中可以打多少分这一问题时。何刚表示：“我认为呢，现在应该是比及格略高一点吧，应该是七分到八分。”他认为，鸿蒙终端设备数突破一亿还离成功还远得很。#鸿蒙生态#",
+      "matchedTopic": "科学前沿动态",
+      "rawText": "所在位置： 中国科技网首页 > 正文 新思想指引科技强国建设新征程丨大力推进空天信息领域体系化基础研究 2026-12-28 07:56:08 来源: 科技日报 点击数： 热点",
       "relatedTitles": [
-        "华为何刚称鸿蒙生态发展至今在自己心目中“比及格略高一点”，终端设备数破亿离成功还远得很"
+        "新思想指引科技强国建设新征程丨大力推进空天信息领域体系化基础研究"
       ],
       "isNewSinceLastRun": true
     },
     {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "AMD旗舰Radeon VII用了七年：拆开发现散热保护膜都没撕！怪不得会坏",
-      "summary": "12月27日快科技消息，一位AMD老玩家淘到一张标注有问题的二手Radeon VII公版显卡，拆机后发现供电模块导热垫的蓝色塑料保护膜未撕，原厂保修贴仍完好，疑为当年装配疏漏。该卡2019年2月上市，首发价699美元，采用7nm Vega 20核心、16GB HBM2显存。此前技嘉RTX 3070曾出现同类疏漏，用户撕",
-      "source": "新浪科技",
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "2026年前11个月汽车业利润率为3.1%；比亚迪2027",
+      "summary": "2026年前11个月汽车业利润率为3.1%；比亚迪2027年计划新增3000座闪充高速站丨汽车早参,比亚迪,汽车业,长安汽车,电动汽车,汽车早参,新能源汽车产业",
+      "source": "网易科技",
       "sources": [
-        "新浪科技"
+        "网易科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqpxc5738237.shtml",
+      "url": "https://www.163.com/dy/article/LF7G93HJ0512B07B.html",
       "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqpxc5738237.shtml"
+        "https://www.163.com/dy/article/LF7G93HJ0512B07B.html"
       ],
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "category": "芯片",
-      "classificationConfidence": 0.94,
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "新能源车",
+      "classificationConfidence": 0.99,
       "classificationEvidence": [
         "title",
         "summary",
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 95,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "priority": 4,
-      "score": 118,
-      "reporterScore": 126,
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "priority": 5,
+      "score": 145,
+      "reporterScore": 145,
       "scoreBreakdown": {
-        "hardTech": 95,
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 100
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Report the industrial consequence of EVs, smart mobility, batteries and autonomous driving: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “2026年前11个月汽车业利润率为3.1%；比亚迪2027” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "新能源车与智能驾驶",
+      "rawText": "2026年前11个月汽车业利润率为3.1%；比亚迪2027年计划新增3000座闪充高速站丨汽车早参,比亚迪,汽车业,长安汽车,电动汽车,汽车早参,新能源汽车产业",
+      "relatedTitles": [
+        "2026年前11个月汽车业利润率为3.1%；比亚迪2027"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "汽车早报｜比亚迪追加投资地平线 雷诺因起火风险要求逾千辆电动汽车停驶",
+      "summary": "汽车早报｜比亚迪追加投资地平线 雷诺因起火风险要求逾千辆电动汽车停驶,停驶,比亚迪,特斯拉,地平线,雷诺汽车,电动汽车,汽车早报,起火风险",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LF7LFFGS0534A4SC.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LF7LFFGS0534A4SC.html"
+      ],
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
+      "category": "新能源车",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "priority": 4,
+      "score": 135,
+      "reporterScore": 135,
+      "scoreBreakdown": {
+        "hardTech": 85,
         "today": 18,
         "sourceAuthority": 12,
         "multiSource": 12,
@@ -3622,8 +3547,8 @@ window.CHENCHEN_DAILY_DATA = {
         "policy": 0,
         "sourceWeight": 8,
         "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": -35,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
         "softNewsPenalty": 0,
         "lowValuePenalty": 0
       },
@@ -3631,41 +3556,41 @@ window.CHENCHEN_DAILY_DATA = {
         "primary": false,
         "visual": false,
         "international": false,
-        "interview": true,
-        "marketing": true,
+        "interview": false,
+        "marketing": false,
         "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 85
+        "hardTechWeight": 85,
+        "reporterScore": 100
       },
       "isPrimarySource": false,
-      "hasInterviewValue": true,
+      "hasInterviewValue": false,
       "hasVisualValue": false,
       "hasInternationalValue": false,
-      "format": "graphic",
-      "angle": "Explain which chip bottleneck this addresses and assess manufacturing capability and bottlenecks, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “AMD旗舰Radeon VII用了七年：拆开发现散热保护膜都没撕！怪不得会坏” against primary-source evidence.",
+      "format": "video",
+      "angle": "Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “汽车早报｜比亚迪追加投资地平线 雷诺因起火风险要求逾千辆电动汽车停驶” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "国产 GPU / 算力基础设施",
-      "rawText": "12月27日快科技消息，一位AMD老玩家淘到一张标注有问题的二手Radeon VII公版显卡，拆机后发现供电模块导热垫的蓝色塑料保护膜未撕，原厂保修贴仍完好，疑为当年装配疏漏。该卡2019年2月上市，首发价699美元，采用7nm Vega 20核心、16GB HBM2显存。此前技嘉RTX 3070曾出现同类疏漏，用户撕膜重涂硅脂后，GPU温度、热点温度分别降15℃、30℃，本次显卡故障是否与留膜有关仍待测试。(AI生成)",
+      "matchedTopic": "新能源车动态",
+      "rawText": "汽车早报｜比亚迪追加投资地平线 雷诺因起火风险要求逾千辆电动汽车停驶,停驶,比亚迪,特斯拉,地平线,雷诺汽车,电动汽车,汽车早报,起火风险",
       "relatedTitles": [
-        "AMD旗舰Radeon VII用了七年：拆开发现散热保护膜都没撕！怪不得会坏"
+        "汽车早报｜比亚迪追加投资地平线 雷诺因起火风险要求逾千辆电动汽车停驶"
       ],
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "韩国 Naver Cloud 公共机构云服务遭黑客攻击，200 余家客户信息泄露",
-      "summary": "Naver Cloud 面向公共机构的云服务被黑客攻击，超 200 家客户受影响，部分邮箱和电话泄露。Naver Cloud 已删除或停用 NKS 客户 API 认证密钥，并计划对攻击者提起刑事控告。#NaverCloud遭黑客攻击#",
+      "title": "消息称鸿蒙智行尊界 X800 旗舰 SUV 分长轴和标轴，V800 也有典藏大观版本",
+      "summary": "据博主 @电车总裁 透露，鸿蒙智行尊界 X800 旗舰 SUV 分长轴和标轴，V800（MPV）也有典藏大观版本。尊界是华为与江淮汽车采用鸿蒙智行模式合作推出的豪华汽车品牌。此前就有爆料称尊界 SUV 将归“X”序列，以后更容易做好产品矩阵的区分，尊界首款 SUV 有望于 2027 年年初上市。#鸿蒙智行#",
       "source": "IT之家",
       "sources": [
         "IT之家"
       ],
       "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/048/213.htm",
+      "url": "https://www.ithome.com/1/048/282.htm",
       "sourceUrls": [
-        "https://www.ithome.com/1/048/213.htm"
+        "https://www.ithome.com/1/048/282.htm"
       ],
-      "publishedAt": "Sun, 27 Dec 2026 10:09:23 GMT",
-      "date": "2026-12-27",
+      "publishedAt": "Mon, 28 Dec 2026 00:08:31 GMT",
+      "date": "2026-12-28",
       "category": "数字经济",
       "classificationConfidence": 0.75,
       "classificationEvidence": [
@@ -3710,286 +3635,17 @@ window.CHENCHEN_DAILY_DATA = {
       "hasVisualValue": false,
       "hasInternationalValue": false,
       "format": "graphic",
-      "angle": "Explain who benefits from digital infrastructure and support for the real economy, what scales nationally and what barriers remain. For this item, test the claim behind “韩国 Naver Cloud 公共机构云服务遭黑客攻击，200 余家客户信息泄露” against primary-source evidence.",
+      "angle": "Frame this as infrastructure rather than consumer hype, using digital infrastructure, data flows and the platform economy, adoption and measurable economic effects. For this item, test the claim behind “消息称鸿蒙智行尊界 X800 旗舰 SUV 分长轴和标轴，V800 也有典藏大观版本” against primary-source evidence.",
       "status": "confirmed_today",
       "matchedTopic": "数字经济动态",
-      "rawText": "Naver Cloud 面向公共机构的云服务被黑客攻击，超 200 家客户受影响，部分邮箱和电话泄露。Naver Cloud 已删除或停用 NKS 客户 API 认证密钥，并计划对攻击者提起刑事控告。#NaverCloud遭黑客攻击#",
+      "rawText": "据博主 @电车总裁 透露，鸿蒙智行尊界 X800 旗舰 SUV 分长轴和标轴，V800（MPV）也有典藏大观版本。尊界是华为与江淮汽车采用鸿蒙智行模式合作推出的豪华汽车品牌。此前就有爆料称尊界 SUV 将归“X”序列，以后更容易做好产品矩阵的区分，尊界首款 SUV 有望于 2027 年年初上市。#鸿蒙智行#",
       "relatedTitles": [
-        "韩国 Naver Cloud 公共机构云服务遭黑客攻击，200 余家客户信息泄露"
+        "消息称鸿蒙智行尊界 X800 旗舰 SUV 分长轴和标轴，V800 也有典藏大观版本"
       ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "【视频】终端数量突破一亿台，如何看鸿蒙生态变化？",
-      "summary": "​12月26日，鸿蒙星光盛典在央视综合频道播出，并还将会在财经频道播出。一个操作系统走上央视的舞台，这背后，有哪些值得聊的？",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/048/208.htm",
-      "sourceUrls": [
-        "https://www.ithome.com/1/048/208.htm"
-      ],
-      "publishedAt": "Sun, 27 Dec 2026 09:35:08 GMT",
-      "date": "2026-12-27",
-      "category": "数字经济",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 70,
-      "keywords": "digital infrastructure, data flows and the platform economy",
-      "priority": 4,
-      "score": 116,
-      "reporterScore": 116,
-      "scoreBreakdown": {
-        "hardTech": 70,
-        "today": 18,
-        "sourceAuthority": 8,
-        "multiSource": 12,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 70,
-        "reporterScore": 85
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "graphic",
-      "angle": "Explain who benefits from digital infrastructure, data flows and the platform economy, what scales nationally and what barriers remain. For this item, test the claim behind “【视频】终端数量突破一亿台，如何看鸿蒙生态变化？” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "数字经济动态",
-      "rawText": "​12月26日，鸿蒙星光盛典在央视综合频道播出，并还将会在财经频道播出。一个操作系统走上央视的舞台，这背后，有哪些值得聊的？",
-      "relatedTitles": [
-        "【视频】终端数量突破一亿台，如何看鸿蒙生态变化？"
-      ],
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     }
   ],
   "suspectedLeads": [
-    {
-      "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "习言道｜习近平：共产党就是为老百姓服务的",
-      "summary": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 观健康 观察员 视频 习言道｜习近平：共产党就是为老百姓服务的 12/27/2026 20:02:14 中期选举后，美国民众急着买枪 父母晒娃，孩子长大后想删，韩国政府拟出手帮忙 要动武了？约20架美军多型飞机被曝集结佛州 “造机器人，深圳一小时车程找齐配",
-      "source": "观察者网-产业科技",
-      "sources": [
-        "观察者网-产业科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.guancha.cn/ZhengZhi/2026_12_27_914192.shtml",
-      "sourceUrls": [
-        "https://www.guancha.cn/ZhengZhi/2026_12_27_914192.shtml"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "机器人",
-      "classificationConfidence": 0.76,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 90,
-      "keywords": "robotics, embodied intelligence and smart manufacturing",
-      "priority": 5,
-      "score": 159,
-      "reporterScore": 181,
-      "scoreBreakdown": {
-        "hardTech": 90,
-        "today": -10,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 8,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": true,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 118
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": true,
-      "hasInternationalValue": true,
-      "format": "video",
-      "angle": "Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “习言道｜习近平：共产党就是为老百姓服务的” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 观健康 观察员 视频 习言道｜习近平：共产党就是为老百姓服务的 12/27/2026 20:02:14 中期选举后，美国民众急着买枪 父母晒娃，孩子长大后想删，韩国政府拟出手帮忙 要动武了？约20架美军多型飞机被曝集结佛州 “造机器人，深圳一小时车程找齐配套” 印度女子怀孕7个月疑遭轮奸斩首，丈夫、公公等4人涉案 日本警察遭霸凌自杀：上司逼做小学汉字题，警方没查就称查完了 过河拆桥、赛博独裁！多家中国企业公开抵制Anthropic 今年我国人形机器人出货量占全球九成以上 “纽约地铁脏乱差，看看梁杰财遇袭案”，特朗普转发 印尼否认“接手”土耳其的俄制S-400 印度宣布试验成功 伊朗议长：我仔细研究过中国“十五五”规划 圣诞停火结束，俄国防部称对乌实施集群打击 两年了，以军终于承认：他被自己人炸死 雷军：暂不造火箭，10年内不造摩托车 日本对美让步",
-      "relatedTitles": [
-        "习言道｜习近平：共产党就是为老百姓服务的"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "循着总书记考察足迹 看见蓬勃奋进的中国",
-      "summary": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 观健康 观察员 视频 循着总书记考察足迹 看见蓬勃奋进的中国 12/27/2026 20:02:14 中期选举后，美国民众急着买枪 父母晒娃，孩子长大后想删，韩国政府拟出手帮忙 要动武了？约20架美军多型飞机被曝集结佛州 “造机器人，深圳一小时车程找齐配套",
-      "source": "观察者网-产业科技",
-      "sources": [
-        "观察者网-产业科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.guancha.cn/ZhengZhi/2026_12_27_914193.shtml",
-      "sourceUrls": [
-        "https://www.guancha.cn/ZhengZhi/2026_12_27_914193.shtml"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "机器人",
-      "classificationConfidence": 0.76,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 90,
-      "keywords": "robotics, embodied intelligence and smart manufacturing",
-      "priority": 5,
-      "score": 159,
-      "reporterScore": 181,
-      "scoreBreakdown": {
-        "hardTech": 90,
-        "today": -10,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 8,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": true,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 118
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": true,
-      "hasInternationalValue": true,
-      "format": "video",
-      "angle": "Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “循着总书记考察足迹 看见蓬勃奋进的中国” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 观健康 观察员 视频 循着总书记考察足迹 看见蓬勃奋进的中国 12/27/2026 20:02:14 中期选举后，美国民众急着买枪 父母晒娃，孩子长大后想删，韩国政府拟出手帮忙 要动武了？约20架美军多型飞机被曝集结佛州 “造机器人，深圳一小时车程找齐配套” 印度女子怀孕7个月疑遭轮奸斩首，丈夫、公公等4人涉案 日本警察遭霸凌自杀：上司逼做小学汉字题，警方没查就称查完了 过河拆桥、赛博独裁！多家中国企业公开抵制Anthropic 今年我国人形机器人出货量占全球九成以上 “纽约地铁脏乱差，看看梁杰财遇袭案”，特朗普转发 印尼否认“接手”土耳其的俄制S-400 印度宣布试验成功 伊朗议长：我仔细研究过中国“十五五”规划 圣诞停火结束，俄国防部称对乌实施集群打击 两年了，以军终于承认：他被自己人炸死 雷军：暂不造火箭，10年内不造摩托车 日本对美让步",
-      "relatedTitles": [
-        "循着总书记考察足迹 看见蓬勃奋进的中国"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求",
-      "summary": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 观健康 观察员 视频 修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 12/27/2026 20:02:13 中期选举后，美国民众急着买枪 父母晒娃，孩子长大后想删，韩国政府拟出手帮忙 要动武了？约20架美军多型飞机被曝集结佛州 “造机器人，",
-      "source": "观察者网-产业科技",
-      "sources": [
-        "观察者网-产业科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.guancha.cn/ZhengZhi/2026_12_27_914194.shtml",
-      "sourceUrls": [
-        "https://www.guancha.cn/ZhengZhi/2026_12_27_914194.shtml"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "机器人",
-      "classificationConfidence": 0.76,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 90,
-      "keywords": "robotics, embodied intelligence and smart manufacturing",
-      "priority": 5,
-      "score": 159,
-      "reporterScore": 181,
-      "scoreBreakdown": {
-        "hardTech": 90,
-        "today": -10,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 8,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": true,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 118
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": true,
-      "hasInternationalValue": true,
-      "format": "video",
-      "angle": "Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “修好“心学”强党性、注重增强战略思维……习近平总书记这样要求” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "首页 风闻 财经 国际 军事 观出行 观金融 产经 科技 城事 观健康 观察员 视频 修好“心学”强党性、注重增强战略思维……习近平总书记这样要求 12/27/2026 20:02:13 中期选举后，美国民众急着买枪 父母晒娃，孩子长大后想删，韩国政府拟出手帮忙 要动武了？约20架美军多型飞机被曝集结佛州 “造机器人，深圳一小时车程找齐配套” 印度女子怀孕7个月疑遭轮奸斩首，丈夫、公公等4人涉案 日本警察遭霸凌自杀：上司逼做小学汉字题，警方没查就称查完了 过河拆桥、赛博独裁！多家中国企业公开抵制Anthropic 今年我国人形机器人出货量占全球九成以上 “纽约地铁脏乱差，看看梁杰财遇袭案”，特朗普转发 印尼否认“接手”土耳其的俄制S-400 印度宣布试验成功 伊朗议长：我仔细研究过中国“十五五”规划 圣诞停火结束，俄国防部称对乌实施集群打击 两年了，以军终于承认：他被自己人炸死 雷军：暂不造火箭，10年内不造摩托车 日本对美让步",
-      "relatedTitles": [
-        "修好“心学”强党性、注重增强战略思维……习近平总书记这样要求"
-      ]
-    },
     {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "靠一部出口管制法，美国拼得出“AI北约”吗？",
@@ -4193,73 +3849,6 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "今年我国人形机器人出货量占全球九成以上",
-      "summary": "据央视新闻12月26日消息，中国电子信息产业发展研究院透露，2026年，我国人形机器人产量再创新高，出货量占",
-      "source": "观察者网-产业科技",
-      "sources": [
-        "观察者网-产业科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.guancha.cn/ZhengZhi/2026_12_26_914091.shtml",
-      "sourceUrls": [
-        "https://www.guancha.cn/ZhengZhi/2026_12_26_914091.shtml"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "机器人",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 90,
-      "keywords": "robotics, embodied intelligence and smart manufacturing",
-      "priority": 5,
-      "score": 151,
-      "reporterScore": 165,
-      "scoreBreakdown": {
-        "hardTech": 90,
-        "today": -10,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 8,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": true,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 108
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": true,
-      "hasInternationalValue": true,
-      "format": "video",
-      "angle": "Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “今年我国人形机器人出货量占全球九成以上” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "人形机器人与具身智能",
-      "rawText": "据央视新闻12月26日消息，中国电子信息产业发展研究院透露，2026年，我国人形机器人产量再创新高，出货量占",
-      "relatedTitles": [
-        "今年我国人形机器人出货量占全球九成以上"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "明年若打“芯片战”，我方的成熟制程芯片“能打”吗？",
       "summary": "美国或许没有对手，但有天敌，也就是它自己，关键字则是“债”。因此，打美国的上策，应该是先旁观它自毁，而中方只需要准备好最后一根稻草。那么，明年若打芯片战，个人猜测，欧盟要倒大霉了。",
       "source": "观察者网-产业科技",
@@ -4323,6 +3912,140 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "美国或许没有对手，但有天敌，也就是它自己，关键字则是“债”。因此，打美国的上策，应该是先旁观它自毁，而中方只需要准备好最后一根稻草。那么，明年若打芯片战，个人猜测，欧盟要倒大霉了。",
       "relatedTitles": [
         "明年若打“芯片战”，我方的成熟制程芯片“能打”吗？"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "阅读 20448",
+      "summary": "韩国首尔大学生命科学部副教授、计算生物学家马丁·施泰因内格近日宣布停止使用美国人工智能企业Anthropic旗下的Claude模型。 施泰因内格表示，此前他曾将尚未公开的科研构想输入Claude，随后收到Anthropic员工发来的相关邮件，邮件内容与自己讨论过的研究构想存在明显重合。 不过，施泰因内格强调，目前无法证",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/ZhengZhi/2026_12_27_914169.shtml",
+      "sourceUrls": [
+        "https://www.guancha.cn/ZhengZhi/2026_12_27_914169.shtml"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "AI",
+      "classificationConfidence": 0.82,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 148,
+      "reporterScore": 156,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "package",
+      "angle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “阅读 20448” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "韩国首尔大学生命科学部副教授、计算生物学家马丁·施泰因内格近日宣布停止使用美国人工智能企业Anthropic旗下的Claude模型。 施泰因内格表示，此前他曾将尚未公开的科研构想输入Claude，随后收到Anthropic员工发来的相关邮件，邮件内容与自己讨论过的研究构想存在明显重合。 不过，施泰因内格强调，目前无法证明两者之间存在因果关系。",
+      "relatedTitles": [
+        "阅读 20448"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "比亚迪1亿美元加注地平线，五年长约锁定智驾“底座”",
+      "summary": "此次五年协议，将双方合作范围从智驾芯片扩展至智能座舱、车规级半导体、具身智能、供应链安全与合规、全球供应链协同及品牌共建。",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/qiche/2026_12_28_914203.shtml",
+      "sourceUrls": [
+        "https://www.guancha.cn/qiche/2026_12_28_914203.shtml"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "芯片",
+      "classificationConfidence": 0.69,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "priority": 5,
+      "score": 148,
+      "reporterScore": 156,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "graphic",
+      "angle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “比亚迪1亿美元加注地平线，五年长约锁定智驾“底座”” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "半导体供应链",
+      "rawText": "此次五年协议，将双方合作范围从智驾芯片扩展至智能座舱、车规级半导体、具身智能、供应链安全与合规、全球供应链协同及品牌共建。",
+      "relatedTitles": [
+        "比亚迪1亿美元加注地平线，五年长约锁定智驾“底座”"
       ]
     },
     {
@@ -4394,41 +4117,41 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "一箭12星！捷龙三号运载火箭成功发射，吉利星座完成一期组网收官",
-      "summary": "据微信公众号“海阳发布”消息，12月27日上午，由山东烟台海阳东方航天港总装出厂的捷龙三号遥十四运载火箭，搭",
+      "title": "“摒弃‘不会轮到我’的侥幸心理”，多所高校紧急通知",
+      "summary": "近期，多所高校相继就校园网络安全风险防范工作发布通知。12月25日，徐州工程学院信息化中心在《关于做好网络安",
       "source": "观察者网-产业科技",
       "sources": [
         "观察者网-产业科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_27_914140.shtml",
+      "url": "https://www.guancha.cn/GongYe%C2%B7KeJi/2026_12_27_914185.shtml",
       "sourceUrls": [
-        "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_27_914140.shtml"
+        "https://www.guancha.cn/GongYe%C2%B7KeJi/2026_12_27_914185.shtml"
       ],
       "publishedAt": "",
       "date": "",
-      "category": "太空与低空",
-      "classificationConfidence": 0.99,
+      "category": "监管与安全",
+      "classificationConfidence": 0.71,
       "classificationEvidence": [
         "title",
         "summary",
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 90,
-      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "hardTechPriority": 85,
+      "keywords": "technology policy, AI governance, safety and standards",
       "priority": 4,
-      "score": 128,
-      "reporterScore": 142,
+      "score": 137,
+      "reporterScore": 145,
       "scoreBreakdown": {
-        "hardTech": 90,
+        "hardTech": 85,
         "today": -10,
         "sourceAuthority": 12,
-        "multiSource": 12,
+        "multiSource": 22,
         "cgtFocus": 0,
-        "visual": 8,
+        "visual": 0,
         "international": 0,
-        "policy": 0,
+        "policy": 12,
         "sourceWeight": 8,
         "primarySource": 0,
         "interviewValue": 8,
@@ -4438,25 +4161,92 @@ window.CHENCHEN_DAILY_DATA = {
       },
       "reporterSignals": {
         "primary": false,
-        "visual": true,
+        "visual": false,
         "international": false,
         "interview": true,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 108
+        "hardTechWeight": 85,
+        "reporterScore": 95
       },
       "isPrimarySource": false,
       "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "live",
+      "angle": "Explain the rule, the implementation mechanism and the consequences for technology policy, AI governance, safety and standards, rather than repeating official language. For this item, test the claim behind ““摒弃‘不会轮到我’的侥幸心理”，多所高校紧急通知” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "监管与安全动态",
+      "rawText": "近期，多所高校相继就校园网络安全风险防范工作发布通知。12月25日，徐州工程学院信息化中心在《关于做好网络安",
+      "relatedTitles": [
+        "“摒弃‘不会轮到我’的侥幸心理”，多所高校紧急通知"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude",
+      "summary": "12月27日IT之家援引韩联社消息，首尔大学生命科学部副教授、计算生物学家马丁·施泰因内格宣布停用Anthropic旗下AI模型Claude。他此前曾在Claude中讨论未公开科研构想，后续收到Anthropic员工内容高度重合的相关邮件，但目前无法证实二者存在因果关联。此外Anthropic近期在旧金山设立由AI和机",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqchy6005827.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/digi/2026-12-27/doc-inkfqchy6005827.shtml"
+      ],
+      "publishedAt": "2026-12-27",
+      "date": "2026-12-27",
+      "category": "AI",
+      "classificationConfidence": 0.93,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 4,
+      "score": 135,
+      "reporterScore": 141,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 103
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
       "hasVisualValue": true,
       "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Pair launch or flight visuals with evidence on mission capability and commercial sustainability, customers, regulation and operational readiness. For this item, test the claim behind “一箭12星！捷龙三号运载火箭成功发射，吉利星座完成一期组网收官” against primary-source evidence.",
+      "format": "package",
+      "angle": "Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude” against primary-source evidence.",
       "status": "suspected_today",
-      "matchedTopic": "商业航天与卫星互联网",
-      "rawText": "据微信公众号“海阳发布”消息，12月27日上午，由山东烟台海阳东方航天港总装出厂的捷龙三号遥十四运载火箭，搭",
+      "matchedTopic": "国家科技战略与监管",
+      "rawText": "12月27日IT之家援引韩联社消息，首尔大学生命科学部副教授、计算生物学家马丁·施泰因内格宣布停用Anthropic旗下AI模型Claude。他此前曾在Claude中讨论未公开科研构想，后续收到Anthropic员工内容高度重合的相关邮件，但目前无法证实二者存在因果关联。此外Anthropic近期在旧金山设立由AI和机器人开展实验的生物学研究实验室，施泰因内格指出，AI企业下场成为科研竞争者后，科研人员分享给AI的未公开构想的流向难以追溯，且Anthropic的AI安全限制频繁阻碍正当计算生物学研究。(AI生成)",
       "relatedTitles": [
-        "一箭12星！捷龙三号运载火箭成功发射，吉利星座完成一期组网收官"
+        "怀疑科研成果被 Anthropic 偷了，韩国首尔大学一教授宣布停用 Claude"
       ]
     },
     {
@@ -4594,6 +4384,207 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
+      "id": "aHR0cHM6Ly93d3cucWJp",
+      "title": "鹈鹕骑自行车",
+      "summary": "鹈鹕骑自行车 模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了 AI正式进入许愿创作时代 衡宇 8分钟前 Vibe Coding 鹈鹕骑自行车 热门文章 奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力 Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座 国产AI翻出互",
+      "source": "量子位",
+      "sources": [
+        "量子位"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.qbitai.com/tag/%e9%b9%88%e9%b9%95%e9%aa%91%e8%87%aa%e8%a1%8c%e8%bd%a6",
+      "sourceUrls": [
+        "https://www.qbitai.com/tag/%e9%b9%88%e9%b9%95%e9%aa%91%e8%87%aa%e8%a1%8c%e8%bd%a6"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "AI",
+      "classificationConfidence": 0.76,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 4,
+      "score": 133,
+      "reporterScore": 133,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 6,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Lead with compute economics and infrastructure demand; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “鹈鹕骑自行车” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "鹈鹕骑自行车 模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了 AI正式进入许愿创作时代 衡宇 8分钟前 Vibe Coding 鹈鹕骑自行车 热门文章 奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力 Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模王座 国产AI翻出互联网30年的旧账，新一轮「漏洞风暴」要来了？！ A社对外限速对内放行，下一代Opus不许外人用于大模型预训练 华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+      "relatedTitles": [
+        "鹈鹕骑自行车"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "一箭12星！捷龙三号运载火箭成功发射，吉利星座完成一期组网收官",
+      "summary": "据微信公众号“海阳发布”消息，12月27日上午，由山东烟台海阳东方航天港总装出厂的捷龙三号遥十四运载火箭，搭",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_27_914140.shtml",
+      "sourceUrls": [
+        "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2026_12_27_914140.shtml"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "太空与低空",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "priority": 4,
+      "score": 116,
+      "reporterScore": 130,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 0,
+        "cgtFocus": 0,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 108
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": true,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Pair launch or flight visuals with evidence on mission capability and commercial sustainability, customers, regulation and operational readiness. For this item, test the claim behind “一箭12星！捷龙三号运载火箭成功发射，吉利星座完成一期组网收官” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "商业航天与卫星互联网",
+      "rawText": "据微信公众号“海阳发布”消息，12月27日上午，由山东烟台海阳东方航天港总装出厂的捷龙三号遥十四运载火箭，搭",
+      "relatedTitles": [
+        "一箭12星！捷龙三号运载火箭成功发射，吉利星座完成一期组网收官"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "达里奥·阿莫代伊",
+      "summary": "Anthropic公司首席执行官",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/author/DarioAmodei",
+      "sourceUrls": [
+        "https://www.guancha.cn/author/DarioAmodei"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "AI",
+      "classificationConfidence": 0.71,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 4,
+      "score": 127,
+      "reporterScore": 127,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “达里奥·阿莫代伊” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "Anthropic公司首席执行官",
+      "relatedTitles": [
+        "达里奥·阿莫代伊"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "18个月过去，中国晶圆厂正在“近水楼台先得月”",
       "summary": "西方决策者一天分不清名义上的资产负债表和实物矩阵，就会一次又一次地发现：无论是尖端AI集群，还是一个工业经济体，都不是靠账面数字就能运转起来的。",
@@ -4658,140 +4649,6 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "西方决策者一天分不清名义上的资产负债表和实物矩阵，就会一次又一次地发现：无论是尖端AI集群，还是一个工业经济体，都不是靠账面数字就能运转起来的。",
       "relatedTitles": [
         "18个月过去，中国晶圆厂正在“近水楼台先得月”"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "星舰压力下，中国航天“一重一重”该怎么搞？",
-      "summary": "北京时间12月22日清晨，SpaceX的重型运载火箭“星舰”迎来了第16次试飞。此次试飞中，“星舰”完成了一级助推器的回收，并将24颗新一代星链卫星送入轨道。按照计划，北京时间23日凌晨，完成约14圈绕地飞行的星舰飞船也将返回发射场，尝试由发射塔上的机械臂进行回收。若成功，这将是人类首次在一次发射任务中实现入轨级运载火",
-      "source": "观察者网-产业科技",
-      "sources": [
-        "观察者网-产业科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.guancha.cn/kegongliliang/2026_12_22_913450.shtml",
-      "sourceUrls": [
-        "https://www.guancha.cn/kegongliliang/2026_12_22_913450.shtml"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "太空与低空",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 90,
-      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
-      "priority": 4,
-      "score": 120,
-      "reporterScore": 126,
-      "scoreBreakdown": {
-        "hardTech": 90,
-        "today": -10,
-        "sourceAuthority": 12,
-        "multiSource": 12,
-        "cgtFocus": 0,
-        "visual": 8,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": true,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 98
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": true,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Frame the item through mission capability and commercial sustainability, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “星舰压力下，中国航天“一重一重”该怎么搞？” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "商业航天与卫星互联网",
-      "rawText": "北京时间12月22日清晨，SpaceX的重型运载火箭“星舰”迎来了第16次试飞。此次试飞中，“星舰”完成了一级助推器的回收，并将24颗新一代星链卫星送入轨道。按照计划，北京时间23日凌晨，完成约14圈绕地飞行的星舰飞船也将返回发射场，尝试由发射塔上的机械臂进行回收。若成功，这将是人类首次在一次发射任务中实现入轨级运载火箭的完整回收。",
-      "relatedTitles": [
-        "星舰压力下，中国航天“一重一重”该怎么搞？"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "“摒弃‘不会轮到我’的侥幸心理”，多所高校紧急通知",
-      "summary": "近期，多所高校相继就校园网络安全风险防范工作发布通知。12月25日，徐州工程学院信息化中心在《关于做好网络安",
-      "source": "观察者网-产业科技",
-      "sources": [
-        "观察者网-产业科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.guancha.cn/GongYe%C2%B7KeJi/2026_12_27_914185.shtml",
-      "sourceUrls": [
-        "https://www.guancha.cn/GongYe%C2%B7KeJi/2026_12_27_914185.shtml"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "监管与安全",
-      "classificationConfidence": 0.71,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "technology policy, AI governance, safety and standards",
-      "priority": 4,
-      "score": 115,
-      "reporterScore": 123,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": -10,
-        "sourceAuthority": 12,
-        "multiSource": 0,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 12,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 95
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "live",
-      "angle": "Explain the rule, the implementation mechanism and the consequences for technology policy, AI governance, safety and standards, rather than repeating official language. For this item, test the claim behind ““摒弃‘不会轮到我’的侥幸心理”，多所高校紧急通知” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "监管与安全动态",
-      "rawText": "近期，多所高校相继就校园网络安全风险防范工作发布通知。12月25日，徐州工程学院信息化中心在《关于做好网络安",
-      "relatedTitles": [
-        "“摒弃‘不会轮到我’的侥幸心理”，多所高校紧急通知"
       ]
     },
     {
@@ -4860,89 +4717,92 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "ChatGPT"
       ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "星舰压力下，中国航天“一重一重”该怎么搞？",
+      "summary": "北京时间12月22日清晨，SpaceX的重型运载火箭“星舰”迎来了第16次试飞。此次试飞中，“星舰”完成了一级助推器的回收，并将24颗新一代星链卫星送入轨道。按照计划，北京时间23日凌晨，完成约14圈绕地飞行的星舰飞船也将返回发射场，尝试由发射塔上的机械臂进行回收。若成功，这将是人类首次在一次发射任务中实现入轨级运载火",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/kegongliliang/2026_12_22_913450.shtml",
+      "sourceUrls": [
+        "https://www.guancha.cn/kegongliliang/2026_12_22_913450.shtml"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "太空与低空",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "priority": 3,
+      "score": 108,
+      "reporterScore": 114,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 0,
+        "cgtFocus": 0,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 98
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": true,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Frame the item through mission capability and commercial sustainability, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “星舰压力下，中国航天“一重一重”该怎么搞？” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "商业航天与卫星互联网",
+      "rawText": "北京时间12月22日清晨，SpaceX的重型运载火箭“星舰”迎来了第16次试飞。此次试飞中，“星舰”完成了一级助推器的回收，并将24颗新一代星链卫星送入轨道。按照计划，北京时间23日凌晨，完成约14圈绕地飞行的星舰飞船也将返回发射场，尝试由发射塔上的机械臂进行回收。若成功，这将是人类首次在一次发射任务中实现入轨级运载火箭的完整回收。",
+      "relatedTitles": [
+        "星舰压力下，中国航天“一重一重”该怎么搞？"
+      ]
     }
   ],
   "globalLeads": [
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "publishedAt": "Fri, 25 Dec 2026 23:25:29 +0000",
-      "date": "2026-12-25",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “2026 was the year AI pace-quitting became a thing” against primary-source evidence.",
-      "priority": 5,
-      "score": 152,
-      "reporterScore": 160,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 105
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-      "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-      "publishedAt": "Fri, 25 Dec 2026 12:00:01 GMT",
-      "date": "2026-12-25",
+      "title": "Microsoft CEO Satya Nadella isn't so sure AI will leave people better off",
+      "summary": "Microsoft CEO Satya Nadella says tech companies should focus on improving people's lives.",
+      "source": "Yahoo News Technology",
+      "url": "https://tech.yahoo.com/ai/articles/microsoft-ceo-satya-nadella-isnt-214431552.html",
+      "publishedAt": "2026-12-28",
+      "date": "2026-12-28",
       "region": "US",
       "category": "AI",
       "classificationConfidence": 0.62,
       "hardTechPriority": 95,
       "globalWhitelistScore": 60,
       "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "high",
-      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI is accelerating cyberattacks. The playbook looks familiar” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "How Anthropic CEO Dario Amodei uses Claude to make company decisions",
-      "summary": "\"It helps me to see through my own biases, the things I might miss because I'm looking through a cloudy lens,\" Anthropic CEO Dario Amodei said.",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-ceo-dario-amodei-uses-111401341.html",
-      "publishedAt": "2026-12-27",
-      "date": "2026-12-27",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
       "relevanceToChina": "medium",
-      "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “How Anthropic CEO Dario Amodei uses Claude to make company decisions” against primary-source evidence.",
+      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Microsoft CEO Satya Nadella isn't so sure AI will leave people better of” against primary-source evidence.",
       "priority": 5,
       "score": 143,
       "reporterScore": 143,
@@ -4957,7 +4817,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 110
       },
       "status": "confirmed_today",
-      "isNewSinceLastRun": false
+      "isNewSinceLastRun": true
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -4986,14 +4846,14 @@ window.CHENCHEN_DAILY_DATA = {
         "marketing": false,
         "softNews": false,
         "hardTechWeight": 85,
-        "reporterScore": 100
+        "reporterScore": 85
       },
-      "status": "confirmed_today",
+      "status": "recent_48h",
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-27｜V3\n生成时间：2026/12/27 21:28:58\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2325｜确认今日 40｜国际背景 4\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 13 条｜国际 0 条\n延续跟踪线索：国内 27 条｜国际 4 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-27] 机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像\n   新浪科技｜2026-12-27｜https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfques5821996.shtml\n   报道角度：Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像” against primary-source evidence.\n\n2. [09:23] 川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力\n   IT之家｜2026-12-27｜https://www.ithome.com/1/048/206.htm\n   报道角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力” against primary-source evidence.\n\n3. [2026-12-27] 优必选工业人形机器人累计下线突破5000台\n   新浪科技｜2026-12-27｜https://finance.sina.com.cn/tech/shenji/2026-12-27/doc-inkfpstm5413653.shtml\n   报道角度：Show whether the robot is moving from demo to deployment, using production scale and real industrial adoption, orders, operating scenarios and safety as evidence. For this item, test the claim behind “优必选工业人形机器人累计下线突破5000台” against primary-source evidence.\n\n4. [2026-12-27] DeepSeek Harness 0.4.0首个候选版上线：新增会话全文搜索 多模型协作更省算力\n   新浪科技｜2026-12-27｜https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfqcif5286833.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “DeepSeek Harness 0.4.0首个候选版上线：新增会话全文搜索 多模型协作更省算力” against primary-source evidence.\n\n5. [2026-12-27] 从看懂空间到迈开双腿：地平线连发三项具身基座模型\n   新浪科技｜2026-12-27｜https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqufc0617907.shtml\n   报道角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “从看懂空间到迈开双腿：地平线连发三项具身基座模型” against primary-source evidence.\n\n本次新增线索：\n- 机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfques5821996.shtml\n- 从看懂空间到迈开双腿：地平线连发三项具身基座模型｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqufc0617907.shtml\n- 余凯获王传福加持：比亚迪拟斥资7.8亿港元增持地平线｜新浪科技｜https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfquex5043343.shtml\n- 一周热闻回顾（2026年12月27日）｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfquex5078240.shtml\n- 一张RTX显卡当四张用！免费驱动想让系统原生支持：NVIDIA工程师直接否决｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfques5822036.shtml\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（6 条，4 个来源）\n- 芯片/半导体：半导体供应链（4 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（4 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（4 条，2 个来源）\n- 太空与低空经济：太空与低空动态（2 条，2 个来源）\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. 2026 was the year AI pace-quitting became a thing｜TechCrunch｜https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/\n2. AI is accelerating cyberattacks. The playbook looks familiar｜CNBC Technology｜https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html\n3. How Anthropic CEO Dario Amodei uses Claude to make company decisions｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-ceo-dario-amodei-uses-111401341.html\n4. The Dream of Cold Fusion Is Trying to Rise From the Dead｜WIRED Science｜https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-27｜V3\n生成时间：2026/12/27 21:28:58\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2325｜确认今日 40｜国际背景 4\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 13 条｜国际 0 条\n延续跟踪线索：国内 27 条｜国际 4 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-27] 机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像\n   新浪科技｜2026-12-27｜https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfques5821996.shtml\n   报道角度：Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像” against primary-source evidence.\n\n2. [09:23] 川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力\n   IT之家｜2026-12-27｜https://www.ithome.com/1/048/206.htm\n   报道角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力” against primary-source evidence.\n\n3. [2026-12-27] 优必选工业人形机器人累计下线突破5000台\n   新浪科技｜2026-12-27｜https://finance.sina.com.cn/tech/shenji/2026-12-27/doc-inkfpstm5413653.shtml\n   报道角度：Show whether the robot is moving from demo to deployment, using production scale and real industrial adoption, orders, operating scenarios and safety as evidence. For this item, test the claim behind “优必选工业人形机器人累计下线突破5000台” against primary-source evidence.\n\n4. [2026-12-27] DeepSeek Harness 0.4.0首个候选版上线：新增会话全文搜索 多模型协作更省算力\n   新浪科技｜2026-12-27｜https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfqcif5286833.shtml\n   报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “DeepSeek Harness 0.4.0首个候选版上线：新增会话全文搜索 多模型协作更省算力” against primary-source evidence.\n\n5. [2026-12-27] 从看懂空间到迈开双腿：地平线连发三项具身基座模型\n   新浪科技｜2026-12-27｜https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqufc0617907.shtml\n   报道角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “从看懂空间到迈开双腿：地平线连发三项具身基座模型” against primary-source evidence.\n\n本次新增线索：\n- 机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfques5821996.shtml\n- 从看懂空间到迈开双腿：地平线连发三项具身基座模型｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqufc0617907.shtml\n- 余凯获王传福加持：比亚迪拟斥资7.8亿港元增持地平线｜新浪科技｜https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfquex5043343.shtml\n- 一周热闻回顾（2026年12月27日）｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfquex5078240.shtml\n- 一张RTX显卡当四张用！免费驱动想让系统原生支持：NVIDIA工程师直接否决｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfques5822036.shtml\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（6 条，4 个来源）\n- 芯片/半导体：半导体供应链（4 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（4 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（4 条，2 个来源）\n- 太空与低空经济：太空与低空动态（2 条，2 个来源）\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. 2026 was the year AI pace-quitting became a thing｜TechCrunch｜https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/\n2. AI is accelerating cyberattacks. The playbook looks familiar｜CNBC Technology｜https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html\n3. How Anthropic CEO Dario Amodei uses Claude to make company decisions｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-ceo-dario-amodei-uses-111401341.html\n4. The Dream of Cold Fusion Is Trying to Rise From the Dead｜WIRED Science｜https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-27｜生成时间：2026/12/27 21:28:58｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2325｜确认今日 40｜国际背景 4</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 13 条｜国际 0 条<br>延续跟踪线索：国内 27 条｜国际 4 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-27] 机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像</strong>\n      <span>新浪科技｜2026-12-27｜<a href=\"https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfques5821996.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：197｜需核验来源</span>\n      <p>报道角度：Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [09:23] 川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力</strong>\n      <span>IT之家｜2026-12-27｜<a href=\"https://www.ithome.com/1/048/206.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：205｜需核验来源</span>\n      <p>报道角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-27] 优必选工业人形机器人累计下线突破5000台</strong>\n      <span>新浪科技｜2026-12-27｜<a href=\"https://finance.sina.com.cn/tech/shenji/2026-12-27/doc-inkfpstm5413653.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：192｜需核验来源</span>\n      <p>报道角度：Show whether the robot is moving from demo to deployment, using production scale and real industrial adoption, orders, operating scenarios and safety as evidence. For this item, test the claim behind “优必选工业人形机器人累计下线突破5000台” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-27] DeepSeek Harness 0.4.0首个候选版上线：新增会话全文搜索 多模型协作更省算力</strong>\n      <span>新浪科技｜2026-12-27｜<a href=\"https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfqcif5286833.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “DeepSeek Harness 0.4.0首个候选版上线：新增会话全文搜索 多模型协作更省算力” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-27] 从看懂空间到迈开双腿：地平线连发三项具身基座模型</strong>\n      <span>新浪科技｜2026-12-27｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqufc0617907.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：176｜需核验来源</span>\n      <p>报道角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “从看懂空间到迈开双腿：地平线连发三项具身基座模型” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. 2026 was the year AI pace-quitting became a thing</strong>\n      <span>时间：Fri, 25 Dec 2026 23:25:29 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “2026 was the year AI pace-quitting became a thing” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. AI is accelerating cyberattacks. The playbook looks familiar</strong>\n      <span>时间：Fri, 25 Dec 2026 12:00:01 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI is accelerating cyberattacks. The playbook looks familiar” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. How Anthropic CEO Dario Amodei uses Claude to make company decisions</strong>\n      <span>时间：2026-12-27｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/claude/articles/anthropic-ceo-dario-amodei-uses-111401341.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “How Anthropic CEO Dario Amodei uses Claude to make company decisions” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. The Dream of Cold Fusion Is Trying to Rise From the Dead</strong>\n      <span>时间：Sun, 27 Dec 2026 11:30:00 +0000｜来源：WIRED Science｜<a href=\"https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask what is genuinely new, how it was tested and whether frontier science, research infrastructure and scientific discovery creates a credible path toward application. For this item, test the claim behind “The Dream of Cold Fusion Is Trying to Rise From the Dead” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/27 21:28:58\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 13 条｜国际 0 条\n延续跟踪线索：国内 27 条｜国际 4 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-27] 机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfques5821996.shtml\n   角度：Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像” against primary-source evidence.\n\n2. [09:23] 川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力\n   来源：IT之家\n   链接：https://www.ithome.com/1/048/206.htm\n   角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “川崎重工 CEO 桥本康彦：人形机器人难胜任工厂量产工作，非人形机器人更有潜力” against primary-source evidence.\n\n3. [2026-12-27] 优必选工业人形机器人累计下线突破5000台\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/shenji/2026-12-27/doc-inkfpstm5413653.shtml\n   角度：Show whether the robot is moving from demo to deployment, using production scale and real industrial adoption, orders, operating scenarios and safety as evidence. For this item, test the claim behind “优必选工业人形机器人累计下线突破5000台” against primary-source evidence.\n\n4. [2026-12-27] DeepSeek Harness 0.4.0首个候选版上线：新增会话全文搜索 多模型协作更省算力\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfqcif5286833.shtml\n   角度：Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “DeepSeek Harness 0.4.0首个候选版上线：新增会话全文搜索 多模型协作更省算力” against primary-source evidence.\n\n5. [2026-12-27] 从看懂空间到迈开双腿：地平线连发三项具身基座模型\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqufc0617907.shtml\n   角度：Prioritize strong visuals but anchor them in embodied intelligence beyond demonstration, measurable performance and repeatable commercial use. For this item, test the claim behind “从看懂空间到迈开双腿：地平线连发三项具身基座模型” against primary-source evidence.\n\n本次新增线索：\n- 机器人也要出道了！智元首发超拟人NORA：号称全球首个具身偶像｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfques5821996.shtml\n- 从看懂空间到迈开双腿：地平线连发三项具身基座模型｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfqufc0617907.shtml\n- 余凯获王传福加持：比亚迪拟斥资7.8亿港元增持地平线｜新浪科技｜https://finance.sina.com.cn/stock/s/2026-12-27/doc-inkfquex5043343.shtml\n- 一周热闻回顾（2026年12月27日）｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-27/doc-inkfquex5078240.shtml\n- 一张RTX显卡当四张用！免费驱动想让系统原生支持：NVIDIA工程师直接否决｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-27/doc-inkfques5822036.shtml\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（6 条，4 个来源）\n- 芯片/半导体：半导体供应链（4 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（4 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（4 条，2 个来源）\n- 太空与低空经济：太空与低空动态（2 条，2 个来源）\n- 科学前沿：\n\n国际科技背景：\n1. 2026 was the year AI pace-quitting became a thing｜TechCrunch｜https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/\n2. AI is accelerating cyberattacks. The playbook looks familiar｜CNBC Technology｜https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html\n3. How Anthropic CEO Dario Amodei uses Claude to make company decisions｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-ceo-dario-amodei-uses-111401341.html\n4. The Dream of Cold Fusion Is Trying to Rise From the Dead｜WIRED Science｜https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-28｜V3\n生成时间：2026/12/28 10:26:43\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2405｜确认今日 39｜国际背景 2\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 39 条｜国际 1 条\n延续跟踪线索：国内 0 条｜国际 1 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [00:17] 特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系\n   IT之家｜2026-12-28｜https://www.ithome.com/1/048/283.htm\n   报道角度：Build an accountability-focused policy story around technology competition, dialogue and supply-chain consequences, timelines, enforcement and affected stakeholders. For this item, test the claim behind “特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系” against primary-source evidence.\n\n2. [2026-12-28] 多家支付机构银企直连端口遭入侵；SK海力士宣布\n   网易科技｜2026-12-28｜https://www.163.com/dy/article/LF7JU71V0512B07B.html\n   报道角度：Place the development in the semiconductor value chain, focusing on manufacturing capability and bottlenecks, production evidence and implications for global supply. For this item, test the claim behind “多家支付机构银企直连端口遭入侵；SK海力士宣布” against primary-source evidence.\n\n3. [2026-12-28] 2026年我国人形机器人出货量占全球九成以上\n   新浪科技｜2026-12-28｜https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyq6055126.shtml\n   报道角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “2026年我国人形机器人出货量占全球九成以上” against primary-source evidence.\n\n4. [2026-12-28] 打造港口AI“全场景试验场”\n   科技日报｜2026-12-28｜https://www.stdaily.com/web/gdxw/2026-12/28/content_636989.html\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “打造港口AI“全场景试验场”” against primary-source evidence.\n\n5. [2026-12-28] 360首次起底“打金”攻击，发布金融行业专项AI安全防护方案\n   新浪科技｜2026-12-28｜https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5229638.shtml\n   报道角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “360首次起底“打金”攻击，发布金融行业专项AI安全防护方案” against primary-source evidence.\n\n本次新增线索：\n- 特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系｜IT之家｜https://www.ithome.com/1/048/283.htm\n- 多家支付机构银企直连端口遭入侵；SK海力士宣布｜网易科技｜https://www.163.com/dy/article/LF7JU71V0512B07B.html\n- 2026年我国人形机器人出货量占全球九成以上｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyq6055126.shtml\n- 打造港口AI“全场景试验场”｜科技日报｜https://www.stdaily.com/web/gdxw/2026-12/28/content_636989.html\n- 360首次起底“打金”攻击，发布金融行业专项AI安全防护方案｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5229638.shtml\n- Microsoft CEO Satya Nadella isn't so sure AI will leave people better off｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/microsoft-ceo-satya-nadella-isnt-214431552.html\n\n今日热点方向：\n- AI 应用：AI动态（14 条，4 个来源）\n- 芯片/半导体：半导体供应链（4 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（2 条，2 个来源）\n- 新能源车/智能驾驶：新能源车与智能驾驶（2 条，2 个来源）\n- 太空与低空经济：太空与低空动态（2 条，1 个来源）\n- 科学前沿：科学前沿动态（2 条，2 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Microsoft CEO Satya Nadella isn't so sure AI will leave people better off｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/microsoft-ceo-satya-nadella-isnt-214431552.html\n2. The Dream of Cold Fusion Is Trying to Rise From the Dead｜WIRED Science｜https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-28｜V3\n生成时间：2026/12/28 10:26:43\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2405｜确认今日 39｜国际背景 2\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 39 条｜国际 1 条\n延续跟踪线索：国内 0 条｜国际 1 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [00:17] 特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系\n   IT之家｜2026-12-28｜https://www.ithome.com/1/048/283.htm\n   报道角度：Build an accountability-focused policy story around technology competition, dialogue and supply-chain consequences, timelines, enforcement and affected stakeholders. For this item, test the claim behind “特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系” against primary-source evidence.\n\n2. [2026-12-28] 多家支付机构银企直连端口遭入侵；SK海力士宣布\n   网易科技｜2026-12-28｜https://www.163.com/dy/article/LF7JU71V0512B07B.html\n   报道角度：Place the development in the semiconductor value chain, focusing on manufacturing capability and bottlenecks, production evidence and implications for global supply. For this item, test the claim behind “多家支付机构银企直连端口遭入侵；SK海力士宣布” against primary-source evidence.\n\n3. [2026-12-28] 2026年我国人形机器人出货量占全球九成以上\n   新浪科技｜2026-12-28｜https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyq6055126.shtml\n   报道角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “2026年我国人形机器人出货量占全球九成以上” against primary-source evidence.\n\n4. [2026-12-28] 打造港口AI“全场景试验场”\n   科技日报｜2026-12-28｜https://www.stdaily.com/web/gdxw/2026-12/28/content_636989.html\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “打造港口AI“全场景试验场”” against primary-source evidence.\n\n5. [2026-12-28] 360首次起底“打金”攻击，发布金融行业专项AI安全防护方案\n   新浪科技｜2026-12-28｜https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5229638.shtml\n   报道角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “360首次起底“打金”攻击，发布金融行业专项AI安全防护方案” against primary-source evidence.\n\n本次新增线索：\n- 特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系｜IT之家｜https://www.ithome.com/1/048/283.htm\n- 多家支付机构银企直连端口遭入侵；SK海力士宣布｜网易科技｜https://www.163.com/dy/article/LF7JU71V0512B07B.html\n- 2026年我国人形机器人出货量占全球九成以上｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyq6055126.shtml\n- 打造港口AI“全场景试验场”｜科技日报｜https://www.stdaily.com/web/gdxw/2026-12/28/content_636989.html\n- 360首次起底“打金”攻击，发布金融行业专项AI安全防护方案｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5229638.shtml\n- Microsoft CEO Satya Nadella isn't so sure AI will leave people better off｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/microsoft-ceo-satya-nadella-isnt-214431552.html\n\n今日热点方向：\n- AI 应用：AI动态（14 条，4 个来源）\n- 芯片/半导体：半导体供应链（4 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（2 条，2 个来源）\n- 新能源车/智能驾驶：新能源车与智能驾驶（2 条，2 个来源）\n- 太空与低空经济：太空与低空动态（2 条，1 个来源）\n- 科学前沿：科学前沿动态（2 条，2 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. Microsoft CEO Satya Nadella isn't so sure AI will leave people better off｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/microsoft-ceo-satya-nadella-isnt-214431552.html\n2. The Dream of Cold Fusion Is Trying to Rise From the Dead｜WIRED Science｜https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-28｜生成时间：2026/12/28 10:26:43｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2405｜确认今日 39｜国际背景 2</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 39 条｜国际 1 条<br>延续跟踪线索：国内 0 条｜国际 1 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [00:17] 特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系</strong>\n      <span>IT之家｜2026-12-28｜<a href=\"https://www.ithome.com/1/048/283.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：100｜记者分：213｜需核验来源</span>\n      <p>报道角度：Build an accountability-focused policy story around technology competition, dialogue and supply-chain consequences, timelines, enforcement and affected stakeholders. For this item, test the claim behind “特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-28] 多家支付机构银企直连端口遭入侵；SK海力士宣布</strong>\n      <span>网易科技｜2026-12-28｜<a href=\"https://www.163.com/dy/article/LF7JU71V0512B07B.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Place the development in the semiconductor value chain, focusing on manufacturing capability and bottlenecks, production evidence and implications for global supply. For this item, test the claim behind “多家支付机构银企直连端口遭入侵；SK海力士宣布” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-28] 2026年我国人形机器人出货量占全球九成以上</strong>\n      <span>新浪科技｜2026-12-28｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyq6055126.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：193｜需核验来源</span>\n      <p>报道角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “2026年我国人形机器人出货量占全球九成以上” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-28] 打造港口AI“全场景试验场”</strong>\n      <span>科技日报｜2026-12-28｜<a href=\"https://www.stdaily.com/web/gdxw/2026-12/28/content_636989.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：189｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “打造港口AI“全场景试验场”” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-28] 360首次起底“打金”攻击，发布金融行业专项AI安全防护方案</strong>\n      <span>新浪科技｜2026-12-28｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5229638.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：100｜记者分：188｜需核验来源</span>\n      <p>报道角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “360首次起底“打金”攻击，发布金融行业专项AI安全防护方案” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. Microsoft CEO Satya Nadella isn't so sure AI will leave people better off</strong>\n      <span>时间：2026-12-28｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/articles/microsoft-ceo-satya-nadella-isnt-214431552.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “Microsoft CEO Satya Nadella isn't so sure AI will leave people better of” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. The Dream of Cold Fusion Is Trying to Rise From the Dead</strong>\n      <span>时间：Sun, 27 Dec 2026 11:30:00 +0000｜来源：WIRED Science｜<a href=\"https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask what is genuinely new, how it was tested and whether frontier science, research infrastructure and scientific discovery creates a credible path toward application. For this item, test the claim behind “The Dream of Cold Fusion Is Trying to Rise From the Dead” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/28 10:26:43\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 39 条｜国际 1 条\n延续跟踪线索：国内 0 条｜国际 1 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [00:17] 特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系\n   来源：IT之家\n   链接：https://www.ithome.com/1/048/283.htm\n   角度：Build an accountability-focused policy story around technology competition, dialogue and supply-chain consequences, timelines, enforcement and affected stakeholders. For this item, test the claim behind “特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系” against primary-source evidence.\n\n2. [2026-12-28] 多家支付机构银企直连端口遭入侵；SK海力士宣布\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LF7JU71V0512B07B.html\n   角度：Place the development in the semiconductor value chain, focusing on manufacturing capability and bottlenecks, production evidence and implications for global supply. For this item, test the claim behind “多家支付机构银企直连端口遭入侵；SK海力士宣布” against primary-source evidence.\n\n3. [2026-12-28] 2026年我国人形机器人出货量占全球九成以上\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyq6055126.shtml\n   角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “2026年我国人形机器人出货量占全球九成以上” against primary-source evidence.\n\n4. [2026-12-28] 打造港口AI“全场景试验场”\n   来源：科技日报\n   链接：https://www.stdaily.com/web/gdxw/2026-12/28/content_636989.html\n   角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “打造港口AI“全场景试验场”” against primary-source evidence.\n\n5. [2026-12-28] 360首次起底“打金”攻击，发布金融行业专项AI安全防护方案\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5229638.shtml\n   角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “360首次起底“打金”攻击，发布金融行业专项AI安全防护方案” against primary-source evidence.\n\n本次新增线索：\n- 特朗普：我不会签署《出口管制现代化法案》，因为它严重损害中美关系｜IT之家｜https://www.ithome.com/1/048/283.htm\n- 多家支付机构银企直连端口遭入侵；SK海力士宣布｜网易科技｜https://www.163.com/dy/article/LF7JU71V0512B07B.html\n- 2026年我国人形机器人出货量占全球九成以上｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzyq6055126.shtml\n- 打造港口AI“全场景试验场”｜科技日报｜https://www.stdaily.com/web/gdxw/2026-12/28/content_636989.html\n- 360首次起底“打金”攻击，发布金融行业专项AI安全防护方案｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-28/doc-inkfrzym5229638.shtml\n- Microsoft CEO Satya Nadella isn't so sure AI will leave people better off｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/microsoft-ceo-satya-nadella-isnt-214431552.html\n\n今日热点方向：\n- AI 应用：AI动态（14 条，4 个来源）\n- 芯片/半导体：半导体供应链（4 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（2 条，2 个来源）\n- 新能源车/智能驾驶：新能源车与智能驾驶（2 条，2 个来源）\n- 太空与低空经济：太空与低空动态（2 条，1 个来源）\n- 科学前沿：科学前沿动态（2 条，2 个来源）\n\n国际科技背景：\n1. Microsoft CEO Satya Nadella isn't so sure AI will leave people better off｜Yahoo News Technology｜https://tech.yahoo.com/ai/articles/microsoft-ceo-satya-nadella-isnt-214431552.html\n2. The Dream of Cold Fusion Is Trying to Rise From the Dead｜WIRED Science｜https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
