@@ -1,73 +1,32 @@
 {
-  "generatedAt": "2026-12-29T04:27:25.171Z",
+  "generatedAt": "2026-12-29T04:36:48.114Z",
   "radarVersion": "v3",
   "targetDate": "2026-12-29",
   "changeSummary": {
-    "domesticNew": 62,
-    "globalNew": 5,
-    "domesticContinued": 0,
-    "globalContinued": 3,
+    "domesticNew": 2,
+    "globalNew": 0,
+    "domesticContinued": 61,
+    "globalContinued": 8,
     "topNewDomestic": [
       {
-        "title": "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfn5668848.shtml"
+        "title": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
+        "source": "IT之家",
+        "url": "https://www.ithome.com/1/049/001.htm"
       },
       {
-        "title": "AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一",
+        "title": "太残暴了！日本秋叶原单店CPU份额曝光：AMD独占90% X3D彻底封神",
         "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml"
-      },
-      {
-        "title": "美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1344120.shtml"
-      },
-      {
-        "title": "AI模型对密码学研究设限，三百余科学家签署公开信",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkftyrp4841540.shtml"
-      },
-      {
-        "title": "马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfs1879095.shtml"
+        "url": "https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfq1347950.shtml"
       }
     ],
-    "topNewGlobal": [
-      {
-        "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-        "source": "TechCrunch",
-        "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/"
-      },
-      {
-        "title": "Hollywood-style cyberattacks became a reality in 2026, thanks to AI",
-        "source": "The Register",
-        "url": "https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335"
-      },
-      {
-        "title": "Anthropic under fire for hoovering up metadata on Claude users",
-        "source": "The Register",
-        "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
-      },
-      {
-        "title": "Anthropic broke down how much device data it collected in its controversial test",
-        "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-broke-down-much-device-024713970.html"
-      },
-      {
-        "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
-        "source": "CNBC Technology",
-        "url": "https://www.cnbc.com/investingclub/2026/12/28/stocks-are-hit-with-a-double-whammy-plus-our-anthropic-investment-case.html"
-      }
-    ],
+    "topNewGlobal": [],
     "hasPrevious": true
   },
   "qualityMetrics": {
     "classificationValidationRate": 100,
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
-    "domesticRejected": 838,
+    "domesticRejected": 837,
     "globalRejected": 892,
     "targets": {
       "classificationValidationRate": ">90%",
@@ -381,10 +340,10 @@
   "itemsSeen": 1500,
   "itemsAfterEnrich": 900,
   "itemsAfterRelevantFilter": 278,
-  "itemsAfterDedupe": 203,
-  "todayItemsSeen": 62,
+  "itemsAfterDedupe": 201,
+  "todayItemsSeen": 63,
   "suspectedItemsSeen": 15,
-  "skippedNonToday": 126,
+  "skippedNonToday": 123,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
@@ -926,19 +885,18 @@
       ]
     },
     {
-      "topic": "监管与安全动态",
-      "count": 6,
-      "sourceCount": 2,
+      "topic": "人形机器人与具身智能",
+      "count": 3,
+      "sourceCount": 3,
       "sources": [
-        "网易科技",
-        "新浪科技"
+        "IT之家",
+        "新浪科技",
+        "网易科技"
       ],
       "items": [
-        "MiniMax推出AI网络安全解决方案；短短三天，全",
-        "影响市场重大事件：全球主动新兴市场基金加仓中国：近98%已持有中国资产",
-        "午评：创指半日涨超1% 网络安全概念强势",
-        "上海：推动人工智能与网络安全产业深度融合，构",
-        "快讯：市场触底反弹 双创指数涨幅均扩大逾1%"
+        "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
+        "2026盘点：家电企业加速布局具身智能",
+        "上海：加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关"
       ]
     },
     {
@@ -958,8 +916,24 @@
       ]
     },
     {
+      "topic": "监管与安全动态",
+      "count": 5,
+      "sourceCount": 2,
+      "sources": [
+        "网易科技",
+        "新浪科技"
+      ],
+      "items": [
+        "影响市场重大事件：全球主动新兴市场基金加仓中国：近98%已持有中国资产",
+        "午评：创指半日涨超1% 网络安全概念强势",
+        "上海：推动人工智能与网络安全产业深度融合，构",
+        "快讯：市场触底反弹 双创指数涨幅均扩大逾1%",
+        "AI黑客攻击威胁加剧，企业网络安全防线迎来一场"
+      ]
+    },
+    {
       "topic": "芯片动态",
-      "count": 3,
+      "count": 4,
       "sourceCount": 2,
       "sources": [
         "新浪科技",
@@ -968,6 +942,7 @@
       "items": [
         "黄仁勋捐赠93.3万股英伟达股票，对应市值1.32亿美元，其中62.2万股进入他与妻子共同设立的基金会",
         "英伟达正研发2万亿参数旗舰级Nemotron模型 预计2027年发布",
+        "太残暴了！日本秋叶原单店CPU份额曝光：AMD独占90% X3D彻底封神",
         "英伟达黄仁勋转让93.3万股公司股票"
       ]
     },
@@ -982,19 +957,6 @@
       "items": [
         "美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”",
         "法庭文件披露：OpenAI、Anthropic前员工指控公司降低AI安全标准以加快产品发布"
-      ]
-    },
-    {
-      "topic": "人形机器人与具身智能",
-      "count": 2,
-      "sourceCount": 2,
-      "sources": [
-        "新浪科技",
-        "网易科技"
-      ],
-      "items": [
-        "2026盘点：家电企业加速布局具身智能",
-        "上海：加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关"
       ]
     },
     {
@@ -1110,7 +1072,7 @@
       "relatedTitles": [
         "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1178,7 +1140,7 @@
       "relatedTitles": [
         "AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1246,7 +1208,7 @@
       "relatedTitles": [
         "美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1314,7 +1276,7 @@
       "relatedTitles": [
         "AI模型对密码学研究设限，三百余科学家签署公开信"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1382,7 +1344,7 @@
       "relatedTitles": [
         "马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -1450,7 +1412,7 @@
       "relatedTitles": [
         "三星 Galaxy A18 5G 手机曝光：续航提升约 17%，国际版将支持卫星连接"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1518,7 +1480,7 @@
       "relatedTitles": [
         "时速180公里也能看清！我国车牌识别新国标发布：明年6月实施"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1586,7 +1548,7 @@
       "relatedTitles": [
         "摩尔线程发布推理GPU T1000及超节点C32，性能比肩PRO 5XXX"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1654,7 +1616,7 @@
       "relatedTitles": [
         "Ropedia 陈昭熹：大模型终将成为具身大脑，真正的护城河在物理世界丨GAIR 2026"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1721,6 +1683,74 @@
       "rawText": "取代半导体成“最拥挤交易”！当美元绑定AI，这波涨势究竟能走多远？,美国,高盛,外汇,美元,半导体,策略师,知名企业,德意志银行",
       "relatedTitles": [
         "取代半导体成“最拥挤交易”！当美元绑定AI，这"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX",
+      "summary": "摩尔线程正式推出面向物理 AI 打造的具身智能全栈平台 MT LambdaX，打通仿真、训练与部署全流程，以“一个平台、一站开发、一键部署”推动物理 AI 发展。同时，摩尔线程发起成立“LambdaX 伙伴联盟”，将共建国产物理 AI 生态。",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/049/001.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/049/001.htm"
+      ],
+      "publishedAt": "Tue, 29 Dec 2026 04:13:43 GMT",
+      "date": "2026-12-29",
+      "category": "机器人",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "robotics, embodied intelligence and smart manufacturing",
+      "priority": 5,
+      "score": 166,
+      "reporterScore": 172,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 113
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": true,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "人形机器人与具身智能",
+      "rawText": "摩尔线程正式推出面向物理 AI 打造的具身智能全栈平台 MT LambdaX，打通仿真、训练与部署全流程，以“一个平台、一站开发、一键部署”推动物理 AI 发展。同时，摩尔线程发起成立“LambdaX 伙伴联盟”，将共建国产物理 AI 生态。",
+      "relatedTitles": [
+        "MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX"
       ],
       "isNewSinceLastRun": true
     },
@@ -1790,7 +1820,7 @@
       "relatedTitles": [
         "OpenAI让iPhone用户造App，苹果审核员要头大了"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1858,7 +1888,7 @@
       "relatedTitles": [
         "摩尔线程宣布全国产化“庐山”工程，展出首张“晶圆”产品"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1926,7 +1956,7 @@
       "relatedTitles": [
         "摩尔线程发布MTT S6000芯片，AI服务器训练性能提升5倍"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1994,7 +2024,7 @@
       "relatedTitles": [
         "600个模拟市场，11个大模型全员负分！SimMarketBench揭开AI商业决策的能力短板"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -2062,7 +2092,7 @@
       "relatedTitles": [
         "马斯克泼冷水：Grok 4.8仍处内部封测阶段，预测市场发布概率瞬间暴跌"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -2130,7 +2160,7 @@
       "relatedTitles": [
         "英伟达HBM需求占比将缩水 预计两年内下降28个百分点"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -2198,7 +2228,7 @@
       "relatedTitles": [
         "AI早报 | 马斯克：Grok 1.8T在芯片设计方面已达到或超越所有公开前沿模型"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -2266,7 +2296,7 @@
       "relatedTitles": [
         "上海：建设面向智能体的词元（Token）工厂，培"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -2334,7 +2364,7 @@
       "relatedTitles": [
         "欧洲“织女星-C”火箭发射6颗意大利雷达卫星"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -2402,7 +2432,7 @@
       "relatedTitles": [
         "5G用户破13.3亿，卫星互联网组网提速，5GETF博"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -2470,7 +2500,7 @@
       "relatedTitles": [
         "命中率 25%：马斯克两年立下 28 个特斯拉 Flag，只兑现了 7 个"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -2538,7 +2568,7 @@
       "relatedTitles": [
         "黄仁勋捐赠93.3万股英伟达股票，对应市值1.32亿美元，其中62.2万股进入他与妻子共同设立的基金会"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -2606,7 +2636,7 @@
       "relatedTitles": [
         "12亿人养不活OpenAI 投资人怀疑明年能不能上市"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -2674,7 +2704,7 @@
       "relatedTitles": [
         "行云集团与某全栈自研HBM厂商达成全球战略合作"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -2742,7 +2772,7 @@
       "relatedTitles": [
         "全网炸锅！Claude客户端内置木马被发现，A社远程激活，全盘扫描"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -2810,7 +2840,7 @@
       "relatedTitles": [
         "联想阿木回应“AI大睡论”：睡不了大觉 AI不是用来减人的"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -2878,7 +2908,7 @@
       "relatedTitles": [
         "不止 Claude Desktop：Anthropic 承认 Claude 移动版曾收集用户数据"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -2946,7 +2976,7 @@
       "relatedTitles": [
         "显卡抢了CPU的活！RTX 3090又被玩出新花样：146万行代码0.5秒编译完"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -3014,7 +3044,7 @@
       "relatedTitles": [
         "英伟达正研发2万亿参数旗舰级Nemotron模型 预计2027年发布"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -3082,7 +3112,7 @@
       "relatedTitles": [
         "法庭文件披露：OpenAI、Anthropic前员工指控公司降低AI安全标准以加快产品发布"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -3150,7 +3180,7 @@
       "relatedTitles": [
         "独家丨橡鹿机器人获数亿元新融资，年内融资额超1亿美元"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -3218,7 +3248,7 @@
       "relatedTitles": [
         "机器人需要每一步都「想象」未来吗？KIWI让世界模型带来的额外延迟减半"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -3286,7 +3316,7 @@
       "relatedTitles": [
         "上海：加快推动 L3、L4 级自动驾驶汽车量产应用"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -3354,7 +3384,7 @@
       "relatedTitles": [
         "苹果诉 OpenAI 窃取商业秘密案新进展：法院要求 OpenAI 提交相关文件，苹果需缩小取证范围"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -3422,7 +3452,7 @@
       "relatedTitles": [
         "算电协同，先要让电跟得上算"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -3490,7 +3520,7 @@
       "relatedTitles": [
         "南方基金旗下半导体ETF南方(159325)标的指数强势上涨2.68%"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -3558,7 +3588,7 @@
       "relatedTitles": [
         "上海：支持“云边端”智算芯片技术攻关，开展近"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -3626,7 +3656,7 @@
       "relatedTitles": [
         "半导体涨价的风吹到成熟制程 部分报价明年一季度或升两成"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -3694,7 +3724,7 @@
       "relatedTitles": [
         "光模块需求超供给30%+OpenAI算力开支高增，机构"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -3762,7 +3792,7 @@
       "relatedTitles": [
         "通过对话就能检测可疑文件，国家计算机病毒协同分析平台推出智能体技能包"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -3830,45 +3860,45 @@
       "relatedTitles": [
         "英国监管机构提醒消费者：别把你的银行密码交给 AI 智能体"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "MiniMax推出AI网络安全解决方案；短短三天，全",
-      "summary": "MiniMax推出AI网络安全解决方案；短短三天，全球10个国家和地区银行连环失守｜全球科技早参,云计算,自动化,网络安全,安全领域,minimax",
-      "source": "网易科技",
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "太残暴了！日本秋叶原单店CPU份额曝光：AMD独占90% X3D彻底封神",
+      "summary": "快科技12月29日消息，据VideoCardz报道，日本科技媒体ITmedia近日对东京秋叶原地区的多家电脑硬件零售商进行了调查，公布了2026年当地处理器市场的销售情况。调查结果显示，AMD锐龙处理器约占秋叶原地区CPU销量的70%，In...",
+      "source": "新浪科技",
       "sources": [
-        "网易科技"
+        "新浪科技"
       ],
       "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LFA585JV0512B07B.html",
+      "url": "https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfq1347950.shtml",
       "sourceUrls": [
-        "https://www.163.com/dy/article/LFA585JV0512B07B.html"
+        "https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfq1347950.shtml"
       ],
       "publishedAt": "2026-12-29",
       "date": "2026-12-29",
-      "category": "监管与安全",
-      "classificationConfidence": 0.88,
+      "category": "芯片",
+      "classificationConfidence": 0.99,
       "classificationEvidence": [
         "title",
         "summary",
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 85,
-      "keywords": "technology policy, AI governance, safety and standards",
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
       "priority": 5,
-      "score": 156,
-      "reporterScore": 164,
+      "score": 155,
+      "reporterScore": 155,
       "scoreBreakdown": {
-        "hardTech": 85,
+        "hardTech": 95,
         "today": 18,
         "sourceAuthority": 12,
-        "multiSource": 12,
+        "multiSource": 22,
         "cgtFocus": 0,
         "visual": 0,
-        "international": 9,
-        "policy": 12,
+        "international": 0,
+        "policy": 0,
         "sourceWeight": 8,
         "primarySource": 0,
         "interviewValue": 0,
@@ -3879,24 +3909,24 @@
       "reporterSignals": {
         "primary": false,
         "visual": false,
-        "international": true,
+        "international": false,
         "interview": false,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 85,
+        "hardTechWeight": 95,
         "reporterScore": 110
       },
       "isPrimarySource": false,
       "hasInterviewValue": false,
       "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "live",
-      "angle": "Use technology policy, AI governance, safety and standards to compare Chinese and international governance choices and identify points of cooperation or friction. For this item, test the claim behind “MiniMax推出AI网络安全解决方案；短短三天，全” against primary-source evidence.",
+      "hasInternationalValue": false,
+      "format": "graphic",
+      "angle": "Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “太残暴了！日本秋叶原单店CPU份额曝光：AMD独占90% X3D彻底封神” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "监管与安全动态",
-      "rawText": "MiniMax推出AI网络安全解决方案；短短三天，全球10个国家和地区银行连环失守｜全球科技早参,云计算,自动化,网络安全,安全领域,minimax",
+      "matchedTopic": "芯片动态",
+      "rawText": "快科技12月29日消息，据VideoCardz报道，日本科技媒体ITmedia近日对东京秋叶原地区的多家电脑硬件零售商进行了调查，公布了2026年当地处理器市场的销售情况。调查结果显示，AMD锐龙处理器约占秋叶原地区CPU销量的70%，In...",
       "relatedTitles": [
-        "MiniMax推出AI网络安全解决方案；短短三天，全"
+        "太残暴了！日本秋叶原单店CPU份额曝光：AMD独占90% X3D彻底封神"
       ],
       "isNewSinceLastRun": true
     },
@@ -3966,7 +3996,7 @@
       "relatedTitles": [
         "影响市场重大事件：全球主动新兴市场基金加仓中国：近98%已持有中国资产"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -4034,7 +4064,7 @@
       "relatedTitles": [
         "摩尔线程“庐山”工程第一片晶圆首秀，全国产打造"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -4102,7 +4132,7 @@
       "relatedTitles": [
         "2026盘点：家电企业加速布局具身智能"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -4170,7 +4200,7 @@
       "relatedTitles": [
         "上海：加强具身模型、操作系统、具身智能芯片、高性能电池、关节模组、灵巧手等软硬件攻关"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -4238,7 +4268,7 @@
       "relatedTitles": [
         "Nature官网瘫痪超四天，全球第二大学术出版商遭网络攻击"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -4306,7 +4336,7 @@
       "relatedTitles": [
         "比亚迪海洋网多款车型升级城市领航辅助，辅助驾驶应用场景延伸至更多城区道路"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -4374,7 +4404,7 @@
       "relatedTitles": [
         "汽车早报｜零跑任命徐军为公司首任轮值CEO 新石器确认理想原智驾负责人郎咸朋加盟"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -4442,7 +4472,7 @@
       "relatedTitles": [
         "午评：创指半日涨超1% 网络安全概念强势"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -4510,7 +4540,7 @@
       "relatedTitles": [
         "上海：推动人工智能与网络安全产业深度融合，构"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuc3Rk",
@@ -4578,7 +4608,7 @@
       "relatedTitles": [
         "“星衣”棉、相变材料、气凝胶……航天黑科技“下凡”送温暖"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -4646,7 +4676,7 @@
       "relatedTitles": [
         "蚂蚁灵波完成60亿元A轮融资，将加大具身原生基础模型研发投入及商业化落地"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -4714,7 +4744,7 @@
       "relatedTitles": [
         "微软CEO年末三谈AI：模型越来越强，价值如何落到人身上？"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -4782,7 +4812,7 @@
       "relatedTitles": [
         "英伟达黄仁勋转让93.3万股公司股票"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -4850,7 +4880,7 @@
       "relatedTitles": [
         "建议连夜卸载 Claude才叫 AI 安全"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -4918,7 +4948,7 @@
       "relatedTitles": [
         "AI 冲击音乐人“饭碗”，过半韩国音乐表演者预计将导致表演收入减少"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuc3Rk",
@@ -4986,7 +5016,7 @@
       "relatedTitles": [
         "推动科研生态走向“创新平权”"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -5054,7 +5084,7 @@
       "relatedTitles": [
         "中国航天科工集团新任副总经理赵勇到任 从旗下六院一把手直接提拔"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -5122,7 +5152,7 @@
       "relatedTitles": [
         "快讯：市场触底反弹 双创指数涨幅均扩大逾1%"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -5190,7 +5220,7 @@
       "relatedTitles": [
         "AI黑客攻击威胁加剧，企业网络安全防线迎来一场"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -5258,7 +5288,7 @@
       "relatedTitles": [
         "消息称零跑已与宁德时代接洽：高端车型评估接入巧克力换电，把价格打下来"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     }
   ],
   "suspectedLeads": [
@@ -5677,8 +5707,8 @@
       "sourceUrls": [
         "https://www.qbitai.com/tag/ai-for-science"
       ],
-      "publishedAt": "2026-12-51",
-      "date": "2026-12-51",
+      "publishedAt": "",
+      "date": "",
       "category": "AI",
       "classificationConfidence": 0.99,
       "classificationEvidence": [
@@ -6331,7 +6361,7 @@
         "reporterScore": 95
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -6363,7 +6393,7 @@
         "reporterScore": 95
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -6395,7 +6425,39 @@
         "reporterScore": 95
       },
       "status": "recent_48h",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+      "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
+      "source": "CNBC Technology",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "publishedAt": "Mon, 28 Dec 2026 17:16:45 GMT",
+      "date": "2026-12-28",
+      "region": "US",
+      "category": "芯片",
+      "classificationConfidence": 0.75,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Singapore charges former Nvidia customer Megaspeed over $162 million in ” against primary-source evidence.",
+      "priority": 5,
+      "score": 143,
+      "reporterScore": 143,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -6427,7 +6489,7 @@
         "reporterScore": 110
       },
       "status": "confirmed_today",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -6445,38 +6507,6 @@
       "keywords": "AI applications, foundation models, agents and governance",
       "relevanceToChina": "medium",
       "cgtAngle": "Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Stocks are hit with a double-whammy — plus, our Anthropic investment cas” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 95
-      },
-      "status": "recent_48h",
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-      "summary": "Megaspeed was charged with conspiring to transfer 576 Nvidia-powered servers worth $161.84 million that prosecutors allege were proceeds of crime.",
-      "source": "CNBC Technology",
-      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
-      "publishedAt": "Mon, 28 Dec 2026 17:16:45 GMT",
-      "date": "2026-12-28",
-      "region": "US",
-      "category": "芯片",
-      "classificationConfidence": 0.75,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "relevanceToChina": "high",
-      "cgtAngle": "Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Singapore charges former Nvidia customer Megaspeed over $162 million in ” against primary-source evidence.",
       "priority": 5,
       "score": 143,
       "reporterScore": 143,
@@ -6526,8 +6556,8 @@
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-29｜V3\n生成时间：2026/12/29 12:27:25\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2489｜确认今日 62｜国际背景 8\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 62 条｜国际 5 条\n延续跟踪线索：国内 0 条｜国际 3 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-29] AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfn5668848.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS” against primary-source evidence.\n\n2. [2026-12-29] AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一” against primary-source evidence.\n\n3. [2026-12-29] 美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1344120.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”” against primary-source evidence.\n\n4. [2026-12-29] AI模型对密码学研究设限，三百余科学家签署公开信\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkftyrp4841540.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI模型对密码学研究设限，三百余科学家签署公开信” against primary-source evidence.\n\n5. [2026-12-29] 马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfs1879095.shtml\n   报道角度：Use mission capability and commercial sustainability to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年” against primary-source evidence.\n\n本次新增线索：\n- AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfn5668848.shtml\n- AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一｜新浪科技｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml\n- 美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”｜新浪科技｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1344120.shtml\n- AI模型对密码学研究设限，三百余科学家签署公开信｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkftyrp4841540.shtml\n- 马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfs1879095.shtml\n- When OpenAI ships your roadmap: 5 lessons for AI founders in 2027｜TechCrunch｜https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（16 条，4 个来源）\n- 芯片/半导体：半导体供应链（7 条，3 个来源）\n- 机器人/具身智能：人形机器人与具身智能（2 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（4 条，3 个来源）\n- 太空与低空经济：太空与低空动态（5 条，4 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. What evil lurks in the hearts of LLMs? AI forensics is on the case｜The Register｜https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953\n2. When OpenAI ships your roadmap: 5 lessons for AI founders in 2027｜TechCrunch｜https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/\n3. Hollywood-style cyberattacks became a reality in 2026, thanks to AI｜The Register｜https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335\n4. Anthropic under fire for hoovering up metadata on Claude users｜The Register｜https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502\n5. Anthropic broke down how much device data it collected in its controversial test｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-broke-down-much-device-024713970.html",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-29｜V3\n生成时间：2026/12/29 12:27:25\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2489｜确认今日 62｜国际背景 8\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 62 条｜国际 5 条\n延续跟踪线索：国内 0 条｜国际 3 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-29] AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfn5668848.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS” against primary-source evidence.\n\n2. [2026-12-29] AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一” against primary-source evidence.\n\n3. [2026-12-29] 美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1344120.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”” against primary-source evidence.\n\n4. [2026-12-29] AI模型对密码学研究设限，三百余科学家签署公开信\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkftyrp4841540.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI模型对密码学研究设限，三百余科学家签署公开信” against primary-source evidence.\n\n5. [2026-12-29] 马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfs1879095.shtml\n   报道角度：Use mission capability and commercial sustainability to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年” against primary-source evidence.\n\n本次新增线索：\n- AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfn5668848.shtml\n- AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一｜新浪科技｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml\n- 美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”｜新浪科技｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1344120.shtml\n- AI模型对密码学研究设限，三百余科学家签署公开信｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkftyrp4841540.shtml\n- 马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfs1879095.shtml\n- When OpenAI ships your roadmap: 5 lessons for AI founders in 2027｜TechCrunch｜https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（16 条，4 个来源）\n- 芯片/半导体：半导体供应链（7 条，3 个来源）\n- 机器人/具身智能：人形机器人与具身智能（2 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（4 条，3 个来源）\n- 太空与低空经济：太空与低空动态（5 条，4 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. What evil lurks in the hearts of LLMs? AI forensics is on the case｜The Register｜https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953\n2. When OpenAI ships your roadmap: 5 lessons for AI founders in 2027｜TechCrunch｜https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/\n3. Hollywood-style cyberattacks became a reality in 2026, thanks to AI｜The Register｜https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335\n4. Anthropic under fire for hoovering up metadata on Claude users｜The Register｜https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502\n5. Anthropic broke down how much device data it collected in its controversial test｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-broke-down-much-device-024713970.html",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-29｜生成时间：2026/12/29 12:27:25｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2489｜确认今日 62｜国际背景 8</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 62 条｜国际 5 条<br>延续跟踪线索：国内 0 条｜国际 3 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-29] AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS</strong>\n      <span>新浪科技｜2026-12-29｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfn5668848.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：202｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-29] AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一</strong>\n      <span>新浪科技｜2026-12-29｜<a href=\"https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-29] 美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”</strong>\n      <span>新浪科技｜2026-12-29｜<a href=\"https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1344120.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-29] AI模型对密码学研究设限，三百余科学家签署公开信</strong>\n      <span>新浪科技｜2026-12-29｜<a href=\"https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkftyrp4841540.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI模型对密码学研究设限，三百余科学家签署公开信” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-29] 马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年</strong>\n      <span>新浪科技｜2026-12-29｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfs1879095.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：197｜需核验来源</span>\n      <p>报道角度：Use mission capability and commercial sustainability to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. What evil lurks in the hearts of LLMs? AI forensics is on the case</strong>\n      <span>时间：Mon, 28 Dec 2026 08:24:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “What evil lurks in the hearts of LLMs? AI forensics is on the case” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</strong>\n      <span>时间：Mon, 28 Dec 2026 20:33:01 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “When OpenAI ships your roadmap: 5 lessons for AI founders in 2027” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Hollywood-style cyberattacks became a reality in 2026, thanks to AI</strong>\n      <span>时间：Mon, 28 Dec 2026 14:01:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Hollywood-style cyberattacks became a reality in 2026, thanks to AI” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Anthropic under fire for hoovering up metadata on Claude users</strong>\n      <span>时间：Mon, 28 Dec 2026 22:03:09 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Anthropic under fire for hoovering up metadata on Claude users” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Anthropic broke down how much device data it collected in its controversial test</strong>\n      <span>时间：2026-12-29｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/claude/articles/anthropic-broke-down-much-device-024713970.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Anthropic broke down how much device data it collected in its controvers” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/29 12:27:25\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 62 条｜国际 5 条\n延续跟踪线索：国内 0 条｜国际 3 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-29] AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfn5668848.shtml\n   角度：Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS” against primary-source evidence.\n\n2. [2026-12-29] AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml\n   角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一” against primary-source evidence.\n\n3. [2026-12-29] 美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1344120.shtml\n   角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”” against primary-source evidence.\n\n4. [2026-12-29] AI模型对密码学研究设限，三百余科学家签署公开信\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkftyrp4841540.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI模型对密码学研究设限，三百余科学家签署公开信” against primary-source evidence.\n\n5. [2026-12-29] 马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfs1879095.shtml\n   角度：Use mission capability and commercial sustainability to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年” against primary-source evidence.\n\n本次新增线索：\n- AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfn5668848.shtml\n- AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一｜新浪科技｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml\n- 美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”｜新浪科技｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1344120.shtml\n- AI模型对密码学研究设限，三百余科学家签署公开信｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkftyrp4841540.shtml\n- 马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfs1879095.shtml\n- When OpenAI ships your roadmap: 5 lessons for AI founders in 2027｜TechCrunch｜https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（16 条，4 个来源）\n- 芯片/半导体：半导体供应链（7 条，3 个来源）\n- 机器人/具身智能：人形机器人与具身智能（2 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（4 条，3 个来源）\n- 太空与低空经济：太空与低空动态（5 条，4 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n国际科技背景：\n1. What evil lurks in the hearts of LLMs? AI forensics is on the case｜The Register｜https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953\n2. When OpenAI ships your roadmap: 5 lessons for AI founders in 2027｜TechCrunch｜https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/\n3. Hollywood-style cyberattacks became a reality in 2026, thanks to AI｜The Register｜https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335\n4. Anthropic under fire for hoovering up metadata on Claude users｜The Register｜https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502\n5. Anthropic broke down how much device data it collected in its controversial test｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-broke-down-much-device-024713970.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-29｜V3\n生成时间：2026/12/29 12:36:48\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2489｜确认今日 63｜国际背景 8\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 0 条\n延续跟踪线索：国内 61 条｜国际 8 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-29] AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfn5668848.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS” against primary-source evidence.\n\n2. [2026-12-29] AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一” against primary-source evidence.\n\n3. [2026-12-29] 美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1344120.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”” against primary-source evidence.\n\n4. [2026-12-29] AI模型对密码学研究设限，三百余科学家签署公开信\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkftyrp4841540.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI模型对密码学研究设限，三百余科学家签署公开信” against primary-source evidence.\n\n5. [2026-12-29] 马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfs1879095.shtml\n   报道角度：Use mission capability and commercial sustainability to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年” against primary-source evidence.\n\n本次新增线索：\n- MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX｜IT之家｜https://www.ithome.com/1/049/001.htm\n- 太残暴了！日本秋叶原单店CPU份额曝光：AMD独占90% X3D彻底封神｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfq1347950.shtml\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（16 条，4 个来源）\n- 芯片/半导体：半导体供应链（7 条，3 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，3 个来源）\n- 新能源车/智能驾驶：新能源车动态（4 条，3 个来源）\n- 太空与低空经济：太空与低空动态（5 条，4 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. What evil lurks in the hearts of LLMs? AI forensics is on the case｜The Register｜https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953\n2. When OpenAI ships your roadmap: 5 lessons for AI founders in 2027｜TechCrunch｜https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/\n3. Hollywood-style cyberattacks became a reality in 2026, thanks to AI｜The Register｜https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335\n4. Anthropic under fire for hoovering up metadata on Claude users｜The Register｜https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502\n5. Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds｜CNBC Technology｜https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2026-12-29｜V3\n生成时间：2026/12/29 12:36:48\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2489｜确认今日 63｜国际背景 8\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 0 条\n延续跟踪线索：国内 61 条｜国际 8 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-29] AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfn5668848.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS” against primary-source evidence.\n\n2. [2026-12-29] AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一” against primary-source evidence.\n\n3. [2026-12-29] 美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1344120.shtml\n   报道角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”” against primary-source evidence.\n\n4. [2026-12-29] AI模型对密码学研究设限，三百余科学家签署公开信\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkftyrp4841540.shtml\n   报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI模型对密码学研究设限，三百余科学家签署公开信” against primary-source evidence.\n\n5. [2026-12-29] 马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年\n   新浪科技｜2026-12-29｜https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfs1879095.shtml\n   报道角度：Use mission capability and commercial sustainability to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年” against primary-source evidence.\n\n本次新增线索：\n- MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX｜IT之家｜https://www.ithome.com/1/049/001.htm\n- 太残暴了！日本秋叶原单店CPU份额曝光：AMD独占90% X3D彻底封神｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfq1347950.shtml\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（16 条，4 个来源）\n- 芯片/半导体：半导体供应链（7 条，3 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，3 个来源）\n- 新能源车/智能驾驶：新能源车动态（4 条，3 个来源）\n- 太空与低空经济：太空与低空动态（5 条，4 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. What evil lurks in the hearts of LLMs? AI forensics is on the case｜The Register｜https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953\n2. When OpenAI ships your roadmap: 5 lessons for AI founders in 2027｜TechCrunch｜https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/\n3. Hollywood-style cyberattacks became a reality in 2026, thanks to AI｜The Register｜https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335\n4. Anthropic under fire for hoovering up metadata on Claude users｜The Register｜https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502\n5. Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds｜CNBC Technology｜https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2026-12-29｜生成时间：2026/12/29 12:36:48｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2489｜确认今日 63｜国际背景 8</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 2 条｜国际 0 条<br>延续跟踪线索：国内 61 条｜国际 8 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2026-12-29] AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS</strong>\n      <span>新浪科技｜2026-12-29｜<a href=\"https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfn5668848.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：202｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2026-12-29] AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一</strong>\n      <span>新浪科技｜2026-12-29｜<a href=\"https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2026-12-29] 美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”</strong>\n      <span>新浪科技｜2026-12-29｜<a href=\"https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1344120.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2026-12-29] AI模型对密码学研究设限，三百余科学家签署公开信</strong>\n      <span>新浪科技｜2026-12-29｜<a href=\"https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkftyrp4841540.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI模型对密码学研究设限，三百余科学家签署公开信” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2026-12-29] 马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年</strong>\n      <span>新浪科技｜2026-12-29｜<a href=\"https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfs1879095.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：197｜需核验来源</span>\n      <p>报道角度：Use mission capability and commercial sustainability to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. What evil lurks in the hearts of LLMs? AI forensics is on the case</strong>\n      <span>时间：Mon, 28 Dec 2026 08:24:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “What evil lurks in the hearts of LLMs? AI forensics is on the case” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. When OpenAI ships your roadmap: 5 lessons for AI founders in 2027</strong>\n      <span>时间：Mon, 28 Dec 2026 20:33:01 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “When OpenAI ships your roadmap: 5 lessons for AI founders in 2027” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Hollywood-style cyberattacks became a reality in 2026, thanks to AI</strong>\n      <span>时间：Mon, 28 Dec 2026 14:01:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with deployment evidence and productivity gains; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “Hollywood-style cyberattacks became a reality in 2026, thanks to AI” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Anthropic under fire for hoovering up metadata on Claude users</strong>\n      <span>时间：Mon, 28 Dec 2026 22:03:09 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Anthropic under fire for hoovering up metadata on Claude users” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds</strong>\n      <span>时间：Mon, 28 Dec 2026 17:16:45 GMT｜来源：CNBC Technology｜<a href=\"https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Singapore charges former Nvidia customer Megaspeed over $162 million in ” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2026/12/29 12:36:48\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 0 条\n延续跟踪线索：国内 61 条｜国际 8 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2026-12-29] AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfn5668848.shtml\n   角度：Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS” against primary-source evidence.\n\n2. [2026-12-29] AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml\n   角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一” against primary-source evidence.\n\n3. [2026-12-29] 美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1344120.shtml\n   角度：Explain which chip bottleneck this addresses and assess export controls and supply-chain resilience, customers, capacity and dependence on overseas equipment. For this item, test the claim behind “美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”” against primary-source evidence.\n\n4. [2026-12-29] AI模型对密码学研究设限，三百余科学家签署公开信\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkftyrp4841540.shtml\n   角度：Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “AI模型对密码学研究设限，三百余科学家签署公开信” against primary-source evidence.\n\n5. [2026-12-29] 马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfs1879095.shtml\n   角度：Use mission capability and commercial sustainability to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年” against primary-source evidence.\n\n本次新增线索：\n- MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX｜IT之家｜https://www.ithome.com/1/049/001.htm\n- 太残暴了！日本秋叶原单店CPU份额曝光：AMD独占90% X3D彻底封神｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfq1347950.shtml\n\n今日热点方向：\n- AI 应用：AI 应用与智能体（16 条，4 个来源）\n- 芯片/半导体：半导体供应链（7 条，3 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，3 个来源）\n- 新能源车/智能驾驶：新能源车动态（4 条，3 个来源）\n- 太空与低空经济：太空与低空动态（5 条，4 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n国际科技背景：\n1. What evil lurks in the hearts of LLMs? AI forensics is on the case｜The Register｜https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953\n2. When OpenAI ships your roadmap: 5 lessons for AI founders in 2027｜TechCrunch｜https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/\n3. Hollywood-style cyberattacks became a reality in 2026, thanks to AI｜The Register｜https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335\n4. Anthropic under fire for hoovering up metadata on Claude users｜The Register｜https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502\n5. Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds｜CNBC Technology｜https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 }

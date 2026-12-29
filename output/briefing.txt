@@ -1,13 +1,13 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/29 12:27:25
+生成时间：2026/12/29 12:36:48
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 62 条｜国际 5 条
-延续跟踪线索：国内 0 条｜国际 3 条
+新增核心线索：国内 2 条｜国际 0 条
+延续跟踪线索：国内 61 条｜国际 8 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
@@ -37,17 +37,13 @@ ChenChen 今日 Briefing｜V3
    角度：Use mission capability and commercial sustainability to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年” against primary-source evidence.
 
 本次新增线索：
-- AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS｜新浪科技｜https://finance.sina.com.cn/tech/digi/2026-12-29/doc-inkfumfn5668848.shtml
-- AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一｜新浪科技｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml
-- 美国国会通过芯片恶法，各方表达强烈反对，特朗普：终将付出“沉重代价”｜新浪科技｜https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkftyru1344120.shtml
-- AI模型对密码学研究设限，三百余科学家签署公开信｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkftyrp4841540.shtml
-- 马斯克再放狠话，3到4年后星舰一天运力要超过全球其他火箭一年｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfs1879095.shtml
-- When OpenAI ships your roadmap: 5 lessons for AI founders in 2027｜TechCrunch｜https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
+- MTT E300 装入人形机器人，摩尔线程推出具身智能全栈平台 MT LambdaX｜IT之家｜https://www.ithome.com/1/049/001.htm
+- 太残暴了！日本秋叶原单店CPU份额曝光：AMD独占90% X3D彻底封神｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfumfq1347950.shtml
 
 今日热点方向：
 - AI 应用：AI 应用与智能体（16 条，4 个来源）
 - 芯片/半导体：半导体供应链（7 条，3 个来源）
-- 机器人/具身智能：人形机器人与具身智能（2 条，2 个来源）
+- 机器人/具身智能：人形机器人与具身智能（3 条，3 个来源）
 - 新能源车/智能驾驶：新能源车动态（4 条，3 个来源）
 - 太空与低空经济：太空与低空动态（5 条，4 个来源）
 - 科学前沿：科学前沿动态（1 条，1 个来源）
@@ -57,7 +53,7 @@ ChenChen 今日 Briefing｜V3
 2. When OpenAI ships your roadmap: 5 lessons for AI founders in 2027｜TechCrunch｜https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
 3. Hollywood-style cyberattacks became a reality in 2026, thanks to AI｜The Register｜https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335
 4. Anthropic under fire for hoovering up metadata on Claude users｜The Register｜https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502
-5. Anthropic broke down how much device data it collected in its controversial test｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-broke-down-much-device-024713970.html
+5. Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds｜CNBC Technology｜https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html
 
 发稿前核验提示：
 官方来源、企业回应、数据口径、国际背景、可视化素材。
