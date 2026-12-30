@@ -3,63 +3,63 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/29 23:08:29
+生成时间：2026/12/30 11:04:22
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 5 条｜国际 2 条
-延续跟踪线索：国内 76 条｜国际 8 条
+新增核心线索：国内 53 条｜国际 10 条
+延续跟踪线索：国内 0 条｜国际 6 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
-1. [2026-12-29] 都怪美国：内存价格不会大涨了 闪存明年开始往下跌
-   来源：新浪科技
-   链接：https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkfvhma5549421.shtml
-   角度：Report beyond the announcement: verify yield, scale, customers and how export controls and supply-chain resilience affects industrial resilience. For this item, test the claim behind “都怪美国：内存价格不会大涨了 闪存明年开始往下跌” against primary-source evidence.
-
-2. [2026-12-29] 元点机器人M1第5000台下线交付，首次链路开放其自建人形机器人量产工厂
-   来源：新浪科技
-   链接：https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhmh1805894.shtml
-   角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “元点机器人M1第5000台下线交付，首次链路开放其自建人形机器人量产工厂” against primary-source evidence.
-
-3. [12:22] 昇帆科技：完成全球首款商业航天可重复展收柔性太阳翼在轨试验
+1. [23:31] 马斯克、奥尔特曼、阿莫迪等五大 AI 巨头掌门人明年 2 月赴美国国会，就 AI 安全问题作证
    来源：IT之家
-   链接：https://www.ithome.com/1/049/391.htm
-   角度：Pair launch or flight visuals with evidence on mission capability and commercial sustainability, customers, regulation and operational readiness. For this item, test the claim behind “昇帆科技：完成全球首款商业航天可重复展收柔性太阳翼在轨试验” against primary-source evidence.
+   链接：https://www.ithome.com/1/049/449.htm
+   角度：Build an accountability-focused policy story around the balance between innovation, safety and accountability, timelines, enforcement and affected stakeholders. For this item, test the claim behind “马斯克、奥尔特曼、阿莫迪等五大 AI 巨头掌门人明年 2 月赴美国国会，就 AI 安全问题作证” against primary-source evidence.
 
-4. [2026-12-29] 京东集团CEO许冉：六大全球中心落地宿迁，包括智能体、机器人、客服中心等
-   来源：新浪科技
-   链接：https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfurpq1899489.shtml
-   角度：Ask whether this changes China’s AI competitiveness through governance, safety and public trust, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “京东集团CEO许冉：六大全球中心落地宿迁，包括智能体、机器人、客服中心等” against primary-source evidence.
+2. [2026-12-30] 美国ITC正式对半导体器件及其下游计算产品和组件II启动337调查
+   来源：网易科技
+   链接：https://www.163.com/dy/article/LFD1TEH20534A4SC.html
+   角度：Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “美国ITC正式对半导体器件及其下游计算产品和组件II启动337调查” against primary-source evidence.
 
-5. [2026-12-29] AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一
+3. [23:29] IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名单移除长鑫存储
+   来源：IT之家
+   链接：https://www.ithome.com/1/049/448.htm
+   角度：Place the development in the semiconductor value chain, focusing on semiconductors, advanced manufacturing and compute infrastructure, production evidence and implications for global supply. For this item, test the claim behind “IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体” against primary-source evidence.
+
+4. [2026-12-30] 奥尔特曼等五大AI巨头将齐赴国会！美国监管风向或迎转变
    来源：新浪科技
-   链接：https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfuexm4747467.shtml
-   角度：Report beyond the announcement: verify yield, scale, customers and how manufacturing capability and bottlenecks affects industrial resilience. For this item, test the claim behind “AI内存竞争进入新阶段：海力士宣布提前量产，三星有望重回第一” against primary-source evidence.
+   链接：https://finance.sina.com.cn/stock/bxjj/2026-12-30/doc-inkfwcqs5273129.shtml
+   角度：Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “奥尔特曼等五大AI巨头将齐赴国会！美国监管风向或迎转变” against primary-source evidence.
+
+5. [2026-12-30] 美国AI公司Anthropic遭全球开发者社区抵制
+   来源：网易科技
+   链接：https://www.163.com/dy/article/LFC73R690514R9P4.html
+   角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “美国AI公司Anthropic遭全球开发者社区抵制” against primary-source evidence.
 
 本次新增线索：
-- 都怪美国：内存价格不会大涨了 闪存明年开始往下跌｜新浪科技｜https://finance.sina.com.cn/tech/discovery/2026-12-29/doc-inkfvhma5549421.shtml
-- 韩国警方破获利用 AI 参与美国大学入学考试作弊案，30 人被移送检方｜IT之家｜https://www.ithome.com/1/049/427.htm
-- 外观再无悬念！iPhone Air 2机模曝光：单摄变双摄 整机更厚了｜新浪科技｜https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfvnsy5505436.shtml
-- 宁德时代：宁家服务累计完成 180 城直营站签约，计划 2028 年覆盖全国 337 城｜IT之家｜https://www.ithome.com/1/049/395.htm
-- 新增个人首购新能源车补贴！2027年乘用车销量预计同比增长6%｜网易科技｜https://www.163.com/dy/article/LFBORQNB0512B07B.html
-- Google Says Hacker Stole Code Of Two Gemini AI Models In Data Breach｜Yahoo News Technology｜https://tech.yahoo.com/ai/gemini/articles/google-says-hacker-stole-code-145842023.html
+- 马斯克、奥尔特曼、阿莫迪等五大 AI 巨头掌门人明年 2 月赴美国国会，就 AI 安全问题作证｜IT之家｜https://www.ithome.com/1/049/449.htm
+- 美国ITC正式对半导体器件及其下游计算产品和组件II启动337调查｜网易科技｜https://www.163.com/dy/article/LFD1TEH20534A4SC.html
+- IT早报 1230：2027 国补政策公布家电手机燃油车退出；96GB 显存摩尔线程 MTT S180 显卡发布；日媒称中国 AI 向华为半导体集结；美国涉军名单移除长鑫存储｜IT之家｜https://www.ithome.com/1/049/448.htm
+- 奥尔特曼等五大AI巨头将齐赴国会！美国监管风向或迎转变｜新浪科技｜https://finance.sina.com.cn/stock/bxjj/2026-12-30/doc-inkfwcqs5273129.shtml
+- 美国AI公司Anthropic遭全球开发者社区抵制｜网易科技｜https://www.163.com/dy/article/LFC73R690514R9P4.html
+- SpaceX Falcon 9 rocket launch from Vandenberg, CA Space Force Base｜Yahoo News Technology｜https://tech.yahoo.com/science/articles/spacex-falcon-9-rocket-launch-233730845.html
 
 今日热点方向：
-- AI 应用：AI动态（14 条，4 个来源）
-- 芯片/半导体：半导体供应链（8 条，2 个来源）
-- 机器人/具身智能：人形机器人与具身智能（6 条，2 个来源）
-- 新能源车/智能驾驶：新能源车动态（5 条，2 个来源）
-- 太空与低空经济：太空与低空动态（4 条，3 个来源）
-- 科学前沿：科学前沿动态（3 条，2 个来源）
+- AI 应用：AI 应用与智能体（12 条，4 个来源）
+- 芯片/半导体：半导体供应链（5 条，2 个来源）
+- 机器人/具身智能：人形机器人与具身智能（4 条，3 个来源）
+- 新能源车/智能驾驶：新能源车动态（3 条，2 个来源）
+- 太空与低空经济：太空与低空动态（4 条，4 个来源）
+- 科学前沿：科学前沿动态（2 条，2 个来源）
 
 国际科技背景：
-1. What evil lurks in the hearts of LLMs? AI forensics is on the case｜The Register｜https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953
-2. Google Says Hacker Stole Code Of Two Gemini AI Models In Data Breach｜Yahoo News Technology｜https://tech.yahoo.com/ai/gemini/articles/google-says-hacker-stole-code-145842023.html
-3. Anthropic ends Claude data collection test from desktops after privacy backlash｜CNBC Technology｜https://www.cnbc.com/2026/12/29/anthropic-claude-desktop-fraud-test-privacy-backlash.html
-4. Get Ready for AI in Your Brain｜WIRED Science｜https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/
-5. When OpenAI ships your roadmap: 5 lessons for AI founders in 2027｜TechCrunch｜https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/
+1. SpaceX Falcon 9 rocket launch from Vandenberg, CA Space Force Base｜Yahoo News Technology｜https://tech.yahoo.com/science/articles/spacex-falcon-9-rocket-launch-233730845.html
+2. What evil lurks in the hearts of LLMs? AI forensics is on the case｜The Register｜https://www.theregister.com/columnists/2026/12/28/what-evil-lurks-in-the-hearts-of-llms-ai-forensics-is-on-the-case/5316953
+3. Nvidia’s biggest startup bets since 2023, from AI labs to robots｜TechCrunch｜https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/
+4. Musk's SpaceX plans Moon internet network with 605 satellites｜Yahoo News Technology｜https://tech.yahoo.com/science/articles/musks-spacex-plans-moon-internet-233333998.html
+5. Hollywood-style cyberattacks became a reality in 2026, thanks to AI｜The Register｜https://www.theregister.com/security/2026/12/28/hollywood-style-cyberattacks-became-a-reality-in-2026-thanks-to-ai/5318335
 
 发稿前核验提示：
 官方来源、企业回应、数据口径、国际背景、可视化素材。
