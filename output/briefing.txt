@@ -1,13 +1,13 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2026/12/31 21:59:31
+生成时间：2026/12/31 22:39:46
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
 新增核心线索：国内 3 条｜国际 0 条
-延续跟踪线索：国内 67 条｜国际 14 条
+延续跟踪线索：国内 65 条｜国际 14 条
 本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
 
 最值得关注：
@@ -37,15 +37,15 @@ ChenChen 今日 Briefing｜V3
    角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “奇瑞尹同跃新年献词：把具身智能产业定位成新的增长曲线，进而发展为与汽车并重的主业” against primary-source evidence.
 
 本次新增线索：
-- Anthropic被指通过Claude Desktop未经授权收集用户设备信息｜网易科技｜https://www.163.com/dy/article/LFGPRG520534A4SC.html
-- 四川新能源汽车产量45.2万辆 占比首次突破50%｜网易科技｜https://www.163.com/dy/article/LFGP88JF05198CJN.html
-- 小鹏汇天被曝人员大调整：计划明年 6 月前分三批裁员约 60%、涉及研发岗｜IT之家｜https://www.ithome.com/1/050/596.htm
+- 生态环境部：综合运用人工智能、大数据等技术手段｜网易科技｜https://www.163.com/dy/article/LFGR167M0512B07B.html
+- 上海：推动人工智能、先进制造等在养老服务领域的协同应用｜网易科技｜https://www.163.com/dy/article/LFGR167K0512B07B.html
+- 龙芯中科胡伟武：国产 CPU 自主可控狭义上已完成，最终目标与 x86、ARM 三足鼎立｜IT之家｜https://www.ithome.com/1/050/659.htm
 
 今日热点方向：
 - AI 应用：AI 应用与智能体（17 条，5 个来源）
-- 芯片/半导体：半导体供应链（2 条，2 个来源）
+- 芯片/半导体：半导体供应链（1 条，1 个来源）
 - 机器人/具身智能：机器人动态（5 条，2 个来源）
-- 新能源车/智能驾驶：新能源车动态（7 条，3 个来源）
+- 新能源车/智能驾驶：新能源车动态（6 条，3 个来源）
 - 太空与低空经济：太空与低空动态（2 条，2 个来源）
 - 科学前沿：科学前沿动态（4 条，3 个来源）
 
