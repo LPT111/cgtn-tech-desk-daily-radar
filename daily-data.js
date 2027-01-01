@@ -1,48 +1,44 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2027-01-01T03:44:08.433Z",
+  "generatedAt": "2027-01-01T03:51:04.282Z",
   "radarVersion": "v3",
   "targetDate": "2027-01-01",
   "changeSummary": {
-    "domesticNew": 7,
-    "globalNew": 0,
-    "domesticContinued": 23,
-    "globalContinued": 8,
+    "domesticNew": 2,
+    "globalNew": 2,
+    "domesticContinued": 30,
+    "globalContinued": 7,
     "topNewDomestic": [
       {
-        "title": "特斯拉发布第三代人形机器人演示视频：全自主踢",
-        "source": "网易科技",
-        "url": "https://www.163.com/dy/article/LFI8S5LG0512B07B.html"
-      },
-      {
-        "title": "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
+        "title": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
         "source": "IT之家",
-        "url": "https://www.ithome.com/1/050/681.htm"
+        "url": "https://www.ithome.com/1/050/727.htm"
       },
       {
-        "title": "2027每一天，科学家都帮您安排好了！",
-        "source": "科技日报",
-        "url": "https://www.stdaily.com/web/gdxw/2027-01/01/content_639679.html"
-      },
-      {
-        "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
+        "title": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
         "source": "IT之家",
-        "url": "https://www.ithome.com/1/050/682.htm"
-      },
-      {
-        "title": "比亚迪电子执行董事江向荣被刑事拘留",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/digi/2027-01-01/doc-inkhcakq0577562.shtml"
+        "url": "https://www.ithome.com/1/050/719.htm"
       }
     ],
-    "topNewGlobal": [],
+    "topNewGlobal": [
+      {
+        "title": "SpaceX unveils plans to sling satellites at the Moon",
+        "source": "The Register",
+        "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627"
+      },
+      {
+        "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+        "source": "The Register",
+        "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365"
+      }
+    ],
     "hasPrevious": true
   },
   "qualityMetrics": {
     "classificationValidationRate": 100,
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
-    "domesticRejected": 870,
-    "globalRejected": 892,
+    "domesticRejected": 868,
+    "globalRejected": 891,
     "targets": {
       "classificationValidationRate": ">90%",
       "globalWhitelistRate": ">85%",
@@ -354,11 +350,11 @@ window.CHENCHEN_DAILY_DATA = {
   ],
   "itemsSeen": 1510,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 270,
+  "itemsAfterRelevantFilter": 268,
   "itemsAfterDedupe": 200,
-  "todayItemsSeen": 30,
+  "todayItemsSeen": 32,
   "suspectedItemsSeen": 14,
-  "skippedNonToday": 154,
+  "skippedNonToday": 152,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
@@ -679,9 +675,8 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "The Register",
       "tier": "international",
-      "parsed": 0,
-      "failed": true,
-      "error": "403 Forbidden",
+      "parsed": 50,
+      "failed": false,
       "optional": false
     },
     {
@@ -798,11 +793,6 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": false
     },
     {
-      "name": "The Register",
-      "error": "403 Forbidden",
-      "optional": false
-    },
-    {
       "name": "White House OSTP",
       "error": "404 Not Found",
       "optional": false
@@ -814,26 +804,43 @@ window.CHENCHEN_DAILY_DATA = {
     }
   ],
   "globalSourcesChecked": 21,
-  "globalSuccessSources": 16,
-  "globalItemsSeen": 943,
+  "globalSuccessSources": 17,
+  "globalItemsSeen": 993,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 177,
+  "globalItemsAfterRelevantFilter": 185,
   "topics": [
     {
       "topic": "AI动态",
       "count": 4,
       "sourceCount": 4,
       "sources": [
-        "IT之家",
         "科技日报",
+        "IT之家",
         "新浪科技",
         "网易科技"
       ],
       "items": [
-        "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
         "人工智能法（草案）公开征求意见 以法治“护航”人工智能行稳致远",
+        "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
         "谷歌Pixel独占功能将登陆澎湃OS：小米18 Pro率先适配AI通知摘要",
         "Meta首席AI官就争议言论向员工道歉"
+      ]
+    },
+    {
+      "topic": "AI 应用与智能体",
+      "count": 5,
+      "sourceCount": 3,
+      "sources": [
+        "IT之家",
+        "新浪科技",
+        "网易科技"
+      ],
+      "items": [
+        "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
+        "Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护",
+        "马斯克转发帖文，否认Grok 5“蒸馏”自Anthropic模型",
+        "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
+        "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据收集与供应商关系"
       ]
     },
     {
@@ -845,10 +852,10 @@ window.CHENCHEN_DAILY_DATA = {
         "网易科技"
       ],
       "items": [
-        "比亚迪电子执行董事江向荣被刑事拘留",
         "距离200万台一步之遥！理想汽车12月交付4.1万：纯电占比过半",
         "小鹏汽车12月交付再破6万台：全年交超45万辆创历史新高",
         "首个全年破百万新势力！零跑汽车12月交付11.8万台再创新高",
+        "比亚迪电子执行董事江向荣被刑事拘留",
         "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网"
       ]
     },
@@ -857,27 +864,13 @@ window.CHENCHEN_DAILY_DATA = {
       "count": 3,
       "sourceCount": 2,
       "sources": [
-        "网易科技",
-        "新浪科技"
-      ],
-      "items": [
-        "特斯拉发布第三代人形机器人演示视频：全自主踢",
-        "特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品",
-        "特斯拉首次公开展示第三代人形机器人Optimus实"
-      ]
-    },
-    {
-      "topic": "AI 应用与智能体",
-      "count": 3,
-      "sourceCount": 2,
-      "sources": [
         "新浪科技",
         "网易科技"
       ],
       "items": [
-        "Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护",
-        "马斯克转发帖文，否认Grok 5“蒸馏”自Anthropic模型",
-        "Anthropic首席技术官就隐私事件致歉：承诺全面审查数据收集与供应商关系"
+        "特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品",
+        "特斯拉发布第三代人形机器人演示视频：全自主踢",
+        "特斯拉首次公开展示第三代人形机器人Optimus实"
       ]
     },
     {
@@ -919,28 +912,6 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
-      "topic": "科学前沿动态",
-      "count": 1,
-      "sourceCount": 1,
-      "sources": [
-        "科技日报"
-      ],
-      "items": [
-        "2027每一天，科学家都帮您安排好了！"
-      ]
-    },
-    {
-      "topic": "太空与低空动态",
-      "count": 1,
-      "sourceCount": 1,
-      "sources": [
-        "IT之家"
-      ],
-      "items": [
-        "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿"
-      ]
-    },
-    {
       "topic": "科学前沿与科研设施",
       "count": 1,
       "sourceCount": 1,
@@ -949,6 +920,17 @@ window.CHENCHEN_DAILY_DATA = {
       ],
       "items": [
         "多条新路线竞逐量子计算赛道"
+      ]
+    },
+    {
+      "topic": "科学前沿动态",
+      "count": 1,
+      "sourceCount": 1,
+      "sources": [
+        "科技日报"
+      ],
+      "items": [
+        "2027每一天，科学家都帮您安排好了！"
       ]
     },
     {
@@ -972,46 +954,57 @@ window.CHENCHEN_DAILY_DATA = {
       "items": [
         "上汽MG全球年销量突破111万辆！今日起在国内停产燃油车"
       ]
+    },
+    {
+      "topic": "太空与低空动态",
+      "count": 1,
+      "sourceCount": 1,
+      "sources": [
+        "IT之家"
+      ],
+      "items": [
+        "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿"
+      ]
     }
   ],
   "leads": [
     {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "特斯拉发布第三代人形机器人演示视频：全自主踢",
-      "summary": "特斯拉第三代人形机器人亮相",
-      "source": "网易科技",
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠",
+      "summary": "路透社昨日（2026 年 12 月 31 日）发布博文，援引美国资产管理公司 Aptus Capital Advisors 投资组合经理兼股票业务负责人戴维 · 瓦格纳（David Wagner）观点，称网络安全成为新风口，Claude 母公司 Anthropic 有望成为这一趋势的主要受益者。",
+      "source": "IT之家",
       "sources": [
-        "网易科技"
+        "IT之家"
       ],
-      "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LFI8S5LG0512B07B.html",
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/050/727.htm",
       "sourceUrls": [
-        "https://www.163.com/dy/article/LFI8S5LG0512B07B.html"
+        "https://www.ithome.com/1/050/727.htm"
       ],
-      "publishedAt": "2027-01-01",
+      "publishedAt": "Fri, 01 Jan 2027 03:48:51 GMT",
       "date": "2027-01-01",
-      "category": "机器人",
-      "classificationConfidence": 0.99,
+      "category": "监管与安全",
+      "classificationConfidence": 0.7,
       "classificationEvidence": [
         "title",
         "summary",
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 90,
-      "keywords": "robotics, embodied intelligence and smart manufacturing",
+      "hardTechPriority": 85,
+      "keywords": "technology policy, AI governance, safety and standards",
       "priority": 5,
-      "score": 178,
-      "reporterScore": 192,
+      "score": 170,
+      "reporterScore": 186,
       "scoreBreakdown": {
-        "hardTech": 90,
+        "hardTech": 85,
         "today": 18,
-        "sourceAuthority": 12,
+        "sourceAuthority": 8,
         "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 8,
-        "international": 0,
-        "policy": 0,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 9,
+        "policy": 12,
         "sourceWeight": 8,
         "primarySource": 0,
         "interviewValue": 8,
@@ -1021,25 +1014,25 @@ window.CHENCHEN_DAILY_DATA = {
       },
       "reporterSignals": {
         "primary": false,
-        "visual": true,
-        "international": false,
+        "visual": false,
+        "international": true,
         "interview": true,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 123
+        "hardTechWeight": 85,
+        "reporterScore": 120
       },
       "isPrimarySource": false,
       "hasInterviewValue": true,
-      "hasVisualValue": true,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉发布第三代人形机器人演示视频：全自主踢” against primary-source evidence.",
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "live",
+      "angle": "Build an accountability-focused policy story around technology policy, AI governance, safety and standards, timelines, enforcement and affected stakeholders. For this item, test the claim behind “上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "人形机器人与具身智能",
-      "rawText": "特斯拉第三代人形机器人亮相",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "路透社昨日（2026 年 12 月 31 日）发布博文，援引美国资产管理公司 Aptus Capital Advisors 投资组合经理兼股票业务负责人戴维 · 瓦格纳（David Wagner）观点，称网络安全成为新风口，Claude 母公司 Anthropic 有望成为这一趋势的主要受益者。",
       "relatedTitles": [
-        "特斯拉发布第三代人形机器人演示视频：全自主踢"
+        "上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠"
       ],
       "isNewSinceLastRun": true
     },
@@ -1112,108 +1105,40 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
-      "summary": "在与播客主持人 Aakash Gupta 的对话中，微软 Office 负责人苏米特 · 乔汉（Sumit Chauhan）坦言，Excel 中的 Copilot 在刚推出时，产品表现“并不出色”。在此之前，这款 AI 功能已以每人每月 30 美元的价格面向企业用户销售。",
-      "source": "IT之家",
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "特斯拉发布第三代人形机器人演示视频：全自主踢",
+      "summary": "特斯拉第三代人形机器人亮相",
+      "source": "网易科技",
       "sources": [
-        "IT之家"
+        "网易科技"
       ],
-      "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/050/681.htm",
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LFI8S5LG0512B07B.html",
       "sourceUrls": [
-        "https://www.ithome.com/1/050/681.htm"
-      ],
-      "publishedAt": "Thu, 31 Dec 2026 23:57:28 GMT",
-      "date": "2027-01-01",
-      "category": "AI",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 159,
-      "reporterScore": 167,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 8,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 120
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "AI动态",
-      "rawText": "在与播客主持人 Aakash Gupta 的对话中，微软 Office 负责人苏米特 · 乔汉（Sumit Chauhan）坦言，Excel 中的 Copilot 在刚推出时，产品表现“并不出色”。在此之前，这款 AI 功能已以每人每月 30 美元的价格面向企业用户销售。",
-      "relatedTitles": [
-        "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元"
-      ],
-      "isNewSinceLastRun": true
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuc3Rk",
-      "title": "2027每一天，科学家都帮您安排好了！",
-      "summary": "所在位置： 中国科技网首页 > 滚动 > 正文 2027每一天，科学家都帮您安排好了！ 2027-01-01 11:34:32 来源: 科技日报 点击数： 热点",
-      "source": "科技日报",
-      "sources": [
-        "科技日报"
-      ],
-      "sourceTier": "official",
-      "url": "https://www.stdaily.com/web/gdxw/2027-01/01/content_639679.html",
-      "sourceUrls": [
-        "https://www.stdaily.com/web/gdxw/2027-01/01/content_639679.html"
+        "https://www.163.com/dy/article/LFI8S5LG0512B07B.html"
       ],
       "publishedAt": "2027-01-01",
       "date": "2027-01-01",
-      "category": "科学前沿",
-      "classificationConfidence": 0.93,
+      "category": "机器人",
+      "classificationConfidence": 0.99,
       "classificationEvidence": [
         "title",
         "summary",
         "rawText_first_500",
         "source"
       ],
-      "hardTechPriority": 85,
-      "keywords": "frontier science, research infrastructure and scientific discovery",
+      "hardTechPriority": 90,
+      "keywords": "robotics, embodied intelligence and smart manufacturing",
       "priority": 5,
-      "score": 159,
-      "reporterScore": 167,
+      "score": 178,
+      "reporterScore": 192,
       "scoreBreakdown": {
-        "hardTech": 85,
+        "hardTech": 90,
         "today": 18,
-        "sourceAuthority": 18,
+        "sourceAuthority": 12,
         "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
+        "cgtFocus": 12,
+        "visual": 8,
         "international": 0,
         "policy": 0,
         "sourceWeight": 8,
@@ -1225,27 +1150,27 @@ window.CHENCHEN_DAILY_DATA = {
       },
       "reporterSignals": {
         "primary": false,
-        "visual": false,
+        "visual": true,
         "international": false,
         "interview": true,
         "marketing": false,
         "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 110
+        "hardTechWeight": 90,
+        "reporterScore": 123
       },
       "isPrimarySource": false,
       "hasInterviewValue": true,
-      "hasVisualValue": false,
+      "hasVisualValue": true,
       "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Turn the research into a human-readable science story about frontier science, research infrastructure and scientific discovery, avoiding claims beyond the published evidence. For this item, test the claim behind “2027每一天，科学家都帮您安排好了！” against primary-source evidence.",
+      "format": "video",
+      "angle": "Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉发布第三代人形机器人演示视频：全自主踢” against primary-source evidence.",
       "status": "confirmed_today",
-      "matchedTopic": "科学前沿动态",
-      "rawText": "所在位置： 中国科技网首页 > 滚动 > 正文 2027每一天，科学家都帮您安排好了！ 2027-01-01 11:34:32 来源: 科技日报 点击数： 热点",
+      "matchedTopic": "人形机器人与具身智能",
+      "rawText": "特斯拉第三代人形机器人亮相",
       "relatedTitles": [
-        "2027每一天，科学家都帮您安排好了！"
+        "特斯拉发布第三代人形机器人演示视频：全自主踢"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -1384,74 +1309,6 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
-      "id": "aHR0cHM6Ly93d3cuaXRo",
-      "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
-      "summary": "SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者开放。根据介绍，换用新模型后，Grok Bot 首次回复用户消息的速度提升约 60%。",
-      "source": "IT之家",
-      "sources": [
-        "IT之家"
-      ],
-      "sourceTier": "industry",
-      "url": "https://www.ithome.com/1/050/682.htm",
-      "sourceUrls": [
-        "https://www.ithome.com/1/050/682.htm"
-      ],
-      "publishedAt": "Fri, 01 Jan 2027 00:01:35 GMT",
-      "date": "2027-01-01",
-      "category": "太空与低空",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 90,
-      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
-      "priority": 5,
-      "score": 154,
-      "reporterScore": 162,
-      "scoreBreakdown": {
-        "hardTech": 90,
-        "today": 18,
-        "sourceAuthority": 8,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 115
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Pair launch or flight visuals with evidence on commercial space, low-altitude economy and satellite infrastructure, customers, regulation and operational readiness. For this item, test the claim behind “SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "太空与低空动态",
-      "rawText": "SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者开放。根据介绍，换用新模型后，Grok Bot 首次回复用户消息的速度提升约 60%。",
-      "relatedTitles": [
-        "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿"
-      ],
-      "isNewSinceLastRun": true
-    },
-    {
       "id": "aHR0cHM6Ly93d3cuc3Rk",
       "title": "人工智能法（草案）公开征求意见 以法治“护航”人工智能行稳致远",
       "summary": "所在位置： 中国科技网首页 > 滚动 > 正文 人工智能法（草案）公开征求意见 以法治“护航”人工智能行稳致远 2027-01-01 08:49:07 来源: 科技日报 点击数： 热点",
@@ -1518,74 +1375,6 @@ window.CHENCHEN_DAILY_DATA = {
         "人工智能法（草案）公开征求意见 以法治“护航”人工智能行稳致远"
       ],
       "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "比亚迪电子执行董事江向荣被刑事拘留",
-      "summary": "IT之家 1 月 1 日消息，比亚迪电子 2026 年 12 月 31 日晚发布公告，公司执行董事江向荣已被公安机关刑事拘留，有关部门正在进行调查。比亚迪电子董事会于 2026 年 12 月 30 日获悉此事，并于次日决定暂停江向荣作为执行...",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2027-01-01/doc-inkhcakq0577562.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2027-01-01/doc-inkhcakq0577562.shtml"
-      ],
-      "publishedAt": "2027-01-01",
-      "date": "2027-01-01",
-      "category": "新能源车",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "priority": 5,
-      "score": 153,
-      "reporterScore": 161,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 110
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “比亚迪电子执行董事江向荣被刑事拘留” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "新能源车动态",
-      "rawText": "IT之家 1 月 1 日消息，比亚迪电子 2026 年 12 月 31 日晚发布公告，公司执行董事江向荣已被公安机关刑事拘留，有关部门正在进行调查。比亚迪电子董事会于 2026 年 12 月 30 日获悉此事，并于次日决定暂停江向荣作为执行...",
-      "relatedTitles": [
-        "比亚迪电子执行董事江向荣被刑事拘留"
-      ],
-      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -1793,6 +1582,74 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
+      "summary": "在与播客主持人 Aakash Gupta 的对话中，微软 Office 负责人苏米特 · 乔汉（Sumit Chauhan）坦言，Excel 中的 Copilot 在刚推出时，产品表现“并不出色”。在此之前，这款 AI 功能已以每人每月 30 美元的价格面向企业用户销售。",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/050/681.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/050/681.htm"
+      ],
+      "publishedAt": "Thu, 31 Dec 2026 23:57:28 GMT",
+      "date": "2027-01-01",
+      "category": "AI",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 159,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 120
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI动态",
+      "rawText": "在与播客主持人 Aakash Gupta 的对话中，微软 Office 负责人苏米特 · 乔汉（Sumit Chauhan）坦言，Excel 中的 Copilot 在刚推出时，产品表现“并不出色”。在此之前，这款 AI 功能已以每人每月 30 美元的价格面向企业用户销售。",
+      "relatedTitles": [
+        "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
       "title": "44/48/64 CU 三箭齐发：AMD RDNA 5 样卡被曝披“马甲”测试，故意锁死 1GHz 隐藏实力",
       "summary": "AMD 新一代 GPU 代号 AT2 曝光，工程样品伪装成 RX 9070 及 ATLite 系列测试 44/48/64 CU 三种配置，驱动列出 17 个变体。部分样卡频率锁 1GHz，跑分不代表 RDNA 5 真实性能。#AMD RDNA 5 来了# #AMD#",
       "source": "IT之家",
@@ -1856,6 +1713,74 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "AMD 新一代 GPU 代号 AT2 曝光，工程样品伪装成 RX 9070 及 ATLite 系列测试 44/48/64 CU 三种配置，驱动列出 17 个变体。部分样卡频率锁 1GHz，跑分不代表 RDNA 5 真实性能。#AMD RDNA 5 来了# #AMD#",
       "relatedTitles": [
         "44/48/64 CU 三箭齐发：AMD RDNA 5 样卡被曝披“马甲”测试，故意锁死 1GHz 隐藏实力"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuc3Rk",
+      "title": "2027每一天，科学家都帮您安排好了！",
+      "summary": "所在位置： 中国科技网首页 > 滚动 > 正文 2027每一天，科学家都帮您安排好了！ 2027-01-01 11:34:32 来源: 科技日报 点击数： 热点",
+      "source": "科技日报",
+      "sources": [
+        "科技日报"
+      ],
+      "sourceTier": "official",
+      "url": "https://www.stdaily.com/web/gdxw/2027-01/01/content_639679.html",
+      "sourceUrls": [
+        "https://www.stdaily.com/web/gdxw/2027-01/01/content_639679.html"
+      ],
+      "publishedAt": "2027-01-01",
+      "date": "2027-01-01",
+      "category": "科学前沿",
+      "classificationConfidence": 0.93,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "frontier science, research infrastructure and scientific discovery",
+      "priority": 5,
+      "score": 159,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 18,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Turn the research into a human-readable science story about frontier science, research infrastructure and scientific discovery, avoiding claims beyond the published evidence. For this item, test the claim behind “2027每一天，科学家都帮您安排好了！” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "科学前沿动态",
+      "rawText": "所在位置： 中国科技网首页 > 滚动 > 正文 2027每一天，科学家都帮您安排好了！ 2027-01-01 11:34:32 来源: 科技日报 点击数： 热点",
+      "relatedTitles": [
+        "2027每一天，科学家都帮您安排好了！"
       ],
       "isNewSinceLastRun": false
     },
@@ -1926,6 +1851,74 @@ window.CHENCHEN_DAILY_DATA = {
         "民用无人机唯一产品识别码国标今起实施"
       ],
       "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
+      "summary": "在 2026 年最后 1 天，OpenAI 更新其 GitHub 数学研究项目，一次性公布 55 篇由内部 AI 模型生成的研究手稿，涵盖广义相对论、流体力学、牛顿引力与数论四大领域。",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/050/719.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/050/719.htm"
+      ],
+      "publishedAt": "Fri, 01 Jan 2027 03:09:32 GMT",
+      "date": "2027-01-01",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 151,
+      "reporterScore": 151,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "package",
+      "angle": "Frame this as an AI deployment story about model capability, access and ecosystem effects, separating product claims from evidence of real-world adoption. For this item, test the claim behind “挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "AI 应用与智能体",
+      "rawText": "在 2026 年最后 1 天，OpenAI 更新其 GitHub 数学研究项目，一次性公布 55 篇由内部 AI 模型生成的研究手稿，涵盖广义相对论、流体力学、牛顿引力与数论四大领域。",
+      "relatedTitles": [
+        "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿"
+      ],
+      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
@@ -2268,6 +2261,142 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cuaXRo",
+      "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
+      "summary": "SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者开放。根据介绍，换用新模型后，Grok Bot 首次回复用户消息的速度提升约 60%。",
+      "source": "IT之家",
+      "sources": [
+        "IT之家"
+      ],
+      "sourceTier": "industry",
+      "url": "https://www.ithome.com/1/050/682.htm",
+      "sourceUrls": [
+        "https://www.ithome.com/1/050/682.htm"
+      ],
+      "publishedAt": "Fri, 01 Jan 2027 00:01:35 GMT",
+      "date": "2027-01-01",
+      "category": "太空与低空",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "priority": 5,
+      "score": 154,
+      "reporterScore": 162,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": 18,
+        "sourceAuthority": 8,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 115
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Pair launch or flight visuals with evidence on commercial space, low-altitude economy and satellite infrastructure, customers, regulation and operational readiness. For this item, test the claim behind “SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "太空与低空动态",
+      "rawText": "SpaceXSI 正式推出 Grok 5 测试版，首批面向 Ultra 订阅用户和受邀测试者开放。根据介绍，换用新模型后，Grok Bot 首次回复用户消息的速度提升约 60%。",
+      "relatedTitles": [
+        "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "比亚迪电子执行董事江向荣被刑事拘留",
+      "summary": "IT之家 1 月 1 日消息，比亚迪电子 2026 年 12 月 31 日晚发布公告，公司执行董事江向荣已被公安机关刑事拘留，有关部门正在进行调查。比亚迪电子董事会于 2026 年 12 月 30 日获悉此事，并于次日决定暂停江向荣作为执行...",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/digi/2027-01-01/doc-inkhcakq0577562.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/digi/2027-01-01/doc-inkhcakq0577562.shtml"
+      ],
+      "publishedAt": "2027-01-01",
+      "date": "2027-01-01",
+      "category": "新能源车",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "priority": 5,
+      "score": 153,
+      "reporterScore": 161,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 8,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": true,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": true,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Focus on EVs, smart mobility, batteries and autonomous driving, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “比亚迪电子执行董事江向荣被刑事拘留” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "新能源车动态",
+      "rawText": "IT之家 1 月 1 日消息，比亚迪电子 2026 年 12 月 31 日晚发布公告，公司执行董事江向荣已被公安机关刑事拘留，有关部门正在进行调查。比亚迪电子董事会于 2026 年 12 月 30 日获悉此事，并于次日决定暂停江向荣作为执行...",
+      "relatedTitles": [
+        "比亚迪电子执行董事江向荣被刑事拘留"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
       "id": "aHR0cHM6Ly93d3cuMTYz",
       "title": "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网",
       "summary": "开年王炸！特斯拉第三代Optimus震撼首秀：球场穿裆过人惊艳全网,王炸,足球,机器人,埃隆_马斯克,人驾驶出租车,特斯拉(公司)",
@@ -2402,74 +2531,6 @@ window.CHENCHEN_DAILY_DATA = {
         "黑客入侵Datadog系统 窃取合作伙伴数据"
       ],
       "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuMTYz",
-      "title": "雷军：2026年小米汽车全年交付量超43万台",
-      "summary": "小米创办人、董事长兼 CEO@雷军 在新年第一天汇报了小米汽车的新进展：2026 年，小米汽车全年交付量超过 43 万台。",
-      "source": "网易科技",
-      "sources": [
-        "网易科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.163.com/dy/article/LFHVH6Q90512B07B.html",
-      "sourceUrls": [
-        "https://www.163.com/dy/article/LFHVH6Q90512B07B.html"
-      ],
-      "publishedAt": "2027-01-01",
-      "date": "2027-01-01",
-      "category": "新能源车",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 85,
-      "keywords": "EVs, smart mobility, batteries and autonomous driving",
-      "priority": 5,
-      "score": 145,
-      "reporterScore": 145,
-      "scoreBreakdown": {
-        "hardTech": 85,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 85,
-        "reporterScore": 100
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "video",
-      "angle": "Report the industrial consequence of EVs, smart mobility, batteries and autonomous driving: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “雷军：2026年小米汽车全年交付量超43万台” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "新能源车动态",
-      "rawText": "2026小米汽车全年交付量超43万台",
-      "relatedTitles": [
-        "雷军：2026年小米汽车全年交付量超43万台"
-      ],
-      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -2813,6 +2874,74 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "雷军：2026年小米汽车全年交付量超43万台",
+      "summary": "小米创办人、董事长兼 CEO@雷军 在新年第一天汇报了小米汽车的新进展：2026 年，小米汽车全年交付量超过 43 万台。",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LFHVH6Q90512B07B.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LFHVH6Q90512B07B.html"
+      ],
+      "publishedAt": "2027-01-01",
+      "date": "2027-01-01",
+      "category": "新能源车",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 85,
+      "keywords": "EVs, smart mobility, batteries and autonomous driving",
+      "priority": 5,
+      "score": 145,
+      "reporterScore": 145,
+      "scoreBreakdown": {
+        "hardTech": 85,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 85,
+        "reporterScore": 100
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Report the industrial consequence of EVs, smart mobility, batteries and autonomous driving: who gains, what scales and what regulatory or trade barriers remain. For this item, test the claim behind “雷军：2026年小米汽车全年交付量超43万台” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "新能源车动态",
+      "rawText": "2026小米汽车全年交付量超43万台",
+      "relatedTitles": [
+        "雷军：2026年小米汽车全年交付量超43万台"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
       "title": "知情人士：唐华寅已离职理想汽车 将投身运动健康领域创业",
       "summary": "知情人士：唐华寅已离职理想汽车 将投身运动健康领域创业,创业,离职,蓝鲸,唐华寅,理想汽车,知名企业",
       "source": "网易科技",
@@ -3013,7 +3142,7 @@ window.CHENCHEN_DAILY_DATA = {
       "relatedTitles": [
         "海尔加码数据中心业务，在深圳补齐液冷等能力"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     }
   ],
   "suspectedLeads": [
@@ -4023,6 +4152,38 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "SpaceX unveils plans to sling satellites at the Moon",
+      "summary": "Not content with filling Earth orbit with Starlinks, Musk",
+      "source": "The Register",
+      "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627",
+      "publishedAt": "Wed, 30 Dec 2026 15:26:56 +0000",
+      "date": "2026-12-30",
+      "region": "Europe",
+      "category": "太空与低空",
+      "classificationConfidence": 0.62,
+      "hardTechPriority": 90,
+      "globalWhitelistScore": 70,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "relevanceToChina": "medium",
+      "cgtAngle": "Use commercial space, low-altitude economy and satellite infrastructure to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “SpaceX unveils plans to sling satellites at the Moon” against primary-source evidence.",
+      "priority": 5,
+      "score": 150,
+      "reporterScore": 156,
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 98
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": true
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
       "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
       "source": "TechCrunch",
@@ -4052,6 +4213,38 @@ window.CHENCHEN_DAILY_DATA = {
       },
       "status": "recent_48h",
       "isNewSinceLastRun": false
+    },
+    {
+      "id": "Z2xvYmFsLWh0dHBzOi8v",
+      "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+      "summary": "OG rent-a-GPU racket is one of the first neoclouds to embrace Nvidia",
+      "source": "The Register",
+      "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+      "publishedAt": "Wed, 30 Dec 2026 13:11:00 +0000",
+      "date": "2026-12-30",
+      "region": "Europe",
+      "category": "芯片",
+      "classificationConfidence": 0.84,
+      "hardTechPriority": 95,
+      "globalWhitelistScore": 60,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "relevanceToChina": "high",
+      "cgtAngle": "Place the development in the semiconductor value chain, focusing on AI-compute demand and domestic alternatives, production evidence and implications for global supply. For this item, test the claim behind “Less power, less complexity, less latency: Lambda sings praise for CPO s” against primary-source evidence.",
+      "priority": 5,
+      "score": 144,
+      "reporterScore": 144,
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 95
+      },
+      "status": "recent_48h",
+      "isNewSinceLastRun": true
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -4151,38 +4344,6 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
-      "title": "DeepMind just built AI tools that reroute power grid bottlenecks",
-      "summary": "A pair of new AI models can reroute overloaded power grids up to 1,000 times faster than conventional tools",
-      "source": "Yahoo News Technology",
-      "url": "https://tech.yahoo.com/ai/articles/deepmind-just-built-ai-tools-002000246.html",
-      "publishedAt": "2027-01-01",
-      "date": "2027-01-01",
-      "region": "US",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "hardTechPriority": 95,
-      "globalWhitelistScore": 60,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "relevanceToChina": "medium",
-      "cgtAngle": "Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “DeepMind just built AI tools that reroute power grid bottlenecks” against primary-source evidence.",
-      "priority": 5,
-      "score": 143,
-      "reporterScore": 143,
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "status": "confirmed_today",
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "Z2xvYmFsLWh0dHBzOi8v",
       "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
       "summary": "Anthropic ended a Claude Desktop fraud test that collected device data from less than 10% of users on eligible plans, the company said.",
       "source": "CNBC Technology",
@@ -4214,8 +4375,8 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2027-01-01｜V3\n生成时间：2027/1/1 11:44:08\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2453｜确认今日 30｜国际背景 8\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 7 条｜国际 0 条\n延续跟踪线索：国内 23 条｜国际 8 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2027-01-01] 特斯拉发布第三代人形机器人演示视频：全自主踢\n   网易科技｜2027-01-01｜https://www.163.com/dy/article/LFI8S5LG0512B07B.html\n   报道角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉发布第三代人形机器人演示视频：全自主踢” against primary-source evidence.\n\n2. [2027-01-01] 特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品\n   新浪科技｜2027-01-01｜https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4401908.shtml\n   报道角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品” against primary-source evidence.\n\n3. [23:57] 微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元\n   IT之家｜2027-01-01｜https://www.ithome.com/1/050/681.htm\n   报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元” against primary-source evidence.\n\n4. [2027-01-01] 2027每一天，科学家都帮您安排好了！\n   科技日报｜2027-01-01｜https://www.stdaily.com/web/gdxw/2027-01/01/content_639679.html\n   报道角度：Turn the research into a human-readable science story about frontier science, research infrastructure and scientific discovery, avoiding claims beyond the published evidence. For this item, test the claim behind “2027每一天，科学家都帮您安排好了！” against primary-source evidence.\n\n5. [2027-01-01] 特斯拉首次公开展示第三代人形机器人Optimus实\n   网易科技｜2027-01-01｜https://www.163.com/dy/article/LFI1MLF105198CJN.html\n   报道角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “特斯拉首次公开展示第三代人形机器人Optimus实” against primary-source evidence.\n\n本次新增线索：\n- 特斯拉发布第三代人形机器人演示视频：全自主踢｜网易科技｜https://www.163.com/dy/article/LFI8S5LG0512B07B.html\n- 微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元｜IT之家｜https://www.ithome.com/1/050/681.htm\n- 2027每一天，科学家都帮您安排好了！｜科技日报｜https://www.stdaily.com/web/gdxw/2027-01/01/content_639679.html\n- SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿｜IT之家｜https://www.ithome.com/1/050/682.htm\n- 比亚迪电子执行董事江向荣被刑事拘留｜新浪科技｜https://finance.sina.com.cn/tech/digi/2027-01-01/doc-inkhcakq0577562.shtml\n\n今日热点方向：\n- AI 应用：AI动态（4 条，4 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（9 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n3. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n4. How to get the AI pop-ups in your Google Docs to go away｜TechCrunch｜https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/\n5. Nvidia app accused of rescanning and rewriting a single 5MB file 30,000 times — but why?｜Yahoo News Technology｜https://tech.yahoo.com/computing/articles/nvidia-app-accused-rescanning-rewriting-011000636.html",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2027-01-01｜V3\n生成时间：2027/1/1 11:44:08\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2453｜确认今日 30｜国际背景 8\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 7 条｜国际 0 条\n延续跟踪线索：国内 23 条｜国际 8 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2027-01-01] 特斯拉发布第三代人形机器人演示视频：全自主踢\n   网易科技｜2027-01-01｜https://www.163.com/dy/article/LFI8S5LG0512B07B.html\n   报道角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉发布第三代人形机器人演示视频：全自主踢” against primary-source evidence.\n\n2. [2027-01-01] 特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品\n   新浪科技｜2027-01-01｜https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4401908.shtml\n   报道角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品” against primary-source evidence.\n\n3. [23:57] 微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元\n   IT之家｜2027-01-01｜https://www.ithome.com/1/050/681.htm\n   报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元” against primary-source evidence.\n\n4. [2027-01-01] 2027每一天，科学家都帮您安排好了！\n   科技日报｜2027-01-01｜https://www.stdaily.com/web/gdxw/2027-01/01/content_639679.html\n   报道角度：Turn the research into a human-readable science story about frontier science, research infrastructure and scientific discovery, avoiding claims beyond the published evidence. For this item, test the claim behind “2027每一天，科学家都帮您安排好了！” against primary-source evidence.\n\n5. [2027-01-01] 特斯拉首次公开展示第三代人形机器人Optimus实\n   网易科技｜2027-01-01｜https://www.163.com/dy/article/LFI1MLF105198CJN.html\n   报道角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “特斯拉首次公开展示第三代人形机器人Optimus实” against primary-source evidence.\n\n本次新增线索：\n- 特斯拉发布第三代人形机器人演示视频：全自主踢｜网易科技｜https://www.163.com/dy/article/LFI8S5LG0512B07B.html\n- 微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元｜IT之家｜https://www.ithome.com/1/050/681.htm\n- 2027每一天，科学家都帮您安排好了！｜科技日报｜https://www.stdaily.com/web/gdxw/2027-01/01/content_639679.html\n- SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿｜IT之家｜https://www.ithome.com/1/050/682.htm\n- 比亚迪电子执行董事江向荣被刑事拘留｜新浪科技｜https://finance.sina.com.cn/tech/digi/2027-01-01/doc-inkhcakq0577562.shtml\n\n今日热点方向：\n- AI 应用：AI动态（4 条，4 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（9 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n3. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n4. How to get the AI pop-ups in your Google Docs to go away｜TechCrunch｜https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/\n5. Nvidia app accused of rescanning and rewriting a single 5MB file 30,000 times — but why?｜Yahoo News Technology｜https://tech.yahoo.com/computing/articles/nvidia-app-accused-rescanning-rewriting-011000636.html",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2027-01-01｜生成时间：2027/1/1 11:44:08｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2453｜确认今日 30｜国际背景 8</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 7 条｜国际 0 条<br>延续跟踪线索：国内 23 条｜国际 8 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2027-01-01] 特斯拉发布第三代人形机器人演示视频：全自主踢</strong>\n      <span>网易科技｜2027-01-01｜<a href=\"https://www.163.com/dy/article/LFI8S5LG0512B07B.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：192｜需核验来源</span>\n      <p>报道角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉发布第三代人形机器人演示视频：全自主踢” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2027-01-01] 特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品</strong>\n      <span>新浪科技｜2027-01-01｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4401908.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：192｜需核验来源</span>\n      <p>报道角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [23:57] 微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元</strong>\n      <span>IT之家｜2027-01-01｜<a href=\"https://www.ithome.com/1/050/681.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：167｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2027-01-01] 2027每一天，科学家都帮您安排好了！</strong>\n      <span>科技日报｜2027-01-01｜<a href=\"https://www.stdaily.com/web/gdxw/2027-01/01/content_639679.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：167｜需核验来源</span>\n      <p>报道角度：Turn the research into a human-readable science story about frontier science, research infrastructure and scientific discovery, avoiding claims beyond the published evidence. For this item, test the claim behind “2027每一天，科学家都帮您安排好了！” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2027-01-01] 特斯拉首次公开展示第三代人形机器人Optimus实</strong>\n      <span>网易科技｜2027-01-01｜<a href=\"https://www.163.com/dy/article/LFI1MLF105198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：176｜需核验来源</span>\n      <p>报道角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “特斯拉首次公开展示第三代人形机器人Optimus实” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. View All News and Updates</strong>\n      <span>时间：2026-12-30｜来源：NIST AI｜<a href=\"https://www.nist.gov/news-events/news-updates/topic/2753736\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use standards, implementation and international rule-setting to compare Chinese and international governance choices and identify points of cooperation or friction. For this item, test the claim behind “View All News and Updates” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. The Trump Administration doesn't have a science policy; it has four</strong>\n      <span>时间：Wed, 30 Dec 2026 20:12:33 +0000｜来源：Ars Technica｜<a href=\"https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use researchers and facilities as reporting anchors, with frontier science, research infrastructure and scientific discovery, peer context and limitations clearly stated. For this item, test the claim behind “The Trump Administration doesn't have a science policy; it has four” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. The AI graveyard: a running list of projects and startups that didn’t make it</strong>\n      <span>时间：Thu, 31 Dec 2026 18:30:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “The AI graveyard: a running list of projects and startups that didn’t ma” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. How to get the AI pop-ups in your Google Docs to go away</strong>\n      <span>时间：Wed, 30 Dec 2026 15:27:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Lead with AI applications, foundation models, agents and governance; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “How to get the AI pop-ups in your Google Docs to go away” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Nvidia app accused of rescanning and rewriting a single 5MB file 30,000 times — but why?</strong>\n      <span>时间：2027-01-01｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/computing/articles/nvidia-app-accused-rescanning-rewriting-011000636.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “Nvidia app accused of rescanning and rewriting a single 5MB file 30,000 ” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2027/1/1 11:44:08\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 7 条｜国际 0 条\n延续跟踪线索：国内 23 条｜国际 8 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2027-01-01] 特斯拉发布第三代人形机器人演示视频：全自主踢\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LFI8S5LG0512B07B.html\n   角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉发布第三代人形机器人演示视频：全自主踢” against primary-source evidence.\n\n2. [2027-01-01] 特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4401908.shtml\n   角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品” against primary-source evidence.\n\n3. [23:57] 微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元\n   来源：IT之家\n   链接：https://www.ithome.com/1/050/681.htm\n   角度：Ask whether this changes China’s AI competitiveness through AI applications, foundation models, agents and governance, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元” against primary-source evidence.\n\n4. [2027-01-01] 2027每一天，科学家都帮您安排好了！\n   来源：科技日报\n   链接：https://www.stdaily.com/web/gdxw/2027-01/01/content_639679.html\n   角度：Turn the research into a human-readable science story about frontier science, research infrastructure and scientific discovery, avoiding claims beyond the published evidence. For this item, test the claim behind “2027每一天，科学家都帮您安排好了！” against primary-source evidence.\n\n5. [2027-01-01] 特斯拉首次公开展示第三代人形机器人Optimus实\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LFI1MLF105198CJN.html\n   角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “特斯拉首次公开展示第三代人形机器人Optimus实” against primary-source evidence.\n\n本次新增线索：\n- 特斯拉发布第三代人形机器人演示视频：全自主踢｜网易科技｜https://www.163.com/dy/article/LFI8S5LG0512B07B.html\n- 微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元｜IT之家｜https://www.ithome.com/1/050/681.htm\n- 2027每一天，科学家都帮您安排好了！｜科技日报｜https://www.stdaily.com/web/gdxw/2027-01/01/content_639679.html\n- SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿｜IT之家｜https://www.ithome.com/1/050/682.htm\n- 比亚迪电子执行董事江向荣被刑事拘留｜新浪科技｜https://finance.sina.com.cn/tech/digi/2027-01-01/doc-inkhcakq0577562.shtml\n\n今日热点方向：\n- AI 应用：AI动态（4 条，4 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（9 条，2 个来源）\n- 太空与低空经济：太空与低空动态（1 条，1 个来源）\n- 科学前沿：科学前沿动态（1 条，1 个来源）\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n3. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n4. How to get the AI pop-ups in your Google Docs to go away｜TechCrunch｜https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/\n5. Nvidia app accused of rescanning and rewriting a single 5MB file 30,000 times — but why?｜Yahoo News Technology｜https://tech.yahoo.com/computing/articles/nvidia-app-accused-rescanning-rewriting-011000636.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2027-01-01｜V3\n生成时间：2027/1/1 11:51:04\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2503｜确认今日 32｜国际背景 9\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 2 条\n延续跟踪线索：国内 30 条｜国际 7 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [03:48] 上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠\n   IT之家｜2027-01-01｜https://www.ithome.com/1/050/727.htm\n   报道角度：Build an accountability-focused policy story around technology policy, AI governance, safety and standards, timelines, enforcement and affected stakeholders. For this item, test the claim behind “上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠” against primary-source evidence.\n\n2. [2027-01-01] 特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品\n   新浪科技｜2027-01-01｜https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4401908.shtml\n   报道角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品” against primary-source evidence.\n\n3. [2027-01-01] 特斯拉发布第三代人形机器人演示视频：全自主踢\n   网易科技｜2027-01-01｜https://www.163.com/dy/article/LFI8S5LG0512B07B.html\n   报道角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉发布第三代人形机器人演示视频：全自主踢” against primary-source evidence.\n\n4. [2027-01-01] 特斯拉首次公开展示第三代人形机器人Optimus实\n   网易科技｜2027-01-01｜https://www.163.com/dy/article/LFI1MLF105198CJN.html\n   报道角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “特斯拉首次公开展示第三代人形机器人Optimus实” against primary-source evidence.\n\n5. [2027-01-01] 哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线\n   网易科技｜2027-01-01｜https://www.163.com/dy/article/LFHFCPVB05198CJN.html\n   报道角度：Use the balance between innovation, safety and accountability to compare Chinese and international governance choices and identify points of cooperation or friction. For this item, test the claim behind “哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线” against primary-source evidence.\n\n本次新增线索：\n- 上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠｜IT之家｜https://www.ithome.com/1/050/727.htm\n- 挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿｜IT之家｜https://www.ithome.com/1/050/719.htm\n- SpaceX unveils plans to sling satellites at the Moon｜The Register｜https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627\n- Less power, less complexity, less latency: Lambda sings praise for CPO switching｜The Register｜https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365\n\n今日热点方向：\n- AI 应用：AI动态（4 条，4 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（9 条，2 个来源）\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n3. SpaceX unveils plans to sling satellites at the Moon｜The Register｜https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627\n4. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n5. Less power, less complexity, less latency: Lambda sings praise for CPO switching｜The Register｜https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2027-01-01｜V3\n生成时间：2027/1/1 11:51:04\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2503｜确认今日 32｜国际背景 9\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 2 条\n延续跟踪线索：国内 30 条｜国际 7 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [03:48] 上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠\n   IT之家｜2027-01-01｜https://www.ithome.com/1/050/727.htm\n   报道角度：Build an accountability-focused policy story around technology policy, AI governance, safety and standards, timelines, enforcement and affected stakeholders. For this item, test the claim behind “上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠” against primary-source evidence.\n\n2. [2027-01-01] 特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品\n   新浪科技｜2027-01-01｜https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4401908.shtml\n   报道角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品” against primary-source evidence.\n\n3. [2027-01-01] 特斯拉发布第三代人形机器人演示视频：全自主踢\n   网易科技｜2027-01-01｜https://www.163.com/dy/article/LFI8S5LG0512B07B.html\n   报道角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉发布第三代人形机器人演示视频：全自主踢” against primary-source evidence.\n\n4. [2027-01-01] 特斯拉首次公开展示第三代人形机器人Optimus实\n   网易科技｜2027-01-01｜https://www.163.com/dy/article/LFI1MLF105198CJN.html\n   报道角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “特斯拉首次公开展示第三代人形机器人Optimus实” against primary-source evidence.\n\n5. [2027-01-01] 哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线\n   网易科技｜2027-01-01｜https://www.163.com/dy/article/LFHFCPVB05198CJN.html\n   报道角度：Use the balance between innovation, safety and accountability to compare Chinese and international governance choices and identify points of cooperation or friction. For this item, test the claim behind “哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线” against primary-source evidence.\n\n本次新增线索：\n- 上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠｜IT之家｜https://www.ithome.com/1/050/727.htm\n- 挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿｜IT之家｜https://www.ithome.com/1/050/719.htm\n- SpaceX unveils plans to sling satellites at the Moon｜The Register｜https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627\n- Less power, less complexity, less latency: Lambda sings praise for CPO switching｜The Register｜https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365\n\n今日热点方向：\n- AI 应用：AI动态（4 条，4 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（9 条，2 个来源）\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n3. SpaceX unveils plans to sling satellites at the Moon｜The Register｜https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627\n4. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n5. Less power, less complexity, less latency: Lambda sings praise for CPO switching｜The Register｜https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2027-01-01｜生成时间：2027/1/1 11:51:04｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2503｜确认今日 32｜国际背景 9</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 2 条｜国际 2 条<br>延续跟踪线索：国内 30 条｜国际 7 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [03:48] 上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠</strong>\n      <span>IT之家｜2027-01-01｜<a href=\"https://www.ithome.com/1/050/727.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：186｜需核验来源</span>\n      <p>报道角度：Build an accountability-focused policy story around technology policy, AI governance, safety and standards, timelines, enforcement and affected stakeholders. For this item, test the claim behind “上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2027-01-01] 特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品</strong>\n      <span>新浪科技｜2027-01-01｜<a href=\"https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4401908.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：192｜需核验来源</span>\n      <p>报道角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2027-01-01] 特斯拉发布第三代人形机器人演示视频：全自主踢</strong>\n      <span>网易科技｜2027-01-01｜<a href=\"https://www.163.com/dy/article/LFI8S5LG0512B07B.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：192｜需核验来源</span>\n      <p>报道角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉发布第三代人形机器人演示视频：全自主踢” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2027-01-01] 特斯拉首次公开展示第三代人形机器人Optimus实</strong>\n      <span>网易科技｜2027-01-01｜<a href=\"https://www.163.com/dy/article/LFI1MLF105198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：90｜记者分：176｜需核验来源</span>\n      <p>报道角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “特斯拉首次公开展示第三代人形机器人Optimus实” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2027-01-01] 哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线</strong>\n      <span>网易科技｜2027-01-01｜<a href=\"https://www.163.com/dy/article/LFHFCPVB05198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：174｜需核验来源</span>\n      <p>报道角度：Use the balance between innovation, safety and accountability to compare Chinese and international governance choices and identify points of cooperation or friction. For this item, test the claim behind “哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. View All News and Updates</strong>\n      <span>时间：2026-12-30｜来源：NIST AI｜<a href=\"https://www.nist.gov/news-events/news-updates/topic/2753736\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use standards, implementation and international rule-setting to compare Chinese and international governance choices and identify points of cooperation or friction. For this item, test the claim behind “View All News and Updates” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. The Trump Administration doesn't have a science policy; it has four</strong>\n      <span>时间：Wed, 30 Dec 2026 20:12:33 +0000｜来源：Ars Technica｜<a href=\"https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use researchers and facilities as reporting anchors, with frontier science, research infrastructure and scientific discovery, peer context and limitations clearly stated. For this item, test the claim behind “The Trump Administration doesn't have a science policy; it has four” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. SpaceX unveils plans to sling satellites at the Moon</strong>\n      <span>时间：Wed, 30 Dec 2026 15:26:56 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use commercial space, low-altitude economy and satellite infrastructure to explain how aerospace capability becomes a commercial or public-service application rather than a one-off event. For this item, test the claim behind “SpaceX unveils plans to sling satellites at the Moon” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. The AI graveyard: a running list of projects and startups that didn’t make it</strong>\n      <span>时间：Thu, 31 Dec 2026 18:30:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “The AI graveyard: a running list of projects and startups that didn’t ma” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. Less power, less complexity, less latency: Lambda sings praise for CPO switching</strong>\n      <span>时间：Wed, 30 Dec 2026 13:11:00 +0000｜来源：The Register｜<a href=\"https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Place the development in the semiconductor value chain, focusing on AI-compute demand and domestic alternatives, production evidence and implications for global supply. For this item, test the claim behind “Less power, less complexity, less latency: Lambda sings praise for CPO s” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2027/1/1 11:51:04\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 2 条\n延续跟踪线索：国内 30 条｜国际 7 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [03:48] 上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠\n   来源：IT之家\n   链接：https://www.ithome.com/1/050/727.htm\n   角度：Build an accountability-focused policy story around technology policy, AI governance, safety and standards, timelines, enforcement and affected stakeholders. For this item, test the claim behind “上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠” against primary-source evidence.\n\n2. [2027-01-01] 特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/usstock/c/2027-01-01/doc-inkhawan4401908.shtml\n   角度：Prioritize strong visuals but anchor them in production scale and real industrial adoption, measurable performance and repeatable commercial use. For this item, test the claim behind “特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品” against primary-source evidence.\n\n3. [2027-01-01] 特斯拉发布第三代人形机器人演示视频：全自主踢\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LFI8S5LG0512B07B.html\n   角度：Assess the robotics value chain through embodied intelligence beyond demonstration, including components, cost, reliability and export potential. For this item, test the claim behind “特斯拉发布第三代人形机器人演示视频：全自主踢” against primary-source evidence.\n\n4. [2027-01-01] 特斯拉首次公开展示第三代人形机器人Optimus实\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LFI1MLF105198CJN.html\n   角度：Build the story around embodied intelligence beyond demonstration; interview engineers and end users to test whether the technology solves a real production problem. For this item, test the claim behind “特斯拉首次公开展示第三代人形机器人Optimus实” against primary-source evidence.\n\n5. [2027-01-01] 哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LFHFCPVB05198CJN.html\n   角度：Use the balance between innovation, safety and accountability to compare Chinese and international governance choices and identify points of cooperation or friction. For this item, test the claim behind “哈塞特：AI网络安全风险已较此前下降 美国政府正大规模加固网络防线” against primary-source evidence.\n\n本次新增线索：\n- 上市暴涨超 74%：华尔街押注网络安全新风口，Anthropic 成资本新宠｜IT之家｜https://www.ithome.com/1/050/727.htm\n- 挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿｜IT之家｜https://www.ithome.com/1/050/719.htm\n- SpaceX unveils plans to sling satellites at the Moon｜The Register｜https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627\n- Less power, less complexity, less latency: Lambda sings praise for CPO switching｜The Register｜https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365\n\n今日热点方向：\n- AI 应用：AI动态（4 条，4 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（3 条，2 个来源）\n- 新能源车/智能驾驶：新能源车动态（9 条，2 个来源）\n- 太空与低空经济：低空经济与无人机（1 条，1 个来源）\n- 科学前沿：科学前沿与科研设施（1 条，1 个来源）\n\n国际科技背景：\n1. View All News and Updates｜NIST AI｜https://www.nist.gov/news-events/news-updates/topic/2753736\n2. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n3. SpaceX unveils plans to sling satellites at the Moon｜The Register｜https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-moon/5318627\n4. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n5. Less power, less complexity, less latency: Lambda sings praise for CPO switching｜The Register｜https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
