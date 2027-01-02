@@ -1,14 +1,14 @@
 【CGTN Tech Desk Daily Radar V3】
 ChenChen 今日 Briefing｜V3
 
-生成时间：2027/1/2 11:19:26
+生成时间：2027/1/2 11:32:12
 网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/
 模式：Reporter Mode｜硬科技优先
 
 本次更新：
-新增核心线索：国内 1 条｜国际 1 条
-延续跟踪线索：国内 19 条｜国际 2 条
-本次有新增核心线索，优先核验新增项的一手来源和可视化素材。
+新增核心线索：国内 0 条｜国际 0 条
+延续跟踪线索：国内 20 条｜国际 3 条
+本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。
 
 最值得关注：
 1. [2027-01-02] 只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用
@@ -37,8 +37,7 @@ ChenChen 今日 Briefing｜V3
    角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind ““全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发” against primary-source evidence.
 
 本次新增线索：
-- 只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用｜新浪科技｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrm9821466.shtml
-- Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-says-claude-user-data-223600372.html
+- 暂无新增核心线索。
 
 今日热点方向：
 - AI 应用：AI动态（7 条，2 个来源）

@@ -1,26 +1,14 @@
 {
-  "generatedAt": "2027-01-02T03:19:26.460Z",
+  "generatedAt": "2027-01-02T03:32:12.350Z",
   "radarVersion": "v3",
   "targetDate": "2027-01-02",
   "changeSummary": {
-    "domesticNew": 1,
-    "globalNew": 1,
-    "domesticContinued": 19,
-    "globalContinued": 2,
-    "topNewDomestic": [
-      {
-        "title": "只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用",
-        "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrm9821466.shtml"
-      }
-    ],
-    "topNewGlobal": [
-      {
-        "title": "Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor",
-        "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/ai/claude/articles/anthropic-says-claude-user-data-223600372.html"
-      }
-    ],
+    "domesticNew": 0,
+    "globalNew": 0,
+    "domesticContinued": 20,
+    "globalContinued": 3,
+    "topNewDomestic": [],
+    "topNewGlobal": [],
     "hasPrevious": true
   },
   "qualityMetrics": {
@@ -42,8 +30,18 @@
   ],
   "todayOnly": true,
   "sourcesChecked": 35,
-  "successSources": 31,
+  "successSources": 29,
   "failedSources": [
+    {
+      "name": "量子位",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "中国科学院",
+      "error": "fetch failed",
+      "optional": false
+    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
@@ -66,6 +64,16 @@
     }
   ],
   "failures": [
+    {
+      "name": "量子位",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "中国科学院",
+      "error": "fetch failed",
+      "optional": false
+    },
     {
       "name": "央视网-科技",
       "error": "fetch failed",
@@ -91,7 +99,7 @@
     {
       "name": "新浪科技",
       "tier": "mainstream",
-      "parsed": 140,
+      "parsed": 139,
       "failed": false,
       "optional": false
     },
@@ -168,8 +176,9 @@
     {
       "name": "量子位",
       "tier": "industry",
-      "parsed": 32,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -189,8 +198,9 @@
     {
       "name": "中国科学院",
       "tier": "official",
-      "parsed": 63,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -338,18 +348,18 @@
       "optional": false
     }
   ],
-  "itemsSeen": 1464,
+  "itemsSeen": 1368,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 264,
-  "itemsAfterDedupe": 200,
+  "itemsAfterRelevantFilter": 232,
+  "itemsAfterDedupe": 185,
   "todayItemsSeen": 20,
   "suspectedItemsSeen": 13,
-  "skippedNonToday": 166,
+  "skippedNonToday": 151,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
       "tier": "mainstream",
-      "parsed": 140,
+      "parsed": 139,
       "failed": false,
       "optional": false
     },
@@ -426,8 +436,9 @@
     {
       "name": "量子位",
       "tier": "industry",
-      "parsed": 32,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -447,8 +458,9 @@
     {
       "name": "中国科学院",
       "tier": "official",
-      "parsed": 63,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -751,6 +763,16 @@
   ],
   "domesticFailedSources": [
     {
+      "name": "量子位",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
+      "name": "中国科学院",
+      "error": "fetch failed",
+      "optional": false
+    },
+    {
       "name": "央视网-科技",
       "error": "fetch failed",
       "optional": true
@@ -960,7 +982,7 @@
         "只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用",
         "白宫超级智能协议落地 美头部AI企业引入第三方监管机构 OpenAI、Anthropic、Meta在列"
       ],
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -2660,6 +2682,73 @@
     },
     {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
+      "title": "2026年最后一天，泽连斯基再批“星链”限速",
+      "summary": "当地时间12月31日，乌克兰总统泽连斯基发表新年讲话。期间，他再次提到美国太空探索技术公司（SpaceX）“",
+      "source": "观察者网-产业科技",
+      "sources": [
+        "观察者网-产业科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_01_914877.shtml",
+      "sourceUrls": [
+        "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_01_914877.shtml"
+      ],
+      "publishedAt": "",
+      "date": "",
+      "category": "太空与低空",
+      "classificationConfidence": 0.75,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
+      "priority": 4,
+      "score": 121,
+      "reporterScore": 129,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 12,
+        "cgtFocus": 0,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 100
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "video",
+      "angle": "Frame the item through commercial space, low-altitude economy and satellite infrastructure, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “2026年最后一天，泽连斯基再批“星链”限速” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "太空与低空动态",
+      "rawText": "当地时间12月31日，乌克兰总统泽连斯基发表新年讲话。期间，他再次提到美国太空探索技术公司（SpaceX）“",
+      "relatedTitles": [
+        "2026年最后一天，泽连斯基再批“星链”限速"
+      ]
+    },
+    {
+      "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "真相π| AI生成的内容都没法溯源，肉眼根本分辨不出？",
       "summary": "那些还想着用AI生成假新闻、伪造名人视频来浑水摸鱼的人，这下可要掂量掂量了。因为每一段AI生成的内容背后，都有一串可以追溯的“数字指纹”。你以为自己做得天衣无缝，实际上早就被标记了。",
       "source": "观察者网-产业科技",
@@ -3059,73 +3148,6 @@
       "relatedTitles": [
         "怕遭清算？美国科技巨头争相建“太空数据中心”"
       ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "2026年最后一天，泽连斯基再批“星链”限速",
-      "summary": "当地时间12月31日，乌克兰总统泽连斯基发表新年讲话。期间，他再次提到美国太空探索技术公司（SpaceX）“",
-      "source": "观察者网-产业科技",
-      "sources": [
-        "观察者网-产业科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_01_914877.shtml",
-      "sourceUrls": [
-        "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_01_914877.shtml"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "太空与低空",
-      "classificationConfidence": 0.75,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 90,
-      "keywords": "commercial space, low-altitude economy and satellite infrastructure",
-      "priority": 3,
-      "score": 109,
-      "reporterScore": 117,
-      "scoreBreakdown": {
-        "hardTech": 90,
-        "today": -10,
-        "sourceAuthority": 12,
-        "multiSource": 0,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 90,
-        "reporterScore": 100
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "video",
-      "angle": "Frame the item through commercial space, low-altitude economy and satellite infrastructure, China’s industrial ecosystem and the international market or standards context. For this item, test the claim behind “2026年最后一天，泽连斯基再批“星链”限速” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "太空与低空动态",
-      "rawText": "当地时间12月31日，乌克兰总统泽连斯基发表新年讲话。期间，他再次提到美国太空探索技术公司（SpaceX）“",
-      "relatedTitles": [
-        "2026年最后一天，泽连斯基再批“星链”限速"
-      ]
     }
   ],
   "globalLeads": [
@@ -3223,11 +3245,11 @@
         "reporterScore": 110
       },
       "status": "confirmed_today",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2027-01-02｜V3\n生成时间：2027/1/2 11:19:26\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2456｜确认今日 20｜国际背景 3\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 1 条\n延续跟踪线索：国内 19 条｜国际 2 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2027-01-02] 只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrm9821466.shtml\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用” against primary-source evidence.\n\n2. [2027-01-02] 2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkheyzp9403998.shtml\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术” against primary-source evidence.\n\n3. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估\n   网易科技｜2027-01-02｜https://www.163.com/dy/article/LFKLA25605198CJN.html\n   报道角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.\n\n4. [2027-01-02] 未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrr0715513.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证” against primary-source evidence.\n\n5. [2027-01-02] “全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhffir4931910.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind ““全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发” against primary-source evidence.\n\n本次新增线索：\n- 只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用｜新浪科技｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrm9821466.shtml\n- Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-says-claude-user-data-223600372.html\n\n今日热点方向：\n- AI 应用：AI动态（7 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（2 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n2. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n3. Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-says-claude-user-data-223600372.html",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2027-01-02｜V3\n生成时间：2027/1/2 11:19:26\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2456｜确认今日 20｜国际背景 3\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 1 条\n延续跟踪线索：国内 19 条｜国际 2 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2027-01-02] 只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrm9821466.shtml\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用” against primary-source evidence.\n\n2. [2027-01-02] 2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkheyzp9403998.shtml\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术” against primary-source evidence.\n\n3. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估\n   网易科技｜2027-01-02｜https://www.163.com/dy/article/LFKLA25605198CJN.html\n   报道角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.\n\n4. [2027-01-02] 未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrr0715513.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证” against primary-source evidence.\n\n5. [2027-01-02] “全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhffir4931910.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind ““全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发” against primary-source evidence.\n\n本次新增线索：\n- 只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用｜新浪科技｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrm9821466.shtml\n- Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-says-claude-user-data-223600372.html\n\n今日热点方向：\n- AI 应用：AI动态（7 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（2 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n2. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n3. Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-says-claude-user-data-223600372.html",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2027-01-02｜生成时间：2027/1/2 11:19:26｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2456｜确认今日 20｜国际背景 3</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 1 条｜国际 1 条<br>延续跟踪线索：国内 19 条｜国际 2 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2027-01-02] 只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用</strong>\n      <span>新浪科技｜2027-01-02｜<a href=\"https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrm9821466.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2027-01-02] 2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术</strong>\n      <span>新浪科技｜2027-01-02｜<a href=\"https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkheyzp9403998.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：198｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估</strong>\n      <span>网易科技｜2027-01-02｜<a href=\"https://www.163.com/dy/article/LFKLA25605198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：100｜记者分：191｜需核验来源</span>\n      <p>报道角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2027-01-02] 未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证</strong>\n      <span>新浪科技｜2027-01-02｜<a href=\"https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrr0715513.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2027-01-02] “全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发</strong>\n      <span>新浪科技｜2027-01-02｜<a href=\"https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhffir4931910.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind ““全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. The Trump Administration doesn't have a science policy; it has four</strong>\n      <span>时间：Wed, 30 Dec 2026 20:12:33 +0000｜来源：Ars Technica｜<a href=\"https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use researchers and facilities as reporting anchors, with frontier science, research infrastructure and scientific discovery, peer context and limitations clearly stated. For this item, test the claim behind “The Trump Administration doesn't have a science policy; it has four” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. The AI graveyard: a running list of projects and startups that didn’t make it</strong>\n      <span>时间：Thu, 31 Dec 2026 18:30:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “The AI graveyard: a running list of projects and startups that didn’t ma” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor</strong>\n      <span>时间：2027-01-02｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/claude/articles/anthropic-says-claude-user-data-223600372.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fra” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2027/1/2 11:19:26\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 1 条\n延续跟踪线索：国内 19 条｜国际 2 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2027-01-02] 只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrm9821466.shtml\n   角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用” against primary-source evidence.\n\n2. [2027-01-02] 2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkheyzp9403998.shtml\n   角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术” against primary-source evidence.\n\n3. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LFKLA25605198CJN.html\n   角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.\n\n4. [2027-01-02] 未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrr0715513.shtml\n   角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证” against primary-source evidence.\n\n5. [2027-01-02] “全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhffir4931910.shtml\n   角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind ““全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发” against primary-source evidence.\n\n本次新增线索：\n- 只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用｜新浪科技｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrm9821466.shtml\n- Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-says-claude-user-data-223600372.html\n\n今日热点方向：\n- AI 应用：AI动态（7 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（2 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n国际科技背景：\n1. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n2. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n3. Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-says-claude-user-data-223600372.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2027-01-02｜V3\n生成时间：2027/1/2 11:32:12\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2360｜确认今日 20｜国际背景 3\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 20 条｜国际 3 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2027-01-02] 只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrm9821466.shtml\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用” against primary-source evidence.\n\n2. [2027-01-02] 2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkheyzp9403998.shtml\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术” against primary-source evidence.\n\n3. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估\n   网易科技｜2027-01-02｜https://www.163.com/dy/article/LFKLA25605198CJN.html\n   报道角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.\n\n4. [2027-01-02] 未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrr0715513.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证” against primary-source evidence.\n\n5. [2027-01-02] “全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhffir4931910.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind ““全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（7 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（2 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n2. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n3. Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-says-claude-user-data-223600372.html",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2027-01-02｜V3\n生成时间：2027/1/2 11:32:12\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2360｜确认今日 20｜国际背景 3\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 20 条｜国际 3 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2027-01-02] 只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrm9821466.shtml\n   报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用” against primary-source evidence.\n\n2. [2027-01-02] 2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkheyzp9403998.shtml\n   报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术” against primary-source evidence.\n\n3. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估\n   网易科技｜2027-01-02｜https://www.163.com/dy/article/LFKLA25605198CJN.html\n   报道角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.\n\n4. [2027-01-02] 未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrr0715513.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证” against primary-source evidence.\n\n5. [2027-01-02] “全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhffir4931910.shtml\n   报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind ““全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（7 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（2 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n2. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n3. Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-says-claude-user-data-223600372.html",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2027-01-02｜生成时间：2027/1/2 11:32:12｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2360｜确认今日 20｜国际背景 3</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 0 条｜国际 0 条<br>延续跟踪线索：国内 20 条｜国际 3 条<br>本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2027-01-02] 只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用</strong>\n      <span>新浪科技｜2027-01-02｜<a href=\"https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrm9821466.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：200｜需核验来源</span>\n      <p>报道角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2027-01-02] 2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术</strong>\n      <span>新浪科技｜2027-01-02｜<a href=\"https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkheyzp9403998.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：198｜需核验来源</span>\n      <p>报道角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估</strong>\n      <span>网易科技｜2027-01-02｜<a href=\"https://www.163.com/dy/article/LFKLA25605198CJN.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：100｜记者分：191｜需核验来源</span>\n      <p>报道角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2027-01-02] 未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证</strong>\n      <span>新浪科技｜2027-01-02｜<a href=\"https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrr0715513.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2027-01-02] “全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发</strong>\n      <span>新浪科技｜2027-01-02｜<a href=\"https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhffir4931910.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind ““全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. The Trump Administration doesn't have a science policy; it has four</strong>\n      <span>时间：Wed, 30 Dec 2026 20:12:33 +0000｜来源：Ars Technica｜<a href=\"https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use researchers and facilities as reporting anchors, with frontier science, research infrastructure and scientific discovery, peer context and limitations clearly stated. For this item, test the claim behind “The Trump Administration doesn't have a science policy; it has four” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. The AI graveyard: a running list of projects and startups that didn’t make it</strong>\n      <span>时间：Thu, 31 Dec 2026 18:30:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “The AI graveyard: a running list of projects and startups that didn’t ma” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor</strong>\n      <span>时间：2027-01-02｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/claude/articles/anthropic-says-claude-user-data-223600372.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fra” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2027/1/2 11:32:12\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 0 条｜国际 0 条\n延续跟踪线索：国内 20 条｜国际 3 条\n本次核心内容更新较少，适合重点核验政策口径、国际背景和旧议题是否有新进展。\n\n最值得关注：\n1. [2027-01-02] 只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrm9821466.shtml\n   角度：Turn the item into a reporting test of deployment evidence and productivity gains: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “只说句hi本地代码就被上传！OpenAI承认漏洞持续半年：已存储 但未使用” against primary-source evidence.\n\n2. [2027-01-02] 2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkheyzp9403998.shtml\n   角度：Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “2027国际消费电子展：富士康将展示汽车、人工智能与机器人技术” against primary-source evidence.\n\n3. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LFKLA25605198CJN.html\n   角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.\n\n4. [2027-01-02] 未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfmrr0715513.shtml\n   角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证” against primary-source evidence.\n\n5. [2027-01-02] “全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhffir4931910.shtml\n   角度：Lead with governance, safety and public trust; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind ““全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发” against primary-source evidence.\n\n本次新增线索：\n- 暂无新增核心线索。\n\n今日热点方向：\n- AI 应用：AI动态（7 条，2 个来源）\n- 芯片/半导体：国产 GPU / 算力基础设施（2 条，1 个来源）\n- 机器人/具身智能：\n- 新能源车/智能驾驶：新能源车与智能驾驶（2 条，1 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n国际科技背景：\n1. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n2. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n3. Anthropic Says Some Claude User Data Was 'Unintentionally' Sent To A Fraud Detection Vendor｜Yahoo News Technology｜https://tech.yahoo.com/ai/claude/articles/anthropic-says-claude-user-data-223600372.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 }
