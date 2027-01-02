@@ -1,33 +1,32 @@
 window.CHENCHEN_DAILY_DATA = {
-  "generatedAt": "2027-01-02T13:10:55.173Z",
+  "generatedAt": "2027-01-02T13:50:30.202Z",
   "radarVersion": "v3",
   "targetDate": "2027-01-02",
   "changeSummary": {
-    "domesticNew": 1,
-    "globalNew": 1,
+    "domesticNew": 2,
+    "globalNew": 0,
     "domesticContinued": 32,
-    "globalContinued": 3,
+    "globalContinued": 4,
     "topNewDomestic": [
       {
-        "title": "龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产",
+        "title": "中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%",
         "source": "新浪科技",
-        "url": "https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhfmrp4924908.shtml"
-      }
-    ],
-    "topNewGlobal": [
+        "url": "https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhhhvh6139518.shtml"
+      },
       {
-        "title": "Your iPhone and Mac prices are about to jump again, thanks to AI",
-        "source": "Yahoo News Technology",
-        "url": "https://tech.yahoo.com/ai/apple-intelligence/articles/iphone-mac-prices-jump-again-115658909.html"
+        "title": "采得多未必用得上：具身智能数据生意卡在哪？",
+        "source": "网易科技",
+        "url": "https://www.163.com/dy/article/LFLUKONI05198CJN.html"
       }
     ],
+    "topNewGlobal": [],
     "hasPrevious": true
   },
   "qualityMetrics": {
     "classificationValidationRate": 100,
     "globalWhitelistRate": 100,
     "angleDuplicateRate": 0,
-    "domesticRejected": 867,
+    "domesticRejected": 866,
     "globalRejected": 896,
     "targets": {
       "classificationValidationRate": ">90%",
@@ -60,14 +59,14 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
-      "name": "国家网信办",
-      "error": "fetch failed",
-      "optional": false
+      "name": "国家网信办-政策",
+      "error": "404 Not Found",
+      "optional": true
     },
     {
-      "name": "国家网信办-政策",
+      "name": "市场监管总局",
       "error": "fetch failed",
-      "optional": true
+      "optional": false
     },
     {
       "name": "国务院政策文件",
@@ -92,14 +91,14 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
-      "name": "国家网信办",
-      "error": "fetch failed",
-      "optional": false
+      "name": "国家网信办-政策",
+      "error": "404 Not Found",
+      "optional": true
     },
     {
-      "name": "国家网信办-政策",
+      "name": "市场监管总局",
       "error": "fetch failed",
-      "optional": true
+      "optional": false
     },
     {
       "name": "国务院政策文件",
@@ -111,7 +110,7 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "新浪科技",
       "tier": "mainstream",
-      "parsed": 124,
+      "parsed": 123,
       "failed": false,
       "optional": false
     },
@@ -303,9 +302,8 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "国家网信办",
       "tier": "official",
-      "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "parsed": 10,
+      "failed": false,
       "optional": false
     },
     {
@@ -313,7 +311,7 @@ window.CHENCHEN_DAILY_DATA = {
       "tier": "official",
       "parsed": 0,
       "failed": true,
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
     },
     {
@@ -326,8 +324,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "市场监管总局",
       "tier": "official",
-      "parsed": 61,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -360,18 +359,18 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": false
     }
   ],
-  "itemsSeen": 1374,
+  "itemsSeen": 1322,
   "itemsAfterEnrich": 900,
-  "itemsAfterRelevantFilter": 227,
-  "itemsAfterDedupe": 173,
-  "todayItemsSeen": 33,
+  "itemsAfterRelevantFilter": 224,
+  "itemsAfterDedupe": 172,
+  "todayItemsSeen": 34,
   "suspectedItemsSeen": 10,
-  "skippedNonToday": 128,
+  "skippedNonToday": 126,
   "domesticSourceStats": [
     {
       "name": "新浪科技",
       "tier": "mainstream",
-      "parsed": 124,
+      "parsed": 123,
       "failed": false,
       "optional": false
     },
@@ -563,9 +562,8 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "国家网信办",
       "tier": "official",
-      "parsed": 0,
-      "failed": true,
-      "error": "fetch failed",
+      "parsed": 10,
+      "failed": false,
       "optional": false
     },
     {
@@ -573,7 +571,7 @@ window.CHENCHEN_DAILY_DATA = {
       "tier": "official",
       "parsed": 0,
       "failed": true,
-      "error": "fetch failed",
+      "error": "404 Not Found",
       "optional": true
     },
     {
@@ -586,8 +584,9 @@ window.CHENCHEN_DAILY_DATA = {
     {
       "name": "市场监管总局",
       "tier": "official",
-      "parsed": 61,
-      "failed": false,
+      "parsed": 0,
+      "failed": true,
+      "error": "fetch failed",
       "optional": false
     },
     {
@@ -790,14 +789,14 @@ window.CHENCHEN_DAILY_DATA = {
       "optional": true
     },
     {
-      "name": "国家网信办",
-      "error": "fetch failed",
-      "optional": false
+      "name": "国家网信办-政策",
+      "error": "404 Not Found",
+      "optional": true
     },
     {
-      "name": "国家网信办-政策",
+      "name": "市场监管总局",
       "error": "fetch failed",
-      "optional": true
+      "optional": false
     },
     {
       "name": "国务院政策文件",
@@ -831,7 +830,7 @@ window.CHENCHEN_DAILY_DATA = {
   "globalSuccessSources": 17,
   "globalItemsSeen": 992,
   "globalWindow": "latest_48h",
-  "globalItemsAfterRelevantFilter": 180,
+  "globalItemsAfterRelevantFilter": 181,
   "topics": [
     {
       "topic": "AI动态",
@@ -852,7 +851,7 @@ window.CHENCHEN_DAILY_DATA = {
     },
     {
       "topic": "AI 应用与智能体",
-      "count": 7,
+      "count": 6,
       "sourceCount": 3,
       "sources": [
         "IT之家",
@@ -862,20 +861,21 @@ window.CHENCHEN_DAILY_DATA = {
       "items": [
         "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
         "Anthropic 在美三州试点注册年龄核验，未满 18 岁无法使用 Claude",
-        "10年前的老GPU焕发第二春！四张英伟达Volta显卡运行DeepSeek：速度最高达284 Token/s",
         "两年抱仨：OpenAI CEO 奥尔特曼与丈夫迎来第三个孩子，晒出一家五口合照",
-        "被曝打包上传用户隐私数据，OpenAI回应"
+        "被曝打包上传用户隐私数据，OpenAI回应",
+        "OpenAI承认Codex Desktop违规上传用户本地代码"
       ]
     },
     {
       "topic": "半导体供应链",
-      "count": 3,
+      "count": 4,
       "sourceCount": 2,
       "sources": [
         "新浪科技",
         "IT之家"
       ],
       "items": [
+        "中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%",
         "内存涨价涨成国运了：韩国芯片价格堪比黄金、一年猛涨4倍",
         "总超422亿元，兆驰、蔚蓝锂芯、杉杉股份、洲明、鸿合16企LED等项目最新进展动态",
         "日立、索尼等联手为日本芯片设计“补课”，力争十年培养超 6600 名人才"
@@ -928,9 +928,21 @@ window.CHENCHEN_DAILY_DATA = {
         "新浪科技"
       ],
       "items": [
-        "龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产",
         "手机芯片一哥高通转型：2年后骁龙退居第二、IoT芯片登顶",
+        "龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产",
         "DDR5内存太贵！AMD确认2027年继续支持AM4平台"
+      ]
+    },
+    {
+      "topic": "人形机器人与具身智能",
+      "count": 2,
+      "sourceCount": 1,
+      "sources": [
+        "网易科技"
+      ],
+      "items": [
+        "汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频",
+        "采得多未必用得上：具身智能数据生意卡在哪？"
       ]
     },
     {
@@ -943,17 +955,6 @@ window.CHENCHEN_DAILY_DATA = {
       "items": [
         "美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估",
         "纽约州AI安全新规正式生效！OpenAI、Anthropic等巨头须在72小时内报告重大事故"
-      ]
-    },
-    {
-      "topic": "人形机器人与具身智能",
-      "count": 1,
-      "sourceCount": 1,
-      "sources": [
-        "网易科技"
-      ],
-      "items": [
-        "汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频"
       ]
     },
     {
@@ -1036,6 +1037,74 @@ window.CHENCHEN_DAILY_DATA = {
         "汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频"
       ],
       "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%",
+      "summary": "1月1日韩国产业通商部公布2026年全年进出口数据：韩全年出口额同比大涨68.2%达1.1931万亿美元，首次破万亿创历史新高，半导体出口同比猛增208%至5342亿美元，占出口总额比重升至44.8%，贡献74.6%出口增量。韩方预计全年出口将反超荷兰首次跻身全球第四，全年进口额同比增24.7%达7883亿美元，贸易顺",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhhhvh6139518.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhhhvh6139518.shtml"
+      ],
+      "publishedAt": "2027-01-02",
+      "date": "2027-01-02",
+      "category": "芯片",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "priority": 5,
+      "score": 176,
+      "reporterScore": 184,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 120
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "graphic",
+      "angle": "Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "半导体供应链",
+      "rawText": "1月1日韩国产业通商部公布2026年全年进出口数据：韩全年出口额同比大涨68.2%达1.1931万亿美元，首次破万亿创历史新高，半导体出口同比猛增208%至5342亿美元，占出口总额比重升至44.8%，贡献74.6%出口增量。韩方预计全年出口将反超荷兰首次跻身全球第四，全年进口额同比增24.7%达7883亿美元，贸易顺差达4048亿美元，超2017年历史纪录四倍。(AI生成)",
+      "relatedTitles": [
+        "中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%"
+      ],
+      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly93d3cuaXRo",
@@ -1378,6 +1447,74 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     },
     {
+      "id": "aHR0cHM6Ly93d3cuMTYz",
+      "title": "采得多未必用得上：具身智能数据生意卡在哪？",
+      "summary": "采得多未必用得上：具身智能数据生意卡在哪？,机器人,采得多,客户端节点",
+      "source": "网易科技",
+      "sources": [
+        "网易科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://www.163.com/dy/article/LFLUKONI05198CJN.html",
+      "sourceUrls": [
+        "https://www.163.com/dy/article/LFLUKONI05198CJN.html"
+      ],
+      "publishedAt": "2027-01-02",
+      "date": "2027-01-02",
+      "category": "机器人",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 90,
+      "keywords": "robotics, embodied intelligence and smart manufacturing",
+      "priority": 5,
+      "score": 170,
+      "reporterScore": 176,
+      "scoreBreakdown": {
+        "hardTech": 90,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 8,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": true,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 90,
+        "reporterScore": 113
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": true,
+      "hasInternationalValue": false,
+      "format": "video",
+      "angle": "Show whether the robot is moving from demo to deployment, using embodied intelligence beyond demonstration, orders, operating scenarios and safety as evidence. For this item, test the claim behind “采得多未必用得上：具身智能数据生意卡在哪？” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "人形机器人与具身智能",
+      "rawText": "采得多未必用得上：具身智能数据生意卡在哪？,机器人,采得多,客户端节点",
+      "relatedTitles": [
+        "采得多未必用得上：具身智能数据生意卡在哪？"
+      ],
+      "isNewSinceLastRun": true
+    },
+    {
       "id": "aHR0cHM6Ly9maW5hbmNl",
       "title": "内存涨价涨成国运了：韩国芯片价格堪比黄金、一年猛涨4倍",
       "summary": "快科技1月2日消息，2026年韩国成为AI市场受益最大的国家，存储芯片涨价带动其相关出口额屡破纪录：DRAM内存芯片出口额238.84亿美元，同比大涨475%；含模组内存出口455.99亿美元，同比涨496%；闪存、SSD、HBM芯片出口额同比分别涨213%、478%、186%，内存单价同比涨376%，每千克达75万元",
@@ -1512,142 +1649,6 @@ window.CHENCHEN_DAILY_DATA = {
         "英伟达 RTX 2070 Super 显卡成功开核，CUDA 核心数追平 RTX 2080 Super"
       ],
       "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "10年前的老GPU焕发第二春！四张英伟达Volta显卡运行DeepSeek：速度最高达284 Token/s",
-      "summary": "快科技1月2日消息，一名开发者近日推出了名为Dyalith的AI推理引擎，成功利用四张基于2017年发布的英伟达Volta架构的GPU运行DeepSeek V4.1 Flash大模型，无需依赖CUDA软件库，文本生成速度最高达到284.1 ...",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfrxf9220897.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/roll/2027-01-02/doc-inkhfrxf9220897.shtml"
-      ],
-      "publishedAt": "2027-01-02",
-      "date": "2027-01-02",
-      "category": "AI",
-      "classificationConfidence": 0.92,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 5,
-      "score": 175,
-      "reporterScore": 183,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 120
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "package",
-      "angle": "Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “10年前的老GPU焕发第二春！四张英伟达Volta显卡运行DeepSeek：速度最高达284 Token/s” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "AI 应用与智能体",
-      "rawText": "快科技1月2日消息，一名开发者近日推出了名为Dyalith的AI推理引擎，成功利用四张基于2017年发布的英伟达Volta架构的GPU运行DeepSeek V4.1 Flash大模型，无需依赖CUDA软件库，文本生成速度最高达到284.1 ...",
-      "relatedTitles": [
-        "10年前的老GPU焕发第二春！四张英伟达Volta显卡运行DeepSeek：速度最高达284 Token/s"
-      ],
-      "isNewSinceLastRun": false
-    },
-    {
-      "id": "aHR0cHM6Ly9maW5hbmNl",
-      "title": "龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产",
-      "summary": "1月2日IT之家消息，央视新闻当日首次公开龙芯3B6600芯片，该芯片采用十几纳米工艺，性能达到英特尔、AMD七纳米至三纳米芯片水平，其生产设备绝大多数为国产。龙芯中科技术股份有限公司董事长胡伟武表示，这款芯片代表了我国当前集成电路从设计到生产完全自主的最高水平。(AI生成)",
-      "source": "新浪科技",
-      "sources": [
-        "新浪科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhfmrp4924908.shtml",
-      "sourceUrls": [
-        "https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhfmrp4924908.shtml"
-      ],
-      "publishedAt": "2027-01-02",
-      "date": "2027-01-02",
-      "category": "芯片",
-      "classificationConfidence": 0.98,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
-      "priority": 5,
-      "score": 167,
-      "reporterScore": 167,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": 18,
-        "sourceAuthority": 12,
-        "multiSource": 22,
-        "cgtFocus": 12,
-        "visual": 0,
-        "international": 0,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 0,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": false,
-        "interview": false,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 110
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": false,
-      "hasVisualValue": false,
-      "hasInternationalValue": false,
-      "format": "graphic",
-      "angle": "Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产” against primary-source evidence.",
-      "status": "confirmed_today",
-      "matchedTopic": "芯片动态",
-      "rawText": "1月2日IT之家消息，央视新闻当日首次公开龙芯3B6600芯片，该芯片采用十几纳米工艺，性能达到英特尔、AMD七纳米至三纳米芯片水平，其生产设备绝大多数为国产。龙芯中科技术股份有限公司董事长胡伟武表示，这款芯片代表了我国当前集成电路从设计到生产完全自主的最高水平。(AI生成)",
-      "relatedTitles": [
-        "龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产"
-      ],
-      "isNewSinceLastRun": true
     },
     {
       "id": "aHR0cHM6Ly9maW5hbmNl",
@@ -2530,6 +2531,74 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "快科技1月2日消息，近日两项独立的AI推理优化项目取得新进展，成功利用单张拥有32GB显存的英伟达RTX 5090显卡，在本地运行952亿参数语言模型和4820亿参数视频生成模型。其中，ZeroLattice是一款基于C++和CUDA开发的...",
       "relatedTitles": [
         "单张RTX 5090挑战4820亿参数AI大模型！952亿参数模型生成速度高达333 Token/s"
+      ],
+      "isNewSinceLastRun": false
+    },
+    {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产",
+      "summary": "1月2日IT之家消息，央视新闻当日首次公开龙芯3B6600芯片，该芯片采用十几纳米工艺，性能达到英特尔、AMD七纳米至三纳米芯片水平，其生产设备绝大多数为国产。龙芯中科技术股份有限公司董事长胡伟武表示，这款芯片代表了我国当前集成电路从设计到生产完全自主的最高水平。(AI生成)",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhfmrp4924908.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhfmrp4924908.shtml"
+      ],
+      "publishedAt": "2027-01-02",
+      "date": "2027-01-02",
+      "category": "芯片",
+      "classificationConfidence": 0.98,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "semiconductors, advanced manufacturing and compute infrastructure",
+      "priority": 5,
+      "score": 167,
+      "reporterScore": 167,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": 18,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 0,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": false,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 110
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": false,
+      "format": "graphic",
+      "angle": "Use semiconductors, advanced manufacturing and compute infrastructure as the spine of the story, then compare China’s progress with global competitors and market demand. For this item, test the claim behind “龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产” against primary-source evidence.",
+      "status": "confirmed_today",
+      "matchedTopic": "芯片动态",
+      "rawText": "1月2日IT之家消息，央视新闻当日首次公开龙芯3B6600芯片，该芯片采用十几纳米工艺，性能达到英特尔、AMD七纳米至三纳米芯片水平，其生产设备绝大多数为国产。龙芯中科技术股份有限公司董事长胡伟武表示，这款芯片代表了我国当前集成电路从设计到生产完全自主的最高水平。(AI生成)",
+      "relatedTitles": [
+        "龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产"
       ],
       "isNewSinceLastRun": false
     },
@@ -3484,6 +3553,73 @@ window.CHENCHEN_DAILY_DATA = {
       ]
     },
     {
+      "id": "aHR0cHM6Ly9maW5hbmNl",
+      "title": "Sand.ai 开源 MAGI-2，总参数规模4800亿",
+      "summary": "Sand.ai 顶尖商用级AI视频每秒只要5毛！中国开源新势力拿下全球第一 30秒一镜到底，可自动编排镜头 衡宇 2026-11-26 Sand.ai 开源 视频模型 热门文章 奇点已至！刚刚，Claude Code之父发表长文：人类只剩想象力 Claude 5.6连发两弹！编程双超GPT-6.3 Astra，重夺基模",
+      "source": "新浪科技",
+      "sources": [
+        "新浪科技"
+      ],
+      "sourceTier": "mainstream",
+      "url": "https://finance.sina.com.cn/tech/2027-01-01/doc-inkhchsi9884385.shtml",
+      "sourceUrls": [
+        "https://finance.sina.com.cn/tech/2027-01-01/doc-inkhchsi9884385.shtml"
+      ],
+      "publishedAt": "2027-01-01",
+      "date": "2027-01-01",
+      "category": "AI",
+      "classificationConfidence": 0.99,
+      "classificationEvidence": [
+        "title",
+        "summary",
+        "rawText_first_500",
+        "source"
+      ],
+      "hardTechPriority": 95,
+      "keywords": "AI applications, foundation models, agents and governance",
+      "priority": 5,
+      "score": 148,
+      "reporterScore": 156,
+      "scoreBreakdown": {
+        "hardTech": 95,
+        "today": -10,
+        "sourceAuthority": 12,
+        "multiSource": 22,
+        "cgtFocus": 12,
+        "visual": 0,
+        "international": 9,
+        "policy": 0,
+        "sourceWeight": 8,
+        "primarySource": 0,
+        "interviewValue": 0,
+        "marketingPenalty": 0,
+        "softNewsPenalty": 0,
+        "lowValuePenalty": 0
+      },
+      "reporterSignals": {
+        "primary": false,
+        "visual": false,
+        "international": true,
+        "interview": false,
+        "marketing": false,
+        "softNews": false,
+        "hardTechWeight": 95,
+        "reporterScore": 105
+      },
+      "isPrimarySource": false,
+      "hasInterviewValue": false,
+      "hasVisualValue": false,
+      "hasInternationalValue": true,
+      "format": "package",
+      "angle": "Frame this as an AI deployment story about compute economics and infrastructure demand, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Sand.ai 开源 MAGI-2，总参数规模4800亿” against primary-source evidence.",
+      "status": "suspected_today",
+      "matchedTopic": "国产 GPU / 算力基础设施",
+      "rawText": "新浪科技讯 1月1日午间消息，人工智能企业 Sand.ai（三呆科技）近日开源新一代视频生成模型 MAGI-2，向全球开发者开放基础模型权重及推理代码。 据悉，vLLM、SGLang，以及网宿科技、华为昇腾、沐曦、摩尔线程、海光信息...",
+      "relatedTitles": [
+        "Sand.ai 开源 MAGI-2，总参数规模4800亿"
+      ]
+    },
+    {
       "id": "aHR0cHM6Ly93d3cuZ3Vh",
       "title": "1.1万张国产卡集采，中国移动独家给了阿里平头哥",
       "summary": "2026年12月30日，中国移动发布2027年至2028年人工智能服务器（类CUDA生态）集中采购项目资格预审公告，拟采购1375台AI服务器，每台搭载8张阿里巴巴旗下平头哥的PPU 1.5加速卡，合计1.1万张。",
@@ -3548,73 +3684,6 @@ window.CHENCHEN_DAILY_DATA = {
       "rawText": "2026年12月30日，中国移动发布2027年至2028年人工智能服务器（类CUDA生态）集中采购项目资格预审公告，拟采购1375台AI服务器，每台搭载8张阿里巴巴旗下平头哥的PPU 1.5加速卡，合计1.1万张。",
       "relatedTitles": [
         "1.1万张国产卡集采，中国移动独家给了阿里平头哥"
-      ]
-    },
-    {
-      "id": "aHR0cHM6Ly93d3cuZ3Vh",
-      "title": "偷扫电脑、外传数据，Anthropic跨年夜道歉",
-      "summary": "暗中扫描用户电脑、向第三方发送用户数据长达两年半……一向以重视AI安全自诩的美国科技公司Anthropic，",
-      "source": "观察者网-产业科技",
-      "sources": [
-        "观察者网-产业科技"
-      ],
-      "sourceTier": "mainstream",
-      "url": "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_01_914905.shtml",
-      "sourceUrls": [
-        "https://www.guancha.cn/GuoJi%C2%B7ZhanLue/2027_01_01_914905.shtml"
-      ],
-      "publishedAt": "",
-      "date": "",
-      "category": "AI",
-      "classificationConfidence": 0.99,
-      "classificationEvidence": [
-        "title",
-        "summary",
-        "rawText_first_500",
-        "source"
-      ],
-      "hardTechPriority": 95,
-      "keywords": "AI applications, foundation models, agents and governance",
-      "priority": 4,
-      "score": 134,
-      "reporterScore": 150,
-      "scoreBreakdown": {
-        "hardTech": 95,
-        "today": -10,
-        "sourceAuthority": 12,
-        "multiSource": 12,
-        "cgtFocus": 0,
-        "visual": 0,
-        "international": 9,
-        "policy": 0,
-        "sourceWeight": 8,
-        "primarySource": 0,
-        "interviewValue": 8,
-        "marketingPenalty": 0,
-        "softNewsPenalty": 0,
-        "lowValuePenalty": 0
-      },
-      "reporterSignals": {
-        "primary": false,
-        "visual": false,
-        "international": true,
-        "interview": true,
-        "marketing": false,
-        "softNews": false,
-        "hardTechWeight": 95,
-        "reporterScore": 115
-      },
-      "isPrimarySource": false,
-      "hasInterviewValue": true,
-      "hasVisualValue": false,
-      "hasInternationalValue": true,
-      "format": "package",
-      "angle": "Turn the item into a reporting test of governance, safety and public trust: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “偷扫电脑、外传数据，Anthropic跨年夜道歉” against primary-source evidence.",
-      "status": "suspected_today",
-      "matchedTopic": "国家科技战略与监管",
-      "rawText": "暗中扫描用户电脑、向第三方发送用户数据长达两年半……一向以重视AI安全自诩的美国科技公司Anthropic，",
-      "relatedTitles": [
-        "偷扫电脑、外传数据，Anthropic跨年夜道歉"
       ]
     },
     {
@@ -3981,7 +4050,7 @@ window.CHENCHEN_DAILY_DATA = {
         "reporterScore": 110
       },
       "status": "confirmed_today",
-      "isNewSinceLastRun": true
+      "isNewSinceLastRun": false
     },
     {
       "id": "Z2xvYmFsLWh0dHBzOi8v",
@@ -4016,8 +4085,8 @@ window.CHENCHEN_DAILY_DATA = {
       "isNewSinceLastRun": false
     }
   ],
-  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2027-01-02｜V3\n生成时间：2027/1/2 21:10:55\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2366｜确认今日 33｜国际背景 4\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 1 条\n延续跟踪线索：国内 32 条｜国际 3 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2027-01-02] 汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频\n   网易科技｜2027-01-02｜https://www.163.com/dy/article/LFL7MG2G0534A4SC.html\n   报道角度：Move beyond launch coverage by testing EVs, smart mobility, batteries and autonomous driving, cost, reliability and consumer value. For this item, test the claim behind “汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频” against primary-source evidence.\n\n2. [05:49] 马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人\n   IT之家｜2027-01-02｜https://www.ithome.com/1/050/945.htm\n   报道角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人” against primary-source evidence.\n\n3. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估\n   网易科技｜2027-01-02｜https://www.163.com/dy/article/LFKRPQ7V0534A4SC.html\n   报道角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.\n\n4. [2027-01-02] 比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/stock/relnews/cn/2027-01-02/doc-inkhfrxm4824342.shtml\n   报道角度：Focus on overseas markets and global competition, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网” against primary-source evidence.\n\n5. [2027-01-02] 欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhhanz9061280.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬” against primary-source evidence.\n\n本次新增线索：\n- 龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产｜新浪科技｜https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhfmrp4924908.shtml\n- Your iPhone and Mac prices are about to jump again, thanks to AI｜Yahoo News Technology｜https://tech.yahoo.com/ai/apple-intelligence/articles/iphone-mac-prices-jump-again-115658909.html\n\n今日热点方向：\n- AI 应用：AI动态（9 条，3 个来源）\n- 芯片/半导体：半导体供应链（3 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（2 条，2 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n2. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n3. Your iPhone and Mac prices are about to jump again, thanks to AI｜Yahoo News Technology｜https://tech.yahoo.com/ai/apple-intelligence/articles/iphone-mac-prices-jump-again-115658909.html\n4. Meta AI chief caught on tape insulting humans with slur, and it’s just another sign of closet AI doomerism｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/meta-ai-chief-caught-tape-101711527.html",
-  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2027-01-02｜V3\n生成时间：2027/1/2 21:10:55\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2366｜确认今日 33｜国际背景 4\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 1 条\n延续跟踪线索：国内 32 条｜国际 3 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2027-01-02] 汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频\n   网易科技｜2027-01-02｜https://www.163.com/dy/article/LFL7MG2G0534A4SC.html\n   报道角度：Move beyond launch coverage by testing EVs, smart mobility, batteries and autonomous driving, cost, reliability and consumer value. For this item, test the claim behind “汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频” against primary-source evidence.\n\n2. [05:49] 马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人\n   IT之家｜2027-01-02｜https://www.ithome.com/1/050/945.htm\n   报道角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人” against primary-source evidence.\n\n3. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估\n   网易科技｜2027-01-02｜https://www.163.com/dy/article/LFKRPQ7V0534A4SC.html\n   报道角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.\n\n4. [2027-01-02] 比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/stock/relnews/cn/2027-01-02/doc-inkhfrxm4824342.shtml\n   报道角度：Focus on overseas markets and global competition, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网” against primary-source evidence.\n\n5. [2027-01-02] 欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhhanz9061280.shtml\n   报道角度：Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬” against primary-source evidence.\n\n本次新增线索：\n- 龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产｜新浪科技｜https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhfmrp4924908.shtml\n- Your iPhone and Mac prices are about to jump again, thanks to AI｜Yahoo News Technology｜https://tech.yahoo.com/ai/apple-intelligence/articles/iphone-mac-prices-jump-again-115658909.html\n\n今日热点方向：\n- AI 应用：AI动态（9 条，3 个来源）\n- 芯片/半导体：半导体供应链（3 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（2 条，2 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n2. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n3. Your iPhone and Mac prices are about to jump again, thanks to AI｜Yahoo News Technology｜https://tech.yahoo.com/ai/apple-intelligence/articles/iphone-mac-prices-jump-again-115658909.html\n4. Meta AI chief caught on tape insulting humans with slur, and it’s just another sign of closet AI doomerism｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/meta-ai-chief-caught-tape-101711527.html",
-  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2027-01-02｜生成时间：2027/1/2 21:10:55｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2366｜确认今日 33｜国际背景 4</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 1 条｜国际 1 条<br>延续跟踪线索：国内 32 条｜国际 3 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2027-01-02] 汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频</strong>\n      <span>网易科技｜2027-01-02｜<a href=\"https://www.163.com/dy/article/LFL7MG2G0534A4SC.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：204｜需核验来源</span>\n      <p>报道角度：Move beyond launch coverage by testing EVs, smart mobility, batteries and autonomous driving, cost, reliability and consumer value. For this item, test the claim behind “汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [05:49] 马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人</strong>\n      <span>IT之家｜2027-01-02｜<a href=\"https://www.ithome.com/1/050/945.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：194｜需核验来源</span>\n      <p>报道角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估</strong>\n      <span>网易科技｜2027-01-02｜<a href=\"https://www.163.com/dy/article/LFKRPQ7V0534A4SC.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：100｜记者分：191｜需核验来源</span>\n      <p>报道角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2027-01-02] 比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网</strong>\n      <span>新浪科技｜2027-01-02｜<a href=\"https://finance.sina.com.cn/stock/relnews/cn/2027-01-02/doc-inkhfrxm4824342.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：190｜需核验来源</span>\n      <p>报道角度：Focus on overseas markets and global competition, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2027-01-02] 欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬</strong>\n      <span>新浪科技｜2027-01-02｜<a href=\"https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhhanz9061280.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：188｜需核验来源</span>\n      <p>报道角度：Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. The Trump Administration doesn't have a science policy; it has four</strong>\n      <span>时间：Wed, 30 Dec 2026 20:12:33 +0000｜来源：Ars Technica｜<a href=\"https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use researchers and facilities as reporting anchors, with frontier science, research infrastructure and scientific discovery, peer context and limitations clearly stated. For this item, test the claim behind “The Trump Administration doesn't have a science policy; it has four” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. The AI graveyard: a running list of projects and startups that didn’t make it</strong>\n      <span>时间：Thu, 31 Dec 2026 18:30:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “The AI graveyard: a running list of projects and startups that didn’t ma” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Your iPhone and Mac prices are about to jump again, thanks to AI</strong>\n      <span>时间：2027-01-02｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/apple-intelligence/articles/iphone-mac-prices-jump-again-115658909.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Your iPhone and Mac prices are about to jump again, thanks to AI” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Meta AI chief caught on tape insulting humans with slur, and it’s just another sign of closet AI doomerism</strong>\n      <span>时间：2027-01-02｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/meta-ai/articles/meta-ai-chief-caught-tape-101711527.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Meta AI chief caught on tape insulting humans with slur, and it’s just a” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
-  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2027/1/2 21:10:55\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 1 条｜国际 1 条\n延续跟踪线索：国内 32 条｜国际 3 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2027-01-02] 汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LFL7MG2G0534A4SC.html\n   角度：Move beyond launch coverage by testing EVs, smart mobility, batteries and autonomous driving, cost, reliability and consumer value. For this item, test the claim behind “汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频” against primary-source evidence.\n\n2. [05:49] 马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人\n   来源：IT之家\n   链接：https://www.ithome.com/1/050/945.htm\n   角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人” against primary-source evidence.\n\n3. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LFKRPQ7V0534A4SC.html\n   角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.\n\n4. [2027-01-02] 比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/relnews/cn/2027-01-02/doc-inkhfrxm4824342.shtml\n   角度：Focus on overseas markets and global competition, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网” against primary-source evidence.\n\n5. [2027-01-02] 欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhhanz9061280.shtml\n   角度：Ask whether this changes China’s AI competitiveness through compute economics and infrastructure demand, and identify users, costs, safeguards and export relevance. For this item, test the claim behind “欧盟拟修订版权法：增强创作者议价权，推动 AI 训练公平报酬” against primary-source evidence.\n\n本次新增线索：\n- 龙芯 3B6600 首次公开：十几纳米工艺做到英特尔、AMD 七到三纳米芯片性能，生产设备绝大多数是国产｜新浪科技｜https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhfmrp4924908.shtml\n- Your iPhone and Mac prices are about to jump again, thanks to AI｜Yahoo News Technology｜https://tech.yahoo.com/ai/apple-intelligence/articles/iphone-mac-prices-jump-again-115658909.html\n\n今日热点方向：\n- AI 应用：AI动态（9 条，3 个来源）\n- 芯片/半导体：半导体供应链（3 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（1 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（2 条，2 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n国际科技背景：\n1. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n2. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n3. Your iPhone and Mac prices are about to jump again, thanks to AI｜Yahoo News Technology｜https://tech.yahoo.com/ai/apple-intelligence/articles/iphone-mac-prices-jump-again-115658909.html\n4. Meta AI chief caught on tape insulting humans with slur, and it’s just another sign of closet AI doomerism｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/meta-ai-chief-caught-tape-101711527.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
+  "brief": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2027-01-02｜V3\n生成时间：2027/1/2 21:50:30\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2314｜确认今日 34｜国际背景 4\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 0 条\n延续跟踪线索：国内 32 条｜国际 4 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2027-01-02] 汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频\n   网易科技｜2027-01-02｜https://www.163.com/dy/article/LFL7MG2G0534A4SC.html\n   报道角度：Move beyond launch coverage by testing EVs, smart mobility, batteries and autonomous driving, cost, reliability and consumer value. For this item, test the claim behind “汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频” against primary-source evidence.\n\n2. [2027-01-02] 中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhhhvh6139518.shtml\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%” against primary-source evidence.\n\n3. [05:49] 马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人\n   IT之家｜2027-01-02｜https://www.ithome.com/1/050/945.htm\n   报道角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人” against primary-source evidence.\n\n4. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估\n   网易科技｜2027-01-02｜https://www.163.com/dy/article/LFKRPQ7V0534A4SC.html\n   报道角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.\n\n5. [2027-01-02] 比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/stock/relnews/cn/2027-01-02/doc-inkhfrxm4824342.shtml\n   报道角度：Focus on overseas markets and global competition, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网” against primary-source evidence.\n\n本次新增线索：\n- 中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%｜新浪科技｜https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhhhvh6139518.shtml\n- 采得多未必用得上：具身智能数据生意卡在哪？｜网易科技｜https://www.163.com/dy/article/LFLUKONI05198CJN.html\n\n今日热点方向：\n- AI 应用：AI动态（9 条，3 个来源）\n- 芯片/半导体：半导体供应链（4 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（2 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（2 条，2 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n2. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n3. Your iPhone and Mac prices are about to jump again, thanks to AI｜Yahoo News Technology｜https://tech.yahoo.com/ai/apple-intelligence/articles/iphone-mac-prices-jump-again-115658909.html\n4. Meta AI chief caught on tape insulting humans with slur, and it’s just another sign of closet AI doomerism｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/meta-ai-chief-caught-tape-101711527.html",
+  "copyBriefingText": "CGTN Tech Desk Daily Radar V3\nChenChen 今日中国科技热点｜2027-01-02｜V3\n生成时间：2027/1/2 21:50:30\n抓取时间范围：00:00–当前时间\n数据统计：抓取总数 2314｜确认今日 34｜国际背景 4\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 0 条\n延续跟踪线索：国内 32 条｜国际 4 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2027-01-02] 汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频\n   网易科技｜2027-01-02｜https://www.163.com/dy/article/LFL7MG2G0534A4SC.html\n   报道角度：Move beyond launch coverage by testing EVs, smart mobility, batteries and autonomous driving, cost, reliability and consumer value. For this item, test the claim behind “汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频” against primary-source evidence.\n\n2. [2027-01-02] 中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhhhvh6139518.shtml\n   报道角度：Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%” against primary-source evidence.\n\n3. [05:49] 马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人\n   IT之家｜2027-01-02｜https://www.ithome.com/1/050/945.htm\n   报道角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人” against primary-source evidence.\n\n4. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估\n   网易科技｜2027-01-02｜https://www.163.com/dy/article/LFKRPQ7V0534A4SC.html\n   报道角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.\n\n5. [2027-01-02] 比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网\n   新浪科技｜2027-01-02｜https://finance.sina.com.cn/stock/relnews/cn/2027-01-02/doc-inkhfrxm4824342.shtml\n   报道角度：Focus on overseas markets and global competition, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网” against primary-source evidence.\n\n本次新增线索：\n- 中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%｜新浪科技｜https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhhhvh6139518.shtml\n- 采得多未必用得上：具身智能数据生意卡在哪？｜网易科技｜https://www.163.com/dy/article/LFLUKONI05198CJN.html\n\n今日热点方向：\n- AI 应用：AI动态（9 条，3 个来源）\n- 芯片/半导体：半导体供应链（4 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（2 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（2 条，2 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n需要核实：\n官方来源、企业回应、数据口径、国际背景、可视化素材。\n\n可采访方向：\n政策研究者、企业工程师、行业分析师、真实用户、科研人员。\n\n国际科技背景：\n1. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n2. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n3. Your iPhone and Mac prices are about to jump again, thanks to AI｜Yahoo News Technology｜https://tech.yahoo.com/ai/apple-intelligence/articles/iphone-mac-prices-jump-again-115658909.html\n4. Meta AI chief caught on tape insulting humans with slur, and it’s just another sign of closet AI doomerism｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/meta-ai-chief-caught-tape-101711527.html",
+  "displayBriefingHtml": "\n    <div class=\"brief-display\">\n      <h3>CGTN Tech Desk Daily Radar <small>V3</small></h3>\n      <p><strong>ChenChen 今日中国科技热点</strong>｜Reporter Mode｜硬科技优先</p>\n      <p>日期：2027-01-02｜生成时间：2027/1/2 21:50:30｜抓取时间范围：00:00–当前时间</p>\n      <p>数据统计：抓取总数 2314｜确认今日 34｜国际背景 4</p>\n      <h4>本次更新</h4>\n      <p>新增核心线索：国内 2 条｜国际 0 条<br>延续跟踪线索：国内 32 条｜国际 4 条<br>本次有新增核心线索，优先核验新增项的一手来源和可视化素材。</p>\n      <h4>最值得关注</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. [2027-01-02] 汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频</strong>\n      <span>网易科技｜2027-01-02｜<a href=\"https://www.163.com/dy/article/LFL7MG2G0534A4SC.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：204｜需核验来源</span>\n      <p>报道角度：Move beyond launch coverage by testing EVs, smart mobility, batteries and autonomous driving, cost, reliability and consumer value. For this item, test the claim behind “汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. [2027-01-02] 中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%</strong>\n      <span>新浪科技｜2027-01-02｜<a href=\"https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhhhvh6139518.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：184｜需核验来源</span>\n      <p>报道角度：Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. [05:49] 马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人</strong>\n      <span>IT之家｜2027-01-02｜<a href=\"https://www.ithome.com/1/050/945.htm\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：95｜记者分：194｜需核验来源</span>\n      <p>报道角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估</strong>\n      <span>网易科技｜2027-01-02｜<a href=\"https://www.163.com/dy/article/LFKRPQ7V0534A4SC.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：100｜记者分：191｜需核验来源</span>\n      <p>报道角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>5. [2027-01-02] 比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网</strong>\n      <span>新浪科技｜2027-01-02｜<a href=\"https://finance.sina.com.cn/stock/relnews/cn/2027-01-02/doc-inkhfrxm4824342.shtml\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <span>硬科技优先级：85｜记者分：190｜需核验来源</span>\n      <p>报道角度：Focus on overseas markets and global competition, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网” against primary-source evidence.</p>\n    </article>\n  \n      <h4>国际科技背景</h4>\n      \n    <article class=\"brief-item\">\n      <strong>1. The Trump Administration doesn't have a science policy; it has four</strong>\n      <span>时间：Wed, 30 Dec 2026 20:12:33 +0000｜来源：Ars Technica｜<a href=\"https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Use researchers and facilities as reporting anchors, with frontier science, research infrastructure and scientific discovery, peer context and limitations clearly stated. For this item, test the claim behind “The Trump Administration doesn't have a science policy; it has four” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>2. The AI graveyard: a running list of projects and startups that didn’t make it</strong>\n      <span>时间：Thu, 31 Dec 2026 18:30:00 +0000｜来源：TechCrunch｜<a href=\"https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “The AI graveyard: a running list of projects and startups that didn’t ma” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>3. Your iPhone and Mac prices are about to jump again, thanks to AI</strong>\n      <span>时间：2027-01-02｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/apple-intelligence/articles/iphone-mac-prices-jump-again-115658909.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Turn the item into a reporting test of AI applications, foundation models, agents and governance: capability, implementation, economic value and regulatory consequences. For this item, test the claim behind “Your iPhone and Mac prices are about to jump again, thanks to AI” against primary-source evidence.</p>\n    </article>\n  \n    <article class=\"brief-item\">\n      <strong>4. Meta AI chief caught on tape insulting humans with slur, and it’s just another sign of closet AI doomerism</strong>\n      <span>时间：2027-01-02｜来源：Yahoo News Technology｜<a href=\"https://tech.yahoo.com/ai/meta-ai/articles/meta-ai-chief-caught-tape-101711527.html\" target=\"_blank\" rel=\"noopener\">原文链接</a></span>\n      <p>Frame this as an AI deployment story about AI applications, foundation models, agents and governance, separating product claims from evidence of real-world adoption. For this item, test the claim behind “Meta AI chief caught on tape insulting humans with slur, and it’s just a” against primary-source evidence.</p>\n    </article>\n  \n    </div>\n  ",
+  "feishuBriefingText": "【CGTN Tech Desk Daily Radar V3】\nChenChen 今日 Briefing｜V3\n\n生成时间：2027/1/2 21:50:30\n网页链接：https://lpt111.github.io/cgtn-tech-desk-daily-radar/\n模式：Reporter Mode｜硬科技优先\n\n本次更新：\n新增核心线索：国内 2 条｜国际 0 条\n延续跟踪线索：国内 32 条｜国际 4 条\n本次有新增核心线索，优先核验新增项的一手来源和可视化素材。\n\n最值得关注：\n1. [2027-01-02] 汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LFL7MG2G0534A4SC.html\n   角度：Move beyond launch coverage by testing EVs, smart mobility, batteries and autonomous driving, cost, reliability and consumer value. For this item, test the claim behind “汽车早报｜多家车企公布2026年销量数据 特斯拉发布第三代人形机器人首支官方演示视频” against primary-source evidence.\n\n2. [2027-01-02] 中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhhhvh6139518.shtml\n   角度：Report beyond the announcement: verify yield, scale, customers and how semiconductors, advanced manufacturing and compute infrastructure affects industrial resilience. For this item, test the claim behind “中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%” against primary-source evidence.\n\n3. [05:49] 马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人\n   来源：IT之家\n   链接：https://www.ithome.com/1/050/945.htm\n   角度：Lead with model capability, access and ecosystem effects; verify who is using the system, what measurable gains exist and where governance risks remain. For this item, test the claim behind “马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人” against primary-source evidence.\n\n4. [2027-01-02] 美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估\n   来源：网易科技\n   链接：https://www.163.com/dy/article/LFKRPQ7V0534A4SC.html\n   角度：Frame the policy through the balance between innovation, safety and accountability, identifying what changes in practice for companies, researchers and international partners. For this item, test the claim behind “美国纽约州AI安全法正式生效 开发者需公开模型安全架构并定期评估” against primary-source evidence.\n\n5. [2027-01-02] 比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网\n   来源：新浪科技\n   链接：https://finance.sina.com.cn/stock/relnews/cn/2027-01-02/doc-inkhfrxm4824342.shtml\n   角度：Focus on overseas markets and global competition, comparing technology claims with deliveries, safety data, user adoption and overseas market implications. For this item, test the claim behind “比亚迪经销商会议高管座次曝光：王朝网总经理路天坐王传福左侧，但全年销量不及海洋网” against primary-source evidence.\n\n本次新增线索：\n- 中国为最大出口市场：韩国 2026 年出口额首次突破万亿美元，半导体芯片同比猛增 208%｜新浪科技｜https://finance.sina.com.cn/tech/digi/2027-01-02/doc-inkhhhvh6139518.shtml\n- 采得多未必用得上：具身智能数据生意卡在哪？｜网易科技｜https://www.163.com/dy/article/LFLUKONI05198CJN.html\n\n今日热点方向：\n- AI 应用：AI动态（9 条，3 个来源）\n- 芯片/半导体：半导体供应链（4 条，2 个来源）\n- 机器人/具身智能：人形机器人与具身智能（2 条，1 个来源）\n- 新能源车/智能驾驶：新能源车动态（2 条，2 个来源）\n- 太空与低空经济：\n- 科学前沿：\n\n国际科技背景：\n1. The Trump Administration doesn't have a science policy; it has four｜Ars Technica｜https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/\n2. The AI graveyard: a running list of projects and startups that didn’t make it｜TechCrunch｜https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/\n3. Your iPhone and Mac prices are about to jump again, thanks to AI｜Yahoo News Technology｜https://tech.yahoo.com/ai/apple-intelligence/articles/iphone-mac-prices-jump-again-115658909.html\n4. Meta AI chief caught on tape insulting humans with slur, and it’s just another sign of closet AI doomerism｜Yahoo News Technology｜https://tech.yahoo.com/ai/meta-ai/articles/meta-ai-chief-caught-tape-101711527.html\n\n发稿前核验提示：\n官方来源、企业回应、数据口径、国际背景、可视化素材。"
 };
